@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Qué es
 
-Santa Mudanza: scraper de ~29 inmobiliarias y portales de Santa Fe capital (Argentina) que junta departamentos y casas en alquiler, los publica en un mapa web (app en `web/`, desplegada en Vercel con cada push que toca `web/`; lee `docs/propiedades.json` del repo) y avisa por Telegram (bot personal) los nuevos que cumplen un filtro. Código, comentarios y mensajes en español.
+Santa Mudanza: scraper de ~27 inmobiliarias y portales de Santa Fe capital (Argentina) que junta departamentos y casas en alquiler, los publica en un mapa web (app en `web/`, desplegada en Vercel con cada push que toca `web/`; lee `docs/propiedades.json` del repo) y avisa por Telegram (bot personal) los nuevos que cumplen un filtro. Código, comentarios y mensajes en español.
 
 ## Comandos
 
@@ -18,6 +18,7 @@ python -m herramientas.diagnostico --grabar       # regenera tests/fixtures/ (pr
 python main.py --inicial --sin-telegram           # corrida completa sin notificar
 python -m http.server -d docs                     # ver el mapa en http://localhost:8000
 python -m herramientas.generar_barrios            # regenera data/barrios.json desde OpenStreetMap (a mano, rara vez)
+python -m herramientas.generar_imagenes           # regenera web/public/og.png e íconos (requiere pillow)
 ```
 
 `python main.py` a secas notifica por Telegram y escribe `data/` y `docs/`: para probar usar `--sin-telegram` y una copia de `data/`. Requiere `.env` con `TELEGRAM_TOKEN` y `TELEGRAM_CHAT_ID` (en CI vienen de GitHub Secrets).
@@ -30,7 +31,7 @@ Flujo de `main.py` (una corrida por hora en `.github/workflows/scraper_cron.yml`
 2. `enriquecer()`: para avisos que aún no tienen la ficha visitada (`GestorDatos.necesita_ficha`), algunos scrapers piden la ficha para sacar coordenadas/precio/dormitorios. Hay un tope por corrida (`config.py`); lo que no entra se completa en corridas siguientes.
 3. `src/gestor_datos.py` guarda un registro por aviso en `data/propiedades.json`. `registrar()` normaliza (ver abajo); `precio` se actualiza solo si llega un monto (un "Consultar" del listado no pisa el precio de la ficha); `tipo/dormitorios/barrio/lat/lng` solo se completan si faltan. `dar_de_baja()` marca inactivo lo que desapareció de su portal, **solo para portales que devolvieron algo** (un scraper roto no da de baja todo). Inactivos de más de 90 días se purgan.
 4. Telegram: solo avisos nuevos que cumplen `config.FILTRO_TELEGRAM` (un dato faltante no descarta). Si la base es nueva o se pasa `--inicial`, no se notifica nada; si hay más de `MAX_NOTIFICACIONES_POR_CORRIDA`, se manda un resumen.
-5. `src/salud.py` (`data/salud.json`): alerta por Telegram cuando un scraper llega a N corridas seguidas sin avisos.
+5. `src/salud.py` (`data/salud.json`): alerta por Telegram cuando un scraper llega a N corridas seguidas sin avisos. Guarda en `error` las líneas de error que imprimió cada scraper en la última corrida (los logs de Actions piden permisos de admin; este archivo es público).
 6. `geocodificar_pendientes`: Nominatim con caché (`data/geocache.json`, `src/geocodificador.py`) para avisos sin coordenadas; si falla, centroide del barrio (`precision='barrio'`).
 7. `exportar_mapa`: `src/deduplicador.py` agrupa el mismo inmueble publicado en varios portales (misma dirección exacta + precio ±5%) y escribe `docs/propiedades.json` y `docs/estado.json`. `docs/index.html` filtra todo en el navegador.
 
@@ -39,7 +40,7 @@ Flujo de `main.py` (una corrida por hora en `.github/workflows/scraper_cron.yml`
 ## Scrapers
 
 Agrupados por plataforma en `src/plataformas/` (una clase configurable por plataforma):
-- `wordpress_api.py`: temas RealHomes/Houzez vía `/wp-json/wp/v2/properties` (Benuzzi, Guastavino, Taverna).
+- `wordpress_api.py`: temas RealHomes/Houzez vía `/wp-json/wp/v2/<ruta>` (Benuzzi, Guastavino, Taverna, Sauce, Lenarduzzi). La ruta suele ser `properties`, pero Sauce usa `Propiedades`: verla en `/wp-json/wp/v2/types`.
 - `tokko.py`: sitios Tokko Broker (`/Buscar?operation=2`, paginación `&p=N`); el aviso se ancla en el enlace `/p/<id>-...` porque conviven dos plantillas HTML. Descarta otras localidades leyendo "en Alquiler en <barrio>, <ciudad>".
 - `listing.py`: plataforma `/listing?user_id=N` (Gimenez, Raffin, Weidmann, Administraciones y Mandatos).
 - `comun.py`: `get`, `recorrer_paginas` (pagina hasta que no hay IDs nuevos), extracción de coordenadas/JSON-LD/JSON de Next.js.
@@ -48,7 +49,7 @@ El resto son scrapers propios en `src/scrapers/`, casi todos sobre `recorrer_pag
 
 **Los prefijos de ID (`ARGENPROP_`, `CHRISTEN_`, `SFPROP_`...) no se cambian**: la base histórica depende de ellos y un cambio re-notifica todo el catálogo. `BaseScraper.nombre` es el prefijo y sirve de clave en salud, diagnóstico y fixtures.
 
-Conocido (dic. 2026): Sauce, Menzella y Lenarduzzi no respondían y sus URLs no se pudieron verificar; Remax devuelve 202/403 fuera de GitHub Actions; Argenprop bloquea las fichas (solo se usa el listado); Migone no publica dirección (sus avisos no llegan al mapa).
+Conocido (dic. 2026): Lenarduzzi está detrás de Cloudflare y le responde 520 a clientes que no son navegadores (no se intenta evadirlo); Remax devuelve 202/403 fuera de GitHub Actions; Argenprop bloquea las fichas (solo se usa el listado); Migone carga la ficha por JS desde `xintelapi.com.ar` y el scraper consulta esa API con la clave pública que trae la página. Menzella y Pino Maglione se dieron de baja (sitios caídos).
 
 ## Agregar un portal
 

@@ -5,8 +5,11 @@
     python main.py --sin-telegram
 """
 import argparse
+import contextlib
+import io
 import json
 import os
+import re
 import sys
 import time
 from datetime import datetime, timezone
@@ -38,6 +41,21 @@ def cumple_filtro_telegram(prop, filtro=config.FILTRO_TELEGRAM) -> bool:
         if p['precio_num'] > filtro['precio_max_ars']:
             return False
     return True
+
+
+class _Copia(io.TextIOBase):
+    """Escribe en la salida real y además guarda las líneas que parecen errores."""
+
+    def __init__(self, real):
+        self.real, self.lineas = real, []
+
+    def write(self, texto):
+        self.real.write(texto)
+        self.lineas += [l for l in texto.splitlines() if re.search(r'error|excep|bloque|\b[45]\d\d\b', l, re.I)]
+        return len(texto)
+
+    def errores(self):
+        return ' | '.join(dict.fromkeys(self.lineas))[:500] or None
 
 
 def enriquecer(scraper, props, gestor, presupuesto):
@@ -120,14 +138,21 @@ def main():
     presupuesto_fichas = [config.MAX_FICHAS_POR_CORRIDA]
     nuevos, ids_por_scraper = [], {}
 
-    for scraper in construir_scrapers():
-        try:
-            props = scraper.scrapear()
-        except Exception as e:  # los scrapers capturan sus errores, pero por las dudas
-            print(f"Error inesperado en {scraper.nombre}: {e}")
-            props = []
+    scrapers = construir_scrapers()
+    salud.quitar_ajenos({s.nombre for s in scrapers})
+    for scraper in scrapers:
+        # lo que imprime el scraper se guarda en data/salud.json: en CI es la única forma de
+        # ver por qué un portal falló sin entrar a los logs de GitHub Actions
+        salida = _Copia(sys.stdout)
+        with contextlib.redirect_stdout(salida):
+            try:
+                props = scraper.scrapear()
+            except Exception as e:  # los scrapers capturan sus errores, pero por las dudas
+                print(f"Error inesperado en {scraper.nombre}: {type(e).__name__}: {e}")
+                props = []
         props = enriquecer(scraper, props, gestor, presupuesto_fichas)
-        salud.registrar(scraper.nombre, props[0]['portal'] if props else scraper.nombre, props)
+        salud.registrar(scraper.nombre, props[0]['portal'] if props else scraper.nombre, props,
+                        error=salida.errores())
         ids_por_scraper[scraper.nombre] = {p['id'] for p in props}
         for p in props:
             if gestor.es_nuevo(p['id']):

@@ -85,7 +85,7 @@ def recorrer_paginas(portal, peticion, parsear, tipos=(None,), max_paginas=15):
                 break
             if r.status_code != 200:
                 if pagina == 1:
-                    print(f"Error {r.status_code} al conectar con {portal}")
+                    print(f"Error {r.status_code} al conectar con {portal} ({url[:120]})")
                 break
             nuevos = [p for p in parsear(r.text, tipo) if p['id'] not in vistos]
             if not nuevos:

@@ -20,11 +20,32 @@
    "Content-Type": "text/html; charset=UTF-8"
   }
  },
+ "GET https://www.migoneinmobiliaria.com.ar/propiedades?p=3&b=All&ope=A&tipo=D&a1=All&cod=": {
+  "archivo": "0af3b2677bb314f8.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=UTF-8"
+  }
+ },
+ "GET https://www.migoneinmobiliaria.com.ar/propiedades?p=4&b=All&ope=A&tipo=D&a1=All&cod=": {
+  "archivo": "98d829f1905d4043.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=UTF-8"
+  }
+ },
  "GET https://www.migoneinmobiliaria.com.ar/departamento-en-alquiler-ficha-mig5418": {
   "archivo": "2f3c50d0c89079e9.txt",
   "status": 200,
   "headers": {
    "Content-Type": "text/html; charset=UTF-8"
+  }
+ },
+ "GET https://xintelapi.com.ar/ ?{\"apiK\": \"4m17zq256jvsm24wOnqbev43y\", \"compartida\": \"false\", \"emprendimiento\": \"True\", \"global\": \"LU3AIKPR4F6ZSUY8GQODKWRO8\", \"id\": \"5418\", \"json\": \"fichas.propiedades\", \"suc\": \"MIG\"}": {
+  "archivo": "1272ac12cb992949.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "application/json"
   }
  }
 }

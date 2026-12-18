@@ -1,8 +1,9 @@
 """Migone Inmobiliaria (plataforma Xintel): 6 avisos por página (p=0, 1, ...).
 
-La tarjeta solo trae código y tipo; precio y dormitorios salen de la ficha. El sitio
-no publica dirección ni coordenadas, así que estos avisos no llegan al mapa
-(sí a la base y a Telegram) salvo que la ficha indique el barrio.
+La tarjeta solo trae código y tipo. La ficha carga sus datos con JavaScript desde la API
+de Xintel (xintelapi.com.ar), con la clave pública que el sitio entrega a cualquier
+visitante: de ahí salen dirección, coordenadas, barrio, precio y dormitorios. Las
+claves se leen de la ficha en cada visita (no se guardan acá) por si el sitio las rota.
 """
 import re
 from urllib.parse import urljoin
@@ -13,6 +14,7 @@ from src.plataformas.comun import entero, get, recorrer_paginas
 from .base_scraper import BaseScraper
 
 URL = "https://www.migoneinmobiliaria.com.ar/propiedades"
+API = "https://xintelapi.com.ar/"
 TIPOS = {'D': 'departamento', 'C': 'casa'}
 
 
@@ -53,6 +55,10 @@ class MigoneScraper(BaseScraper):
         r = get(prop['link'])
         if r.status_code != 200:
             return prop
+        ficha = self._ficha_api(r.text)
+        if ficha:
+            return self._desde_api(prop, ficha)
+        # respaldo: el texto que la ficha trae renderizado (sin dirección)
         texto = ' '.join(BeautifulSoup(r.text, 'html.parser').get_text(' ', strip=True).split())
         m = re.search(r'Precio:\s*((?:U\$S|USD|\$)\s*[\d.,]+)', texto)
         if m:
@@ -62,4 +68,40 @@ class MigoneScraper(BaseScraper):
         m = re.search(r'Alquiler\s+(?:Departamento|Casa)\s+en\s+([^,]+?)\s*,\s*Ciudad de Santa Fe', texto)
         if m and m.group(1).strip():
             prop['barrio'] = m.group(1).strip()
+        return prop
+
+    @staticmethod
+    def _ficha_api(html):
+        """Pide a la API de Xintel los datos que la ficha muestra con JavaScript."""
+        bloque = re.search(r"'json'\s*:\s*'fichas\.propiedades'.*?\}", html, re.S)
+        if not bloque:
+            return None
+        params = dict(re.findall(r"'(suc|global|apiK|id)'\s*:\s*'([^']*)'", bloque.group(0)))
+        if len(params) < 4:
+            return None
+        params.update({'json': 'fichas.propiedades', 'emprendimiento': 'True', 'compartida': 'false'})
+        try:
+            r = get(API, params=params)
+            return r.json()['resultado']['ficha'][0] if r.status_code == 200 else None
+        except (ValueError, KeyError, IndexError, TypeError):
+            return None
+
+    @staticmethod
+    def _desde_api(prop, f):
+        calle, numero = (f.get('in_cal') or '').strip(), (f.get('in_nro') or '').strip()
+        if calle:
+            prop['direccion'] = f"{calle.title()} {numero}".strip() if numero not in ('', '0', 's/n') else calle.title()
+        try:
+            lat, lng = (float(x) for x in (f.get('in_coo') or '').split(','))
+            prop['lat'], prop['lng'] = lat, lng
+        except ValueError:
+            pass
+        if (f.get('in_bar') or '').strip():
+            prop['barrio'] = f['in_bar'].strip().title()
+        if re.search(r'\d', f.get('precio') or ''):
+            prop['precio'] = f['precio']
+        prop['dormitorios'] = entero(r'(\d+)', f.get('dormitorios') or '')
+        prop['ambientes'] = entero(r'(\d+)', f.get('ambientes') or '')
+        if prop.get('direccion'):
+            prop['titulo'] = f"{prop['tipo'].capitalize()} en alquiler · {prop['direccion']}"
         return prop

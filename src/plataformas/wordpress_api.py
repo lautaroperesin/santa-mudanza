@@ -8,6 +8,7 @@ import re
 
 import requests
 
+from src.normalizador import precio_numerico
 from src.scrapers.base_scraper import BaseScraper
 
 HEADERS = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
@@ -51,15 +52,17 @@ class WordPressApiScraper(BaseScraper):
     direccion_desde: 'meta' o 'titulo' (cuando el campo de dirección es genérico).
     ciudades: slugs de la taxonomía de ciudad a incluir (None = todas).
     excluir_ciudades: slugs a descartar (sitios que mezclan barrios y otras localidades).
+    ruta: rest_base del tipo de contenido (casi siempre 'properties'; ver /wp-json/wp/v2/types).
+    id_desde: 'wp' (id del post), 'cod_slug' (número tras "cod" en el link) o 'prop_slug' ("propNNN" al final del link).
     """
 
     def __init__(self, url_base, prefijo, portal, tema='realhomes', id_desde='wp',
-                 direccion_desde='meta', ciudades=None, excluir_ciudades=(), max_paginas=10):
+                 direccion_desde='meta', ciudades=None, excluir_ciudades=(), max_paginas=10, ruta='properties'):
         super().__init__(url_base.rstrip('/'))
         self.prefijo, self.portal, self.tema = prefijo, portal, TEMAS[tema]
         self.id_desde, self.direccion_desde = id_desde, direccion_desde
         self.ciudades, self.excluir_ciudades = ciudades, set(excluir_ciudades)
-        self.max_paginas = max_paginas
+        self.max_paginas, self.ruta = max_paginas, ruta
 
     def _get(self, ruta, **params):
         return requests.get(f"{self.url_base}/wp-json/wp/v2/{ruta}", params=params,
@@ -98,13 +101,17 @@ class WordPressApiScraper(BaseScraper):
 
         resultados = []
         for pagina in range(1, self.max_paginas + 1):
-            r = self._get('properties', page=pagina, **params)
+            r = self._get(self.ruta, page=pagina, **params)
             if r.status_code == 400:  # página fuera de rango
                 break
             r.raise_for_status()
             items = r.json()
             for item in items:
-                prop = self._convertir(item, tipos, ciudades, barrios)
+                try:
+                    prop = self._convertir(item, tipos, ciudades, barrios)
+                except (ValueError, TypeError, KeyError) as e:  # un aviso mal cargado no frena al resto
+                    print(f"Aviso {item.get('id')} de {self.portal} con datos inválidos: {e}")
+                    continue
                 if prop:
                     resultados.append(prop)
             if pagina >= int(r.headers.get('X-WP-TotalPages', 1) or 1) or not items:
@@ -120,7 +127,10 @@ class WordPressApiScraper(BaseScraper):
         titulo = html.unescape(item['title']['rendered']).strip()
         link = item['link']
 
-        if self.id_desde == 'cod_slug':
+        if self.id_desde == 'prop_slug':
+            m = re.search(r'(prop\d+)/?$', link)
+            id_prop = m.group(1) if m else str(item['id'])
+        elif self.id_desde == 'cod_slug':
             m = re.search(r'cod-?(\d+)/?$', link) or re.search(r'cod-?(\d+)', link)
             id_prop = m.group(1) if m else str(item['id'])
         else:
@@ -130,7 +140,8 @@ class WordPressApiScraper(BaseScraper):
                      if i in tipos and tipo_desde_slug(tipos[i])), None)
 
         precio_val = _primero(meta.get(t['precio']))
-        precio = f"$ {int(float(precio_val)):,}".replace(',', '.') if precio_val not in (None, '', '0') else 'Consultar'
+        monto = precio_numerico(str(precio_val or ''))   # a veces viene "600000 + gastos"
+        precio = f"$ {monto:,}".replace(',', '.') if monto else 'Consultar'
 
         dormitorios = _primero(meta.get(t['dormitorios']))
         try:

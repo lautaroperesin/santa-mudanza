@@ -37,6 +37,11 @@ class Salud:
             e['ceros_seguidos'] = e.get('ceros_seguidos', 0) + 1
         e['error'] = error
 
+    def quitar_ajenos(self, nombres):
+        """Olvida los scrapers que ya no existen (portales dados de baja)."""
+        for n in set(self.estado) - set(nombres):
+            del self.estado[n]
+
     def rotos_recien(self, umbral):
         """Scrapers que acaban de llegar a `umbral` corridas seguidas sin avisos
         (se alerta una sola vez, no en cada corrida posterior)."""

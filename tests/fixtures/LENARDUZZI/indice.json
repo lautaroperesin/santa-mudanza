@@ -1,6 +1,6 @@
 {
- "GET https://lenarduzzi.com.ar/half-map/?location=santa-fe&status=alquiler": {
-  "archivo": "0670726cce74f718.txt",
+ "GET https://lenarduzzi.com.ar/wp-json/wp/v2/property_status ?{\"per_page\": 100}": {
+  "archivo": "a9dc02917647de57.txt",
   "status": 520,
   "headers": {
    "Content-Type": "text/html; charset=UTF-8"

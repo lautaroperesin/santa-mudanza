@@ -27,7 +27,7 @@ export default function Acerca({ onCerrar }: { onCerrar: () => void }) {
         <h2 id="acerca-titulo" className="text-xl font-semibold tracking-tight">Acerca de Santa Mudanza</h2>
         <div className="mt-4 space-y-3 text-[15px] leading-relaxed text-zinc-600">
           <p>Santa Mudanza reúne en un solo lugar los departamentos y casas en alquiler en la ciudad de Santa Fe que publican
-            inmobiliarias y portales. Se actualiza solo, cada hora.</p>
+            inmobiliarias y portales. Se actualiza solo, varias veces por día.</p>
           <p><strong className="font-semibold text-zinc-900">Cada aviso enlaza a la publicación original</strong>, que es la
             fuente de verdad: precio, disponibilidad y condiciones se confirman ahí. Este sitio no copia fotos ni
             textos completos, no intermedia en el alquiler y no cobra comisiones.</p>
@@ -59,9 +59,10 @@ export default function Acerca({ onCerrar }: { onCerrar: () => void }) {
 
         <h3 className="mt-7 text-sm font-semibold tracking-wide text-zinc-500 uppercase">¿Sos una inmobiliaria?</h3>
         <p className="mt-2 text-[15px] leading-relaxed text-zinc-600">
-          Si preferís que tus avisos no aparezcan o encontraste un dato incorrecto,{' '}
-          <a className="font-medium text-teal-700 underline underline-offset-4" rel="noopener noreferrer" target="_blank"
-             href="https://github.com/lautaroperesin/scraping-departamentos/issues">escribinos abriendo un issue</a>{' '}
+          Si querés sumar tus propiedades, preferís que tus avisos no aparezcan o encontraste un dato
+          incorrecto, escribinos a{' '}
+          <a className="font-medium text-teal-700 underline underline-offset-4"
+             href="mailto:lapsistemassj@gmail.com?subject=Santa%20Mudanza">lapsistemassj@gmail.com</a>{' '}
           y lo resolvemos a la brevedad.
         </p>
       </div>

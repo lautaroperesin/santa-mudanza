@@ -1,18 +1,74 @@
 <!doctype html>
-<html lang="es">
+<html lang="es-AR">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Santa Mudanza · Alquileres en Santa Fe, todos en un mapa</title>
+    <meta name="description" content="Departamentos y casas en alquiler en la ciudad de Santa Fe de más de 20 inmobiliarias y portales, en un solo mapa. Filtrá por precio, dormitorios, barrio e inmobiliaria." />
+    <link rel="canonical" href="https://santa-mudanza.vercel.app/" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#0d9488" />
+
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="theme-color" content="#ffffff" />
-    <title>Santa Mudanza · alquileres en Santa Fe, todos en un mapa</title>
-    <meta name="description" content="Santa Mudanza: departamentos y casas en alquiler en la ciudad de Santa Fe, de más de 20 inmobiliarias y portales, en un solo mapa." />
-    <meta property="og:title" content="Santa Mudanza" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_AR" />
     <meta property="og:site_name" content="Santa Mudanza" />
-    <meta property="og:description" content="Todos los departamentos y casas en alquiler de Santa Fe en un solo mapa." />
+    <meta property="og:url" content="https://santa-mudanza.vercel.app/" />
+    <meta property="og:title" content="Santa Mudanza · Alquileres en Santa Fe, todos en un mapa" />
+    <meta property="og:description" content="Todos los departamentos y casas en alquiler de Santa Fe en un solo mapa, con filtros por precio, dormitorios y barrio." />
+    <meta property="og:image" content="https://santa-mudanza.vercel.app/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Mapa de Santa Fe con los precios de alquiler de departamentos y casas" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Santa Mudanza · Alquileres en Santa Fe, todos en un mapa" />
+    <meta name="twitter:description" content="Todos los departamentos y casas en alquiler de Santa Fe en un solo mapa." />
+    <meta name="twitter:image" content="https://santa-mudanza.vercel.app/og.png" />
+
+    <link rel="preconnect" href="https://raw.githubusercontent.com" crossorigin />
+    <link rel="preconnect" href="https://tiles.openfreemap.org" crossorigin />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "name": "Santa Mudanza",
+            "url": "https://santa-mudanza.vercel.app/",
+            "inLanguage": "es-AR"
+          },
+          {
+            "@type": "WebApplication",
+            "name": "Santa Mudanza",
+            "url": "https://santa-mudanza.vercel.app/",
+            "applicationCategory": "LifestyleApplication",
+            "operatingSystem": "Web",
+            "inLanguage": "es-AR",
+            "description": "Mapa con los departamentos y casas en alquiler de la ciudad de Santa Fe (Argentina), reunidos de más de 20 inmobiliarias y portales.",
+            "areaServed": { "@type": "City", "name": "Santa Fe de la Vera Cruz", "containedInPlace": { "@type": "State", "name": "Santa Fe" } },
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "ARS" },
+            "image": "https://santa-mudanza.vercel.app/og.png"
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
-    <div id="root"></div>
+    <!-- React reemplaza este contenido al cargar; queda para buscadores, vistas previas y sin JavaScript -->
+    <div id="root">
+      <main style="max-width:40rem;margin:4rem auto;padding:0 1.5rem;font-family:system-ui,sans-serif;color:#3f3f46;line-height:1.6">
+        <h1 style="color:#18181b">Santa Mudanza: alquileres en Santa Fe, todos en un mapa</h1>
+        <p>Departamentos y casas en alquiler en la ciudad de Santa Fe, reunidos de más de 20 inmobiliarias y
+          portales en un solo mapa. Filtrá por precio, cantidad de dormitorios, barrio, inmobiliaria y fecha de
+          publicación, y entrá directo al aviso original.</p>
+        <p>Barrios como Centro, Candioti, Barrio Sur, Constituyentes, Guadalupe, Siete Jefes, Barranquitas y más.</p>
+        <noscript><p><strong>Activá JavaScript para ver el mapa.</strong></p></noscript>
+      </main>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

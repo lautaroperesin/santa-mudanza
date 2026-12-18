@@ -157,7 +157,7 @@
 							<div class="label-route-widget"><span class="departure"><span class="city">Alquileres en Santa Fe</span></div>
 						</div>
 						<div class="col-md-6">
-							<div class="label-time-widget"><span class="departure">Encontramos 80 departamentos</span></div>
+							<div class="label-time-widget"><span class="departure">Encontramos 82 departamentos</span></div>
 						</div>
 					</div>
 				</div>

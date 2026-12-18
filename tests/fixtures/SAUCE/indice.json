@@ -1,9 +1,47 @@
 {
- "GET https://www.sauce.com.ar/properties/?filter-contract=RENT&filter-property-type=24&filter-location=": {
-  "archivo": "e60997efa2e92208.txt",
-  "status": 404,
+ "GET https://sauce.com.ar/wp-json/wp/v2/property_status ?{\"per_page\": 100}": {
+  "archivo": "f8dd2c0fb56132aa.txt",
+  "status": 200,
   "headers": {
-   "Content-Type": "text/html; charset=UTF-8"
+   "X-WP-Total": "2",
+   "X-WP-TotalPages": "1",
+   "Content-Type": "application/json; charset=UTF-8"
+  }
+ },
+ "GET https://sauce.com.ar/wp-json/wp/v2/property_type ?{\"per_page\": 100}": {
+  "archivo": "561d455bbfaf2ef4.txt",
+  "status": 200,
+  "headers": {
+   "X-WP-Total": "11",
+   "X-WP-TotalPages": "1",
+   "Content-Type": "application/json; charset=UTF-8"
+  }
+ },
+ "GET https://sauce.com.ar/wp-json/wp/v2/property_city ?{\"per_page\": 100}": {
+  "archivo": "84d9a33f49c5f89e.txt",
+  "status": 200,
+  "headers": {
+   "X-WP-Total": "16",
+   "X-WP-TotalPages": "1",
+   "Content-Type": "application/json; charset=UTF-8"
+  }
+ },
+ "GET https://sauce.com.ar/wp-json/wp/v2/property_area ?{\"per_page\": 100}": {
+  "archivo": "9e1d2bb2d360a314.txt",
+  "status": 200,
+  "headers": {
+   "X-WP-Total": "47",
+   "X-WP-TotalPages": "1",
+   "Content-Type": "application/json; charset=UTF-8"
+  }
+ },
+ "GET https://sauce.com.ar/wp-json/wp/v2/Propiedades ?{\"page\": 1, \"per_page\": 100, \"property_city\": \"65\", \"property_status\": \"23\", \"property_type\": \"59,15\"}": {
+  "archivo": "4ec4efea9d1b6315.txt",
+  "status": 200,
+  "headers": {
+   "X-WP-Total": "39",
+   "X-WP-TotalPages": "1",
+   "Content-Type": "application/json; charset=UTF-8"
   }
  }
 }

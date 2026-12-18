@@ -8,7 +8,7 @@
 <meta property="og:description" content="ALQUILER DE DEPARTAMENTO DE 1 DORMITORIO, SANTA FE.                                    CONSTA DE 1 DORMITORIO, PLACAR CON INTERIORES, LIVING"/>
 <meta property="og:locale" content="es_LA"/>
 <meta property="og:type" content="website"/>
-<meta property="og:url" content="http://migoneinmobiliaria.com.ar/ficha.php?ficha=MIG5418&_=1797624425"/>
+<meta property="og:url" content="http://migoneinmobiliaria.com.ar/ficha.php?ficha=MIG5418&_=1797635464"/>
 <meta property="og:image" content="https://rd45xzpdrc3qe6uvqzqdor3e7q0eymtj.lambda-url.us-east-1.on.aws/?param=600x315_maxHeight&path=faf4532571c4a53e1bca13b270f84b13.jpg&_223084"/>
 <meta property="og:image:url" content="https://rd45xzpdrc3qe6uvqzqdor3e7q0eymtj.lambda-url.us-east-1.on.aws/?param=600x315_maxHeight&path=faf4532571c4a53e1bca13b270f84b13.jpg&_223084"/>
 <meta property="og:image:type" content="image/jpeg"/>
@@ -156,7 +156,7 @@
 
 
 <link rel="stylesheet" type="text/css" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css"/>
-<link rel="stylesheet" type="text/css" href="https://ficha.amaira.com.ar/nue/css/ficha.css?1797624425"/>
+<link rel="stylesheet" type="text/css" href="https://ficha.amaira.com.ar/nue/css/ficha.css?1797635464"/>
 
 <!----------------------------------------------------------------------------------------->
 
@@ -1538,7 +1538,7 @@ $.ajax({
 	   }else if (codsuc=='DS1'){
             logofic='https://cdn-images.xintelweb.com/upload/logos/DS1_logo.png?1769197450';
         }else{
-            logofic='https://cdn-images.xintelweb.com/upload/logos/'+codemp+'_logo.png?1797624425';
+            logofic='https://cdn-images.xintelweb.com/upload/logos/'+codemp+'_logo.png?1797635464';
         }
 
 

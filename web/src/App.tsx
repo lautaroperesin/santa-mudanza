@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Info, List, Map as IconoMapa } from 'lucide-react'
-import { type Aviso, cargarAvisos, cargarEstado, hace, horasDesde } from './datos'
+import { type Aviso, cargarAvisos, cargarEstado, hace, horasDesde, limpiarTitulo, precioLargo } from './datos'
 import { type Filtros, type Orden, aURL, cumple, desdeURL, FILTROS_VACIOS, ordenar } from './filtros'
 import BarraFiltros from './components/BarraFiltros'
 import Mapa, { type Enfoque, type Limites } from './components/Mapa'
@@ -9,6 +9,7 @@ import { Detalle, Grupo } from './components/Detalle'
 import Acerca from './components/Acerca'
 
 const POR_PAGINA = 40
+const TITULO = document.title
 const inicial = desdeURL(location.search)
 
 export default function App() {
@@ -66,6 +67,13 @@ export default function App() {
 
   const porId = useMemo(() => new Map((todos ?? []).map(a => [a.id, a])), [todos])
   const elegido = seleccionado ? porId.get(seleccionado) : undefined
+
+  // el título de la pestaña acompaña al aviso abierto (historial, favoritos, pestañas)
+  useEffect(() => {
+    document.title = elegido
+      ? `${limpiarTitulo(elegido.titulo)} · ${precioLargo(elegido)} · Santa Mudanza`
+      : TITULO
+  }, [elegido])
 
   const cambiar = useCallback((p: Partial<Filtros>) => {
     setFiltros(f => ({ ...f, ...p }))

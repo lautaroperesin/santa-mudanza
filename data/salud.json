@@ -1,7 +1,7 @@
 {
  "ADMINYMANDATOS": {
-  "avisos": 10,
-  "ceros_seguidos": 0,
+  "avisos": 0,
+  "ceros_seguidos": 1,
   "cobertura": {
    "dormitorios": 1.0,
    "lat": 0.9,
@@ -9,8 +9,8 @@
    "tipo": 1.0
   },
   "error": null,
-  "portal": "Administraciones y Mandatos",
-  "ultima_corrida": "2026-12-18T20:07:41Z",
+  "portal": "ADMINYMANDATOS",
+  "ultima_corrida": "2026-12-18T21:58:49Z",
   "ultimo_ok": "2026-12-18T20:07:41Z"
  },
  "ALICANDRO": {
@@ -18,32 +18,32 @@
   "ceros_seguidos": 0,
   "cobertura": {
    "dormitorios": 1.0,
-   "lat": 1.0,
+   "lat": 0.0,
    "precio_num": 1.0,
    "tipo": 1.0
   },
   "error": null,
   "portal": "Alicandro Inmobiliaria",
-  "ultima_corrida": "2026-12-18T20:05:47Z",
-  "ultimo_ok": "2026-12-18T20:05:47Z"
+  "ultima_corrida": "2026-12-18T21:57:22Z",
+  "ultimo_ok": "2026-12-18T21:57:22Z"
  },
  "APL": {
   "avisos": 27,
   "ceros_seguidos": 0,
   "cobertura": {
    "dormitorios": 0.89,
-   "lat": 0.0,
-   "precio_num": 0.0,
+   "lat": 0.96,
+   "precio_num": 1.0,
    "tipo": 1.0
   },
   "error": null,
   "portal": "APL Inmobiliaria",
-  "ultima_corrida": "2026-12-18T20:12:31Z",
-  "ultimo_ok": "2026-12-18T20:12:31Z"
+  "ultima_corrida": "2026-12-18T22:04:56Z",
+  "ultimo_ok": "2026-12-18T22:04:56Z"
  },
  "ARGENPROP": {
-  "avisos": 204,
-  "ceros_seguidos": 0,
+  "avisos": 0,
+  "ceros_seguidos": 1,
   "cobertura": {
    "dormitorios": 0.99,
    "lat": 0.0,
@@ -51,13 +51,13 @@
    "tipo": 1.0
   },
   "error": null,
-  "portal": "Argenprop",
-  "ultima_corrida": "2026-12-18T20:12:05Z",
+  "portal": "ARGENPROP",
+  "ultima_corrida": "2026-12-18T22:02:27Z",
   "ultimo_ok": "2026-12-18T20:12:05Z"
  },
  "BENUZZI": {
-  "avisos": 77,
-  "ceros_seguidos": 0,
+  "avisos": 0,
+  "ceros_seguidos": 1,
   "cobertura": {
    "dormitorios": 0.91,
    "lat": 1.0,
@@ -65,8 +65,8 @@
    "tipo": 1.0
   },
   "error": null,
-  "portal": "Benuzzi",
-  "ultima_corrida": "2026-12-18T20:03:56Z",
+  "portal": "BENUZZI",
+  "ultima_corrida": "2026-12-18T21:57:07Z",
   "ultimo_ok": "2026-12-18T20:03:56Z"
  },
  "BOTTAI": {
@@ -80,68 +80,68 @@
   },
   "error": null,
   "portal": "Bottai",
-  "ultima_corrida": "2026-12-18T20:10:35Z",
-  "ultimo_ok": "2026-12-18T20:10:35Z"
+  "ultima_corrida": "2026-12-18T21:59:04Z",
+  "ultimo_ok": "2026-12-18T21:59:04Z"
  },
  "CHRISTEN": {
   "avisos": 16,
   "ceros_seguidos": 0,
   "cobertura": {
    "dormitorios": 1.0,
-   "lat": 0.88,
+   "lat": 0.0,
    "precio_num": 1.0,
    "tipo": 1.0
   },
   "error": null,
   "portal": "Christen Inmobiliaria",
-  "ultima_corrida": "2026-12-18T20:04:47Z",
-  "ultimo_ok": "2026-12-18T20:04:47Z"
+  "ultima_corrida": "2026-12-18T21:57:19Z",
+  "ultimo_ok": "2026-12-18T21:57:19Z"
  },
  "COFASA": {
   "avisos": 8,
   "ceros_seguidos": 0,
   "cobertura": {
-   "dormitorios": 1.0,
-   "lat": 0.88,
+   "dormitorios": 0.12,
+   "lat": 0.0,
    "precio_num": 1.0,
    "tipo": 1.0
   },
   "error": null,
   "portal": "Cofasa Inmobiliaria",
-  "ultima_corrida": "2026-12-18T20:06:07Z",
-  "ultimo_ok": "2026-12-18T20:06:07Z"
+  "ultima_corrida": "2026-12-18T21:57:24Z",
+  "ultimo_ok": "2026-12-18T21:57:24Z"
  },
  "CONCEPTO": {
   "avisos": 2,
   "ceros_seguidos": 0,
   "cobertura": {
-   "dormitorios": 1.0,
-   "lat": 1.0,
+   "dormitorios": 0.0,
+   "lat": 0.0,
    "precio_num": 0.5,
    "tipo": 1.0
   },
   "error": null,
   "portal": "Concepto Inmobiliaria",
-  "ultima_corrida": "2026-12-18T20:06:16Z",
-  "ultimo_ok": "2026-12-18T20:06:16Z"
+  "ultima_corrida": "2026-12-18T21:57:26Z",
+  "ultimo_ok": "2026-12-18T21:57:26Z"
  },
  "ESQUIVEL": {
   "avisos": 25,
   "ceros_seguidos": 0,
   "cobertura": {
-   "dormitorios": 0.0,
-   "lat": 0.0,
-   "precio_num": 0.0,
+   "dormitorios": 0.96,
+   "lat": 1.0,
+   "precio_num": 0.96,
    "tipo": 1.0
   },
   "error": null,
   "portal": "Esquivel Inmobiliaria",
-  "ultima_corrida": "2026-12-18T20:12:07Z",
-  "ultimo_ok": "2026-12-18T20:12:07Z"
+  "ultima_corrida": "2026-12-18T22:02:58Z",
+  "ultimo_ok": "2026-12-18T22:02:58Z"
  },
  "GIMENEZ": {
-  "avisos": 3,
-  "ceros_seguidos": 0,
+  "avisos": 0,
+  "ceros_seguidos": 1,
   "cobertura": {
    "dormitorios": 1.0,
    "lat": 1.0,
@@ -149,13 +149,13 @@
    "tipo": 1.0
   },
   "error": null,
-  "portal": "Gimenez Inmobiliaria",
-  "ultima_corrida": "2026-12-18T20:06:30Z",
+  "portal": "GIMENEZ",
+  "ultima_corrida": "2026-12-18T21:57:47Z",
   "ultimo_ok": "2026-12-18T20:06:30Z"
  },
  "GUASTAVINO": {
-  "avisos": 88,
-  "ceros_seguidos": 0,
+  "avisos": 0,
+  "ceros_seguidos": 1,
   "cobertura": {
    "dormitorios": 0.98,
    "lat": 0.94,
@@ -163,51 +163,51 @@
    "tipo": 1.0
   },
   "error": null,
-  "portal": "Guastavino",
-  "ultima_corrida": "2026-12-18T20:04:04Z",
+  "portal": "GUASTAVINO",
+  "ultima_corrida": "2026-12-18T21:57:11Z",
   "ultimo_ok": "2026-12-18T20:04:04Z"
  },
  "LENARDUZZI": {
   "avisos": 0,
-  "ceros_seguidos": 1,
+  "ceros_seguidos": 2,
   "error": null,
   "portal": "LENARDUZZI",
-  "ultima_corrida": "2026-12-18T20:12:16Z"
+  "ultima_corrida": "2026-12-18T22:03:39Z"
  },
  "MENZELLA": {
   "avisos": 0,
-  "ceros_seguidos": 1,
+  "ceros_seguidos": 2,
   "error": null,
   "portal": "MENZELLA",
-  "ultima_corrida": "2026-12-18T20:10:35Z"
+  "ultima_corrida": "2026-12-18T21:59:05Z"
  },
  "MIGONE": {
-  "avisos": 90,
+  "avisos": 92,
   "ceros_seguidos": 0,
   "cobertura": {
-   "dormitorios": 0.98,
+   "dormitorios": 1.0,
    "lat": 0.0,
-   "precio_num": 0.28,
+   "precio_num": 0.73,
    "tipo": 1.0
   },
   "error": null,
   "portal": "Migone",
-  "ultima_corrida": "2026-12-18T20:11:54Z",
-  "ultimo_ok": "2026-12-18T20:11:54Z"
+  "ultima_corrida": "2026-12-18T22:02:27Z",
+  "ultimo_ok": "2026-12-18T22:02:27Z"
  },
  "ORCU": {
   "avisos": 53,
   "ceros_seguidos": 0,
   "cobertura": {
    "dormitorios": 1.0,
-   "lat": 1.0,
-   "precio_num": 0.94,
+   "lat": 0.0,
+   "precio_num": 0.0,
    "tipo": 1.0
   },
   "error": null,
   "portal": "Orcu Inmobiliaria",
-  "ultima_corrida": "2026-12-18T20:10:11Z",
-  "ultimo_ok": "2026-12-18T20:10:11Z"
+  "ultima_corrida": "2026-12-18T21:58:55Z",
+  "ultimo_ok": "2026-12-18T21:58:55Z"
  },
  "PENALVA": {
   "avisos": 32,
@@ -220,19 +220,19 @@
   },
   "error": null,
   "portal": "Penalva",
-  "ultima_corrida": "2026-12-18T20:12:15Z",
-  "ultimo_ok": "2026-12-18T20:12:15Z"
+  "ultima_corrida": "2026-12-18T22:03:39Z",
+  "ultimo_ok": "2026-12-18T22:03:39Z"
  },
  "PINOMAGLIONE": {
   "avisos": 0,
-  "ceros_seguidos": 1,
+  "ceros_seguidos": 2,
   "error": null,
   "portal": "PINOMAGLIONE",
-  "ultima_corrida": "2026-12-18T20:06:09Z"
+  "ultima_corrida": "2026-12-18T21:57:25Z"
  },
  "RAFFIN": {
-  "avisos": 7,
-  "ceros_seguidos": 0,
+  "avisos": 0,
+  "ceros_seguidos": 1,
   "cobertura": {
    "dormitorios": 1.0,
    "lat": 1.0,
@@ -240,13 +240,13 @@
    "tipo": 1.0
   },
   "error": null,
-  "portal": "Raffin Inmobiliaria",
-  "ultima_corrida": "2026-12-18T20:06:58Z",
+  "portal": "RAFFIN",
+  "ultima_corrida": "2026-12-18T21:58:08Z",
   "ultimo_ok": "2026-12-18T20:06:58Z"
  },
  "REMAX": {
-  "avisos": 77,
-  "ceros_seguidos": 0,
+  "avisos": 0,
+  "ceros_seguidos": 1,
   "cobertura": {
    "dormitorios": 1.0,
    "lat": 1.0,
@@ -254,23 +254,23 @@
    "tipo": 1.0
   },
   "error": null,
-  "portal": "Remax",
-  "ultima_corrida": "2026-12-18T20:10:34Z",
+  "portal": "REMAX",
+  "ultima_corrida": "2026-12-18T21:59:02Z",
   "ultimo_ok": "2026-12-18T20:10:34Z"
  },
  "ROYO": {
   "avisos": 19,
   "ceros_seguidos": 0,
   "cobertura": {
-   "dormitorios": 1.0,
-   "lat": 1.0,
+   "dormitorios": 0.0,
+   "lat": 0.0,
    "precio_num": 1.0,
    "tipo": 1.0
   },
   "error": null,
   "portal": "Royo Inmobiliaria",
-  "ultima_corrida": "2026-12-18T20:05:32Z",
-  "ultimo_ok": "2026-12-18T20:05:32Z"
+  "ultima_corrida": "2026-12-18T21:57:20Z",
+  "ultimo_ok": "2026-12-18T21:57:20Z"
  },
  "SALAS": {
   "avisos": 106,
@@ -283,22 +283,22 @@
   },
   "error": null,
   "portal": "Salas Inmobiliaria",
-  "ultima_corrida": "2026-12-18T20:10:29Z",
-  "ultimo_ok": "2026-12-18T20:10:29Z"
+  "ultima_corrida": "2026-12-18T21:59:02Z",
+  "ultimo_ok": "2026-12-18T21:59:02Z"
  },
  "SAMAR": {
   "avisos": 28,
   "ceros_seguidos": 0,
   "cobertura": {
    "dormitorios": 1.0,
-   "lat": 0.0,
+   "lat": 0.96,
    "precio_num": 1.0,
    "tipo": 1.0
   },
   "error": null,
   "portal": "Samar",
-  "ultima_corrida": "2026-12-18T20:12:13Z",
-  "ultimo_ok": "2026-12-18T20:12:13Z"
+  "ultima_corrida": "2026-12-18T22:03:34Z",
+  "ultimo_ok": "2026-12-18T22:03:34Z"
  },
  "SANTAFEPROPIEDADES": {
   "avisos": 8,
@@ -325,15 +325,29 @@
   },
   "error": null,
   "portal": "Sarricchio Inmobiliaria",
-  "ultima_corrida": "2026-12-18T20:12:38Z",
-  "ultimo_ok": "2026-12-18T20:12:38Z"
+  "ultima_corrida": "2026-12-18T22:05:05Z",
+  "ultimo_ok": "2026-12-18T22:05:05Z"
  },
  "SAUCE": {
   "avisos": 0,
-  "ceros_seguidos": 1,
+  "ceros_seguidos": 2,
   "error": null,
   "portal": "SAUCE",
-  "ultima_corrida": "2026-12-18T20:12:15Z"
+  "ultima_corrida": "2026-12-18T22:03:37Z"
+ },
+ "SFPROP": {
+  "avisos": 9,
+  "ceros_seguidos": 0,
+  "cobertura": {
+   "dormitorios": 1.0,
+   "lat": 0.22,
+   "precio_num": 1.0,
+   "tipo": 1.0
+  },
+  "error": null,
+  "portal": "Santa Fe Propiedades",
+  "ultima_corrida": "2026-12-18T22:05:38Z",
+  "ultimo_ok": "2026-12-18T22:05:38Z"
  },
  "TAVERNA": {
   "avisos": 1,
@@ -346,8 +360,8 @@
   },
   "error": null,
   "portal": "Taverna",
-  "ultima_corrida": "2026-12-18T20:04:08Z",
-  "ultimo_ok": "2026-12-18T20:04:08Z"
+  "ultima_corrida": "2026-12-18T21:57:17Z",
+  "ultimo_ok": "2026-12-18T21:57:17Z"
  },
  "URETACORTES": {
   "avisos": 38,
@@ -360,12 +374,12 @@
   },
   "error": null,
   "portal": "Ureta Cortes Inmobiliaria",
-  "ultima_corrida": "2026-12-18T20:12:55Z",
-  "ultimo_ok": "2026-12-18T20:12:55Z"
+  "ultima_corrida": "2026-12-18T22:05:11Z",
+  "ultimo_ok": "2026-12-18T22:05:11Z"
  },
  "WEIDMANN": {
-  "avisos": 1,
-  "ceros_seguidos": 0,
+  "avisos": 0,
+  "ceros_seguidos": 1,
   "cobertura": {
    "dormitorios": 1.0,
    "lat": 1.0,
@@ -373,8 +387,8 @@
    "tipo": 1.0
   },
   "error": null,
-  "portal": "Weidmann Inmobiliaria",
-  "ultima_corrida": "2026-12-18T20:07:05Z",
+  "portal": "WEIDMANN",
+  "ultima_corrida": "2026-12-18T21:58:29Z",
   "ultimo_ok": "2026-12-18T20:07:05Z"
  }
 }

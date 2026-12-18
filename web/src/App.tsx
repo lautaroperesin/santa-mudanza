@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Info, List, Map as IconoMapa } from 'lucide-react'
-import { type Aviso, cargarAvisos, hace, horasDesde, portales } from './datos'
+import { type Aviso, cargarAvisos, cargarEstado, hace, horasDesde } from './datos'
 import { type Filtros, type Orden, aURL, cumple, desdeURL, FILTROS_VACIOS, ordenar } from './filtros'
 import BarraFiltros from './components/BarraFiltros'
 import Mapa, { type Enfoque, type Limites } from './components/Mapa'
@@ -15,6 +15,7 @@ export default function App() {
   const [todos, setTodos] = useState<Aviso[] | null>(null)
   const [actualizado, setActualizado] = useState<string | null>(null)
   const [error, setError] = useState(false)
+  const [fuentes, setFuentes] = useState<number | null>(null)
 
   const [filtros, setFiltros] = useState<Filtros>(inicial.filtros)
   const [orden, setOrden] = useState<Orden>(inicial.orden)
@@ -39,6 +40,8 @@ export default function App() {
         } else setSeleccionado(null)
       })
       .catch(() => setError(true))
+    // fuentes relevadas = las que respondieron con avisos en la última corrida (aunque falte ubicar alguno)
+    cargarEstado().then(e => setFuentes(Object.values(e.portales).filter(p => p.avisos > 0).length)).catch(() => {})
   }, [])
 
   // la URL refleja la búsqueda, para poder compartirla
@@ -63,7 +66,6 @@ export default function App() {
 
   const porId = useMemo(() => new Map((todos ?? []).map(a => [a.id, a])), [todos])
   const elegido = seleccionado ? porId.get(seleccionado) : undefined
-  const fuentes = useMemo(() => new Set((todos ?? []).flatMap(portales)).size, [todos])
 
   const cambiar = useCallback((p: Partial<Filtros>) => {
     setFiltros(f => ({ ...f, ...p }))
@@ -99,9 +101,9 @@ export default function App() {
         <a href="/" className="flex items-center gap-3" aria-label="Inicio">
           <img src="/favicon.svg" alt="" className="size-9 rounded-xl shadow-sm shadow-teal-900/20" />
           <div className="leading-tight">
-            <h1 className="text-[17px] font-semibold tracking-tight">Alquileres <span className="text-teal-700">Santa Fe</span></h1>
+            <h1 className="text-[17px] font-semibold tracking-tight">Santa <span className="text-teal-700">Mudanza</span></h1>
             <p className="hidden text-xs text-zinc-500 sm:block">
-              {todos ? <>{todos.length.toLocaleString('es-AR')} avisos de {fuentes} inmobiliarias y portales · actualizado {hace(actualizado)}</>
+              {todos ? <>Alquileres en Santa Fe · {todos.length.toLocaleString('es-AR')} avisos en el mapa{fuentes ? ` de ${fuentes} inmobiliarias y portales` : ''} · actualizado {hace(actualizado)}</>
                      : 'Cargando avisos…'}
             </p>
           </div>

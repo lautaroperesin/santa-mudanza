@@ -24,9 +24,9 @@ export default function Acerca({ onCerrar }: { onCerrar: () => void }) {
                 className="absolute top-5 right-5 rounded-full bg-zinc-100 p-1.5 text-zinc-600 hover:bg-zinc-200">
           <X className="size-4" />
         </button>
-        <h2 id="acerca-titulo" className="text-xl font-semibold tracking-tight">Acerca de este mapa</h2>
+        <h2 id="acerca-titulo" className="text-xl font-semibold tracking-tight">Acerca de Santa Mudanza</h2>
         <div className="mt-4 space-y-3 text-[15px] leading-relaxed text-zinc-600">
-          <p>Reúne en un solo lugar los departamentos y casas en alquiler en la ciudad de Santa Fe que publican
+          <p>Santa Mudanza reúne en un solo lugar los departamentos y casas en alquiler en la ciudad de Santa Fe que publican
             inmobiliarias y portales. Se actualiza solo, cada hora.</p>
           <p><strong className="font-semibold text-zinc-900">Cada aviso enlaza a la publicación original</strong>, que es la
             fuente de verdad: precio, disponibilidad y condiciones se confirman ahí. Este sitio no copia fotos ni

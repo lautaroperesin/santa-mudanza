@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Qué es
 
-Scraper de ~29 inmobiliarias y portales de Santa Fe capital (Argentina) que junta departamentos y casas en alquiler, los publica en un mapa web estático (GitHub Pages, carpeta `docs/`) y avisa por Telegram (bot personal) los nuevos que cumplen un filtro. Código, comentarios y mensajes en español.
+Santa Mudanza: scraper de ~29 inmobiliarias y portales de Santa Fe capital (Argentina) que junta departamentos y casas en alquiler, los publica en un mapa web (app en `web/`, desplegada en Vercel con cada push que toca `web/`; lee `docs/propiedades.json` del repo) y avisa por Telegram (bot personal) los nuevos que cumplen un filtro. Código, comentarios y mensajes en español.
 
 ## Comandos
 

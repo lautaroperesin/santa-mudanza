@@ -1,0 +1,719 @@
+
+
+
+
+    
+        
+
+
+
+  <div class="col-md-6 col-lg-6" prop-id="7994530">
+    
+
+<a class="item" href="/p/7994530-Departamento-en-Alquiler-en-Centro-Gdor.-Vera-al-3300">
+  <div class="feat_property home7 style4">
+    <div class="thumb mb0 ">      
+      <img class="img-whp" 
+            loading="lazy"
+            src="https://static.tokkobroker.com/w_pics/7994530_49894839591216192727593487051849298729975154063496069928637147341029053110258.jpg" 
+            alt="Foto Departamento en Alquiler en Centro, Santa Fe Gdor. Vera al 3300" title="Foto Departamento en Alquiler en Centro, Santa Fe Gdor. Vera al 3300" 
+          />
+        
+      <div class="thmb_cntnt style2">
+        <ul class="tag mb0">
+          
+            <li class="list-inline-item prop-card-tag prop-card-operation-tag">Alquiler</li>
+          
+          
+        </ul>
+      </div>
+      <div class="thmb_cntnt style3">
+        <ul class="icon mb0" style="cursor:pointer" onclick="fh_star_unstar_prop(event, 7994530)">
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaSi star-7994530" 
+              style="display:none!important">
+              <i class="fa fa-star" ></i>
+          </li>
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaNo"><i class="fa fa-star-o"></i></li>
+        </ul>
+        <span class="fp_price">
+          
+            <p>$850.000</p>
+          
+        </span>
+      </div>
+      
+    </div>
+    
+    <div class="details">      
+        <div class="type_and_code">
+          <p class="prop-card-red-text">Departamento</p>
+          <p class="">CAP7994530</p>
+        </div>
+        <h4>Departamento en ALQUILER</h4>
+        
+        <p class="card-address"><span class="flaticon-placeholder"></span> Gdor. Vera al 3300</p>
+        <ul class="prop_details mb0">
+          
+            <li class="list-inline-item">Área total construida: 0 m²</li>
+          
+            <li class="list-inline-item">Ambientes: 2</li>
+          
+        </ul>          
+    </div>    
+  </div>
+</a>
+  </div>
+
+  <div class="col-md-6 col-lg-6" prop-id="4597891">
+    
+
+<a class="item" href="/p/4597891-Departamento-en-Alquiler-en-Centro-25-de-mayo-al-3000">
+  <div class="feat_property home7 style4">
+    <div class="thumb mb0 ">      
+      <img class="img-whp" 
+            loading="lazy"
+            src="https://static.tokkobroker.com/w_pics/4597891_72097560586390919439354862703541492177108610372069308228737435845634563471920.jpg" 
+            alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de mayo al 3000" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de mayo al 3000" 
+          />
+        
+      <div class="thmb_cntnt style2">
+        <ul class="tag mb0">
+          
+            <li class="list-inline-item prop-card-tag prop-card-operation-tag">Alquiler</li>
+          
+          
+        </ul>
+      </div>
+      <div class="thmb_cntnt style3">
+        <ul class="icon mb0" style="cursor:pointer" onclick="fh_star_unstar_prop(event, 4597891)">
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaSi star-4597891" 
+              style="display:none!important">
+              <i class="fa fa-star" ></i>
+          </li>
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaNo"><i class="fa fa-star-o"></i></li>
+        </ul>
+        <span class="fp_price">
+          
+            <p>$530.000</p>
+          
+        </span>
+      </div>
+      
+    </div>
+    
+    <div class="details">      
+        <div class="type_and_code">
+          <p class="prop-card-red-text">Departamento</p>
+          <p class="">CAP4597891</p>
+        </div>
+        <h4>Departamento - Centro</h4>
+        
+        <p class="card-address"><span class="flaticon-placeholder"></span> 25 de mayo al 3000</p>
+        <ul class="prop_details mb0">
+          
+            <li class="list-inline-item">Área total construida: 0 m²</li>
+          
+            <li class="list-inline-item">Ambientes: 1</li>
+          
+        </ul>          
+    </div>    
+  </div>
+</a>
+  </div>
+
+  <div class="col-md-6 col-lg-6" prop-id="9575655">
+    
+
+<a class="item" href="/p/9575655-Departamento-en-Alquiler-en-Constituyentes-SDOR-CAPUTO-al-3100">
+  <div class="feat_property home7 style4">
+    <div class="thumb mb0 ">      
+      <img class="img-whp" 
+            loading="lazy"
+            src="https://static.tokkobroker.com/w_pics/9575655_19190228662451031373511403944081986041848292610199697441828005404153441794644.jpg" 
+            alt="Foto Departamento en Alquiler en Constituyentes, Santa Fe SDOR CAPUTO al 3100" title="Foto Departamento en Alquiler en Constituyentes, Santa Fe SDOR CAPUTO al 3100" 
+          />
+        
+      <div class="thmb_cntnt style2">
+        <ul class="tag mb0">
+          
+            <li class="list-inline-item prop-card-tag prop-card-operation-tag">Alquiler</li>
+          
+          
+        </ul>
+      </div>
+      <div class="thmb_cntnt style3">
+        <ul class="icon mb0" style="cursor:pointer" onclick="fh_star_unstar_prop(event, 9575655)">
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaSi star-9575655" 
+              style="display:none!important">
+              <i class="fa fa-star" ></i>
+          </li>
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaNo"><i class="fa fa-star-o"></i></li>
+        </ul>
+        <span class="fp_price">
+          
+            <p>$600.000</p>
+          
+        </span>
+      </div>
+      
+    </div>
+    
+    <div class="details">      
+        <div class="type_and_code">
+          <p class="prop-card-red-text">Departamento</p>
+          <p class="">CAP9575655</p>
+        </div>
+        <h4>Departamento Interno EN ALQUILER</h4>
+        
+        <p class="card-address"><span class="flaticon-placeholder"></span> SDOR CAPUTO al 3100</p>
+        <ul class="prop_details mb0">
+          
+            <li class="list-inline-item">Área total construida: 0 m²</li>
+          
+            <li class="list-inline-item">Ambientes: 2</li>
+          
+        </ul>          
+    </div>    
+  </div>
+</a>
+  </div>
+
+  <div class="col-md-6 col-lg-6" prop-id="11826119">
+    
+
+<a class="item" href="/p/11826119-Galpón-en-Alquiler-en-Los-Hornos-Av.-Peñaloza-al-5900">
+  <div class="feat_property home7 style4">
+    <div class="thumb mb0 ">      
+      <img class="img-whp" 
+            loading="lazy"
+            src="https://static.tokkobroker.com/w_pics/11826119_19463041342636960386718490675021529562475671045518445761148154802792405499438.jpg" 
+            alt="Foto Galpón en Alquiler en Los Hornos, Santa Fe Av. Peñaloza al 5900" title="Foto Galpón en Alquiler en Los Hornos, Santa Fe Av. Peñaloza al 5900" 
+          />
+        
+      <div class="thmb_cntnt style2">
+        <ul class="tag mb0">
+          
+            <li class="list-inline-item prop-card-tag prop-card-operation-tag">Alquiler</li>
+          
+          
+        </ul>
+      </div>
+      <div class="thmb_cntnt style3">
+        <ul class="icon mb0" style="cursor:pointer" onclick="fh_star_unstar_prop(event, 11826119)">
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaSi star-11826119" 
+              style="display:none!important">
+              <i class="fa fa-star" ></i>
+          </li>
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaNo"><i class="fa fa-star-o"></i></li>
+        </ul>
+        <span class="fp_price">
+          
+            <p>$1.200.000</p>
+          
+        </span>
+      </div>
+      
+    </div>
+    
+    <div class="details">      
+        <div class="type_and_code">
+          <p class="prop-card-red-text">Galpón</p>
+          <p class="">CGL11826119</p>
+        </div>
+        <h4>Galpón EN ALQUILER</h4>
+        
+        <p class="card-address"><span class="flaticon-placeholder"></span> Av. Peñaloza al 5900</p>
+        <ul class="prop_details mb0">
+          
+            <li class="list-inline-item">Área total construida: 0 m²</li>
+          
+            <li class="list-inline-item">Dormitorios: -</li>
+          
+        </ul>          
+    </div>    
+  </div>
+</a>
+  </div>
+
+  <div class="col-md-6 col-lg-6" prop-id="6592371">
+    
+
+<a class="item" href="/p/6592371-Departamento-en-Alquiler-en-Península-Comodoro-Gorlero-19-y-El-Mesana-24-">
+  <div class="feat_property home7 style4">
+    <div class="thumb mb0 ">      
+      <img class="img-whp" 
+            loading="lazy"
+            src="https://static.tokkobroker.com/w_pics/6592371_92489812159265049626467006805121229433386557074688735640574441052240504835454.jpg" 
+            alt="Foto Departamento en Alquiler en Península, Punta del Este Comodoro Gorlero 19 y El Mesana 24 " title="Foto Departamento en Alquiler en Península, Punta del Este Comodoro Gorlero 19 y El Mesana 24 " 
+          />
+        
+      <div class="thmb_cntnt style2">
+        <ul class="tag mb0">
+          
+            <li class="list-inline-item prop-card-tag prop-card-operation-tag">Alquiler</li>
+          
+          
+        </ul>
+      </div>
+      <div class="thmb_cntnt style3">
+        <ul class="icon mb0" style="cursor:pointer" onclick="fh_star_unstar_prop(event, 6592371)">
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaSi star-6592371" 
+              style="display:none!important">
+              <i class="fa fa-star" ></i>
+          </li>
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaNo"><i class="fa fa-star-o"></i></li>
+        </ul>
+        <span class="fp_price">
+          
+            <p>USD160</p>
+          
+        </span>
+      </div>
+      
+    </div>
+    
+    <div class="details">      
+        <div class="type_and_code">
+          <p class="prop-card-red-text">Departamento</p>
+          <p class="">CAP6592371</p>
+        </div>
+        <h4>Alquiler temporal Edificio Van Gogh</h4>
+        
+        <p class="card-address"><span class="flaticon-placeholder"></span> Comodoro Gorlero 19 y El Mesana 24 </p>
+        <ul class="prop_details mb0">
+          
+            <li class="list-inline-item">Área total construida: 46 m²</li>
+          
+            <li class="list-inline-item">Ambientes: 2</li>
+          
+        </ul>          
+    </div>    
+  </div>
+</a>
+  </div>
+
+  <div class="col-md-6 col-lg-6" prop-id="8486980">
+    
+
+<a class="item" href="/p/8486980-Local-en-Alquiler-en-Centro-Av.-Freyre--al-1900">
+  <div class="feat_property home7 style4">
+    <div class="thumb mb0 ">      
+      <img class="img-whp" 
+            loading="lazy"
+            src="https://static.tokkobroker.com/w_pics/8486980_101588827766808025718480352612678750110131342024825411535222419340011013255374.jpg" 
+            alt="Foto Local en Alquiler en Centro, Santa Fe Av. Freyre  al 1900" title="Foto Local en Alquiler en Centro, Santa Fe Av. Freyre  al 1900" 
+          />
+        
+      <div class="thmb_cntnt style2">
+        <ul class="tag mb0">
+          
+            <li class="list-inline-item prop-card-tag prop-card-operation-tag">Alquiler</li>
+          
+          
+            <li class="list-inline-item prop-card-tag prop-card-operation-tag bgcolorCwithText">Destacada</li>
+          
+        </ul>
+      </div>
+      <div class="thmb_cntnt style3">
+        <ul class="icon mb0" style="cursor:pointer" onclick="fh_star_unstar_prop(event, 8486980)">
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaSi star-8486980" 
+              style="display:none!important">
+              <i class="fa fa-star" ></i>
+          </li>
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaNo"><i class="fa fa-star-o"></i></li>
+        </ul>
+        <span class="fp_price">
+          
+            <p>$5.000.000</p>
+          
+        </span>
+      </div>
+      
+    </div>
+    
+    <div class="details">      
+        <div class="type_and_code">
+          <p class="prop-card-red-text">Local</p>
+          <p class="">CLO8486980</p>
+        </div>
+        <h4>GRAN OPORTUNIDAD COMERCIAL EN ALQUILER</h4>
+        
+        <p class="card-address"><span class="flaticon-placeholder"></span> Av. Freyre  al 1900</p>
+        <ul class="prop_details mb0">
+          
+            <li class="list-inline-item">Área total construida: 0 m²</li>
+          
+            <li class="list-inline-item">Disposición: -</li>
+          
+        </ul>          
+    </div>    
+  </div>
+</a>
+  </div>
+
+  <div class="col-md-6 col-lg-6" prop-id="6830187">
+    
+
+<a class="item" href="/p/6830187-Local-en-Alquiler-en-Centro-Irigoyen-Freyre-al-2500">
+  <div class="feat_property home7 style4">
+    <div class="thumb mb0 ">      
+      <img class="img-whp" 
+            loading="lazy"
+            src="https://static.tokkobroker.com/w_pics/6830187_23159608845867984268322828459812835549308318744107230949142345929116482312925.jpg" 
+            alt="Foto Local en Alquiler en Centro, Santa Fe Irigoyen Freyre al 2500" title="Foto Local en Alquiler en Centro, Santa Fe Irigoyen Freyre al 2500" 
+          />
+        
+      <div class="thmb_cntnt style2">
+        <ul class="tag mb0">
+          
+            <li class="list-inline-item prop-card-tag prop-card-operation-tag">Alquiler</li>
+          
+          
+        </ul>
+      </div>
+      <div class="thmb_cntnt style3">
+        <ul class="icon mb0" style="cursor:pointer" onclick="fh_star_unstar_prop(event, 6830187)">
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaSi star-6830187" 
+              style="display:none!important">
+              <i class="fa fa-star" ></i>
+          </li>
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaNo"><i class="fa fa-star-o"></i></li>
+        </ul>
+        <span class="fp_price">
+          
+            <p>$790.000</p>
+          
+        </span>
+      </div>
+      
+    </div>
+    
+    <div class="details">      
+        <div class="type_and_code">
+          <p class="prop-card-red-text">Local</p>
+          <p class="">CLO6830187</p>
+        </div>
+        <h4>Local en  ALQUILER</h4>
+        
+        <p class="card-address"><span class="flaticon-placeholder"></span> Irigoyen Freyre al 2500</p>
+        <ul class="prop_details mb0">
+          
+            <li class="list-inline-item">Área total construida: 0 m²</li>
+          
+            <li class="list-inline-item">Disposición: -</li>
+          
+        </ul>          
+    </div>    
+  </div>
+</a>
+  </div>
+
+  <div class="col-md-6 col-lg-6" prop-id="8594157">
+    
+
+<a class="item" href="/p/8594157-Local-en-Alquiler-en-Centro-Av.-Freyre--al-1900">
+  <div class="feat_property home7 style4">
+    <div class="thumb mb0 ">      
+      <img class="img-whp" 
+            loading="lazy"
+            src="https://static.tokkobroker.com/w_pics/8594157_71313240059338049184115863619079858710758206212242345296853848113955629382653.jpg" 
+            alt="Foto Local en Alquiler en Centro, Santa Fe Av. Freyre  al 1900" title="Foto Local en Alquiler en Centro, Santa Fe Av. Freyre  al 1900" 
+          />
+        
+      <div class="thmb_cntnt style2">
+        <ul class="tag mb0">
+          
+            <li class="list-inline-item prop-card-tag prop-card-operation-tag">Alquiler</li>
+          
+          
+        </ul>
+      </div>
+      <div class="thmb_cntnt style3">
+        <ul class="icon mb0" style="cursor:pointer" onclick="fh_star_unstar_prop(event, 8594157)">
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaSi star-8594157" 
+              style="display:none!important">
+              <i class="fa fa-star" ></i>
+          </li>
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaNo"><i class="fa fa-star-o"></i></li>
+        </ul>
+        <span class="fp_price">
+          
+            <p>$3.500.000</p>
+          
+        </span>
+      </div>
+      
+    </div>
+    
+    <div class="details">      
+        <div class="type_and_code">
+          <p class="prop-card-red-text">Local</p>
+          <p class="">CLO8594157</p>
+        </div>
+        <h4>Local y Oficina a ESTRENAR en ALQUILER</h4>
+        
+        <p class="card-address"><span class="flaticon-placeholder"></span> Av. Freyre  al 1900</p>
+        <ul class="prop_details mb0">
+          
+            <li class="list-inline-item">Área total construida: 0 m²</li>
+          
+            <li class="list-inline-item">Disposición: -</li>
+          
+        </ul>          
+    </div>    
+  </div>
+</a>
+  </div>
+
+  <div class="col-md-6 col-lg-6" prop-id="4385320">
+    
+
+<a class="item" href="/p/4385320-Departamento-en-Alquiler-en-La-Capital-Pje.-Alberti-al-500">
+  <div class="feat_property home7 style4">
+    <div class="thumb mb0 ">      
+      <img class="img-whp" 
+            loading="lazy"
+            src="https://static.tokkobroker.com/w_pics/4385320_43317875103021139720186194855307320641384888331966303702228251124734657229214.jpg" 
+            alt="Foto Departamento en Alquiler en La Capital, Santa Fe Pje. Alberti al 500" title="Foto Departamento en Alquiler en La Capital, Santa Fe Pje. Alberti al 500" 
+          />
+        
+      <div class="thmb_cntnt style2">
+        <ul class="tag mb0">
+          
+            <li class="list-inline-item prop-card-tag prop-card-operation-tag">Alquiler</li>
+          
+          
+        </ul>
+      </div>
+      <div class="thmb_cntnt style3">
+        <ul class="icon mb0" style="cursor:pointer" onclick="fh_star_unstar_prop(event, 4385320)">
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaSi star-4385320" 
+              style="display:none!important">
+              <i class="fa fa-star" ></i>
+          </li>
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaNo"><i class="fa fa-star-o"></i></li>
+        </ul>
+        <span class="fp_price">
+          
+            <p>$330.000</p>
+          
+        </span>
+      </div>
+      
+    </div>
+    
+    <div class="details">      
+        <div class="type_and_code">
+          <p class="prop-card-red-text">Departamento</p>
+          <p class="">CAP4385320</p>
+        </div>
+        <h4>Departamento - La Capital</h4>
+        
+        <p class="card-address"><span class="flaticon-placeholder"></span> Pje. Alberti al 500</p>
+        <ul class="prop_details mb0">
+          
+            <li class="list-inline-item">Área total construida: 0 m²</li>
+          
+            <li class="list-inline-item">Ambientes: 1</li>
+          
+        </ul>          
+    </div>    
+  </div>
+</a>
+  </div>
+
+  <div class="col-md-6 col-lg-6" prop-id="5082562">
+    
+
+<a class="item" href="/p/5082562-Departamento-en-Alquiler-en-Sur-Urquiza-al-1000">
+  <div class="feat_property home7 style4">
+    <div class="thumb mb0 ">      
+      <img class="img-whp" 
+            loading="lazy"
+            src="https://static.tokkobroker.com/w_pics/5082562_104521603332344814236563478546084989103806734094228271902145853262265243054272.jpg" 
+            alt="Foto Departamento en Alquiler en Sur, Santa Fe Urquiza al 1000" title="Foto Departamento en Alquiler en Sur, Santa Fe Urquiza al 1000" 
+          />
+        
+      <div class="thmb_cntnt style2">
+        <ul class="tag mb0">
+          
+            <li class="list-inline-item prop-card-tag prop-card-operation-tag">Alquiler</li>
+          
+          
+        </ul>
+      </div>
+      <div class="thmb_cntnt style3">
+        <ul class="icon mb0" style="cursor:pointer" onclick="fh_star_unstar_prop(event, 5082562)">
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaSi star-5082562" 
+              style="display:none!important">
+              <i class="fa fa-star" ></i>
+          </li>
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaNo"><i class="fa fa-star-o"></i></li>
+        </ul>
+        <span class="fp_price">
+          
+            <p>$690.000</p>
+          
+        </span>
+      </div>
+      
+    </div>
+    
+    <div class="details">      
+        <div class="type_and_code">
+          <p class="prop-card-red-text">Departamento</p>
+          <p class="">CAP5082562</p>
+        </div>
+        <h4>Departamento en zona Sur</h4>
+        
+        <p class="card-address"><span class="flaticon-placeholder"></span> Urquiza al 1000</p>
+        <ul class="prop_details mb0">
+          
+            <li class="list-inline-item">Área total construida: 0 m²</li>
+          
+            <li class="list-inline-item">Ambientes: 3</li>
+          
+        </ul>          
+    </div>    
+  </div>
+</a>
+  </div>
+
+  <div class="col-md-6 col-lg-6" prop-id="3886505">
+    
+
+<a class="item" href="/p/3886505-Oficina-en-Alquiler-en-Centro-San-Martin-al-2800">
+  <div class="feat_property home7 style4">
+    <div class="thumb mb0 ">      
+      <img class="img-whp" 
+            loading="lazy"
+            src="https://static.tokkobroker.com/water_pics/85479090765679136606206032455564085314522721042609844508803041032558485306736.jpg" 
+            alt="Foto Oficina en Alquiler en Centro, Santa Fe San Martin al 2800" title="Foto Oficina en Alquiler en Centro, Santa Fe San Martin al 2800" 
+          />
+        
+      <div class="thmb_cntnt style2">
+        <ul class="tag mb0">
+          
+            <li class="list-inline-item prop-card-tag prop-card-operation-tag">Alquiler</li>
+          
+          
+        </ul>
+      </div>
+      <div class="thmb_cntnt style3">
+        <ul class="icon mb0" style="cursor:pointer" onclick="fh_star_unstar_prop(event, 3886505)">
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaSi star-3886505" 
+              style="display:none!important">
+              <i class="fa fa-star" ></i>
+          </li>
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaNo"><i class="fa fa-star-o"></i></li>
+        </ul>
+        <span class="fp_price">
+          
+            <p>$1</p>
+          
+        </span>
+      </div>
+      
+    </div>
+    
+    <div class="details">      
+        <div class="type_and_code">
+          <p class="prop-card-red-text">Oficina</p>
+          <p class="">COF3886505</p>
+        </div>
+        <h4>Oficina - Centro</h4>
+        
+        <p class="card-address"><span class="flaticon-placeholder"></span> San Martin al 2800</p>
+        <ul class="prop_details mb0">
+          
+            <li class="list-inline-item">Área total construida: 0 m²</li>
+          
+            <li class="list-inline-item">Ambientes: 9</li>
+          
+        </ul>          
+    </div>    
+  </div>
+</a>
+  </div>
+
+  <div class="col-md-6 col-lg-6" prop-id="3679068">
+    
+
+<a class="item" href="/p/3679068-Terreno-en-Alquiler-en-La-Capital-SAN-MARTIN-3200-consultar-precio-alquiler">
+  <div class="feat_property home7 style4">
+    <div class="thumb mb0 ">      
+      <img class="img-whp" 
+            loading="lazy"
+            src="https://static.tokkobroker.com/water_pics/8073349241271965235707178329126648658300250341542048792551699277448221243018.jpg" 
+            alt="Foto Terreno en Alquiler en La Capital, Santa Fe SAN MARTIN 3200 consultar precio alquiler" title="Foto Terreno en Alquiler en La Capital, Santa Fe SAN MARTIN 3200 consultar precio alquiler" 
+          />
+        
+      <div class="thmb_cntnt style2">
+        <ul class="tag mb0">
+          
+            <li class="list-inline-item prop-card-tag prop-card-operation-tag">Alquiler</li>
+          
+          
+        </ul>
+      </div>
+      <div class="thmb_cntnt style3">
+        <ul class="icon mb0" style="cursor:pointer" onclick="fh_star_unstar_prop(event, 3679068)">
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaSi star-3679068" 
+              style="display:none!important">
+              <i class="fa fa-star" ></i>
+          </li>
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaNo"><i class="fa fa-star-o"></i></li>
+        </ul>
+        <span class="fp_price">
+          
+            <p>$1</p>
+          
+        </span>
+      </div>
+      
+    </div>
+    
+    <div class="details">      
+        <div class="type_and_code">
+          <p class="prop-card-red-text">Terreno</p>
+          <p class="">662</p>
+        </div>
+        <h4>Alquiler IDEAL EMPRENDIMIENTOS San Martin 3228 entre calles Junin y Santiago ciudad de Santa Fe</h4>
+        
+        <p class="card-address"><span class="flaticon-placeholder"></span> SAN MARTIN 3200 consultar precio alquiler</p>
+        <ul class="prop_details mb0">
+          
+            <li class="list-inline-item">Superficie total: 220.0 m²</li>
+          
+            <li class="list-inline-item">Orientación: Oeste</li>
+          
+        </ul>          
+    </div>    
+  </div>
+</a>
+  </div>
+
+    
+
+
+
+
+
+
+<script nonce="l5lXxQ4Rvwr-PsEkLw_rSA">
+    $(document).ready(function(){
+    const new_props_ids = JSON.parse("[7994530, 4597891, 9575655, 11826119, 6592371, 8486980, 6830187, 8594157, 4385320, 5082562, 3886505, 3679068]")
+    const intersection = Array.from(loaded_props_ids).filter(num => new_props_ids.includes(num));
+    
+    if(intersection.length > 0){
+        intersection.forEach(id => {
+            document.querySelectorAll(`[prop-id='${id}']`)
+            .forEach(el => el.classList.add("hidden")) 
+            document.querySelector(`[prop-id='${id}']`).classList.remove("hidden")            
+        });
+    }
+    loaded_props_ids = new Set([...loaded_props_ids, ...new_props_ids])
+    })
+    
+</script>
+

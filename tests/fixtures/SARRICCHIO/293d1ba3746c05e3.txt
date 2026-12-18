@@ -1,0 +1,760 @@
+
+<!DOCTYPE html>
+<html prefix="og: http://ogp.me/ns#" lang="es-es" dir="ltr"
+	  class='com_siiweb view-properties itemid-101 home j31 mm-hover'>
+
+<head>
+	<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+	<meta name="generator" content="Joomla! - Open Source Content Management" />
+	<title>Inicio</title>
+	<link href="/templates/t3_bs3_sarricchio/favicon.ico" rel="shortcut icon" type="image/vnd.microsoft.icon" />
+	<link href="/templates/t3_bs3_sarricchio/local/css/bootstrap.css" rel="stylesheet" type="text/css" />
+	<link href="https://cdnjs.cloudflare.com/ajax/libs/simple-line-icons/2.4.1/css/simple-line-icons.min.css" rel="stylesheet" type="text/css" />
+	<link href="/templates/t3_bs3_sarricchio/css/k2.css" rel="stylesheet" type="text/css" />
+	<link href="/media/com_siiweb/css/properties.css" rel="stylesheet" type="text/css" />
+	<link href="/templates/system/css/system.css" rel="stylesheet" type="text/css" />
+	<link href="/templates/t3_bs3_sarricchio/local/css/template.css" rel="stylesheet" type="text/css" />
+	<link href="/templates/t3_bs3_sarricchio/local/css/megamenu.css" rel="stylesheet" type="text/css" />
+	<link href="/templates/t3_bs3_sarricchio/fonts/font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css" />
+	<link href="https://fonts.googleapis.com/css?family=Open+Sans:400,400italic,700,700italic" rel="stylesheet" type="text/css" />
+	<link href="https://fonts.googleapis.com/css?family=Roboto:400,500,700" rel="stylesheet" type="text/css" />
+	<link href="https://fonts.googleapis.com/css?family=Roboto+Condensed" rel="stylesheet" type="text/css" />
+	<link href="/templates/t3_bs3_sarricchio/css/animate.min.css" rel="stylesheet" type="text/css" />
+	<link href="/modules/mod_siiweb_search/tmpl/js/jquery-ui-1.11.4/jquery-ui.min.css" rel="stylesheet" type="text/css" />
+	<link href="/modules/mod_siiweb_search/tmpl/js/chosen_v1.4.2/chosen.min.css" rel="stylesheet" type="text/css" />
+	<link href="/modules/mod_siiweb_search/tmpl/css/mod_inteliarsii_style.css" rel="stylesheet" type="text/css" />
+	<script type="application/json" class="joomla-script-options new">{"csrf.token":"d105a02687471857520ba903bda6a0ee","system.paths":{"root":"","base":""},"joomla.jtext":{"MOD_INTELIARSII_SEARCH_CHOSEN_NO_RESULTS":"Sin resultados para"}}</script>
+	<script src="/media/jui/js/jquery.min.js?90bfb61fc8fdeda4fafd8dba9a782f6c" type="text/javascript"></script>
+	<script src="/media/jui/js/jquery-noconflict.js?90bfb61fc8fdeda4fafd8dba9a782f6c" type="text/javascript"></script>
+	<script src="/media/jui/js/jquery-migrate.min.js?90bfb61fc8fdeda4fafd8dba9a782f6c" type="text/javascript"></script>
+	<script src="/media/k2/assets/js/k2.frontend.js?v=2.28&sitepath=/" type="text/javascript"></script>
+	<script src="/media/system/js/core.js?90bfb61fc8fdeda4fafd8dba9a782f6c" type="text/javascript"></script>
+	<script src="/plugins/system/t3/base-bs3/bootstrap/js/bootstrap.js" type="text/javascript"></script>
+	<script src="/plugins/system/t3/base-bs3/js/jquery.tap.min.js" type="text/javascript"></script>
+	<script src="/plugins/system/t3/base-bs3/js/script.js" type="text/javascript"></script>
+	<script src="/plugins/system/t3/base-bs3/js/menu.js" type="text/javascript"></script>
+	<script src="/templates/t3_bs3_sarricchio/js/script.js" type="text/javascript"></script>
+	<script src="/plugins/system/t3/base-bs3/js/nav-collapse.js" type="text/javascript"></script>
+	<script src="/modules/mod_siiweb_search/tmpl/js/jquery-ui-1.11.4/jquery-ui.min.js" type="text/javascript"></script>
+	<script src="/modules/mod_siiweb_search/tmpl/js/chosen_v1.4.2/chosen.jquery.min.js" type="text/javascript"></script>
+	<script type="text/javascript">
+jQuery(function($){ initTooltips(); $("body").on("subform-row-add", initTooltips); function initTooltips (event, container) { container = container || document;$(container).find(".hasTooltip").tooltip({"html": true,"container": "body"});} });
+	</script>
+	<!-- Joomla Facebook Integration Begin -->
+<script type='text/javascript'>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '965315533662330', {}, {agent: 'pljoomla'});
+fbq('track', 'PageView');
+</script>
+<noscript>
+<img height="1" width="1" style="display:none" alt="fbpx"
+src="https://www.facebook.com/tr?id=965315533662330&ev=PageView&noscript=1"/>
+</noscript>
+<!-- DO NOT MODIFY -->
+<!-- Joomla Facebook Integration end -->
+
+	
+<!-- META FOR IOS & HANDHELD -->
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
+	<style type="text/stylesheet">
+		@-webkit-viewport   { width: device-width; }
+		@-moz-viewport      { width: device-width; }
+		@-ms-viewport       { width: device-width; }
+		@-o-viewport        { width: device-width; }
+		@viewport           { width: device-width; }
+	</style>
+	<script type="text/javascript">
+		//<![CDATA[
+		if (navigator.userAgent.match(/IEMobile\/10\.0/)) {
+			var msViewportStyle = document.createElement("style");
+			msViewportStyle.appendChild(
+				document.createTextNode("@-ms-viewport{width:auto!important}")
+			);
+			document.getElementsByTagName("head")[0].appendChild(msViewportStyle);
+		}
+		//]]>
+	</script>
+<meta name="HandheldFriendly" content="true"/>
+<meta name="apple-mobile-web-app-capable" content="YES"/>
+<!-- //META FOR IOS & HANDHELD -->
+
+
+
+
+<!-- Le HTML5 shim and media query for IE8 support -->
+<!--[if lt IE 9]>
+<script src="//html5shim.googlecode.com/svn/trunk/html5.js"></script>
+<script type="text/javascript" src="/plugins/system/t3/base-bs3/js/respond.min.js"></script>
+<![endif]-->
+
+<!-- You can add Google Analytics here or use T3 Injection feature -->
+
+<link rel="stylesheet" href="/templates/t3_bs3_sarricchio/css/k2.css?v=2.28" type="text/css">
+<script src="/media/system/js/polyfill.event.js" type="text/javascript"></script>
+<script src="/media/system/js/keepalive.js" type="text/javascript"></script>
+<script src="/media/system/js/mootools-core.js" type="text/javascript"></script>
+<script src="/media/system/js/punycode.js" type="text/javascript"></script>
+<script src="/media/system/js/validate.js" type="text/javascript"></script>
+<script src="/media/jui/js/bootstrap.min.js" type="text/javascript"></script>
+<script src="/media/system/js/html5fallback.js" type="text/javascript"></script>
+<script type="text/javascript">
+jQuery(function($){ initPopovers(); $("body").on("subform-row-add", initPopovers); function initPopovers (event, container) { $(container || document).find(".hasPopover").popover({"html": true,"trigger": "hover focus","container": "body"});} });
+</script>
+<script type="text/javascript">
+
+		(function() {
+			Joomla.JText.load({"JLIB_FORM_FIELD_INVALID":"Campo inv\u00e1lido:&#160"});
+		})();
+
+</script>
+</head>
+
+<body>
+
+<div class="t3-wrapper"> <!-- Need this wrapper for off-canvas menu. Remove if you don't use of-canvas -->
+
+  
+  
+<!-- MAIN NAVIGATION -->
+<nav id="t3-mainnav" class="wrap navbar navbar-default t3-mainnav">
+	<div id="mainnav-container" class="container">
+
+            
+		<!-- Brand and toggle get grouped for better mobile display -->
+		<div class="navbar-header">
+		
+											<button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".t3-navbar-collapse">
+					<i class="fa fa-bars"></i>
+				</button>
+			
+			                    
+                    <a class="navbar-brand" href="https://sarricchio.com/" title="Sarricchio Bienes Raices">
+                        <img id="logo_image" src="/images/siiweb/test6_copy.png" class="img img-responsive" alt="Logo de Sarricchio Bienes Raices" /> 
+                    </a>
+                    
+                    
+		</div>
+
+					<div class="t3-navbar-collapse navbar-collapse collapse"></div>
+		
+		<div id="megamenu-wrapper" class="t3-navbar navbar-collapse collapse">
+			<div  class="t3-megamenu"  data-responsive="true">
+<ul itemscope itemtype="http://www.schema.org/SiteNavigationElement" class="nav navbar-nav level0">
+<li itemprop='name' class="current active" data-id="101" data-level="1">
+<a itemprop='url' class=""  href="/index.php?option=com_siiweb&amp;view=Properties&amp;operation_type=0&amp;id_destacada_propiedad=1&amp;Itemid=101"   data-target="#">Inicio </a>
+
+</li>
+<li itemprop='name'  data-id="112" data-level="1">
+<a itemprop='url' class=""  href="/index.php?option=com_siiweb&amp;view=Properties&amp;operation_type=1&amp;id_destacada_propiedad=0&amp;Itemid=112"   data-target="#">Ventas </a>
+
+</li>
+<li itemprop='name'  data-id="113" data-level="1">
+<a itemprop='url' class=""  href="/index.php?option=com_siiweb&amp;view=Properties&amp;operation_type=2&amp;id_destacada_propiedad=0&amp;Itemid=113"   data-target="#">Alquiler </a>
+
+</li>
+<li itemprop='name'  data-id="114" data-level="1">
+<a itemprop='url' class=""  href="/index.php?option=com_k2&amp;view=itemlist&amp;layout=category&amp;task=category&amp;id=3&amp;Itemid=114"   data-target="#">Servicios </a>
+
+</li>
+<li itemprop='name'  data-id="115" data-level="1">
+<a itemprop='url' class=""  href="/index.php?option=com_k2&amp;view=itemlist&amp;layout=category&amp;task=category&amp;id=4&amp;Itemid=115"   data-target="#">Inversiones </a>
+
+</li>
+<li itemprop='name'  data-id="116" data-level="1">
+<a itemprop='url' class=""  href="/index.php?option=com_contact&amp;view=contact&amp;id=1&amp;Itemid=116"   data-target="#">Contacto </a>
+
+</li>
+</ul>
+</div>
+
+		</div>
+                
+                        
+	</div>
+</nav>
+
+<!-- //MAIN NAVIGATION -->
+
+    
+  
+	<!-- CONTACTBAR  -->
+	<div class="t3-sl t3-contactbar-container">
+            <div class="container">
+			<!-- SPOTLIGHT -->
+	<div class="t3-spotlight t3-contactbar  row">
+					<div class=" col-lg-6 col-md-6 col-sm-6 col-xs-12">
+								<div class="t3-module module left-contactbar " id="Mod108"><div class="module-inner"><div class="module-ct">
+
+<div class="custom left-contactbar"  >
+	<p><div class="email-icon-container"><i class="fa fa-envelope-o"></i></div></p>
+<p><a href="mailto:alquileres@sarricchio.com">alquileres@sarricchio.com</a><br /><a href="mailto:%20ventas@sarricchio.com">ventas@sarricchio.com</a></p></div>
+</div></div></div>
+							</div>
+					<div class=" col-lg-6 col-md-6 col-sm-6 col-xs-12">
+								<div class="t3-module module right-contactbar " id="Mod107"><div class="module-inner"><div class="module-ct">
+
+<div class="custom right-contactbar"  >
+	<p>San Lorenzo 3212. Santa Fe, Argentina. <a href="https://wa.link/3la4fl"><i class="fa fa-whatsapp"></i></a> <a href="https://www.facebook.com/inmobiliaria.sarricchio/" title="Facebook de Sarricchio Bienes Raíces"><i class="fa fa-facebook-official"></i></a><a href="https://www.instagram.com/sarricchio.inmobiliaria/" title="Instagram de Sarricchio Bienes Raíces"><i class="fa fa-instagram"></i></a></p>
+<p>&nbsp;</p></div>
+</div></div></div>
+							</div>
+			</div>
+<!-- SPOTLIGHT -->
+            </div>
+	</div>
+	<!-- //CONTACTBAR -->
+
+  
+
+  <style>
+#wide-spotlight-1 {
+    background: transparent url("images/siiweb/casa-inicio-768x360.jpg") top left / cover no-repeat;
+}    
+@media (min-width: 768px) {
+    #wide-spotlight-1 {
+        background: transparent url("images/siiweb/casa-inicio-992x360.jpg") top left / cover no-repeat;
+    }        
+}
+
+@media (min-width: 992px) {
+    #wide-spotlight-1 {
+        background: transparent url("images/siiweb/casa-inicio-1200x360.jpg") top left / cover no-repeat;
+    }        
+}
+
+@media (min-width: 1200px) {
+    #wide-spotlight-1 {
+        background: trasnsparent url("images/siiweb/casa-inicio.jpg") top left / cover no-repeat;
+    }        
+}        
+
+</style>
+
+	<!-- SPOTLIGHT 1 -->
+	<div id="wide-spotlight-1" class="t3-sl t3-sl-1" >
+            <div class="container">
+			<!-- SPOTLIGHT -->
+	<div class="t3-spotlight t3-spotlight-1  row">
+					<div class=" col-lg-12 col-md-12 col-sm-12 col-xs-12">
+								<div class="t3-module module cover-background fixed-height-360 " id="Mod88"><div class="module-inner"><div class="module-ct">
+
+<div class="custom cover-background fixed-height-360"  >
+	<h1 class="zoomIn-title" style="color: #fde37e; padding-top: 30px; padding-left: 10%;">Sarricchio Bienes Ra&iacute;ces</h1>
+<h3 class="zoomIn-title" style="color: #fde37e; padding-left: 10%;">Excelencia en servicios inmobiliarios</h3></div>
+</div></div></div>
+							</div>
+			</div>
+<!-- SPOTLIGHT -->
+            </div>
+	</div>
+	<!-- //SPOTLIGHT 1 -->
+
+    
+  
+	<!-- BREADCRUMBS  -->
+	<div class="t3-sl t3-breadcrumbs-container">
+            <div class="container">
+			<!-- SPOTLIGHT -->
+	<div class="t3-spotlight t3-breadcrumbs  row">
+					<div class=" col-lg-12 col-md-12 col-sm-12 col-xs-12">
+								<div class="t3-module module " id="Mod17"><div class="module-inner"><div class="module-ct">
+<ol class="breadcrumb ">
+	<li class="active">Está aquí: &#160;</li><li><a href="/index.php?option=com_siiweb&amp;view=Properties&amp;operation_type=0&amp;id_destacada_propiedad=1&amp;Itemid=101" class="pathway">Inicio</a><span class="divider"><img src="/templates/t3_bs3_sarricchio/images/system/arrow.png" alt="" /></span></li><li><span>en Alquiler</span><span class="divider"><img src="/templates/t3_bs3_sarricchio/images/system/arrow.png" alt="" /></span></li><li><span>Depto. Duplex</span></li></ol>
+</div></div></div>
+							</div>
+			</div>
+<!-- SPOTLIGHT -->
+            </div>
+	</div>
+	<!-- //BREADCRUMBS -->
+
+
+  
+
+<div id="t3-mainbody" class="container t3-mainbody">
+	<div class="row">
+
+		<!-- MAIN CONTENT -->
+		<div id="t3-content" class="t3-content col-xs-12">
+						<div id="system-message-container">
+	</div>
+
+			                                                <div class="search-module-container">
+                            <div class="t3-module module " id="Mod106"><div class="module-inner"><h3 class="module-title "><span>BUSCAR PROPIEDADES</span></h3><div class="module-ct">
+<div id="property_search_container">
+    <div id="property_search" class="property_search">
+        <form id="mod_inteliarsii_search_form" name="mod_inteliarsii_search_form" method="GET" action="/index.php">
+            <div class="row row-no-padding">
+                <div class="col-xs-12 col-sm-2">
+                    <select name="operation_type" id="operation_type" class="advancedSelect" data-placeholder="Operación">
+                        <option value="" selected></option>
+                        <option value="1"  >Vender</option>
+                        <option value="2" selected >Alquilar</option>
+                    </select>
+                </div>
+                <div class="col-xs-12 col-sm-3">
+                    <select name="id_tipo_propiedad" id="id_tipo_propiedad" class="advancedSelect" data-placeholder="Tipo propiedad" >
+                        <option value="" selected></option>
+                                                    <option value="2" >Casa</option>
+                                                    <option value="12" >Cochera</option>
+                                                    <option value="1" >Departamento</option>
+                                                    <option value="15" selected>Depto. Duplex</option>
+                                                    <option value="3" >Local</option>
+                                                    <option value="4" >Terreno</option>
+                                            </select>
+                </div>
+                <div class="col-xs-12 col-sm-2">
+                    <select name="numero_ambientes_propiedad" id="numero_ambientes_propiedad" class="advancedSelect" data-placeholder="Dormitorios" >
+                        <option value="" selected></option>
+                                                    <option value="1" >1</option>
+                                                    <option value="2" >2</option>
+                                                    <option value="3" >3</option>
+                                                    <option value="4" >4</option>
+                                            </select>
+                </div>
+                <div class="col-xs-12 col-sm-4">
+                    <select name="id_localidad" id="id_localidad" class="advancedSelect" data-placeholder="Ubicación">
+                        <option value="" selected></option>
+                                                    <option value="18308" selected >SANTA FE, SANTA FE, Argentina</option>
+                                                    <option value="18347"  >SANTO TOME, SANTA FE, Argentina</option>
+                                            </select>
+                </div>
+                <div class="col-xs-12 col-sm-1">
+                    <a id="search_button" href="#" class="btn btn-default" >Buscar</a>
+                </div>
+            </div>
+            <input type="hidden" name="Itemid" value="0" />
+            <input type="hidden" name="option" value="com_siiweb" />
+            <input type="hidden" name="view" value="properties" />
+            <input type="hidden" name="mod_inteliarsii_search" value="1" />
+        </form>
+    </div>
+</div>
+
+<script type="text/javascript" src="/modules/mod_siiweb_search/tmpl/js/mod_siiweb_search.js" ></script>
+</div></div></div>
+                        </div>
+                        			<div class="akeeba-renderer-joomla " id="akeeba-renderjoomla">
+
+<div id="inteliarsii">
+    <div id="inteliarsiicontainer" class="container-fluid">
+                
+        <div class="row">
+            <div id="properties-listing" class="inteliarsii_properties_listing col-xs-12">
+                <div class="inteliarsii_title">
+                    <h2>PROPIEDADES EN ALQUILER</h2>
+                </div>
+                    
+                                        <div class="col-xs-12 col-sm-6 col-md-4">
+                    
+<div id="property_container_88" class="property_container" data-link="aHR0cHM6Ly9zYXJyaWNjaGlvLmNvbS9pbmRleC5waHA/b3B0aW9uPWNvbV9zaWl3ZWImdmlldz1wcm9wZXJ0eSZpZD04OCZvcGVyYXRpb25fdHlwZT0y" >
+    <a href="https://sarricchio.com/index.php?option=com_siiweb&view=property&id=88&operation_type=2" style="display: block">
+    <div class="property_image" style="background: url('https://sarricchio.com/images-sii/10013.jpg') no-repeat center center / cover #fff;">
+    
+            <div class="property_operation_tag property_to_rent_tag" style="color: #ffffff; background-color: #20ceb3;">
+            EN<br/>ALQUILER        </div> 
+        </div>
+    </a>
+
+    <div class="property_features clearfix">
+        <div class="property_area_wrap pull-left">
+            <img src="https://sarricchio.com/media/com_siiweb/images/superficie-cubierta.png" class="feature_icon area_icon" alt="Icono superficie cubierta"/>
+                        <span class="property_area">30.00 m<sup>2</sup></span>
+                    </div>
+        <div class="bedrooms_wrap pull-left">
+            <img src="https://sarricchio.com/media/com_siiweb/images/dormitorios.png" class="feature_icon bedrooms_icon" alt="Icono cantidad de ambientes"/>
+            <span class="bedrooms">1 dormitorio</span>
+        </div>
+        <div class="bathrooms_wrap pull-left">
+            <img src="https://sarricchio.com/media/com_siiweb/images/bano.png" class="feature_icon bathrooms_icon" alt="Icono cantidad de baños"/>
+            <span class="bathrooms">1 baño</span>
+        </div>
+    </div>
+    
+    <div class="property_tittle_wrap">
+        <h3 class="property_title">   
+            <a class="property_title_link clearfix" href="https://sarricchio.com/index.php?option=com_siiweb&view=property&id=88&operation_type=2" title="Clic aquí para ver los detalles de la propiedad">
+                <div class=" pull-left property_title_icon"><i class="fa fa-map-marker"></i></div>
+               <div class="property_title_text pull-left">DEPTO. DUPLEX EN ITUZAINGÓ  1200, SANTA FE, SANTA FE</div>
+            </a>
+        </h3>
+    </div>
+    
+    <div class="property_description">
+        <div class="property_description_wrap">
+            <a class="description_link" href="#" title="Clic para ver la propiedad">
+                            <span>Duplex al frente. Planta baja amplia (posible cochera) con un ba&ntilde;o, Planta alta 1 Dormitorio con placard y cocina con horno. Gas Envasado</span>
+                        </a>
+        </div>
+    </div>
+
+
+    <div class="property_price">
+        <div class="property_price_wrap">
+<span class="property_currency">$</span><span class="property_price">500000.00</span>        </div>
+    </div>
+
+</div>                </div>
+
+                <div class="row-gap clearfix visible-xs-block"></div>
+
+                                                        </div>
+        </div>
+         <div>
+            <form action="/index.php?option=com_siiweb&amp;view=Properties&amp;Itemid=101" method="post" class="adminform" name="adminForm" id="adminForm">
+                                    <div class="results_counter">
+                        
+Resultados 1 - 1 de 1                    </div>
+                    
+                    <div class="pagination-wrap">
+
+<input type="hidden" name="limitstart" value="0" />
+</div>                    
+                                </form>
+            </div>
+                
+    </div>
+</div></div>
+		</div>
+		<!-- //MAIN CONTENT -->
+
+	</div>
+</div> 
+
+
+  
+	<!-- SPOTLIGHT 2 -->
+	<div class="t3-sl t3-sl-2">
+            <div class="container">
+                                <h1 class="t3-sl-2-title">Nuestros Servicios</h1>
+                			<!-- SPOTLIGHT -->
+	<div class="t3-spotlight t3-spotlight-2  row">
+					<div class=" col-lg-3 col-md-3 col-sm-12 col-xs-12">
+								        <div class="moduletable icon-title-module">
+
+                
+                    <div class="icon-container " >
+                <i class="fa fa-home" style="font-size: 50px; "></i>
+            </div>
+                
+
+                    <h3 class="module-title" >COMPRA Y VENTA</h3>
+        
+        
+
+<div class="custom"  >
+	<p>&iexcl;Al momento de comprar o vender un inmueble no lo dude, cons&uacute;ltenos ya!</p>
+<p>Somos la empresa mejor calificada del mercado, avalada por su amplio prestigio y a&ntilde;os de trayectoria.</p>
+<p style="text-align: right;"><a href="/index.php?option=com_k2&amp;view=item&amp;layout=item&amp;id=9&amp;Itemid=146" title="Cl&iacute;c para leer m&aacute;s sobre este servicio">M&aacute;s informaci&oacute;n</a></p></div>
+
+        </div>
+
+        
+							</div>
+					<div class=" col-lg-3 col-md-3 col-sm-12 col-xs-12">
+								        <div class="moduletable icon-title-module">
+
+                
+                    <div class="icon-container " >
+                <i class="fa fa-building-o" style="font-size: 50px; "></i>
+            </div>
+                
+
+                    <h3 class="module-title" >ALQUILER</h3>
+        
+        
+
+<div class="custom"  >
+	<p>Si est&aacute; buscando alquilar un inmueble o tiene una propiedad para alquilar somos su mejor opci&oacute;n.<br />Ll&aacute;menos ya mismo y comprobar&aacute; nuestra atenci&oacute;n y servicios de excelencia.</p>
+<p style="text-align: right;"><a href="/index.php?option=com_k2&amp;view=item&amp;layout=item&amp;id=10&amp;Itemid=145" title="Cl&iacute;c para leer m&aacute;s sobre este servicio">M&aacute;s informaci&oacute;n</a></p></div>
+
+        </div>
+
+        
+							</div>
+					<div class=" col-lg-3 col-md-3 col-sm-12 col-xs-12">
+								        <div class="moduletable icon-title-module">
+
+                
+                    <div class="icon-container icon-circle" >
+                <i class="fa fa-usd" style="font-size: 50px; "></i>
+            </div>
+                
+
+                    <h3 class="module-title" >INVERSIONES</h3>
+        
+        
+
+<div class="custom"  >
+	<p>Su mejor inversión inmobiliaria está en Sarricchio Bienes Raíces.</p>
+<p>Le brindaremos una superior calidad de servicios y toda la seguridad de estar invirtiendo en proyectos de rentabilidad garantizada</p>
+<p style="text-align: right;"><a href="/index.php?option=com_k2&amp;view=itemlist&amp;layout=category&amp;task=category&amp;id=4&amp;Itemid=115" title="Clíc para leer más sobre este servicio">Más información</a></p></div>
+
+        </div>
+
+        
+							</div>
+					<div class=" col-lg-3 col-md-3 col-sm-12 col-xs-12">
+								        <div class="moduletable icon-title-module">
+
+                
+                    <div class="icon-container icon-circle" >
+                <i class="fa fa-briefcase" style="font-size: 50px; "></i>
+            </div>
+                
+
+                    <h3 class="module-title" >ADMINISTRACIÓN</h3>
+        
+        
+
+<div class="custom"  >
+	<ul style="list-style-type: square;">
+<li>Comercializacion de bienes raices.</li>
+<li>Promocion de compra, venta y renta.</li>
+<li>Administraci&oacute;n, asesoria e investigacion inmobiliaria.</li>
+<li>Valuacion inmobiliaria.</li>
+<li>Investigacion registral. Tramitologia inmobiliaria, ante autoridades y organismos relacionados.</li>
+</ul>
+<p style="text-align: right;"><a href="/index.php?option=com_k2&amp;view=item&amp;layout=item&amp;id=12&amp;Itemid=143" title="Cl&iacute;c para leer m&aacute;s sobre este servicio">M&aacute;s informaci&oacute;n</a></p></div>
+
+        </div>
+
+        
+							</div>
+			</div>
+<!-- SPOTLIGHT -->
+            </div>
+	</div>
+	<!-- //SPOTLIGHT 2 -->
+
+    
+  
+	<!-- SPOTLIGHT 3 -->
+	<div class="t3-sl t3-sl-3">
+            <div class="container">
+                                <h1 class="t3-sl-3-title">Novedades</h1>
+                			<!-- SPOTLIGHT -->
+	<div class="t3-spotlight t3-spotlight-3  row">
+					<div class=" col-lg-12 col-md-12 col-sm-12 col-xs-12">
+								
+							</div>
+			</div>
+<!-- SPOTLIGHT -->
+            </div>
+	</div>
+	<!-- //SPOTLIGHT 3 -->
+
+  
+  
+<style>
+#wide-spotlight-4 {
+    background: transparent url("images/siiweb/inversion-bg.jpg") top left / cover no-repeat;
+}    
+@media (min-width: 768px) {
+    #wide-spotlight-4 {
+        background: transparent url("images/siiweb/inversion-bg.jpg") top left / cover no-repeat;
+    }        
+}
+
+@media (min-width: 992px) {
+    #wide-spotlight-4 {
+        background: transparent url("images/siiweb/inversion-bg.jpg") top left / cover no-repeat;
+    }        
+}
+
+@media (min-width: 1200px) {
+    #wide-spotlight-4 {
+        background: trasnsparent url("images/siiweb/inversion-bg.jpg") top left / cover no-repeat;
+    }        
+}        
+
+</style>
+
+
+
+	<!-- SPOTLIGHT 4 -->
+	<div id="wide-spotlight-4" class="t3-sl t3-sl-4">
+            <div class="container">
+                                <h1 class="t3-sl-4-title">La mejor inversión al alcance de sus manos</h1>
+                			<!-- SPOTLIGHT -->
+	<div class="t3-spotlight t3-spotlight-4  row">
+					<div class=" col-lg-12 col-md-12 col-sm-12 col-xs-12">
+								<div class="t3-module module " id="Mod104"><div class="module-inner"><div class="module-ct">
+
+<div class="custom"  >
+	<p style="text-align: center;"><a href="/index.php?option=com_k2&amp;view=itemlist&amp;layout=category&amp;task=category&amp;id=4&amp;Itemid=115" class=" btn btn-primary" title="Clic aqu&iacute; para m&aacute;s informaci&oacute;n">M&Aacute;S INFORMACI&Oacute;N</a></p></div>
+</div></div></div>
+							</div>
+			</div>
+<!-- SPOTLIGHT -->
+            </div>
+	</div>
+	<!-- //SPOTLIGHT 4 -->
+
+  
+  
+	<!-- SPOTLIGHT 5 -->
+	<div class="t3-sl t3-sl-5">
+            <div class="container">
+                                <h1 class="t3-sl-5-title">Contacto</h1>
+                			<!-- SPOTLIGHT -->
+	<div class="t3-spotlight t3-spotlight-5  row">
+					<div class=" col-lg-12 col-md-12 col-sm-12 col-xs-12">
+								<div class="t3-module module " id="Mod105"><div class="module-inner"><div class="module-ct">
+
+<div class="custom"  >
+	<!-- START: Components Anywhere --><div id="window-mainbody" class="window-mainbody">
+      <div id="system-message-container">
+	</div>
+
+      <div class="container">
+<div class="contact" itemscope itemtype="http://schema.org/Person">
+					
+		
+							
+	
+	
+	<dl class="contact-address dl-horizontal" itemprop="address" itemscope itemtype="http://schema.org/PostalAddress">
+	
+
+</dl>
+
+				
+													
+<div class="contact-form">
+	<form id="contact-form" action="/index.php?" method="post" class="form-validate form-horizontal">
+		<fieldset>
+			<legend>Enviar un correo electrónico. Todos los campos con un asterisco ('*') son obligatorios.</legend>
+			
+            <div class="row-fluid">
+                        <div class="form-group span4">
+				<label id="jform_contact_name-lbl" for="jform_contact_name" class="hasPopover required col-sm-2 control-label" title="Nombre" data-content="Su nombre">
+	Nombre<span class="star">&#160;*</span></label>
+				<div class="col-sm-10">
+					<input type="text" name="jform[contact_name]" id="jform_contact_name"  value="" class="required form-control" size="30"       required aria-required="true"      />
+				</div>
+			</div>
+                
+                        <div class="form-group span4">
+				<label id="jform_phone-lbl" for="jform_phone" class="hasPopover col-sm-2 control-label" title="PLG_USER_DLS_CONTACT_FIELDS_FIELD_PHONE_LABEL" data-content="PLG_USER_DLS_CONTACT_FIELDS_FIELD_PHONE_DESC">
+	PLG_USER_DLS_CONTACT_FIELDS_FIELD_PHONE_LABEL</label>
+				<div class="col-sm-10">
+					<input type="tel" name="jform[phone]"  id="jform_phone" value="" size="30"          />				</div>
+			</div>
+                       
+			<div class="form-group  span4">
+				<label id="jform_contact_email-lbl" for="jform_contact_email" class="hasPopover required col-sm-2 control-label" title="Correo electrónico" data-content="Correo electrónico de contacto">
+	Correo electrónico<span class="star">&#160;*</span></label>
+				<div class="col-sm-10">
+					<input type="email" name="jform[contact_email]" class="validate-email required form-control" id="jform_contact_email" value=""
+ size="30"    autocomplete="email"    required aria-required="true"  />				</div>
+			</div>
+			<div class="form-group span4">
+				<label id="jform_contact_emailmsg-lbl" for="jform_contact_emailmsg" class="hasPopover required col-sm-2 control-label" title="Asunto" data-content="Introduzca aquí el asunto de su mensaje.">
+	Asunto<span class="star">&#160;*</span></label>
+				<div class="col-sm-10">
+					<input type="text" name="jform[contact_subject]" id="jform_contact_emailmsg"  value="" class="required form-control" size="60"       required aria-required="true"      />
+				</div>
+			</div>
+			<div class="form-group span12">
+				<label id="jform_contact_message-lbl" for="jform_contact_message" class="hasPopover required col-sm-2 control-label" title="Mensaje" data-content="Introduzca aquí su mensaje.">
+	Mensaje<span class="star">&#160;*</span></label>
+				<div class="col-sm-10">
+					<textarea name="jform[contact_message]" id="jform_contact_message"  cols="50"  rows="10" class="required form-control"      required aria-required="true"     ></textarea>				</div>
+			</div>
+            </div>
+							<div class="form-group contact_email_copy_wrapper">
+					<div class="col-xs-12">
+						<div class="checkbox">
+							<input type="checkbox" name="jform[contact_email_copy]" id="jform_contact_email_copy" value="1" />							<label id="jform_contact_email_copy-lbl" for="jform_contact_email_copy" class="hasPopover" title="Envíeme una copia" data-content="Se enviará una copia del mensaje a la dirección de correo electrónico que haya proporcionado.">
+	Envíeme una copia</label>
+						</div>
+					</div>
+				</div>
+									<div class="form-group btn-container">
+				<div class="col-sm-offset-2 col-sm-10">
+					<button class="btn btn-primary validate" type="submit">Enviar</button>
+				</div>
+				
+				<input type="hidden" name="option" value="com_contact" />
+				<input type="hidden" name="task" value="contact.submit" />
+				<input type="hidden" name="return" value="" />
+				<input type="hidden" name="id" value="1:info-sarricchio" />
+				<input type="hidden" name="d105a02687471857520ba903bda6a0ee" value="1" />			</div>
+		</fieldset>
+	</form>
+</div>
+						
+			
+					</div>
+</div>
+    </div><!-- END: Components Anywhere --></div>
+</div></div></div>
+							</div>
+			</div>
+<!-- SPOTLIGHT -->
+            </div>
+	</div>
+	<!-- //SPOTLIGHT 5 -->
+
+    
+
+  
+
+
+  
+<!-- FOOTER -->
+<footer id="t3-footer" class="wrap t3-footer">
+
+			<!-- FOOT NAVIGATION -->
+		<div class="container">
+				<!-- SPOTLIGHT -->
+	<div class="t3-spotlight t3-footnav  row">
+					<div class=" col-lg-6 col-md-6 col-sm-6 col-xs-6">
+								<div class="t3-module module " id="Mod100"><div class="module-inner"><div class="module-ct">
+
+<div class="custom"  >
+	<p><img class=" img img-responsive" src="/images/siiweb/logo-blanco.png" alt="Logo de Sarricchio Bienes Raíces" /></p>
+<h4>Excelencia en servicios inmobiliarios</h4>
+<p>San Lorenzo 3212<br />S3000VLB Santa Fe, Argentina<br />teléfax (342) 456.5221</p>
+<h4 class="footer-phone">(0342) 456 5221</h4></div>
+</div></div></div>
+							</div>
+					<div class=" col-lg-6 col-md-6 col-sm-6 col-xs-6">
+								<div class="t3-module module " id="Mod101"><div class="module-inner"><h3 class="module-title "><span>Enlaces útilies</span></h3><div class="module-ct"><ul class="nav nav-pills nav-stacked menu">
+<li class="item-135"><a href="/index.php?option=com_k2&amp;view=itemlist&amp;layout=category&amp;task=category&amp;id=1&amp;Itemid=135" class="">Novedades</a></li><li class="item-142"><a href="#" class="">Sarricchio Bienes Raíces </a></li><li class="item-138"><a href="/index.php?option=com_k2&amp;view=itemlist&amp;layout=category&amp;task=category&amp;id=3&amp;Itemid=114" class="">Nuestros servicios </a></li><li class="item-136"><a href="/index.php?option=com_siiweb&amp;view=Properties&amp;operation_type=1&amp;id_destacada_propiedad=0&amp;Itemid=112" class="">Ventas </a></li><li class="item-137"><a href="/index.php?option=com_siiweb&amp;view=Properties&amp;operation_type=2&amp;id_destacada_propiedad=0&amp;Itemid=113" class="">Alquiler </a></li><li class="item-139"><a href="/index.php?option=com_k2&amp;view=itemlist&amp;layout=category&amp;task=category&amp;id=4&amp;Itemid=115" class="">Inversiones </a></li><li class="item-140"><a href="/index.php?option=com_contact&amp;view=contact&amp;id=1&amp;Itemid=116" class="">Contacto </a></li><li class="item-141"><a href="/index.php?option=com_phocamaps&amp;view=map&amp;id=1&amp;Itemid=141" class="">Cómo llegar</a></li></ul>
+</div></div></div>
+							</div>
+			</div>
+<!-- SPOTLIGHT -->
+		</div>
+		<!-- //FOOT NAVIGATION -->
+	
+	<section class="t3-copyright">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-12 copyright ">
+					
+          <small>
+            <a href="http://twitter.github.io/bootstrap/" target="_blank">Bootstrap</a> is a front-end framework of Twitter, Inc. Code licensed under <a href="http://www.apache.org/licenses/LICENSE-2.0" target="_blank">Apache License v2.0</a>.
+          </small>
+          <small>
+            <a href="http://fortawesome.github.io/Font-Awesome/" target="_blank">Font Awesome</a> font licensed under <a href="http://scripts.sil.org/OFL">SIL OFL 1.1</a>.
+          </small>
+				</div>
+							</div>
+		</div>
+	</section>
+
+</footer>
+<!-- //FOOTER -->
+
+</div>
+
+</body>
+
+</html>

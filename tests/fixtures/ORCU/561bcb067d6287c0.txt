@@ -1,0 +1,738 @@
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined index: cochera</p>
+<p>Filename: controllers/resultados.php</p>
+<p>Line Number: 79</p>
+
+</div>
+<!doctype html>
+<html lang="en">
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://www.orcuinmobiliaria.com.ar/css_front/bootstrap.css">
+
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.5.0/css/all.css"
+          integrity="sha384-B4dIYHKNBt8Bc12p+WXckhzcICo0wtJAoU8YZTY5qE0Id1GSseTk6S+L3BlXeVIU" crossorigin="anonymous">
+
+
+    <!-- Estilos Personalizados -->
+    <link rel="stylesheet" href="https://www.orcuinmobiliaria.com.ar/css_front/estilos.css">
+
+    <!-- The fav icon -->
+    <link rel="shortcut icon" href="https://www.orcuinmobiliaria.com.ar/img/favicon.png">
+
+    <title>Orcu Inmobiliaria</title>
+</head>
+<body>
+
+<!-- inicio menu -->
+<section id="menu_principal" class="bg-light sticky-top content-fluid">
+
+  <nav class="navbar navbar-expand-lg  navbar-light container">
+    <a class="navbar-brand" href="https://www.orcuinmobiliaria.com.ar/">
+      <img src="https://www.orcuinmobiliaria.com.ar/img/orcu_logo.jpg" alt="">
+    </a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarText">
+      <ul class="navbar-nav ml-auto" style="text-transform: uppercase;">
+        <li class="nav-item">
+          <a class="nav-link boton_activo" href="https://www.orcuinmobiliaria.com.ar/">Inicio</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link " href="https://www.orcuinmobiliaria.com.ar/empresa">Empresa</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link " href="https://www.orcuinmobiliaria.com.ar/emprendimientos">Emprendimientos</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link " href="https://www.orcuinmobiliaria.com.ar/sucursal">Sucursal</a>
+        </li>
+        <!-- <li class="nav-item">
+          <a class="nav-link" href="#">Novedades</a>
+        </li> -->
+        <li class="nav-item">
+          <a class="nav-link " href="https://www.orcuinmobiliaria.com.ar/como_alquilar">Como Alquilar?</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link " href="https://www.orcuinmobiliaria.com.ar/favoritos">Favoritos</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link " href="#contacto">Contacto</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link " href="https://www.orcuinmobiliaria.com.ar/clientes">Acceso a Clientes</a>
+        </li>
+      </ul>          
+    </div>
+  </nav>
+</section>
+<!-- fin menu -->
+<!-- buscador -->
+<section id="buscador" class="container_fluid fondo_buscador">  <div class="container img_buscador h-100 py-5 buscador_completo">
+  <div class="row">
+    <div class="col-md-12 col-sm-12">
+       <label for="formGroupExampleInput">Buscar por Código de Inmueble:</label>
+      <input type="checkbox" name="inmueble_si" class="check_inmueble inmueble_si">
+    </div>
+  </div>
+  <form action="https://www.orcuinmobiliaria.com.ar/resultados" method="POST">
+
+    <div class="row">
+      <div class="col-md-2 col-sm-6">
+        <div class="form-group">
+          <label for="formGroupExampleInput">Tipo Operación</label>
+          <select class="form-control" name="operacion">
+                        <option value="A">Alquiler</option>
+                        <option value="V">Venta</option>
+            <option value="A">Alquiler</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="col-md-3 col-sm-6">
+        <div class="form-group">
+          <label for="formGroupExampleInput">Tipo Propiedad</label>
+          <select class="form-control selectpickerTipo" multiple name="tipos[]">
+            <option value=""></option>
+                            <option value="1">    CASAS</option>
+                              <option value="6">  CASA QUINTAS</option>
+                              <option value="2">  DEPARTAMENTOS</option>
+                              <option value="3"> LOCALES</option>
+                              <option value="8">COCHERAS</option>
+                              <option value="5">GALPONES</option>
+                              <option value="12">LOTEOS</option>
+                              <option value="9">OFICINAS</option>
+                              <option value="66">OTROS</option>
+                              <option value="4">TERRENOS/LOTES</option>
+                        </select>
+        </div>
+      </div>
+
+      <div class="col-md-2 col-sm-6">
+        <div class="form-group">
+          <label for="formGroupExampleInput">Dormitorios</label>
+          <select class="form-control selectpickerDormitorio" multiple name="dormitorios[]">
+            <option value=""></option>
+            <option value="0">Monoambiente</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">+ de 3</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="col-md-3 col-sm-6">
+        <div class="form-group">
+          <label for="formGroupExampleInput">Zonas</label>
+          <select class="form-control  selectpickerZonas" multiple name="zonas[]">
+            <option value=""></option>
+                            <option value="ANGEL GALLARDO">ANGEL GALLARDO</option>
+                              <option value="ARROYO LEYES">ARROYO LEYES</option>
+                              <option value="BARRANQUITAS">BARRANQUITAS</option>
+                              <option value="BELGRANO">BELGRANO</option>
+                              <option value="BO. CHALET">BO. CHALET</option>
+                              <option value="CABAÑA LEIVA">CABAÑA LEIVA</option>
+                              <option value="CAMPO CRESPO">CAMPO CRESPO</option>
+                              <option value="CANDIOTI NORTE">CANDIOTI NORTE</option>
+                              <option value="CANDIOTI SUR">CANDIOTI SUR</option>
+                              <option value="CAYASTA">CAYASTA</option>
+                              <option value="CENTENARIO">CENTENARIO</option>
+                              <option value="CENTRO">CENTRO</option>
+                              <option value="CIUDADELA">CIUDADELA</option>
+                              <option value="COLASTINE">COLASTINE</option>
+                              <option value="CONSTITUYENTE">CONSTITUYENTE</option>
+                              <option value="CORONDA">CORONDA</option>
+                              <option value="COSTANERA  VIEJA">COSTANERA  VIEJA</option>
+                              <option value="COUNTRY- SANTO TOME">COUNTRY- SANTO TOME</option>
+                              <option value="DON BOSCO">DON BOSCO</option>
+                              <option value="EL POZO">EL POZO</option>
+                              <option value="ESCALANTE">ESCALANTE</option>
+                              <option value="FOMENTO NUEVE DE JULIO">FOMENTO NUEVE DE JULIO</option>
+                              <option value="GUADALUPE NORTE">GUADALUPE NORTE</option>
+                              <option value="GUADALUPE OESTE">GUADALUPE OESTE</option>
+                              <option value="GUADALUPE SUR">GUADALUPE SUR</option>
+                              <option value="HIPODROMO">HIPODROMO</option>
+                              <option value="LA GUARDIA">LA GUARDIA</option>
+                              <option value="LAGUNA PAIVA">LAGUNA PAIVA</option>
+                              <option value="LAS FLORES">LAS FLORES</option>
+                              <option value="LOS HORNOS">LOS HORNOS</option>
+                              <option value="MARIA SELVA">MARIA SELVA</option>
+                              <option value="MARIANO COMAS">MARIANO COMAS</option>
+                              <option value="MAYORAZ">MAYORAZ</option>
+                              <option value="MONTE VERA">MONTE VERA</option>
+                              <option value="NELSON">NELSON</option>
+                              <option value="OTRAS">OTRAS</option>
+                              <option value="OTRAS LOCALIDADES">OTRAS LOCALIDADES</option>
+                              <option value="PUERTO SANTA FE">PUERTO SANTA FE</option>
+                              <option value="RECREO">RECREO</option>
+                              <option value="RINCON">RINCON</option>
+                              <option value="ROMA">ROMA</option>
+                              <option value="SAN MARTIN">SAN MARTIN</option>
+                              <option value="SANTA ROSA DE CALCHINES">SANTA ROSA DE CALCHINES</option>
+                              <option value="SANTA ROSA DE LIMA">SANTA ROSA DE LIMA</option>
+                              <option value="SANTO TOME">SANTO TOME</option>
+                              <option value="SARGENTO CABRAL">SARGENTO CABRAL</option>
+                              <option value="SAUCE VIEJO">SAUCE VIEJO</option>
+                              <option value="VILLA DEL LAGO-CARLOS PAZ">VILLA DEL LAGO-CARLOS PAZ</option>
+                              <option value="VILLA DORA">VILLA DORA</option>
+                              <option value="ZONA NORTE">ZONA NORTE</option>
+                              <option value="ZONA SUR">ZONA SUR</option>
+                        </select>
+        </div>
+      </div>            
+
+      <div class="col-md-2 col-sm-6">
+        <div class="form-group">
+          <label for="formGroupExampleInput">Cochera</label>
+          <select class="form-control" name="cochera">
+            <option value=""></option>
+            <option value="1">Si</option>
+            <option value="0">No</option>
+          </select>
+        </div>
+      </div>
+
+      
+      
+      <div class="col-md-4 col-sm-6 mx-auto">
+        <div class="form-group row">
+          <label for="formGroupExampleInput">&nbsp;</label>
+          <div class="offset-sm-2 col-sm-10">
+            <button type="submit" class="btn btn-secondary">Buscar</button>
+          </div>
+        </div>
+      </div>      
+    </div>
+  </form>
+</div>
+
+<div class="container img_buscador h-100 py-5 buscador_inmueble ocultar">
+  <div class="row">
+    <div class="col-md-12 col-sm-12">
+       <label for="formGroupExampleInput">Volver a la Búsqueda General:</label>
+      <input type="checkbox" name="inmueble_no" class="check_inmueble inmueble_no">
+    </div>
+  </div>
+  <form action="https://www.orcuinmobiliaria.com.ar/resultados/detalles" method="POST">
+
+    <div class="row">
+
+      <div class="col-md-3 col-sm-6">
+        <div class="form-group">
+          <label for="formGroupExampleInput">Código de Inmueble</label>
+          <input type="text" name="id_inmueble" class="form-control">            
+        </div>
+      </div>
+
+      <div class="col-md-4 col-sm-6">
+        <div class="form-group">
+          <label for="formGroupExampleInput">&nbsp;</label>
+          <div class="col-sm-10">
+            <button type="submit" class="btn btn-secondary">Buscar</button>
+          </div>
+        </div>
+      </div>      
+    </div>
+  </form>
+</div> </section>
+<!-- fin buscador -->
+
+<!-- grilla de destacados -->
+<section id="como_alquilar" class="container-fluid px-0 pb-5">
+    <div class="bredcumb">
+        <div class="container">
+            <h2 class="py-3">Resultados de Búsqueda</h2>
+        </div>
+    </div>
+    <div class="container_fluid">
+                                    
+                                                                <div class="card-deck pt-5 px-5">
+                                <div class="card m=0">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/12071/FACUNDO-ZUVIRIA-5772">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/no-disponible.png&h=215&w=290&zc=1"
+                                 alt="FACUNDO ZUVIRIA 5772">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/12071/FACUNDO-ZUVIRIA-5772">
+                                FACUNDO ZUVIRIA 5772                            </a>
+                        </h5>
+                        <p class="card-text">2 dormitorios amplios con pisos de parquet; uno con placard;, baño, living, cocina comedor, lavadero cubierto, patio con asador, terraza amplia, garage, gas natural.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 12071 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/12071/FACUNDO-ZUVIRIA-5772">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                                
+                                                            <div class="card m=1">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/12507/TARRAGONA-821">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/12507/12507-01.jpg&h=215&w=290&zc=1"
+                                 alt="TARRAGONA 821">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/12507/TARRAGONA-821">
+                                TARRAGONA 821                            </a>
+                        </h5>
+                        <p class="card-text">Duplex con entrada para auto. Planta baja, living, cocina comedor, baño, patio. Planta alta, 2 dormitorios, baño.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 12507 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/12507/TARRAGONA-821">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                                
+                                                            <div class="card m=2">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/12750/FRANCIA-4657">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/no-disponible.png&h=215&w=290&zc=1"
+                                 alt="FRANCIA 4657">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/12750/FRANCIA-4657">
+                                FRANCIA 4657                            </a>
+                        </h5>
+                        <p class="card-text">Dos dormitorios, cocina, comedor, lavadero cubierto, patio chico, baño, agua caliente y gas natural.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 12750 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/12750/FRANCIA-4657">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                                
+                                                            <div class="card m=3">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/13743/LOS-CEDROS-2498">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/13743/13743-00.jpg&h=215&w=290&zc=1"
+                                 alt="LOS CEDROS 2498">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/13743/LOS-CEDROS-2498">
+                                LOS CEDROS 2498                            </a>
+                        </h5>
+                        <p class="card-text">1 dormitorio, cocina comedor amplia, garage con galeria cerrada, baño, patio amplio. Sin gas natural ni agua caliente.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 13743 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/13743/LOS-CEDROS-2498">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                    </div> <!-- fin del div que arma la fila -->
+                                                
+                                                                <div class="card-deck pt-5 px-5">
+                                <div class="card m=0">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/13910/PEDRO-DE-VEGA-2500---PLANTA-ALTA">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/13910/13910-01.jpg&h=215&w=290&zc=1"
+                                 alt="PEDRO DE VEGA 2500 - PLANTA ALTA">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/13910/PEDRO-DE-VEGA-2500---PLANTA-ALTA">
+                                PEDRO DE VEGA 2500 - PLANTA ALTA                            </a>
+                        </h5>
+                        <p class="card-text">Casa en planta alta, 2 dormitorios, baño, cocina comedor chica, agua caliente, gas natural. Cochera en planta baja.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 13910 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/13910/PEDRO-DE-VEGA-2500---PLANTA-ALTA">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                                
+                                                            <div class="card m=1">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/15500/VIEYTES-4200">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/15500/15500-01.jpg&h=215&w=290&zc=1"
+                                 alt="VIEYTES 4200">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/15500/VIEYTES-4200">
+                                VIEYTES 4200                            </a>
+                        </h5>
+                        <p class="card-text">2 dormitorios, cocina comedor, living, baño, patio con asador, agua caliente, sin gas natural. Entrada para auto.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 15500 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/15500/VIEYTES-4200">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                                
+                                                            <div class="card m=2">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/16389/SAN-JERONIMO-4566">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/16389/16389-01.jpg&h=215&w=290&zc=1"
+                                 alt="SAN JERONIMO 4566">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/16389/SAN-JERONIMO-4566">
+                                SAN JERONIMO 4566                            </a>
+                        </h5>
+                        <p class="card-text">Casa en Fomento 9 de Julio, a una cuadra de Av. Aristóbulo del Valle. Dos plantas, tres dormitorios con balcones, cochera doble pasante, patio con asador y terraza. ¡Consultanos y coordiná tu visita!</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 16389 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/16389/SAN-JERONIMO-4566">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                    
+        
+        
+        
+                    <div class="card" style="border:none;"></div>
+        
+    </div>
+
+</section>
+<!-- fin grilla destacados -->
+
+
+<!-- inicio formulario de contacto -->
+<section id="contacto" class="container-fluid bg_empresa_home my-5">
+    <div class="container h-100 py-5">
+        <div class="row">
+            <div class="col-md-3 col-xs-12 gris pt-2">
+                <h2 class="gris text-center mb-3">Casa Central</h2>
+                <img class="mx-auto d-block mb-3" src="https://www.orcuinmobiliaria.com.ar/img/orcu_logo.jpg" alt="">
+                <p class="text-center" style="font-size: 14px;">
+                    25 de Mayo 2727<br/>
+                    Tel: 0342 - 455 88 88<br/>
+                    <a href="mailto:orcu@orcuinmobiliaria.com">orcu@orcuinmobiliaria.com.ar</a>
+                </p>
+                <div class="container">
+                    <div class="row">
+                        <div class="col">
+                            <a href="https://www.facebook.com/ORCU.Inmobiliaria/" target="_blank">
+                                <img src="https://www.orcuinmobiliaria.com.ar/frontend/img/facebook.jpg" alt="">
+                            </a>
+                        </div>
+                        <div class="col">
+                            <a href="https://twitter.com/orcuinmob" target="_blank">
+                                <img src="https://www.orcuinmobiliaria.com.ar/frontend/img/twitter.jpg" alt="">
+                            </a>
+                        </div>
+                        <div class="col">
+                            <a href="https://www.instagram.com/orcuinmobiliaria/" target="_blank">
+                                <img src="https://www.orcuinmobiliaria.com.ar/frontend/img/instagram.jpg" alt="">
+                            </a>
+                        </div>
+                        <div class="col">
+                            <a href="https://www.youtube.com/channel/UC7C1lIt5H39p0UqL55LXvSw" target="_blank">
+                                <img src="https://www.orcuinmobiliaria.com.ar/frontend/img/youtube.jpg" alt="">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-1 col-xs-12 gris pt-2">
+            </div>
+
+            <div class="col-md-3 col-xs-12 gris pt-2">
+                <h2 class="gris text-center mb-3">Corredor Ruta 1</h2>
+                <img class="mx-auto d-block mb-3" src="https://www.orcuinmobiliaria.com.ar/img/logo_ruta.jpg" alt="">
+                <p class="text-center" style="font-size: 14px;">
+                    25 de Mayo 2727<br/>
+                    Tel: 0342 - 455 88 88<br/>
+                    <a href="mailto:ruta1@orcuinmobiliaria.com">ruta1@orcuinmobiliaria.com.ar</a>
+                </p>
+                <div class="container">
+                    <div class="row">
+
+                        <div class="col">
+                            <a href="https://www.facebook.com/OrcuRuta1/" target="_blank">
+                                <img src="https://www.orcuinmobiliaria.com.ar/frontend/img/facebook.jpg" alt="">
+                            </a>
+                        </div>
+                        <div class="col">
+                            <a href="https://twitter.com/orcuruta1" target="_blank">
+                                <img src="https://www.orcuinmobiliaria.com.ar/frontend/img/twitter.jpg" alt="">
+                            </a>
+                        </div>
+                        <div class="col">
+                            <a href="https://www.instagram.com/orcuruta1/?hl=es-la" target="_blank">
+                                <img src="https://www.orcuinmobiliaria.com.ar/frontend/img/instagram.jpg" alt="">
+                            </a>
+                        </div>
+                        <div class="col">
+                            <a href="https://www.youtube.com/channel/UC7BsOSX9R55dBl5F8d0dCwQ" target="_blank">
+                                <img src="https://www.orcuinmobiliaria.com.ar/frontend/img/youtube.jpg" alt="">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-1 col-xs-12 gris pt-2">
+            </div>
+            <div class="col-md-4 col-xs-12 gris pt-2">
+                <h2 class="gris text-center mb-3">Contáctenos</h2>
+
+                <form id="form_general">
+                    <div class="form-group">
+                        <label for="exampleFormControlInput1">Nombre y Apellido</label>
+                        <input type="text" class="form-control" id="nombre_general">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="exampleFormControlInput1">Email</label>
+                        <input type="email" class="form-control" id="email_general">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="exampleFormControlInput1">Operación</label>
+                        <select class="form-control" name="operacion_general" id="operacion_general">
+                            <option value="V">Ventas</option>
+                            <option value="A">Alquileres</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="exampleFormControlInput1">Asunto</label>
+                        <input type="text" class="form-control" id="asunto_general">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="exampleFormControlTextarea1">Consulta</label>
+                        <textarea class="form-control" id="consulta_general" rows="3"></textarea>
+                    </div>
+                    
+                                            <input type="hidden" id="tipo_general" name="tipo_general" value="1">
+                                            <button type="button" class="btn btn-primary mb-2 enviar_consulta_general">Enviar</button>
+                </form>
+                <br/>
+                <div id="mensaje_ok" class="alert alert-success ocultar" role="alert">
+                    Mensaje enviado correctamente!
+                </div>
+
+                <div id="mensaje_error" class="alert alert-danger ocultar" role="alert">
+                    El mensaje no pudo ser enviado, por favor intente más tarde
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+<!-- fin formulario de contacto -->
+
+
+<section class="wpp-button">
+    <div class="whats-float">
+        <a href="https://linktr.ee/orcuinmobiliaria"
+           target="_blank">
+            <i class=""><svg xmlns="http://www.w3.org/2000/svg" height="1em" viewBox="0 0 448 512"><!--! Font Awesome Free 6.4.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2023 Fonticons, Inc. --><style>svg{fill:#ffffff}</style><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg></i><span>Comunicate por Whatsapp<br></span>
+        </a>
+    </div>
+</section>
+
+<!-- inicio socket -->
+<section id="socket" class="container-fluid fondo_socket">
+    <div class="container h-100 py-2">
+        <div class="row texto-socket">
+            <strong>ORCU Inmobiliaria</strong> © 2018&nbsp; <a
+                    href="https://www.orcuinmobiliaria.com.ar/">orcuinmobiliaria.com.ar</a>&nbsp; |&nbsp; <a
+                    href="mailto:orcu@orcuinmobiliaria.com">orcu@orcuinmobiliaria.com.ar</a>&nbsp; - Santa Fe -
+            Argentina&nbsp;
+            <a href="http://qr.afip.gob.ar/?qr=EOQGdyy_3i--Y8EitxUhLw,," target="_F960AFIPInfo"
+               style="margin-left: 10px;">
+                <img src="http://www.afip.gob.ar/images/f960/DATAWEB.jpg" style="width: 30px;" border="0">
+            </a>
+        </div>
+    </div>
+</section>
+<!-- fin socket -->
+
+<!-- Optional JavaScript -->
+<!-- jQuery first, then Popper.js, then Bootstrap JS -->
+
+<script src="https://code.jquery.com/jquery-3.1.1.min.js"></script>
+<!-- <script  type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/jquery-smoove/0.2.6/jquery.smoove.min.js"></script>-->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js"></script>
+<script src="https://www.orcuinmobiliaria.com.ar/js_front/bootstrap.js"></script>
+
+<script src="https://www.orcuinmobiliaria.com.ar/js_front/funciones.js"></script>
+
+<!-- Latest compiled and minified CSS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-select@1.13.14/dist/css/bootstrap-select.min.css">
+<!-- Latest compiled and minified JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap-select@1.13.14/dist/js/bootstrap-select.min.js"></script>
+
+<script type="text/javascript">
+    jQuery(document).ready(function () {
+
+        $('.selectpickerTipo').selectpicker({
+            noneSelectedText: ''
+        });
+        $('.selectpickerDormitorio').selectpicker({
+            noneSelectedText: ''
+        });
+        $('.selectpickerZonas').selectpicker({
+            noneSelectedText: ''
+        });
+
+
+        jQuery('.enviar_consulta_general').click(function () {
+
+            var nombre_general = jQuery("#nombre_general").val();
+            var email_general = jQuery("#email_general").val();
+            var operacion_general = jQuery("#operacion_general").val();
+            var asunto_general = jQuery("#asunto_general").val();
+            var consulta_general = jQuery("#consulta_general").val();
+            var zona_general = jQuery("#zona_general").val();
+            var tipo_general = jQuery("#tipo_general").val();
+
+
+            if (nombre_general == "") {
+                jQuery('#nombre_general').addClass('error');
+                return false;
+            } else {
+                jQuery('#nombre_general').removeClass('error');
+            }
+
+            if (email_general == "") {
+                jQuery('#email_general').addClass('error');
+                return false;
+            } else {
+                jQuery('#email_general').removeClass('error');
+            }
+
+            if (asunto_general == "") {
+                jQuery('#asunto_general').addClass('error');
+                return false;
+            } else {
+                jQuery('#asunto_general').removeClass('error');
+            }
+
+            if (consulta_general == "") {
+                jQuery('#consulta_general').addClass('error');
+                return false;
+            } else {
+                jQuery('#consulta_general').removeClass('error');
+            }
+            if (operacion_general == "A") {
+                var url = "https://www.orcuinmobiliaria.com.ar/contacto/consulta_general";
+            } else {
+                var url = "https://www.orcuinmobiliaria.com.ar/consultas/general";
+            }
+
+
+            $.ajax({
+                type: "POST",
+                url: url,
+                async: true,
+                data: 'nombre=' + nombre_general + '&email=' + email_general + '&consulta=' + consulta_general + '&asunto=' + asunto_general + '&origen=' + operacion_general + '&zona_inmueble=' + zona_general + '&tipo_inmueble=' + tipo_general,
+                success: function (datos) {
+                    console.log("entra");
+                    if (datos == "si_mando") {
+                        $('#mensaje_ok').removeClass('ocultar');
+                        jQuery("#form_general").trigger("reset");
+                    } else {
+                        $('#mensaje_error').removeClass('ocultar');
+                    }
+                }
+            });
+
+        });
+    });
+
+
+    jQuery('.check_inmueble').click(function () {
+        var resultado = $(this).attr('class').split(' ')[1];
+        console.log(resultado);
+
+        if (resultado == "inmueble_si") {
+
+            $('.buscador_inmueble').removeClass('ocultar');
+            $('.buscador_completo').addClass('ocultar');
+        }
+
+        if (resultado == "inmueble_no") {
+
+            $('.buscador_completo').removeClass('ocultar');
+            $('.buscador_inmueble').addClass('ocultar');
+        }
+
+    });
+</script>
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-143964689-1"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+        dataLayer.push(arguments);
+    }
+
+    gtag('js', new Date());
+
+    gtag('config', 'UA-143964689-1');
+</script>
+
+</body>
+</html>

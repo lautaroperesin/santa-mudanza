@@ -1,0 +1,23 @@
+{
+ "GET https://www.argenprop.com/departamentos/alquiler/santa-fe-la-capital": {
+  "archivo": "7af71588d8dad1c6.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=utf-8"
+  }
+ },
+ "GET https://www.argenprop.com/departamentos/alquiler/santa-fe-la-capital?pagina-2": {
+  "archivo": "0e70ef167328688e.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=utf-8"
+  }
+ },
+ "GET https://www.argenprop.com/departamentos/alquiler/santa-fe-la-capital?pagina-3": {
+  "archivo": "c906e7e6a421e06c.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=utf-8"
+  }
+ }
+}

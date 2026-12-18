@@ -1,0 +1,9 @@
+{
+ "GET https://lenarduzzi.com.ar/half-map/?location=santa-fe&status=alquiler": {
+  "archivo": "0670726cce74f718.txt",
+  "status": 520,
+  "headers": {
+   "Content-Type": "text/html; charset=UTF-8"
+  }
+ }
+}

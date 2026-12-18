@@ -1,0 +1,30 @@
+{
+ "GET https://www.aplinmobiliaria.com/propiedades?operacion=58f554bf615347788ff291d2&ciudad%5B%5D=58bac0b35a9f803452303225&tipo_propiedad%5B%5D=58f5563d988e744fda7edae3&page=1": {
+  "archivo": "01a595f7ed49b577.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=utf-8"
+  }
+ },
+ "GET https://www.aplinmobiliaria.com/propiedades?operacion=58f554bf615347788ff291d2&ciudad%5B%5D=58bac0b35a9f803452303225&tipo_propiedad%5B%5D=58f5563d988e744fda7edae3&page=2": {
+  "archivo": "e2ca9e05556d3772.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=utf-8"
+  }
+ },
+ "GET https://www.aplinmobiliaria.com/propiedades?operacion=58f554bf615347788ff291d2&ciudad%5B%5D=58bac0b35a9f803452303225&tipo_propiedad%5B%5D=624d9510ec26865f17d09e1a&page=1": {
+  "archivo": "ddc695fbc23d52c7.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=utf-8"
+  }
+ },
+ "GET https://www.aplinmobiliaria.com/propiedades/Juan-de-Garay-3347-Piso-101688133586563": {
+  "archivo": "93eed179c8463c3a.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=utf-8"
+  }
+ }
+}

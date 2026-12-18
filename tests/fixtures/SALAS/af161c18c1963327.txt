@@ -1,0 +1,1170 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en-US">
+<head>
+
+<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+<meta name="author" content="Mariano Bini" />
+
+<!-- Stylesheets
+	============================================= -->
+<link href="https://fonts.googleapis.com/css?family=Lora:400,400i|Roboto:300,400,500,700|Rubik:400,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://www.salasinmobiliaria.com.ar/css/bootstrap.css" type="text/css" />
+<link rel="stylesheet" href="https://www.salasinmobiliaria.com.ar/style.css" type="text/css" />
+<link rel="stylesheet" href="https://www.salasinmobiliaria.com.ar/css/dark.css" type="text/css" />
+
+<!-- Real Estate Demo Specific Stylesheet -->
+<link rel="stylesheet" href="https://www.salasinmobiliaria.com.ar/demos/real-estate/real-estate.css" type="text/css" />
+<link rel="stylesheet" href="https://www.salasinmobiliaria.com.ar/demos/real-estate/css/font-icons.css" type="text/css" />
+<!-- / -->
+
+<link rel="stylesheet" href="https://www.salasinmobiliaria.com.ar/css/font-icons.css" type="text/css" />
+<link rel="stylesheet" href="https://www.salasinmobiliaria.com.ar/css/animate.css" type="text/css" />
+<link rel="stylesheet" href="https://www.salasinmobiliaria.com.ar/css/magnific-popup.css" type="text/css" />
+<link rel="stylesheet" href="https://www.salasinmobiliaria.com.ar/demos/real-estate/fonts.css" type="text/css" />
+
+<!-- Bootstrap Select CSS -->
+<link rel="stylesheet" href="https://www.salasinmobiliaria.com.ar/css/components/bs-select.css" type="text/css" />
+
+<!-- Bootstrap Switch CSS -->
+<link rel="stylesheet" href="https://www.salasinmobiliaria.com.ar/css/components/bs-switches.css" type="text/css" />
+<!-- Range Slider CSS -->
+<link rel="stylesheet" href="https://www.salasinmobiliaria.com.ar/css/components/ion.rangeslider.css" type="text/css" />
+<link rel="stylesheet" href="https://www.salasinmobiliaria.com.ar/css/custom.css" type="text/css" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+<link rel="shortcut icon" href="https://www.salasinmobiliaria.com.ar/images/ico/favicon.png">
+<link rel="apple-touch-icon-precomposed" sizes="144x144" href="https://www.salasinmobiliaria.com.ar/images/ico/apple-touch-icon-144-precomposed.png">
+<link rel="apple-touch-icon-precomposed" sizes="114x114" href="https://www.salasinmobiliaria.com.ar/images/ico/apple-touch-icon-114-precomposed.png">
+<link rel="apple-touch-icon-precomposed" sizes="72x72" href="https://www.salasinmobiliaria.com.ar/images/ico/apple-touch-icon-72-precomposed.png">
+<link rel="apple-touch-icon-precomposed" href="https://www.salasinmobiliaria.com.ar/images/ico/apple-touch-icon-57-precomposed.png">
+
+
+<style>
+.mapa {
+    display: block;
+    float: left;
+    clear: both;
+    width: 100%;
+    height: auto;
+    background: #fff;
+    /*padding: 20px;*/
+}
+	
+#default {
+    width: 100%;
+    height: 450px;
+}
+	
+.menu-activo {
+		font-weight: 900 !important;
+		border-bottom: solid 2px #EEE;
+}
+
+</style>
+<style>
+.slider-element {
+}
+.device-md .slider-element, .device-sm .slider-element, .device-xs .slider-element {
+	padding: 0px 0;
+}
+.expand-link {
+	display: none;
+}
+.more-search {
+	display: block;
+	margin-top: 10px;
+	float: right;
+	text-align: right;
+	color: #1dac98;
+	cursor: pointer;
+}
+.bootstrap-select.btn-group > .dropdown-toggle {
+	background-color: #dae0e5;
+	border-color: #d3d9df;
+}
+</style>
+<meta property="og:title" content="Salas Inmobiliaria"/>
+<meta property="og:url" content="https://salasinmobiliaria.com.ar"/>
+<meta property="og:image" content="https://salasinmobiliaria.com.ar/images/salas-wp.jpg"/>
+<meta property="og:type" content="article"/>
+<link rel="canonical" href="https://salasinmobiliaria.com.ar" />
+<meta property="og:description" content="Acá la descripcion"/>
+<meta name="description" content="Acá la descripcion">
+<title>Departamento  en Alquiler </title>
+<link rel="stylesheet" href="https://www.salasinmobiliaria.com.ar/inc/leaflet/leaflet.css" type="text/css" />	
+</head><body class="stretched side-push-panel">
+
+<!-- Document Wrapper
+	============================================= -->
+<div id="wrapper" class="clearfix"> 
+		
+		<!-- Header
+		============================================= -->
+		<header id="header" class="dark header-size-md" data-sticky-shrink="false">
+		<div id="header-wrap">
+				<div class="container">
+						<div class="header-row"> 
+								
+								<!-- Logo
+						============================================= -->
+								<div id="logo"> <a href="https://www.salasinmobiliaria.com.ar/" data-dark-logo="https://www.salasinmobiliaria.com.ar/demos/real-estate/images/logo.png" class="standard-logo"><img src="https://www.salasinmobiliaria.com.ar/demos/real-estate/images/logo.png" alt="Salas Inmobiliaria"></a> <a href="https://www.salasinmobiliaria.com.ar/" data-dark-logo="https://www.salasinmobiliaria.com.ar/demos/real-estate/images/logo@2x.png" class="retina-logo"><img src="https://www.salasinmobiliaria.com.ar/demos/real-estate/images/logo@2x.png" alt="Salas Inmobiliaria"></a> </div>
+								<!-- #logo end -->
+								
+								<div class="header-misc">
+										<div id="top-search" class="header-misc-icon"> <a href="https://www.instagram.com/salas.inmobiliaria/" target="_blank" class="big"><img src="https://www.salasinmobiliaria.com.ar/images/salas/icon-instagram.png"></a> </div>
+										<div id="top-search" class="header-misc-icon"> <a href="https://www.salasinmobiliaria.com.ar/listado.php?action=ver-favoritos&origen=170.247.76.112" class="big" title="Mis Favoritos"><i class="icon-line-heart"></i></a> </div>
+										<!-- #top-search end --> 
+										
+								</div>
+								<div class="header-misc hidden-xs"> 
+										
+										 
+										<div id="top-search" class="header-misc-icon"> <a href="#mylogin" data-lightbox="inline" class="big"  data-toggle="tooltip" data-placement="left" title="Acceso Usuarios"><i class="icon-user-alt"></i></a> </div>
+										<div class="modal1 mfp-hide" id="mylogin">
+												<div class="block mx-auto" style="background-color: #FFF; max-width: 500px;">
+														<div class="" style="padding: 50px;">
+																<h3>Acceso para Usuarios</h3>
+																<form id="top-login" autocomplete="off">
+																		<div class="form-group">
+																				<label>Correo Electrónico</label>
+																				<input type="email" class="form-control" placeholder="Email address">
+																		</div>
+																		<div class="form-group">
+																				<label>Contraseña</label>
+																				<input type="password" class="form-control" placeholder="Password" required="">
+																		</div>
+																		<a href="https://www.salasinmobiliaria.com.ar/contacto.php?alerta=no-login" class="button  button-rounded  btn-block text-center" type="submit">Ingresar</a>
+																</form>
+														</div>
+												</div>
+										</div>
+								</div>
+								<div id="primary-menu-trigger">
+										<svg class="svg-trigger" viewBox="0 0 100 100">
+												<path d="m 30,33 h 40 c 3.722839,0 7.5,3.126468 7.5,8.578427 0,5.451959 -2.727029,8.421573 -7.5,8.421573 h -20"></path>
+												<path d="m 30,50 h 40"></path>
+												<path d="m 70,67 h -40 c 0,0 -7.5,-0.802118 -7.5,-8.365747 0,-7.563629 7.5,-8.634253 7.5,-8.634253 h 20"></path>
+										</svg>
+								</div>
+								
+								<!-- Primary Navigation
+						============================================= -->
+								<nav class="primary-menu with-arrows">
+										<ul class="menu-container">
+												<li class="menu-item current"><a class="menu-link"  href="https://www.salasinmobiliaria.com.ar/">
+														<div>Inicio</div>
+														</a></li>
+												<li class="menu-item"><a class="menu-link" href="https://www.salasinmobiliaria.com.ar/empresa.html">
+														<div>La Empresa</div>
+														</a></li>
+												<li class="menu-item"><a class="menu-link" href="https://www.salasinmobiliaria.com.ar/listado.php?id_operacion=2">
+														<div>Ventas</div>
+														</a>
+														<ul class="sub-menu-container">
+																															<li class="menu-item"><a class="menu-link" href="https://www.salasinmobiliaria.com.ar/listado.php?id_operacion=2&id_tipo=2">
+																		<div>Casa</div>
+																		</a></li>
+																															<li class="menu-item"><a class="menu-link" href="https://www.salasinmobiliaria.com.ar/listado.php?id_operacion=2&id_tipo=3">
+																		<div>Casaquinta</div>
+																		</a></li>
+																															<li class="menu-item"><a class="menu-link" href="https://www.salasinmobiliaria.com.ar/listado.php?id_operacion=2&id_tipo=4">
+																		<div>Cochera</div>
+																		</a></li>
+																															<li class="menu-item"><a class="menu-link" href="https://www.salasinmobiliaria.com.ar/listado.php?id_operacion=2&id_tipo=5">
+																		<div>Departamento</div>
+																		</a></li>
+																															<li class="menu-item"><a class="menu-link" href="https://www.salasinmobiliaria.com.ar/listado.php?id_operacion=2&id_tipo=6">
+																		<div>Galpón</div>
+																		</a></li>
+																															<li class="menu-item"><a class="menu-link" href="https://www.salasinmobiliaria.com.ar/listado.php?id_operacion=2&id_tipo=7">
+																		<div>Local</div>
+																		</a></li>
+																															<li class="menu-item"><a class="menu-link" href="https://www.salasinmobiliaria.com.ar/listado.php?id_operacion=2&id_tipo=8">
+																		<div>Oficina</div>
+																		</a></li>
+																															<li class="menu-item"><a class="menu-link" href="https://www.salasinmobiliaria.com.ar/listado.php?id_operacion=2&id_tipo=1">
+																		<div>Terrenos</div>
+																		</a></li>
+																													</ul>
+												</li>
+												<li class="menu-item"><a class="menu-link menu-activo" href="https://www.salasinmobiliaria.com.ar/listado.php?id_operacion=3">
+														<div>Alquiler</div>
+														</a>
+														<ul class="sub-menu-container">
+																																<li class="menu-item"><a class="menu-link" href="https://www.salasinmobiliaria.com.ar/listado.php?id_operacion=3&id_tipo=2">
+																		<div>Casa</div>
+																		</a></li>
+																															<li class="menu-item"><a class="menu-link" href="https://www.salasinmobiliaria.com.ar/listado.php?id_operacion=3&id_tipo=4">
+																		<div>Cochera</div>
+																		</a></li>
+																															<li class="menu-item"><a class="menu-link" href="https://www.salasinmobiliaria.com.ar/listado.php?id_operacion=3&id_tipo=5">
+																		<div>Departamento</div>
+																		</a></li>
+																															<li class="menu-item"><a class="menu-link" href="https://www.salasinmobiliaria.com.ar/listado.php?id_operacion=3&id_tipo=6">
+																		<div>Galpón</div>
+																		</a></li>
+																															<li class="menu-item"><a class="menu-link" href="https://www.salasinmobiliaria.com.ar/listado.php?id_operacion=3&id_tipo=7">
+																		<div>Local</div>
+																		</a></li>
+																															<li class="menu-item"><a class="menu-link" href="https://www.salasinmobiliaria.com.ar/listado.php?id_operacion=3&id_tipo=8">
+																		<div>Oficina</div>
+																		</a></li>
+																															<li class="menu-item"><a class="menu-link" href="https://www.salasinmobiliaria.com.ar/listado.php?id_operacion=3&id_tipo=1">
+																		<div>Terrenos</div>
+																		</a></li>
+																													</ul>
+												</li>
+												<li class="menu-item"><a class="menu-link" href="https://www.salasinmobiliaria.com.ar/emprendimientos.html">
+														<div>Desarrollos</div>
+														</a> </li>
+												<li class="menu-item"><a class="menu-link" href="https://www.salasinmobiliaria.com.ar/tasaciones.html">
+														<div>Tasaciones</div>
+														</a></li>
+												<li class="menu-item"><a class="menu-link" href="https://www.salasinmobiliaria.com.ar/contacto.html">
+														<div>Contacto</div>
+														</a></li>
+										</ul>								</nav>
+								<!-- #primary-menu end --> 
+								
+						</div>
+				</div>
+		</div>
+		<div class="header-wrap-clone"></div>
+</header>
+		<!-- #header end --> 
+	
+	<div class="si-sticky hidden-xs d-lg-block">
+	<a href="https://www.facebook.com/sharer/sharer.php?u=https://www.salasinmobiliaria.com.ar//listado.php?id_operacion=3&id_tipo=5&dormitorios=&monoambientes=&id_zona=&rango=&pag=3" target="_blank" class="social-icon si-facebook bounceInLeft animated si-large" data-animate="bounceInLeft"> <i class="icon-facebook"></i> <i class="icon-facebook"></i> </a>
+		<a href="https://api.whatsapp.com/send?phone=&text=https://www.salasinmobiliaria.com.ar//listado.php?id_operacion=3&id_tipo=5&dormitorios=&monoambientes=&id_zona=&rango=&pag=3" target="_blank" class="social-icon si-whatsapp bounceInLeft animated si-large" data-animate="bounceInLeft"> <i class="icon-whatsapp"></i> <i class="icon-whatsapp"></i></a>
+</div>		
+		<!-- Page Title
+		============================================= -->
+	
+		<section id="page-title" class="page-title-parallax page-title-dark page-title-center" style="background: 0px -300px rgb(0, 85, 185); margin-bottom: 10px;" data-bottom-top="background-position:0px 0px; margin-bottom:0px" data-top-bottom="background-position:0px -300px;" class="listado-title">
+		<div class="container clearfix">
+				<h1>Departamento  en Alquiler </h1>
+		</div>
+		</section>
+	
+		<!-- #page-title end --> 
+	
+
+	
+	
+	
+		
+		<!-- Content
+		============================================= -->
+		<section id="content-2">
+				<div class="content-wrap no-no-mobile" style="overflow: visible; padding-bottom: 0; padding-top: 0px">
+						<div class="section mt-0 no-no-mobile" style="background: #fff; padding-bottom: 00px; padding-top: 0px">
+							
+								<div class="mapa bottommargin-sm">
+											<div id="default"></div>
+										</div>	
+							
+							
+								<div class="container clearfix">
+										
+									
+									
+										<div class="row">
+												<div class="col-md-3 hidden-md hidden-lg" style="background:#eee; padding-top:10px; padding-bottom: 5px;">
+														<div class="center">
+																<h4 class="buscador-title">Buscador</h4>
+														</div>
+														<div class="tabs advanced-real-estate-tabs clearfix hidden-md hidden-lg">
+		<div class="container clearfix">
+				<div class="tabs advanced-real-estate-tabs">
+						<div class="tab-container">
+								<div class="tab-content clearfix" id="tab-properties">
+										<form action="listado.php" method="get" class="mb-0">
+												<div class="row clearfix">
+														<div class="col-md-3 col-6 bottommargin-sm">
+																<label>¿Que buscas?</label>
+																<select name='id_operacion2' id='id_operacion2'  onclick='cargar_rangos(2)' onchange='cargar_rangos(2)'   class="selectpicker"   >  <option value='' >Todos</option><option value='3'  selected='selected'  >Alquiler</option><option value='2'  >Venta</option></select>														</div>
+														<div class="col-md-3 col-6 bottommargin-sm">
+																<label>¿Dónde?</label>
+																<select name='id_zona2' id='id_zona2'   data-size="3" class="selectpicker"   >  <option value='' >Sin Selección</option><option value='4'  >Centro</option><option value='36'  >Candioti</option><option value='25'  >Constituyentes</option><option value='35'  >Countries</option><option value='10'  >Costanera Vieja</option><option value='40'  >Puerto</option><option value='29'  >Sur</option><option value='30'  >Guadalupe</option><option value='37'  >Recoleta</option><option value='38'  >Fomento</option><option value='39'  >Mariano Comas</option><option value='31'  >Escalante</option><option value='13'  >María Selva</option><option value='16'  >Ciudadela</option><option value='12'  >Sargento Cabral</option><option value='34'  >Don Bosco</option><option value='7'  >Roma</option><option value='22'  >Sauce Viejo</option><option value='21'  >Colastiné / Leyes</option><option value='20'  >Santo Tomé</option><option value='1'  >Barranquitas</option><option value='5'  >Centenario</option><option value='14'  >Guadalupe Oeste</option><option value='27'  >Recreo</option><option value='19'  >Zona Norte</option><option value='24'  >Otras zonas</option></select>														</div>
+														<div class="col-md-3 col-12 bottommargin-sm">
+																<label>¿Que tipo?</label>
+																<select name='id_tipo2' id='id_tipo2'  onclick='cargar_dormitorios(2)' onchange='cargar_dormitorios(2)'    data-size="3" class="selectpicker"  >  <option value='' >Todos</option><option value='2'  >Casa</option><option value='5'  selected='selected'  >Departamento</option><option value='1'  >Terrenos</option><option value='9'  >Campos</option><option value='8'  >Oficina</option><option value='7'  >Local</option><option value='6'  >Galpón</option><option value='4'  >Cochera</option><option value='3'  >Casaquinta</option></select>														</div>
+												</div>
+												<div class="clear"></div>
+												<div class="expand-link">
+														<div class="row justify-content-between mt-3">
+																<div class="col-lg-2 col-md-4 col-6 bottommargin-sm" id="div_dormitorios2">																
+																<label>Dormitorios</label>
+																<select  name="dormitorios" id="dormitorios2" class="selectpicker" >
+																	<option value=""   selected="selected" >Sin Selección</option>
+																	<option value="monoambiente" >Monoambiente</option>
+																	<option value="1" >1</option>
+																	<option value="2" >2</option>
+																	<option value="3" >3</option>
+																	<option value="4" >4+</option>																				
+																</select>
+																</div>
+																	
+																<div class="col-lg-2 col-md-4 col-6 bottommargin-sm">
+																		<label>Código</label>
+																		<input type="text" class="btn dropdown-toggle bs-placeholder btn-light" style="width:100%" name="codigo" value="">
+																</div>
+																<div class="col-lg-2 col-md-4 col-4 bottommargin-sm">
+																		<label>Cochera</label>
+																		<select class="selectpicker" name="cochera"  data-size="6"  style="width:100%; line-height: 30px;" value="1" data-placeholder="Si">
+																				<option value="Si"  >Si</option>
+																				<option value=""  selected="selected"  >No</option>
+																		</select>
+																</div>
+																<div class="col-lg-5 col-md-6 col-8" id="rango_precio2">
+																		<label style="margin-bottom: 20px !important;">Precio Operación</label>
+																		<input id="rango2" name="rango" class="price-range-slider" />
+																</div>
+														</div>
+												</div>
+												<div class="row">
+														<div class="col-md-3 col-12 bottommargin-sm">
+																<button class="button button-3d button-circle w-100 m-0" ><i class="icon-search"></i> Buscar</button>
+														</div>
+												</div>
+										</form>
+								</div>
+						</div>
+						<span class="more-search"><i class="icon-line-plus"></i> Buscador Avanzado</span> </div>
+		</div>
+</div>
+													
+												</div>
+											
+												
+											
+											
+												<div class="col-md-3 hidden-sm hidden-xs">
+															<div class="tab-container" style="border:0; background: #eee; border-radius: 20px">
+				<div class="container clearfix">
+					<div class="tab-content clearfix" id="tab-properties">
+						<form action="listado.php" method="get" class="mb-0">
+							<div class="row">
+								<h4 class="buscador-title">Buscador</h4>
+								<div class="col-col-md-12 form-group">
+									<label>¿Que buscas?</label>
+										<select name='id_operacion' id='id_operacion'  onclick='cargar_rangos(1)' onchange='cargar_rangos(1)'   class="selectpicker"  >  <option value='' >Todos</option><option value='3'  selected='selected'  >Alquiler</option><option value='2'  >Venta</option></select>								</div>
+								<div class="col-col-md-12 form-group">
+									<label>¿Dónde?</label>
+									<select name='id_zona' id='id_zona'   class="selectpicker"  >  <option value='' >Sin Selección</option><option value='4'  >Centro</option><option value='36'  >Candioti</option><option value='25'  >Constituyentes</option><option value='35'  >Countries</option><option value='10'  >Costanera Vieja</option><option value='40'  >Puerto</option><option value='29'  >Sur</option><option value='30'  >Guadalupe</option><option value='37'  >Recoleta</option><option value='38'  >Fomento</option><option value='39'  >Mariano Comas</option><option value='31'  >Escalante</option><option value='13'  >María Selva</option><option value='16'  >Ciudadela</option><option value='12'  >Sargento Cabral</option><option value='34'  >Don Bosco</option><option value='7'  >Roma</option><option value='22'  >Sauce Viejo</option><option value='21'  >Colastiné / Leyes</option><option value='20'  >Santo Tomé</option><option value='1'  >Barranquitas</option><option value='5'  >Centenario</option><option value='14'  >Guadalupe Oeste</option><option value='27'  >Recreo</option><option value='19'  >Zona Norte</option><option value='24'  >Otras zonas</option></select>								</div>
+								<div class="col-col-md-12 form-group">
+									<label>¿Que tipo?</label>
+									<select name='id_tipo' id='id_tipo'  onclick='cargar_dormitorios()' onchange='cargar_dormitorios()'   class="selectpicker"  >  <option value='' >Sin Selección</option><option value='2'  >Casa</option><option value='5'  selected='selected'  >Departamento</option><option value='1'  >Terrenos</option><option value='9'  >Campos</option><option value='8'  >Oficina</option><option value='7'  >Local</option><option value='6'  >Galpón</option><option value='4'  >Cochera</option><option value='3'  >Casaquinta</option></select>								</div>
+								<div class="w-100 d-block d-md-none bottommargin-sm"></div>
+									<div class="col-col-md-12 form-group">
+									<div id="div_dormitorios">	
+									<label>Dormitorios</label>
+									<select  name="dormitorios" id="dormitorios" class="selectpicker">
+										<option value=""   selected="selected" >Sin Selección</option>
+										<option value="monoambiente" >Monoambiente</option>
+										<option value="1" >1</option>
+										<option value="2" >2</option>
+										<option value="3" >3</option>
+										<option value="4" >4+</option>																				
+									</select>
+									</div>		
+								</div>
+								<div class="col-md-12">
+									<label>Código</label>
+									<input type="text" class="btn dropdown-toggle bs-placeholder btn-light" style="width:100%"  name="codigo" value="">
+								</div>
+								<div class="col-md-12  form-group">
+									<i class=" i-plain i-large mb-0 icon-car-alt"></i>
+
+										<div style="margin-top:20px"><input id="checkbox-10" class="checkbox-style" value="Si" name="cochera" type="checkbox" >
+											<label for="checkbox-10" class="checkbox-style-3-label">Cochera/Garage</label></div>
+								</div>
+									
+								<div class="col-md-12" id="rango_precio">
+									<label style="margin-bottom: 20px !important;">Precio Operación</label>
+									<input id="rango" name="rango" class="price-range-slider" />
+								</div>
+								<div class="col-md-12 bottommargin-sm">
+									<button class="button button-3d button-circle w-100 m-0" style="margin-top: 35px !important;"><i class="icon-search"></i> Buscar </button>
+								</div>
+							</div>
+						</form>
+					</div>
+				</div>
+			</div>														
+												</div>
+												<div class="col-md-9">
+													
+													
+													
+														<div id="posts" class="post-grid row grid-container gutter-40 clearfix" data-layout="fitRows">
+																															<div class="entry col-md-6 col-sm-6 col-12">
+																		<div class="oc-item">
+																				<div class="real-estate-item">
+																						<div class="real-estate-item-image">
+																								<div class="badge bg-danger bg-color2" style = 'background-color:#1dae9a !important' >Alquiler</div>
+																								<a href="https://www.salasinmobiliaria.com.ar/propiedad/4541-francia-2900.html"> <img src="https://www.salasinmobiliaria.com.ar/images/propiedades/slider.png" alt="Alquiler de Casa en Francia 2900, Centro " style="background: #fff url(https://www.salasinmobiliaria.com.ar/inc_web/timthumb.php?src=https://www.salasinmobiliaria.com.ar/images/propiedades/grandes_marca/61464-1.jpg&h=550&w=&zc=1&q=76) center center; background-size:cover; width: 100%; border-radius:20px"> </a>
+																								<div class="real-estate-item-price">
+																										<h3>Francia 2900, Centro </h3>
+																								</div>
+																								<div class="real-estate-item-info clearfix"> <a onClick="agregar_favoritos('4541')"><i class="icon-line-heart" id="corazon_4541"  ></i></a> </div>
+																						</div>
+																						<div class="real-estate-item-desc row">
+																								<div class="col-md-7 col-7  no-pad-left">
+																										<div class="thumb-icono-2">
+																											Monoambiente Dorm |  | 																											<br>
+																												<span> $ 430,000</span>
+																									<br>
+																									Centro 		
+																									</div>
+																								</div>
+																								<div class="col-md-5 col-5"> <a href="https://www.salasinmobiliaria.com.ar/propiedad/4541-francia-2900.html" class="button button-white button-light"  style="margin-top:0px"></i>Ver +</a> 
+
+
+																								<a href="https://api.whatsapp.com/send?text=Mirá está Propiedad! https://www.salasinmobiliaria.com.ar/propiedad/4541-francia-2900.html" target="_blank" data-bs-toggle="tooltip" data-bs-placement="top" title="Compartir info" class="social-icon si-light si-whatsapp" style="float:right">
+																<i class="icon-whatsapp"></i>
+																<i class="icon-whatsapp"></i>
+															</a>
+
+																								</div>
+																						</div>
+																				</div>
+																		</div>
+																</div>
+																																<div class="entry col-md-6 col-sm-6 col-12">
+																		<div class="oc-item">
+																				<div class="real-estate-item">
+																						<div class="real-estate-item-image">
+																								<div class="badge bg-danger bg-color2" style = 'background-color:#1dae9a !important' >Alquiler</div>
+																								<a href="https://www.salasinmobiliaria.com.ar/propiedad/4923-1-de-mayo-3400.html"> <img src="https://www.salasinmobiliaria.com.ar/images/propiedades/slider.png" alt="Alquiler de Casa en 1 de Mayo 3400, Centro " style="background: #fff url(https://www.salasinmobiliaria.com.ar/inc_web/timthumb.php?src=https://www.salasinmobiliaria.com.ar/images/propiedades/grandes_marca/67235-1.jpg&h=550&w=&zc=1&q=76) center center; background-size:cover; width: 100%; border-radius:20px"> </a>
+																								<div class="real-estate-item-price">
+																										<h3>1 de Mayo 3400, Centro </h3>
+																								</div>
+																								<div class="real-estate-item-info clearfix"> <a onClick="agregar_favoritos('4923')"><i class="icon-line-heart" id="corazon_4923"  ></i></a> </div>
+																						</div>
+																						<div class="real-estate-item-desc row">
+																								<div class="col-md-7 col-7  no-pad-left">
+																										<div class="thumb-icono-2">
+																											1 Dorm |  | 																											<br>
+																												<span> $ 720,000</span>
+																									<br>
+																									Centro 		
+																									</div>
+																								</div>
+																								<div class="col-md-5 col-5"> <a href="https://www.salasinmobiliaria.com.ar/propiedad/4923-1-de-mayo-3400.html" class="button button-white button-light"  style="margin-top:0px"></i>Ver +</a> 
+
+
+																								<a href="https://api.whatsapp.com/send?text=Mirá está Propiedad! https://www.salasinmobiliaria.com.ar/propiedad/4923-1-de-mayo-3400.html" target="_blank" data-bs-toggle="tooltip" data-bs-placement="top" title="Compartir info" class="social-icon si-light si-whatsapp" style="float:right">
+																<i class="icon-whatsapp"></i>
+																<i class="icon-whatsapp"></i>
+															</a>
+
+																								</div>
+																						</div>
+																				</div>
+																		</div>
+																</div>
+																																<div class="entry col-md-6 col-sm-6 col-12">
+																		<div class="oc-item">
+																				<div class="real-estate-item">
+																						<div class="real-estate-item-image">
+																								<div class="badge bg-danger bg-color2" style = 'background-color:#1dae9a !important' >Alquiler</div>
+																								<a href="https://www.salasinmobiliaria.com.ar/propiedad/4719-san-jeronimo-1700.html"> <img src="https://www.salasinmobiliaria.com.ar/images/propiedades/slider.png" alt="Alquiler de Casa en San Jerónimo 1700, Centro " style="background: #fff url(https://www.salasinmobiliaria.com.ar/inc_web/timthumb.php?src=https://www.salasinmobiliaria.com.ar/images/propiedades/grandes_marca/67687-1.jpg&h=550&w=&zc=1&q=76) center center; background-size:cover; width: 100%; border-radius:20px"> </a>
+																								<div class="real-estate-item-price">
+																										<h3>San Jerónimo 1700, Centro </h3>
+																								</div>
+																								<div class="real-estate-item-info clearfix"> <a onClick="agregar_favoritos('4719')"><i class="icon-line-heart" id="corazon_4719"  ></i></a> </div>
+																						</div>
+																						<div class="real-estate-item-desc row">
+																								<div class="col-md-7 col-7  no-pad-left">
+																										<div class="thumb-icono-2">
+																											2 Dorm |  | 																											<br>
+																												<span> $ 700,000</span>
+																									<br>
+																									Centro 		
+																									</div>
+																								</div>
+																								<div class="col-md-5 col-5"> <a href="https://www.salasinmobiliaria.com.ar/propiedad/4719-san-jeronimo-1700.html" class="button button-white button-light"  style="margin-top:0px"></i>Ver +</a> 
+
+
+																								<a href="https://api.whatsapp.com/send?text=Mirá está Propiedad! https://www.salasinmobiliaria.com.ar/propiedad/4719-san-jeronimo-1700.html" target="_blank" data-bs-toggle="tooltip" data-bs-placement="top" title="Compartir info" class="social-icon si-light si-whatsapp" style="float:right">
+																<i class="icon-whatsapp"></i>
+																<i class="icon-whatsapp"></i>
+															</a>
+
+																								</div>
+																						</div>
+																				</div>
+																		</div>
+																</div>
+																																<div class="entry col-md-6 col-sm-6 col-12">
+																		<div class="oc-item">
+																				<div class="real-estate-item">
+																						<div class="real-estate-item-image">
+																								<div class="badge bg-danger bg-color2" style = 'background-color:#1dae9a !important' >Alquiler</div>
+																								<a href="https://www.salasinmobiliaria.com.ar/propiedad/5008-francia-2200.html"> <img src="https://www.salasinmobiliaria.com.ar/images/propiedades/slider.png" alt="Alquiler de Casa en Francia 2200, Centro " style="background: #fff url(https://www.salasinmobiliaria.com.ar/inc_web/timthumb.php?src=https://www.salasinmobiliaria.com.ar/images/propiedades/grandes_marca/68498-1.jpg&h=550&w=&zc=1&q=76) center center; background-size:cover; width: 100%; border-radius:20px"> </a>
+																								<div class="real-estate-item-price">
+																										<h3>Francia 2200, Centro </h3>
+																								</div>
+																								<div class="real-estate-item-info clearfix"> <a onClick="agregar_favoritos('5008')"><i class="icon-line-heart" id="corazon_5008"  ></i></a> </div>
+																						</div>
+																						<div class="real-estate-item-desc row">
+																								<div class="col-md-7 col-7  no-pad-left">
+																										<div class="thumb-icono-2">
+																											Monoambiente Dorm |  | 																											<br>
+																												<span> $ 480,000</span>
+																									<br>
+																									Centro 		
+																									</div>
+																								</div>
+																								<div class="col-md-5 col-5"> <a href="https://www.salasinmobiliaria.com.ar/propiedad/5008-francia-2200.html" class="button button-white button-light"  style="margin-top:0px"></i>Ver +</a> 
+
+
+																								<a href="https://api.whatsapp.com/send?text=Mirá está Propiedad! https://www.salasinmobiliaria.com.ar/propiedad/5008-francia-2200.html" target="_blank" data-bs-toggle="tooltip" data-bs-placement="top" title="Compartir info" class="social-icon si-light si-whatsapp" style="float:right">
+																<i class="icon-whatsapp"></i>
+																<i class="icon-whatsapp"></i>
+															</a>
+
+																								</div>
+																						</div>
+																				</div>
+																		</div>
+																</div>
+																																<div class="entry col-md-6 col-sm-6 col-12">
+																		<div class="oc-item">
+																				<div class="real-estate-item">
+																						<div class="real-estate-item-image">
+																								<div class="badge bg-danger bg-color2" style = 'background-color:#1dae9a !important' >Alquiler</div>
+																								<a href="https://www.salasinmobiliaria.com.ar/propiedad/4909-belgrano-3000.html"> <img src="https://www.salasinmobiliaria.com.ar/images/propiedades/slider.png" alt="Alquiler de Casa en Belgrano 3000, Centro " style="background: #fff url(https://www.salasinmobiliaria.com.ar/inc_web/timthumb.php?src=https://www.salasinmobiliaria.com.ar/images/propiedades/grandes_marca/66992-1.jpg&h=550&w=&zc=1&q=76) center center; background-size:cover; width: 100%; border-radius:20px"> </a>
+																								<div class="real-estate-item-price">
+																										<h3>Belgrano 3000, Centro </h3>
+																								</div>
+																								<div class="real-estate-item-info clearfix"> <a onClick="agregar_favoritos('4909')"><i class="icon-line-heart" id="corazon_4909"  ></i></a> </div>
+																						</div>
+																						<div class="real-estate-item-desc row">
+																								<div class="col-md-7 col-7  no-pad-left">
+																										<div class="thumb-icono-2">
+																											2 Dorm |  | 																											<br>
+																												<span> $ 800,000</span>
+																									<br>
+																									Centro 		
+																									</div>
+																								</div>
+																								<div class="col-md-5 col-5"> <a href="https://www.salasinmobiliaria.com.ar/propiedad/4909-belgrano-3000.html" class="button button-white button-light"  style="margin-top:0px"></i>Ver +</a> 
+
+
+																								<a href="https://api.whatsapp.com/send?text=Mirá está Propiedad! https://www.salasinmobiliaria.com.ar/propiedad/4909-belgrano-3000.html" target="_blank" data-bs-toggle="tooltip" data-bs-placement="top" title="Compartir info" class="social-icon si-light si-whatsapp" style="float:right">
+																<i class="icon-whatsapp"></i>
+																<i class="icon-whatsapp"></i>
+															</a>
+
+																								</div>
+																						</div>
+																				</div>
+																		</div>
+																</div>
+																																<div class="entry col-md-6 col-sm-6 col-12">
+																		<div class="oc-item">
+																				<div class="real-estate-item">
+																						<div class="real-estate-item-image">
+																								<div class="badge bg-danger bg-color2" style = 'background-color:#1dae9a !important' >Alquiler</div>
+																								<a href="https://www.salasinmobiliaria.com.ar/propiedad/4799-urquiza-2700.html"> <img src="https://www.salasinmobiliaria.com.ar/images/propiedades/slider.png" alt="Alquiler de Casa en Urquiza 2700, Centro " style="background: #fff url(https://www.salasinmobiliaria.com.ar/inc_web/timthumb.php?src=https://www.salasinmobiliaria.com.ar/images/propiedades/grandes_marca/65499-1.jpg&h=550&w=&zc=1&q=76) center center; background-size:cover; width: 100%; border-radius:20px"> </a>
+																								<div class="real-estate-item-price">
+																										<h3>Urquiza 2700, Centro </h3>
+																								</div>
+																								<div class="real-estate-item-info clearfix"> <a onClick="agregar_favoritos('4799')"><i class="icon-line-heart" id="corazon_4799"  ></i></a> </div>
+																						</div>
+																						<div class="real-estate-item-desc row">
+																								<div class="col-md-7 col-7  no-pad-left">
+																										<div class="thumb-icono-2">
+																											Monoambiente Dorm |  | 																											<br>
+																												<span> $ 520,000</span>
+																									<br>
+																									Centro 		
+																									</div>
+																								</div>
+																								<div class="col-md-5 col-5"> <a href="https://www.salasinmobiliaria.com.ar/propiedad/4799-urquiza-2700.html" class="button button-white button-light"  style="margin-top:0px"></i>Ver +</a> 
+
+
+																								<a href="https://api.whatsapp.com/send?text=Mirá está Propiedad! https://www.salasinmobiliaria.com.ar/propiedad/4799-urquiza-2700.html" target="_blank" data-bs-toggle="tooltip" data-bs-placement="top" title="Compartir info" class="social-icon si-light si-whatsapp" style="float:right">
+																<i class="icon-whatsapp"></i>
+																<i class="icon-whatsapp"></i>
+															</a>
+
+																								</div>
+																						</div>
+																				</div>
+																		</div>
+																</div>
+																																<div class="entry col-md-6 col-sm-6 col-12">
+																		<div class="oc-item">
+																				<div class="real-estate-item">
+																						<div class="real-estate-item-image">
+																								<div class="badge bg-danger bg-color2" style = 'background-color:#1dae9a !important' >Alquiler</div>
+																								<a href="https://www.salasinmobiliaria.com.ar/propiedad/4673-1-de-mayo-2500.html"> <img src="https://www.salasinmobiliaria.com.ar/images/propiedades/slider.png" alt="Alquiler de Casa en 1 de Mayo 2500, Centro " style="background: #fff url(https://www.salasinmobiliaria.com.ar/inc_web/timthumb.php?src=https://www.salasinmobiliaria.com.ar/images/propiedades/grandes_marca/63904-1.jpg&h=550&w=&zc=1&q=76) center center; background-size:cover; width: 100%; border-radius:20px"> </a>
+																								<div class="real-estate-item-price">
+																										<h3>1 de Mayo 2500, Centro </h3>
+																								</div>
+																								<div class="real-estate-item-info clearfix"> <a onClick="agregar_favoritos('4673')"><i class="icon-line-heart" id="corazon_4673"  ></i></a> </div>
+																						</div>
+																						<div class="real-estate-item-desc row">
+																								<div class="col-md-7 col-7  no-pad-left">
+																										<div class="thumb-icono-2">
+																											 Cochera | 2 Dorm |  | 																											<br>
+																												<span> $ 950,000</span>
+																									<br>
+																									Centro 		
+																									</div>
+																								</div>
+																								<div class="col-md-5 col-5"> <a href="https://www.salasinmobiliaria.com.ar/propiedad/4673-1-de-mayo-2500.html" class="button button-white button-light"  style="margin-top:0px"></i>Ver +</a> 
+
+
+																								<a href="https://api.whatsapp.com/send?text=Mirá está Propiedad! https://www.salasinmobiliaria.com.ar/propiedad/4673-1-de-mayo-2500.html" target="_blank" data-bs-toggle="tooltip" data-bs-placement="top" title="Compartir info" class="social-icon si-light si-whatsapp" style="float:right">
+																<i class="icon-whatsapp"></i>
+																<i class="icon-whatsapp"></i>
+															</a>
+
+																								</div>
+																						</div>
+																				</div>
+																		</div>
+																</div>
+																																<div class="entry col-md-6 col-sm-6 col-12">
+																		<div class="oc-item">
+																				<div class="real-estate-item">
+																						<div class="real-estate-item-image">
+																								<div class="badge bg-danger bg-color2" style = 'background-color:#1dae9a !important' >Alquiler</div>
+																								<a href="https://www.salasinmobiliaria.com.ar/propiedad/4865-francia-2500.html"> <img src="https://www.salasinmobiliaria.com.ar/images/propiedades/slider.png" alt="Alquiler de Casa en Francia 2500, Centro " style="background: #fff url(https://www.salasinmobiliaria.com.ar/inc_web/timthumb.php?src=https://www.salasinmobiliaria.com.ar/images/propiedades/grandes_marca/67192-1.jpg&h=550&w=&zc=1&q=76) center center; background-size:cover; width: 100%; border-radius:20px"> </a>
+																								<div class="real-estate-item-price">
+																										<h3>Francia 2500, Centro </h3>
+																								</div>
+																								<div class="real-estate-item-info clearfix"> <a onClick="agregar_favoritos('4865')"><i class="icon-line-heart" id="corazon_4865"  ></i></a> </div>
+																						</div>
+																						<div class="real-estate-item-desc row">
+																								<div class="col-md-7 col-7  no-pad-left">
+																										<div class="thumb-icono-2">
+																											2 Dorm |  | 																											<br>
+																												<span> $ 720,000</span>
+																									<br>
+																									Centro 		
+																									</div>
+																								</div>
+																								<div class="col-md-5 col-5"> <a href="https://www.salasinmobiliaria.com.ar/propiedad/4865-francia-2500.html" class="button button-white button-light"  style="margin-top:0px"></i>Ver +</a> 
+
+
+																								<a href="https://api.whatsapp.com/send?text=Mirá está Propiedad! https://www.salasinmobiliaria.com.ar/propiedad/4865-francia-2500.html" target="_blank" data-bs-toggle="tooltip" data-bs-placement="top" title="Compartir info" class="social-icon si-light si-whatsapp" style="float:right">
+																<i class="icon-whatsapp"></i>
+																<i class="icon-whatsapp"></i>
+															</a>
+
+																								</div>
+																						</div>
+																				</div>
+																		</div>
+																</div>
+																														</div>
+														<ul class="pagination justify-content-end">
+ <li class="page-item"><a class="page-link" aria-label="Previous" href="https://www.salasinmobiliaria.com.ar/listado.php?id_operacion=3&id_tipo=5&dormitorios=&monoambientes=&id_zona=&rango=&pag=1"> <span aria-hidden="true">«</span></a></li>
+    <li class="page-item"><a class="page-link" href="https://www.salasinmobiliaria.com.ar/listado.php?id_operacion=3&id_tipo=5&dormitorios=&monoambientes=&id_zona=&rango=&pag=1" >1</a></li>
+      <li class="page-item"><a class="page-link" href="https://www.salasinmobiliaria.com.ar/listado.php?id_operacion=3&id_tipo=5&dormitorios=&monoambientes=&id_zona=&rango=&pag=2" >2</a></li>
+      <li class="page-item active"><a href="#" class="page-link"><span>3</span></a></li>
+      <li class="page-item"><a class="page-link" href="https://www.salasinmobiliaria.com.ar/listado.php?id_operacion=3&id_tipo=5&dormitorios=&monoambientes=&id_zona=&rango=&pag=4" >4</a></li>
+      <li class="page-item"><a class="page-link" href="https://www.salasinmobiliaria.com.ar/listado.php?id_operacion=3&id_tipo=5&dormitorios=&monoambientes=&id_zona=&rango=&pag=5" >5</a></li>
+      <li class="page-item"><a class="page-link" href="https://www.salasinmobiliaria.com.ar/listado.php?id_operacion=3&id_tipo=5&dormitorios=&monoambientes=&id_zona=&rango=&pag=6" >6</a></li>
+      <li class="page-item"><a class="page-link" href="https://www.salasinmobiliaria.com.ar/listado.php?id_operacion=3&id_tipo=5&dormitorios=&monoambientes=&id_zona=&rango=&pag=7" >7</a></li>
+      <li class="page-item"><a class="page-link" href="https://www.salasinmobiliaria.com.ar/listado.php?id_operacion=3&id_tipo=5&dormitorios=&monoambientes=&id_zona=&rango=&pag=8" >8</a></li>
+      <li class="page-item"><a class="page-link" href="https://www.salasinmobiliaria.com.ar/listado.php?id_operacion=3&id_tipo=5&dormitorios=&monoambientes=&id_zona=&rango=&pag=9" >9</a></li>
+      <li class="page-item"><a class="page-link" href="https://www.salasinmobiliaria.com.ar/listado.php?id_operacion=3&id_tipo=5&dormitorios=&monoambientes=&id_zona=&rango=&pag=10" >10</a></li>
+       <li class="page-item" ><a class="page-link" aria-label="Next" href="https://www.salasinmobiliaria.com.ar/listado.php?id_operacion=3&id_tipo=5&dormitorios=&monoambientes=&id_zona=&rango=&pag=11"><span aria-hidden="true">»</span></a></li>
+</ul>
+													</div>
+								
+											<div class="col-md-12 mt-5">
+										<div class="mapa">
+											<div id="default"></div>
+										</div>	
+										</div>
+									
+										</div>
+								</div>
+						</div>
+				</div>
+		</section>
+	
+		<!-- #content end --> 
+		
+		<!-- Footer
+		============================================= -->
+		<footer id="footer" class="dark">
+		<div class="container"> 
+				<!-- Footer Widgets
+				============================================= -->
+				<div class="footer-widgets-wrap">
+						<div class="row">
+								<div class="col-lg-3">
+										<div class="widget clearfix"> <img src="https://www.salasinmobiliaria.com.ar/demos/real-estate/images/logo@2x.png" style="position: relative; opacity: 0.85; left: -10px; max-height: 80px; margin-bottom: 20px;" alt="Salas Inmobiliaria">
+												<div> </div>
+										</div>
+								</div>
+								<div class="col-lg-9">
+										<div class="row ">
+																							<div class="col-md-4">
+														<h4 class="ls1 fw-normal text-uppercase">Centro</h4>
+														<div class="row">
+																<div class="col-12">
+																		<ul class="footer-list">
+																				<li><a href="#"><i class="icon-map-marker-alt"></i> Tucumán 3108</a></li>
+																				<li><a href="mailto:central@salasinmobiliaria.com.ar"><i class="icon-email3"></i> central@salasinmobiliaria.com.ar</a></li>
+																				<li><i class="icon-phone"></i><a href="phone:(0342) 4524164 / 4521702"> (0342) 4524164 / 4521702</a></li>
+																		</ul>
+																</div>
+														</div>
+												</div>
+																							<div class="col-md-4">
+														<h4 class="ls1 fw-normal text-uppercase">Candioti</h4>
+														<div class="row">
+																<div class="col-12">
+																		<ul class="footer-list">
+																				<li><a href="#"><i class="icon-map-marker-alt"></i> Bv. Gálvez 1501</a></li>
+																				<li><a href="mailto:central@salasinmobiliaria.com.ar"><i class="icon-email3"></i> central@salasinmobiliaria.com.ar</a></li>
+																				<li><i class="icon-phone"></i><a href="phone:(0342) 4525491"> (0342) 4525491</a></li>
+																		</ul>
+																</div>
+														</div>
+												</div>
+																							<div class="col-md-4">
+														<h4 class="ls1 fw-normal text-uppercase">Tribunales</h4>
+														<div class="row">
+																<div class="col-12">
+																		<ul class="footer-list">
+																				<li><a href="#"><i class="icon-map-marker-alt"></i> 9 de Julio y 3 de Febrero</a></li>
+																				<li><a href="mailto:central@salasinmobiliaria.com.ar"><i class="icon-email3"></i> central@salasinmobiliaria.com.ar</a></li>
+																				<li><i class="icon-phone"></i><a href="phone:(0342) 4594240"> (0342) 4594240</a></li>
+																		</ul>
+																</div>
+														</div>
+												</div>
+																					</div>
+								</div>
+						</div>
+				</div>
+				<!-- .footer-widgets-wrap end --> 
+		</div>
+</footer>
+<div id="copyrights">
+		<div class="container">
+				<div class="row">
+						<div class="col-md-12">
+								<div class="footer-icono"> <img src="https://www.salasinmobiliaria.com.ar/images/salas/footer-logo-cia.png">
+										<div class="texto"><a href="footer.php">C.I.A.</a></div>
+								</div>
+								<div class="footer-icono"> <img src="https://www.salasinmobiliaria.com.ar/images/salas/footer-logo-cisfe.png">
+										<div class="texto"><a href="footer.php">C.I.S.F.E.</a></div>
+								</div>
+								<div class="footer-icono"> <img src="https://www.salasinmobiliaria.com.ar/images/salas/footer-logo-fira.png">
+										<div class="texto"><a href="footer.php">F.I.R.A.</a></div>
+								</div>
+								<div class="footer-icono"> <img src="https://www.salasinmobiliaria.com.ar/images/salas/footer-logo-cic.png">
+										<div class="texto"><a href="footer.php">C.I.C.</a></div>
+								</div>
+								<div class="footer-icono"> <img src="https://www.salasinmobiliaria.com.ar/images/salas/footer-logo-som.png">
+										<div class="texto"><a href="footer.php">S.O.M.</a></div>
+								</div>
+								<div class="footer-icono"> <img src="https://www.salasinmobiliaria.com.ar/images/salas/footer-logo-fiabci.png">
+										<div class="texto"><a href="footer.php">F.I.A.B.C.I</a></div>
+								</div>
+						</div>
+				</div>
+		</div>
+</div>
+
+<input type="hidden" name="basepath" id="basepath" value="https://www.salasinmobiliaria.com.ar/">
+<input type="hidden" name="senal" id="senal" value="">		<!-- #footer end --> 
+		
+</div>
+<script>
+function mostrar_mapa()	{
+	$('#alerta_mapa').modal('show');
+}
+</script>	
+<!-- Go To Top
+	============================================= -->
+<div id="gotoTop" class="icon-angle-up"></div>
+
+<!-- JavaScripts
+	============================================= --> 
+<script src="https://www.salasinmobiliaria.com.ar/js/jquery.js"></script> 
+<script src="https://www.salasinmobiliaria.com.ar/js/plugins.min.js"></script> 
+
+<!-- Bootstrap Select Plugin --> 
+<script src="https://www.salasinmobiliaria.com.ar/js/components/bs-select.js"></script> 
+
+<!-- Bootstrap Switch Plugin --> 
+<script src="https://www.salasinmobiliaria.com.ar/js/components/bs-switches.js"></script> 
+
+<!-- Range Slider Plugin --> 
+<script src="https://www.salasinmobiliaria.com.ar/js/components/rangeslider.min.js"></script> 
+
+<!-- Footer Scripts
+	============================================= --> 
+<script src="https://www.salasinmobiliaria.com.ar/js/functions.js"></script>
+<script src='https://www.google.com/recaptcha/api.js'></script>
+
+<script src="https://www.salasinmobiliaria.com.ar/js/ajax.js" type="text/javascript"></script>
+<script src="https://www.salasinmobiliaria.com.ar/js/agregar_favoritos.js" type="text/javascript"></script>
+
+<!-- ventana modal -->
+<div id="alerta_existe" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true">
+<div class="modal-dialog">
+	<div class="modal-body">
+	<div class="modal-content">
+	<div class="modal-header">
+		<h4 class="modal-title" id="myModalLabel">Atención</span></h4>		
+		<button type="button" class="btn-close btn-sm" data-bs-dismiss="modal" aria-hidden="true"></button>
+	</div>
+	<div class="modal-body">
+		<div class="row" style="padding: 0 10px">
+			<p id="contenido_modal_emergente">Se ha eliminado de tus Favoritos</p>
+		</div>
+	</div>
+	</div>
+	</div>
+</div>
+</div>
+<!-- ventana modal -->
+<div id="alerta_agregado" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true">
+<div class="modal-dialog">
+	<div class="modal-body">
+	<div class="modal-content">
+	<div class="modal-header">
+		<h4 class="modal-title" id="myModalLabel">Atención</span></h4>		
+		<button type="button" class="btn-close btn-sm" data-bs-dismiss="modal" aria-hidden="true"></button>
+	</div>
+	<div class="modal-body">
+		<div class="row" style="padding: 0 10px">
+			<p id="contenido_modal_emergente">Se ha agregado a tus Favoritos</p>
+		</div>
+	</div>
+	</div>
+	</div>
+</div>
+</div>
+
+<div id="alerta_contactenos" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true">
+<div class="modal-dialog">
+	<div class="modal-body">
+	<div class="modal-content">
+	<div class="modal-header">
+		<h4 class="modal-title" id="myModalLabel">Chateá con Nosotros por Whatsapp</span></h4>		
+		<button type="button" class="btn-close btn-sm" data-bs-dismiss="modal" aria-hidden="true"></button>
+	</div>
+	<div class="modal-body">
+		<div class="row" style="padding: 0 10px">
+			<p><div class="col-6 mt-4"><h3>Ventas</h3></div>
+			<div class="col-6 text-center"><a href="https://api.whatsapp.com/send?phone=5493425083468&lang=es"><img src="https://www.salasinmobiliaria.com.ar/images/contactenos.png"></a><br>
+			<small>5493425083468</small>
+			</div>
+			<hr>
+			<div class="col-6 mt-4"><h3>Alquiler</h3></div>
+			<div class="col-6 text-center"><a href="https://api.whatsapp.com/send?phone=543426300890&lang=es"><img src="https://www.salasinmobiliaria.com.ar/images/contactenos.png"></a><br>
+			<small>543426300890</small>
+			</div>
+			</p>
+		</div>
+	</div>
+	</div>
+	</div>
+</div>
+</div>
+
+<script type="text/javascript">
+	
+function mostrar_medios_comunicacion() {
+	 $('#alerta_contactenos').modal('show');
+}
+	
+function cargar_dormitorios(id) {	
+	var tipo = document.getElementById("id_tipo"+id).value;
+	document.getElementById("div_dormitorios").style.display = "none";
+	document.getElementById("dormitorios").value = "";
+  var dormitorios = document.getElementById("dormitorios");
+	dormitorios.remove(0);
+	dormitorios.remove(1);
+	dormitorios.remove(2);
+	dormitorios.remove(3);
+	dormitorios.remove(4);
+	dormitorios.remove(5);
+			document.getElementById("div_dormitorios2").style.display = "none";
+		document.getElementById("dormitorios2").value = "";
+		var dormitorios = document.getElementById("dormitorios2");
+		dormitorios.remove(0);
+		dormitorios.remove(1);
+		dormitorios.remove(2);
+		dormitorios.remove(3);
+		dormitorios.remove(4);
+		dormitorios.remove(5);	
+	
+	if(tipo == 2) { //casas		
+	 document.getElementById("div_dormitorios").style.display = "";
+	 var dormitorios = document.getElementById("dormitorios");	
+   dormitorios.options[0] = new Option("Sin filtro");
+	 dormitorios.options[1] = new Option("1");
+	 dormitorios.options[2] = new Option("2");
+	 dormitorios.options[3] = new Option("3");
+	 dormitorios.options[4] = new Option("+4");
+	 		
+	 document.getElementById("div_dormitorios2").style.display = "";
+	 var dormitorios = document.getElementById("dormitorios2");
+   dormitorios.options[0] = new Option("Sin filtro");
+	 dormitorios.options[1] = new Option("1");
+	 dormitorios.options[2] = new Option("2");
+	 dormitorios.options[3] = new Option("3");
+	 dormitorios.options[4] = new Option("+4");
+	 	}
+	if(tipo == 5) { //departamento
+	 document.getElementById("div_dormitorios").style.display = "";
+	 var dormitorios = document.getElementById("dormitorios");	
+   dormitorios.options[0] = new Option("Sin filtro");
+	 dormitorios.options[1] = new Option("Monoambiente");
+	 dormitorios.options[2] = new Option("1");
+	 dormitorios.options[3] = new Option("2");
+	 dormitorios.options[4] = new Option("3");
+	 dormitorios.options[5] = new Option("+4");
+	 	 document.getElementById("div_dormitorios2").style.display = "";
+	 var dormitorios = document.getElementById("dormitorios2");	
+   dormitorios.options[0] = new Option("Sin filtro");
+	 dormitorios.options[1] = new Option("Monoambiente");
+	 dormitorios.options[2] = new Option("1");
+	 dormitorios.options[3] = new Option("2");
+	 dormitorios.options[4] = new Option("3");
+	 dormitorios.options[5] = new Option("+4");
+	 	}
+}
+	
+</script> 
+<!-- ventana modal -->
+<div id="alerta_modal" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true">
+<div class="modal-dialog">
+	<div class="modal-body">
+	<div class="modal-content">
+	<div class="modal-header">
+		<h4 class="modal-title" id="myModalLabel">Atención</span></h4>		
+		<button type="button" class="btn-close btn-sm" data-bs-dismiss="modal" aria-hidden="true"></button>
+	</div>
+	<div class="modal-body">
+		<div class="row" style="padding: 0 10px">
+			<p id="contenido_modal_emergente"></p>
+		</div>
+	</div>
+	</div>
+	</div>
+</div>
+</div>
+<script type="text/javascript" src="https://www.salasinmobiliaria.com.ar/inc/leaflet/leaflet.js"></script>
+<script type="text/javascript">
+    
+    var locations = [['San Martín 1800', -31.65422161318919,-60.708904266357415, '65402-1.jpg', 4792, '4792-san-martin-1800'],['Corrientes 3100', -31.65261424155049,-60.71542739868163, '66560-1.jpg', 4798, '4798-corrientes-3100'],['Bv. Galvez 900', -31.639169681210657,-60.68525791168212, '66026-1.jpg', 4830, '4830-bv-galvez-900'],['Mendoza 3600', -31.645490328107098,-60.72079181671142, '66156-1.jpg', 4847, '4847-mendoza-3600'],['4 de Enero 2600', -31.643919340392344,-60.711092948913574, '65768-1.jpg', 4816, '4816-4-de-enero-2600'],['Juan Diaz de Solis 3000', -31.637580318003042,-60.724568367004395, '66275-1.jpg', 4859, '4859-juan-diaz-de-solis-3000'],['Balcarce 1300', -31.639461974935273,-60.689635276794434, '67992-1.jpg', 4886, '4886-balcarce-1300'],['Gdor. Crespo  2500', -31.641215717988793,-60.70452690124512, '68235-1.jpg', 4982, '4982-gdor-crespo-2500'],['Obispo Gelabert 2400', -31.63712359941328,-60.70190906524658, '67879-1.jpg', 4731, '4731-obispo-gelabert-2400'],['Urquiza 1900', -31.652212394297177,-60.715169906616204, '65126-1.jpg', 4762, '4762-urquiza-1900'],['1 de Mayo 2400', -31.646695951837767,-60.710878372192376, '66975-1.jpg', 4908, '4908-1-de-mayo-2400'],['Sargento Cabral 1700', -31.64128878989823,-60.69495677947998, '67705-1.jpg', 4620, '4620-sargento-cabral-1700'],['Alte. Brwon  6200', -31.615490838733027,-60.672597885131836, '59628-1.jpg', 4442, '4442-alte-brwon-6200'],['Alvear 3800', -31.63354284794522,-60.69572925567626, '68301-1.jpg', 4825, '4825-alvear-3800'],['Rivadavia 2400', -31.647791959843246,-60.705556869506836, '68691-1.jpg', 5018, '5018-rivadavia-2400'],['Mariano Comas 2900', -31.632117816666323,-60.707015991210945, '68273-1.jpg', 4922, '4922-mariano-comas-2900'],['Candido Pujato 2900', -31.633140918256558,-60.70765972137452, '65397-1.jpg', 4791, '4791-candido-pujato-2900'],['4 de Enero 1400', -31.657582391327583,-60.71542739868163, '67509-1.jpg', 4941, '4941-4-de-enero-1400'],['Castellanos 1500', -31.637178405762473,-60.69150209426879, '68376-1.jpg', 4961, '4961-castellanos-1500'],['Tucuman 3100', -31.64508845005575,-60.713324546813965, '67605-1.jpg', 4951, '4951-tucuman-3100'],['4 de Enero 2100', -31.650020469604083,-60.713067054748535, '64564-1.jpg', 4717, '4717-4-de-enero-2100'],['Francia 2900', -31.64026577794059,-60.712895393371575, '61464-1.jpg', 4541, '4541-francia-2900'],['1 de Mayo 3400', -31.635863044467175,-60.7074236869812, '67235-1.jpg', 4923, '4923-1-de-mayo-3400'],['4 de Enero 6600', -31.60545840096263,-60.7002031803131, '59679-1.jpg', 4449, '4449-4-de-enero-6600'],['San Jerónimo 1700', -31.65509834963851,-60.71057796478271, '67687-1.jpg', 4719, '4719-san-jeronimo-1700'],['Amenabar 3000', -31.658276449930888,-60.71645736694335, '66400-1.jpg', 4868, '4868-amenabar-3000'],['Francia 2200', -31.648559157758505,-60.71547031402587, '68498-1.jpg', 5008, '5008-francia-2200'],['Belgrano 3000', -31.640521531985176,-60.69972038269042, '66992-1.jpg', 4909, '4909-belgrano-3000'],['Necochea 6100', -31.61319754436954,-60.68740367889404, '68619-1.jpg', 4959, '4959-necochea-6100'],['Pje Castrobarro 3300', -31.62921287760177,-60.71154356002807, '68266-1.jpg', 4917, '4917-pje-castrobarro-3300'],['Fray Santa María de Oro 1700', -31.64490577763994,-60.69602966308593, '68322-1.jpg', 5001, '5001-fray-santa-maria-de-oro-1700'],['San Jerónimo 1100', -31.66229458206077,-60.712895393371575, '66872-1.jpg', 4889, '4889-san-jeronimo-1100'],['Bv. Galvez 1300', -31.63838413727321,-60.68942070007324, '67867-1.jpg', 4936, '4936-bv-galvez-1300'],['Obispo Boneo 700', -31.608866627214976,-60.67381024360657, '65460-1.jpg', 4694, '4694-obispo-boneo-700'],['Urquiza 2700', -31.64311556897078,-60.71242332458496, '65499-1.jpg', 4799, '4799-urquiza-2700'],['Lavalle 3600', -31.636831298338706,-60.68980693817138, '68479-1.jpg', 5006, '5006-lavalle-3600'],['Balcarce 1300', -31.639352364896208,-60.6899356842041, '66471-1.jpg', 4864, '4864-balcarce-1300'],['San Lorenzo 1200', -31.659007032333808,-60.72143554687499, '68437-1.jpg', 5002, '5002-san-lorenzo-1200'],['Pedro Zenteno 2800', -31.626801161159854,-60.703797340393066, '66239-1.jpg', 4854, '4854-pedro-zenteno-2800'],['Antonia Godoy 6800', -31.609752928346232,-60.673713684082024, '65263-1.jpg', 4782, '4782-antonia-godoy-6800'],['Bv. Pellegrini 3700', -31.63277552612332,-60.718302726745605, 'sin-imagen-n.png', 4999, '4999-bv-pellegrini-3700'],['Hipólito Irigoyen 4100', -31.638877386567266,-60.72401046752929, '63005-1.jpg', 4626, '4626-hipolito-irigoyen-4100'],['Belgrano 3200', -31.6386947019486,-60.699377059936516, '67983-1.jpg', 4973, '4973-belgrano-3200'],['1 de Mayo 2500', -31.645234587729966,-60.71014881134033, '63904-1.jpg', 4673, '4673-1-de-mayo-2500'],['Hipolito Irigoyen 4100', -31.63880431276287,-60.72396755218506, '68450-1.jpg', 4988, '4988-hipolito-irigoyen-4100'],['Peru 3600', -31.622361246955215,-60.71426868438721, '64580-1.jpg', 4725, '4725-peru-3600'],['Amarras II ', -31.652943024374522,-60.69963455200195, '67560-1.jpg', 4947, '4947-amarras-ii'],['Francia 2500', -31.644467362377576,-60.71396827697754, '67192-1.jpg', 4865, '4865-francia-2500'],['Roque Saenz Peña 2500', -31.64161761278004,-60.72433233261108, '67843-1.jpg', 4968, '4968-roque-saenz-pena-2500'],['25 de Mayo 2700', -31.643992410177027,-60.70487022399902, '67551-1.jpg', 4946, '4946-25-de-mayo-2700'],['Mitre 4300', -31.63007157972579,-60.68890571594239, '68009-1.jpg', 4978, '4978-mitre-4300'],['Hipólito Irigoyen 4100', -31.63873123890104,-60.72405338287353, '66456-1.jpg', 4874, '4874-hipolito-irigoyen-4100'],['San Martin 2500', -31.645453793810574,-60.70632934570312, '68480-1.jpg', 5005, '5005-san-martin-2500'],['Candido Pujato 2900', -31.63310437910783,-60.707874298095696, '66807-1.jpg', 4895, '4895-candido-pujato-2900'],['Amarras Center Torre 4 ', -31.65330833725932,-60.698690414428704, '65284-1.jpg', 4764, '4764-amarras-center-torre-4'],['Gral López 2900', -31.65623078864396,-60.714225769042976, '65319-1.jpg', 4784, '4784-gral-lopez-2900'],['Saavedra 2000', -31.65038579397591,-60.717058181762695, '65873-1.jpg', 4822, '4822-saavedra-2000'],['Alberdi 6700', -31.60781584690121,-60.68358421325683, 'sin-imagen-n.png', 4992, '4992-alberdi-6700'],['Hernandarias 2200', -31.608199611520945,-60.691137313842766, '66496-1.jpg', 4876, '4876-hernandarias-2200'],['4 de Enero 2900', -31.640338850596542,-60.71027755737304, '68489-1.jpg', 5007, '5007-4-de-enero-2900'],['Bv. Galvez 1000', -31.639535048222868,-60.6864595413208, '60747-1.jpg', 4504, '4504-bv-galvez-1000'],['San Jerónimo 1100', -31.662221526663945,-60.7128095626831, '62811-1.jpg', 4615, '4615-san-jeronimo-1100'],['Santiago del Estero 2900', -31.6366851474569,-60.70886135101318, '63023-1.jpg', 4627, '4627-santiago-del-estero-2900'],['4 de Enero 3400', -31.635607277610454,-60.708796977996826, '63133-1.jpg', 4633, '4633-4-de-enero-3400'],['Chacabuco 2000', -31.63420054732566,-60.69650173187256, '63128-1.jpg', 4632, '4632-chacabuco-2000'],['Tucumán 2700', -31.646476748686045,-60.70873260498047, '63286-1.jpg', 4637, '4637-tucuman-2700'],['Pasaje Echeverria 2300', -31.64512498449584,-60.71916103363038, '68041-1.jpg', 4980, '4980-pasaje-echeverria-2300'],['Av. Galicia  1200', -31.607706199576455,-60.67978620529175, '64106-1.jpg', 4690, '4690-av-galicia-1200'],['Av. Galicia 1200', -31.607724474139548,-60.6797218322754, '64128-1.jpg', 4692, '4692-av-galicia-1200'],['Av. Galicia 1200', -31.607733611419754,-60.67973256111145, '64114-1.jpg', 4691, '4691-av-galicia-1200'],['San Martin 2400', -31.64759102600959,-60.70673704147339, '65888-1.jpg', 4823, '4823-san-martin-2400'],['Suipacha 2900', -31.639023534003805,-60.70920467376708, '65981-1.jpg', 4835, '4835-suipacha-2900'],['Belgrano 4100', -31.630838923853425,-60.696845054626465, '66035-1.jpg', 4838, '4838-belgrano-4100'],['Corrientes 3200', -31.65239505235499,-60.71692943572998, '66316-1.jpg', 4861, '4861-corrientes-3200'],['Av. Freyre 3100', -31.637013986617973,-60.716285705566406, '66548-1.jpg', 4881, '4881-av-freyre-3100'],['Gral. E López 3600', -31.654952227471355,-60.72413921356201, '67158-1.jpg', 4920, '4920-gral-e-lopez-3600'],['Las Flores II ', -31.592070996839777,-60.712798833847046, '67348-1.jpg', 4929, '4929-las-flores-ii'],['Obispo Boneo 500', -31.60940571859905,-60.672340393066406, '67407-1.jpg', 4934, '4934-obispo-boneo-500'],['Gobernador Vera 3300', -31.64275021602756,-60.7159423828125, '67562-1.jpg', 4948, '4948-gobernador-vera-3300'],['Obispo Gelabert 2500', -31.63686783602327,-60.70323944091797, '67731-1.jpg', 4957, '4957-obispo-gelabert-2500'],['Obispo Boneo 500', -31.609337190206464,-60.67219018936157, '67823-1.jpg', 4967, '4967-obispo-boneo-500'],['San Juan 3400', -31.632894278724077,-60.71888208389282, '68032-1.jpg', 4979, '4979-san-juan-3400'],['Urquiza 2200', -31.648303425823624,-60.713882446289055, '68052-1.jpg', 4981, '4981-urquiza-2200'],['Islas Malvinas ', -31.66823014109577,-60.725405216217034, '68146-1.jpg', 4987, '4987-islas-malvinas'],['Avellaneda 3200', -31.64108784200912,-60.68863749504089, '68672-1.jpg', 5017, '5017-avellaneda-3200']];
+    var map;
+    
+    // Marker sin Sombra
+    var icon = new L.Icon.Default();
+    icon.options.shadowSize = [0, 0];
+    
+    function initialize() {
+        var curLocation;
+        var zoom;
+        if (locations.length !== 1) {
+            curLocation = [-31.635881313501464, -60.70332527160644];
+            zoom = 13;
+        } else {
+            curLocation = [locations[0][1], locations[0][2]];
+            zoom = 16;
+        }
+
+        map = L.map('default').setView(curLocation, zoom);
+			
+				// ❌ Bloquear zoom con la rueda SIEMPRE
+				map.scrollWheelZoom.disable();
+
+				// ✅ Permitir arrastrar el mapa
+				map.dragging.enable();
+				
+        L.tileLayer('https://{s}.tile.osm.org/{z}/{x}/{y}.png', {attribution: '<b>Salas Inmobiliaria</b> &copy; <a href="http://osm.org/copyright"  target="_blank">OpenStreetMap</a>'}).addTo(map);
+        map.attributionControl.setPrefix(false);
+        setMarkers(locations);
+    };
+
+    function setMarkers(locations) {
+        var i;
+        for (i = 0; i < locations.length; i++) {
+            var loan = locations[i][0];
+            var lat = locations[i][1];
+            var long = locations[i][2];
+            var imagen = locations[i][3];
+            var id = locations[i][4];
+            var url = locations[i][5];
+            var coordenadas = [lat, long];
+            var marker = new L.marker(coordenadas, {icon: icon}).on('click', markerOnClick).addTo(map);
+        }
+    };
+
+    function markerOnClick(e) {
+        var i;
+        for (i = 0; i < locations.length; i++) {
+            var loan = locations[i][0];
+            var lat = locations[i][1];
+            var long = locations[i][2];
+            var imagen = locations[i][3];
+            var id = locations[i][4];
+            var url = locations[i][5];
+            if (e.latlng.lat === lat && e.latlng.lng === long) {
+                var texto = "<div align='center'><b>" + loan + "</b></div><hr>" + "<div align='center'><a href='https://www.salasinmobiliaria.com.ar/propiedad/" + url + ".html'><img src='https://www.salasinmobiliaria.com.ar/images/propiedades/chicas/" + imagen + "' style='width:120px; min-height:50px;'></a></div>";
+                break;
+            }
+        }
+
+        L.popup().setLatLng(e.latlng).setContent(texto).openOn(map);
+    };
+</script>
+<input type="hidden" name="rango_minimo" id="rango_minimo" value="0">
+<input type="hidden" name="rango_maximo" id="rango_maximo" value="22500000">
+<input type="hidden" name="precio_maximo" id="precio_maximo" value="">
+
+
+<script>
+		jQuery(document).ready(function(){
+
+			$(".price-range-slider").ionRangeSlider({
+				type: "double",
+				prefix: "$",
+				min: 0,
+				step: 5000,
+				max: 22500000,
+				from: 0,
+				to:22500000,
+				max_postfix: "+"
+			});
+
+			jQuery(".bt-switch").bootstrapSwitch();
+
+			jQuery('.more-search').click(function(){
+				jQuery('.expand-link').slideToggle(400);
+			});
+
+		});
+	
+
+
+window.onload = function() {    
+		initialize();}
+
+
+function cargar_rangos(id) {
+	if(id == 1) id = "";
+	//alert(id);
+	if(document.getElementById('id_operacion'+id).value == "") { //NADA
+		var rango_minimo = 0;
+		var rango_maximo = 0;
+		var rango_pasos = 0;
+		document.getElementById('rango_precio').style.display = "none";
+				document.getElementById('rango_precio2').style.display = "none";
+			}
+	if(document.getElementById('id_operacion'+id).value == 3) { //ALQUILER
+		document.getElementById('rango_precio').style.display = "";
+				document.getElementById('rango_precio2').style.display = "";
+				var rango_pasos = 500;		
+		var rango_maximo2 = 22500000;		
+		if(document.getElementById('senal').value == "filtro") {
+			var rango_minimo = document.getElementById('rango_minimo').value;
+			var rango_maximo = document.getElementById('rango_maximo').value;
+		} else {
+			var rango_minimo = 0;
+			var rango_maximo = 22500000;
+		}
+	}
+	if(document.getElementById('id_operacion'+id).value == 2) { //VENTA
+		document.getElementById('rango_precio').style.display = "";
+				document.getElementById('rango_precio2').style.display = "";
+				var rango_pasos = 50000;		
+		var rango_maximo2 = 7500000000;		
+		if(document.getElementById('senal').value == "filtro") {
+			var rango_minimo = document.getElementById('rango_minimo').value;
+			var rango_maximo = document.getElementById('rango_maximo').value;
+		} else {
+			var rango_minimo = 0;
+			var rango_maximo = 7500000000;
+		}
+	}
+	
+	var $d5 = $("#rango");
+	
+	$d5.ionRangeSlider({
+        skin: "big",
+        type: "double",
+        min: 0,
+        max: 10,
+        from: 4,
+        to: 6,
+        grid: true,
+        step: 2
+    });
+	
+	var d5_instance = $d5.data("ionRangeSlider");
+  var min = rango_minimo;
+  var from = rango_minimo;
+  var to = rango_maximo;
+  var max = rango_maximo;
+  var num = 2;
+  var step = 1000;
+  d5_instance.update({
+		min: min,
+    max: max,
+    from: from,
+    to: to,
+    grid_num: num,
+    step: step
+  });
+		var $d5 = $("#rango2");
+	
+	$d5.ionRangeSlider({
+        skin: "big",
+        type: "double",
+        min: 0,
+        max: 10,
+        from: 4,
+        to: 6,
+        grid: true,
+        step: 2
+    });
+	
+	var d5_instance = $d5.data("ionRangeSlider");
+  var min = rango_minimo;
+  var from = rango_minimo;
+  var to = rango_maximo;
+  var max = rango_maximo;
+  var num = 2;
+  var step = 1000;
+  d5_instance.update({
+		min: min,
+    max: max,
+    from: from,
+    to: to,
+    grid_num: num,
+    step: step
+  });
+	}
+	
+	
+</script>
+
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-86308847-1', 'auto');
+  ga('send', 'pageview');
+
+</script></body>
+</html>

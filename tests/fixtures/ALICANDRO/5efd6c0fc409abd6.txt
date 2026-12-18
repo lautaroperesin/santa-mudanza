@@ -1,0 +1,3997 @@
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es-ar">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><script type="text/javascript">window.NREUM||(NREUM={});NREUM.info={"beacon":"bam.nr-data.net","errorBeacon":"bam.nr-data.net","licenseKey":"62718d2ad0","applicationID":"1026144548","transactionName":"M1wBZUVVXxJQAkBcWQoWJURZV0UIXg8bVlkWXE1HXlFGEgsSUVREB1E=","queueTime":0,"applicationTime":431,"agent":""};
+(window.NREUM||(NREUM={})).init={"ajax":{"deny_list":["bam.nr-data.net"]},"feature_flags":["rum_v2"]};(window.NREUM||(NREUM={})).loader_config={"licenseKey":"62718d2ad0","applicationID":"1026144548","browserID":"1103530204"};;/*! For license information please see nr-loader-rum-1.324.1.min.js.LICENSE.txt */
+(()=>{var e={8122(e,t,r){"use strict";r.d(t,{a:()=>i});var n=r(944);function i(e,t){try{if(!e||"object"!=typeof e)return(0,n.R)(3);if(!t||"object"!=typeof t)return(0,n.R)(4);const r=Object.create(Object.getPrototypeOf(t),Object.getOwnPropertyDescriptors(t)),a=0===Object.keys(r).length?e:r;for(let s in a)if(void 0!==e[s])try{if(null===e[s]){r[s]=null;continue}Array.isArray(e[s])&&Array.isArray(t[s])?r[s]=Array.from(new Set([...e[s],...t[s]])):e[s]instanceof Map||e[s]instanceof Set||e[s]instanceof Date||e[s]instanceof RegExp?r[s]=e[s]:"object"==typeof e[s]&&null!==t[s]&&"object"==typeof t[s]?r[s]=i(e[s],t[s]):r[s]=e[s]}catch(e){r[s]||(0,n.R)(1,e)}return r}catch(e){(0,n.R)(2,e)}}},2555(e,t,r){"use strict";r.d(t,{f:()=>s});var n=r(384),i=r(8122);const a={beacon:n.NT.beacon,errorBeacon:n.NT.errorBeacon,licenseKey:void 0,applicationID:void 0,sa:void 0,queueTime:void 0,applicationTime:void 0,ttGuid:void 0,user:void 0,account:void 0,product:void 0,extra:void 0,jsAttributes:{},userAttributes:void 0,atts:void 0,transactionName:void 0,tNamePlain:void 0};function s(e){try{return!!e.licenseKey&&!!e.errorBeacon&&!!e.applicationID}catch(e){return!1}}r.d(t,["D",0,e=>(0,i.a)(e,a)])},7699(e,t,r){"use strict";var n=r(860);const i=1e6,a={[n.K7.logging]:!0,[n.K7.genericEvents]:!0,[n.K7.jserrors]:!0,[n.K7.ajax]:!0};r.d(t,["It",0,i,"KC",0,a,"qh",0,"SESSION_ERROR","zd",0,5e5])},9324(e,t,r){"use strict";r.d(t,["xv",0,"1.324.1"])},981(e,t,r){"use strict";r.d(t,["R",0,{AJAX:"AjaxRequest",PA:"PageAction",UA:"UserAction",BP:"BrowserPerformance",WS:"WebSocket",SPV:"SecurityPolicyViolation",JSE:"JavaScriptError",LOG:"Log",PVE:"PageView",PVT:"PageViewTiming",SR:"SessionReplay",ST:"SessionTrace",BI:"BrowserInteraction"}])},6154(e,t,r){"use strict";var n=r(1863);const i="undefined"!=typeof window&&!!window.document,a="undefined"!=typeof WorkerGlobalScope&&("undefined"!=typeof self&&self instanceof WorkerGlobalScope&&self.navigator instanceof WorkerNavigator||"undefined"!=typeof globalThis&&globalThis instanceof WorkerGlobalScope&&globalThis.navigator instanceof WorkerNavigator),s=i?window:"undefined"!=typeof WorkerGlobalScope&&("undefined"!=typeof self&&self instanceof WorkerGlobalScope&&self||"undefined"!=typeof globalThis&&globalThis instanceof WorkerGlobalScope&&globalThis),o=Boolean("hidden"===s?.document?.visibilityState),c=""+s?.location,u=/iPad|iPhone|iPod/.test(s.navigator?.userAgent),d=u&&"undefined"==typeof SharedWorker,l=((()=>{const e=s.navigator?.userAgent?.match(/Firefox[/\s](\d+\.\d+)/);Array.isArray(e)&&e.length>=2&&e[1]})(),Date.now()-(0,n.t)());r.d(t,["OF",0,u,"RI",0,i,"WN",0,l,"bv",0,a,"gm",0,s,"m",0,c,"mw",0,o,"sb",0,d,"zk",0,()=>{const e=s?.performance?.getEntriesByType?.("navigation")?.[0];if(e&&e.responseStart>0&&e.responseStart<s.performance.now())return e}])},3241(e,t,r){"use strict";r.d(t,{W:()=>i});var n=r(6154);function i(e={}){try{n.gm.dispatchEvent(new CustomEvent("newrelic",{detail:e}))}catch(e){}}},1687(e,t,r){"use strict";r.d(t,{Ak:()=>o,Ze:()=>u,x3:()=>c});var n=r(3241),i=r(3606),a=r(860),s=r(2646);function o(e,t){if(!e)return;const r={staged:!1,priority:a.P3[t]||0};e.runtime.drainRegistry.get(t)||e.runtime.drainRegistry.set(t,r)}function c(e,t){if(!e)return;const r=e.runtime.drainRegistry;r&&(r.get(t)&&r.delete(t),l(e,t,!1),r.size&&d(e))}function u(e,t="feature",r=!1){if(e){if(!e.runtime.drainRegistry.get(t)||r)return l(e,t);e.runtime.drainRegistry.get(t).staged=!0,d(e)}}function d(e){if(!e)return;const t=Array.from(e.runtime.drainRegistry);t.every(([e,t])=>t.staged)&&(t.sort((e,t)=>e[1].priority-t[1].priority),t.forEach(([t])=>{e.runtime.drainRegistry.delete(t),l(e,t)}))}function l(e,t,r=!0){if(!e)return;const a=e.ee,o=i.i.handlers;if(a&&!a.aborted&&a.backlog&&o){if((0,n.W)({type:"lifecycle",name:"drain",feature:t}),r){const e=a.backlog[t],r=o[t];if(r){for(let t=0;e&&t<e.length;++t)f(e[t],r);Object.entries(r).forEach(([e,t])=>{Object.values(t||{}).forEach(t=>{t[0]?.on&&t[0].context()instanceof s.y&&!t[0].listeners(e).includes(t[1])&&t[0].on(e,t[1])})})}}a.isolatedBacklog||delete o[t],a.backlog[t]=null,a.emit("drain-"+t,[])}}function f(e,t){var r=e[1];Object.values(t[r]||{}).forEach(t=>{var r=e[0];if(t[0]===r){var n=t[1],i=e[3],a=e[2];n.apply(i,a)}})}},7836(e,t,r){"use strict";var n=r(384),i=r(8990),a=r(2646),s=r(5607);const o="nr@context:".concat(s.W),c=function e(t,r){var n={},s={},d={},l=!1;try{l=16===r.length&&u.initializedAgents?.[r]?.runtime.isolatedBacklog}catch(e){}var f={on:p,addEventListener:p,removeEventListener:function(e,t){var r=n[e];if(!r)return;for(var i=0;i<r.length;i++)r[i]===t&&r.splice(i,1)},emit:function(e,r,n,i,a){!1!==a&&(a=!0);if(c.aborted&&!i)return;t&&a&&t.emit(e,r,n);var o=g(n);m(e).forEach(e=>{e.apply(o,r)});var u=v()[s[e]];u&&u.push([f,e,r,o]);return o},get:h,listeners:m,context:g,buffer:function(e,t){const r=v();if(t=t||"feature",f.aborted)return;Object.entries(e||{}).forEach(([e,n])=>{s[n]=t,t in r||(r[t]=[])})},abort:function(){f._aborted=!0,Object.keys(f.backlog).forEach(e=>{delete f.backlog[e]})},isBuffering:function(e){return!!v()[s[e]]},debugId:r,backlog:l?{}:t&&"object"==typeof t.backlog?t.backlog:{},isolatedBacklog:l};return Object.defineProperty(f,"aborted",{get:()=>{let e=f._aborted||!1;return e||(t&&(e=t.aborted),e)}}),f;function g(e){return e&&e instanceof a.y?e:e?(0,i.I)(e,o,()=>new a.y(o)):new a.y(o)}function p(e,t){n[e]=m(e).concat(t)}function m(e){return n[e]||[]}function h(t){return d[t]=d[t]||e(f,t)}function v(){return f.backlog}}(void 0,"globalEE"),u=(0,n.Zm)();u.ee||(u.ee=c),r.d(t,["P",0,o,"ee",0,c])},2646(e,t,r){"use strict";r.d(t,{y:()=>n});class n{constructor(e){this.contextId=e}}},9908(e,t,r){"use strict";r.d(t,{d:()=>n,p:()=>i});var n=r(7836).ee.get("handle");function i(e,t,r,i,a){a?(a.buffer([e],i),a.emit(e,t,r)):(n.buffer([e],i),n.emit(e,t,r))}},3606(e,t,r){"use strict";r.d(t,{i:()=>a});var n=r(9908);a.on=s;var i=a.handlers={};function a(e,t,r,a){s(a||n.d,i,e,t,r)}function s(e,t,r,i,a){a||(a="feature"),e||(e=n.d);var s=t[a]=t[a]||{};(s[r]=s[r]||[]).push([e,i])}},3878(e,t,r){"use strict";function n(e,t){return{capture:e,passive:!1,signal:t}}function i(e,t,r=!1,i){window.addEventListener(e,t,n(r,i))}function a(e,t,r=!1,i){document.addEventListener(e,t,n(r,i))}r.d(t,{DD:()=>a,jT:()=>n,sp:()=>i})},5607(e,t,r){"use strict";const n=(0,r(9566).bz)();r.d(t,["W",0,n])},9566(e,t,r){"use strict";r.d(t,{LA:()=>s,bz:()=>a});var n=r(6154);function i(e,t){return e?15&e[t]:16*Math.random()|0}function a(){const e=n.gm?.crypto||n.gm?.msCrypto;let t,r=0;return e&&e.getRandomValues&&(t=e.getRandomValues(new Uint8Array(30))),"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".split("").map(e=>"x"===e?i(t,r++).toString(16):"y"===e?(3&i()|8).toString(16):e).join("")}function s(e){const t=n.gm?.crypto||n.gm?.msCrypto;let r,a=0;t&&t.getRandomValues&&(r=t.getRandomValues(new Uint8Array(e)));const s=[];for(var o=0;o<e;o++)s.push(i(r,a++).toString(16));return s.join("")}},2614(e,t,r){"use strict";r.d(t,["BB",0,18e5,"Wt",0,"NRBA_SESSION::","iL",0,{SAME_TAB:"same-tab",CROSS_TAB:"cross-tab"},"tS",0,{STARTED:"session-started",PAUSE:"session-pause",RESET:"session-reset",RESUME:"session-resume",UPDATE:"session-update"},"wk",0,144e5])},1863(e,t,r){"use strict";function n(){return Math.floor(performance.now())}r.d(t,{t:()=>n})},944(e,t,r){"use strict";r.d(t,{R:()=>i});var n=r(3241);function i(e,t){"function"==typeof console.debug&&(console.debug("New Relic Warning: https://github.com/newrelic/newrelic-browser-agent/blob/main/docs/warning-codes.md#".concat(e),t),(0,n.W)({drained:null,type:"data",name:"warn",feature:"warn",data:{code:e,secondary:t}}))}},8990(e,t,r){"use strict";r.d(t,{I:()=>i});var n=Object.prototype.hasOwnProperty;function i(e,t,r){if(n.call(e,t))return e[t];var i=r();if(Object.defineProperty&&Object.keys)try{return Object.defineProperty(e,t,{value:i,writable:!0,enumerable:!1}),i}catch(e){}return e[t]=i,i}},6389(e,t,r){"use strict";function n(e,t=500,r={}){const n=r?.leading||!1;let i;return(...r)=>{n&&void 0===i&&(e.apply(this,r),i=setTimeout(()=>{i=clearTimeout(i)},t)),n||(clearTimeout(i),i=setTimeout(()=>{e.apply(this,r)},t))}}function i(e){let t=!1;return(...r)=>{t||(t=!0,e.apply(this,r))}}r.d(t,{J:()=>i,s:()=>n})},1910(e,t,r){"use strict";r.d(t,{i:()=>a});var n=r(944);const i=new Map;function a(...e){return e.every(e=>{if(i.has(e))return i.get(e);const t="function"==typeof e?e.toString():"",r=t.includes("[native code]"),a=t.includes("nrWrapper");return r||a||(0,n.R)(64,e?.name||t),i.set(e,r),r})}},5289(e,t,r){"use strict";r.d(t,{GG:()=>s,Qr:()=>c,sB:()=>o});var n=r(3878),i=r(6389);function a(){return"undefined"==typeof document||"complete"===document.readyState}function s(e,t){if(a())return e();const r=(0,i.J)(e),s=setInterval(()=>{a()&&(clearInterval(s),r())},500);(0,n.sp)("load",r,t)}function o(e){if(a())return e();(0,n.DD)("DOMContentLoaded",e)}function c(e){if(a())return e();(0,n.sp)("popstate",e)}},384(e,t,r){"use strict";r.d(t,{Zm:()=>c,bQ:()=>d,dV:()=>u,pV:()=>l});var n=r(6154),i=r(1863),a=r(944),s=r(1910);const o={beacon:"bam.nr-data.net",errorBeacon:"bam.nr-data.net"};function c(){return n.gm.NREUM||(n.gm.NREUM={}),void 0===n.gm.newrelic&&(n.gm.newrelic=n.gm.NREUM),n.gm.NREUM}function u(){let e=c();return e.o||(e.o={ST:n.gm.setTimeout,SI:n.gm.setImmediate||n.gm.setInterval,CT:n.gm.clearTimeout,XHR:n.gm.XMLHttpRequest,REQ:n.gm.Request,EV:n.gm.Event,PR:n.gm.Promise,MO:n.gm.MutationObserver,FETCH:n.gm.fetch,WS:n.gm.WebSocket},(0,s.i)(...Object.values(e.o))),e}function d(e,t){let r=c();r.initializedAgents??={},t.initializedAt={ms:(0,i.t)(),date:new Date},r.initializedAgents[e]=t,2===Object.keys(r.initializedAgents).length&&(0,a.R)(69)}function l(){return function(){let e=c();const t=e.info||{};e.info={beacon:o.beacon,errorBeacon:o.errorBeacon,...t}}(),function(){let e=c();const t=e.init||{};e.init={...t}}(),u(),function(){let e=c();const t=e.loader_config||{};e.loader_config={...t}}(),c()}r.d(t,["NT",0,o])},2843(e,t,r){"use strict";r.d(t,{G:()=>a,u:()=>i});var n=r(3878);function i(e,t=!1,r,i){(0,n.DD)("visibilitychange",function(){if(t)return void("hidden"===document.visibilityState&&e());e(document.visibilityState)},r,i)}function a(e,t,r){(0,n.sp)("pagehide",e,t,r)}},9300(e,t,r){"use strict";r(860).K7.ajax;r.d(t,["mo",0,{NONE:"none",FAILURES:"failures",ALL:"all"}])},3969(e,t,r){"use strict";const n=r(860).K7.metrics;r.d(t,["TZ",0,n,"XG",0,"storeEventMetrics","xV",0,"storeSupportabilityMetrics"])},6630(e,t,r){"use strict";const n=r(860).K7.pageViewEvent;r.d(t,["T",0,n])},782(e,t,r){"use strict";const n=r(860).K7.pageViewTiming;r.d(t,["T",0,n])},4234(e,t,r){"use strict";r.d(t,{W:()=>i});var n=r(1687);class i{constructor(e,t){this.agentRef=e,this.ee=e?.ee,this.featureName=t,this.blocked=!1}deregisterDrain(){(0,n.x3)(this.agentRef,this.featureName)}}},7767(e,t,r){"use strict";var n=r(6154);r.d(t,["V",0,e=>n.RI&&!0===e?.privacy.cookies_enabled])},8362(e,t,r){"use strict";r.d(t,{d:()=>a});var n=r(9566),i=r(1741);class a extends i.W{agentIdentifier=(0,n.LA)(16)}},1741(e,t,r){"use strict";r.d(t,{W:()=>a});var n=r(944),i=r(4261);class a{#e(e,...t){if(this[e]!==a.prototype[e])return this[e](...t);(0,n.R)(35,e)}addPageAction(e,t){return this.#e(i.hG,e,t)}register(e){return this.#e(i.eY,e)}recordCustomEvent(e,t){return this.#e(i.fF,e,t)}setPageViewName(e,t){return this.#e(i.Fw,e,t)}setCustomAttribute(e,t,r){return this.#e(i.cD,e,t,r)}noticeError(e,t){return this.#e(i.o5,e,t)}setUserId(e,t=!1){return this.#e(i.Dl,e,t)}setApplicationVersion(e){return this.#e(i.nb,e)}setErrorHandler(e){return this.#e(i.bt,e)}addRelease(e,t){return this.#e(i.k6,e,t)}log(e,t){return this.#e("log",e,t)}start(){return this.#e("start")}finished(e){return this.#e(i.BL,e)}recordReplay(){return this.#e(i.CH)}pauseReplay(){return this.#e(i.Tb)}addToTrace(e){return this.#e(i.U2,e)}setCurrentRouteName(e){return this.#e(i.PA,e)}interaction(e){return this.#e(i.dT,e)}wrapLogger(e,t,r){return this.#e(i.Wb,e,t,r)}measure(e,t){return this.#e(i.V1,e,t)}consent(e){return this.#e(i.Pv,e)}}},4261(e,t,r){"use strict";r.d(t,["BL",0,"finished","CH",0,"recordReplay","Dl",0,"setUserId","Fw",0,"setPageViewName","PA",0,"setCurrentRouteName","Pv",0,"consent","Tb",0,"pauseReplay","U2",0,"addToTrace","V1",0,"measure","Wb",0,"wrapLogger","bt",0,"setErrorHandler","cD",0,"setCustomAttribute","dT",0,"interaction","eY",0,"register","fF",0,"recordCustomEvent","hG",0,"addPageAction","k6",0,"addRelease","nb",0,"setApplicationVersion","o5",0,"noticeError"])},1738(e,t,r){"use strict";r.d(t,{U:()=>l,Y:()=>d});var n=r(3241),i=r(9908),a=r(1863),s=r(944),o=r(3969),c=r(8362),u=r(860);function d(e,t,r,a){const d=a||r;!d||d[e]&&d[e]!==c.d.prototype[e]||(d[e]=function(){(0,i.p)(o.xV,["API/"+e+"/called"],void 0,u.K7.metrics,r.ee),(0,n.W)({drained:!!r.runtime?.activatedFeatures,type:"data",name:"api",feature:"api-"+e,data:{}});try{return t.apply(this,arguments)}catch(e){(0,s.R)(23,e)}})}function l(e,t,r,n,s){const o=e.info;null===r?delete o.jsAttributes[t]:o.jsAttributes[t]=r,(s||null===r)&&(0,i.p)("api-"+n,[(0,a.t)(),t,r],void 0,"session",e.ee)}},8374(e,t,r){r.nc=(()=>{try{return document?.currentScript?.nonce}catch(e){}return""})()},860(e,t,r){"use strict";const n="events",i="jserrors",a="browser/blobs",s="browser/logs",o={ajax:"ajax",genericEvents:"generic_events",jserrors:i,logging:"logging",metrics:"metrics",pageAction:"page_action",pageViewEvent:"page_view_event",pageViewTiming:"page_view_timing",sessionReplay:"session_replay",sessionTrace:"session_trace",softNav:"soft_navigations"},c={[o.pageViewEvent]:1,[o.pageViewTiming]:2,[o.metrics]:3,[o.jserrors]:4,[o.softNav]:5,[o.ajax]:6,[o.sessionTrace]:7,[o.sessionReplay]:8,[o.logging]:9,[o.genericEvents]:10},u={[o.pageViewEvent]:"rum",[o.pageViewTiming]:n,[o.ajax]:n,[o.softNav]:n,[o.metrics]:i,[o.jserrors]:i,[o.sessionTrace]:a,[o.sessionReplay]:a,[o.logging]:s,[o.genericEvents]:"ins"};r.d(t,["$J",0,u,"K7",0,o,"P3",0,c,"XX",0,i,"Yy",0,s,"df",0,a,"hg",0,"connect"])}};const t={};function r(n){const i=t[n];if(void 0!==i)return i.exports;const a=t[n]={exports:{}};return e[n](a,a.exports,r),a.exports}r.m=e,r.d=(e,t)=>{if(Array.isArray(t))for(var n=0;n<t.length;){var i=t[n++],a=t[n++];r.o(e,i)?0===a&&n++:0===a?Object.defineProperty(e,i,{enumerable:!0,value:t[n++]}):Object.defineProperty(e,i,{enumerable:!0,get:a})}else for(var i in t)r.o(t,i)&&!r.o(e,i)&&Object.defineProperty(e,i,{enumerable:!0,get:t[i]})},r.f={},r.e=e=>Promise.all(Object.keys(r.f).reduce((t,n)=>(r.f[n](e,t),t),[])),r.u=e=>"nr-rum-1.324.1.min.js",r.o=(e,t)=>Object.prototype.hasOwnProperty.call(e,t),(()=>{const e={},t="NRBA-1.324.1.PROD:";r.l=(n,i,a,s)=>{if(e[n])return void e[n].push(i);let o,c;if(void 0!==a){const e=document.getElementsByTagName("script");for(var u=0;u<e.length;u++){const r=e[u];if(r.getAttribute("src")==n||r.getAttribute("data-webpack")==t+a){o=r;break}}}if(!o){c=!0;var d={296:"sha512-zuv39xzZ8AH/HwpVrtkixvcBuOFo2ydcFzMtXjx+3Iwr5g++inX+6YDH7J/8fOCAtBetz8aDyaYCRkGy2nnG/w=="};o=document.createElement("script"),o.charset="utf-8",r.nc&&o.setAttribute("nonce",r.nc),o.setAttribute("data-webpack",t+a),o.src=n,0!==o.src.indexOf(window.location.origin+"/")&&(o.crossOrigin="anonymous"),d[s]&&(o.integrity=d[s])}e[n]=[i];const l=(t,r)=>{o.onerror=o.onload=null,clearTimeout(f);const i=e[n];if(delete e[n],o.parentNode?.removeChild(o),i?.forEach(e=>e(r)),t)return t(r)},f=setTimeout(l.bind(null,void 0,{type:"timeout",target:o}),12e4);o.onerror=l.bind(null,o.onerror),o.onload=l.bind(null,o.onload),c&&document.head.appendChild(o)}})(),r.r=e=>{Symbol.toStringTag&&Object.defineProperty(e,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(e,"__esModule",{value:!0})},r.p="https://js-agent.newrelic.com/",(()=>{const e={374:0,840:0};r.f.j=(t,n)=>{let i=r.o(e,t)?e[t]:void 0;if(0!==i)if(i)n.push(i[2]);else{const a=new Promise((r,n)=>i=e[t]=[r,n]);n.push(i[2]=a);const s=r.p+r.u(t),o=new Error,c=n=>{if(r.o(e,t)&&(i=e[t],0!==i&&(e[t]=void 0),i)){const e=n&&("load"===n.type?"missing":n.type),r=n&&n.target&&n.target.src;o.message="Loading chunk "+t+" failed: ("+e+": "+r+")",o.name="ChunkLoadError",o.type=e,o.request=r,i[1](o)}};r.l(s,c,"chunk-"+t,t)}};const t=(t,n)=>{let[i,a,s]=n;var o,c,u=0;if(i.some(t=>0!==e[t])){for(o in a)r.o(a,o)&&(r.m[o]=a[o]);if(s)s(r)}for(t&&t(n);u<i.length;u++)c=i[u],r.o(e,c)&&e[c]&&e[c][0](),e[c]=0},n=self["webpackChunk:NRBA-1.324.1.PROD"]=self["webpackChunk:NRBA-1.324.1.PROD"]||[];n.forEach(t.bind(null,0)),n.push=t.bind(null,n.push.bind(n))})(),(()=>{"use strict";r(8374);var e=r(8362),t=r(860);const n=Object.values(t.K7);var i=r(384),a=r(1741);var s=r(2555),o=r(981);t.K7.genericEvents,o.R.PA,o.R.UA,o.R.BP;const c={RESOURCES:"experimental.resources",REGISTER:"register"};var u=r(9300);const d=e=>{if(!e||"string"!=typeof e)return!1;try{document.createDocumentFragment().querySelector(e)}catch{return!1}return!0};var l=r(2614),f=r(944),g=r(8122);const p="[data-nr-mask]",m=e=>(0,g.a)(e,(()=>{const e={feature_flags:[],experimental:{register:!1,resources:!1,iframe_bridge:!1,iframe_domains:[]},mask_selector:"*",block_selector:"[data-nr-block]",mask_input_options:{color:!1,date:!1,"datetime-local":!1,email:!1,month:!1,number:!1,range:!1,search:!1,tel:!1,text:!1,time:!1,url:!1,week:!1,textarea:!1,select:!1,password:!0}};return{ajax:{deny_list:void 0,block_internal:!0,enabled:!0,autoStart:!0,capture_payloads:u.mo.NONE},api:{register:{get enabled(){return e.feature_flags.includes(c.REGISTER)||e.experimental.register},set enabled(t){e.experimental.register=t},duplicate_data_to_container:!1,get allow_iframe_bridge(){return e.feature_flags.includes(c.IFRAME_BRIDGE)||e.experimental.iframe_bridge},set allow_iframe_bridge(t){e.experimental.iframe_bridge=t},get iframe_domains(){return e.experimental.iframe_domains},set iframe_domains(t){Array.isArray(t)?e.experimental.iframe_domains=t:(0,f.R)(1,t)}}},browser_consent_mode:{enabled:!1},distributed_tracing:{enabled:void 0,exclude_newrelic_header:void 0,cors_use_newrelic_header:void 0,cors_use_tracecontext_headers:void 0,allowed_origins:void 0},get feature_flags(){return e.feature_flags},set feature_flags(t){e.feature_flags=t},generic_events:{enabled:!0,autoStart:!0},harvest:{interval:30},jserrors:{enabled:!0,autoStart:!0},logging:{enabled:!0,autoStart:!0},metrics:{enabled:!0,autoStart:!0},obfuscate:void 0,page_action:{enabled:!0},page_view_event:{enabled:!0,autoStart:!0},page_view_timing:{enabled:!0,autoStart:!0},performance:{capture_marks:!1,capture_measures:!1,capture_detail:!0,resources:{get enabled(){return e.feature_flags.includes(c.RESOURCES)||e.experimental.resources},set enabled(t){e.experimental.resources=t},asset_types:[],first_party_domains:[],ignore_newrelic:!0}},privacy:{cookies_enabled:!0},proxy:{assets:void 0,beacon:void 0},session:{expiresMs:l.wk,inactiveMs:l.BB},session_replay:{autoStart:!0,enabled:!1,preload:!1,collect_fonts:!1,inline_images:!1,fix_stylesheets:!0,mask_all_inputs:!0,get mask_text_selector(){return e.mask_selector},set mask_text_selector(t){d(t)?e.mask_selector="".concat(t,",").concat(p):""===t||null===t?e.mask_selector=p:(0,f.R)(5,t)},get block_class(){return"nr-block"},get ignore_class(){return"nr-ignore"},get mask_text_class(){return"nr-mask"},get block_selector(){return e.block_selector},set block_selector(t){d(t)?e.block_selector+=",".concat(t):""!==t&&(0,f.R)(6,t)},get mask_input_options(){return e.mask_input_options},set mask_input_options(t){t&&"object"==typeof t?e.mask_input_options={...t,password:!0}:(0,f.R)(7,t)}},session_trace:{enabled:!0,autoStart:!0},soft_navigations:{enabled:!0,autoStart:!0},ssl:void 0,user_actions:{enabled:!0,elementAttributes:["id","className","tagName","type"]},web_sockets:{enabled:!1}}})());var h=r(6154),v=r(9324);let b=0;const y={buildEnv:"PROD",distMethod:"CDN",version:v.xv,originTime:h.WN},_={consented:!1},w={activatedFeatures:void 0,appMetadata:{},configured:!1,get consented(){return this.session?.state?.consent||_.consented},set consented(e){_.consented=e},customTransaction:void 0,denyList:[],disabled:!1,drainRegistry:new Map,connector:void 0,harvester:void 0,v2Target:void 0,isolatedBacklog:!1,isRecording:!1,loaderType:void 0,maxBytes:3e4,obfuscator:void 0,onerror:void 0,ptid:void 0,releaseIds:{},session:void 0,timeKeeper:void 0,registeredEntities:[],jsAttributesMetadata:{bytes:0},get harvestCount(){return++b},listeningForIframeMessages:!1},R="BA";var A=r(7836),x=r(3241);const E={accountID:void 0,trustKey:void 0,agentID:void 0,licenseKey:void 0,applicationID:void 0,xpid:void 0};var S=r(9908);const k="newrelic-iframe-";function T(e,t={},n,o){let{init:c,info:u,loader_config:d,runtime:l={},exposed:f=!0}=t;if(!u){const e=(0,i.pV)();c=e.init,u=e.info,d=e.loader_config}var p;e.init=m(c||{}),e.loader_config=(p=d||{},(0,g.a)(p,E)),u.jsAttributes??={},h.bv&&(u.jsAttributes.isWorker=!0),e.info=(0,s.D)(u);const v=e.init;e.runtime??=(e=>{const t=(0,g.a)(e,w),r=Object.keys(y).reduce((e,t)=>(e[t]={value:y[t],writable:!1,configurable:!0,enumerable:!0},e),{});return Object.defineProperties(t,r)})(l),e.runtime.v2Target??={type:R,instance:e.agentIdentifier,get id(){return e.runtime.appMetadata?.agents?.[0]?.entityGuid},get attributes(){return{"entity.guid":this.id,appId:e.info.applicationID}}},v.proxy.assets&&(e=>{const t=e.startsWith("http");e+="/",r.p=t?e:"https://"+e})(v.proxy.assets),e.runtime.configured||(Object.defineProperty(e,"beacons",{get:()=>[e.info.beacon,e.info.errorBeacon,e.init.proxy.assets,e.init.proxy.beacon].filter(Boolean)}),Object.defineProperty(e.runtime,"denyList",{get:()=>[...e.init.ajax.deny_list||[],...e.init.ajax.block_internal?e.beacons:[]]}),e.runtime.ptid=e.agentIdentifier,function(e){const t=(0,i.pV)();Object.getOwnPropertyNames(a.W.prototype).forEach(r=>{const n=a.W.prototype[r];if("function"!=typeof n||"constructor"===n)return;let i=t[r];e[r]&&!1!==e.exposed&&"micro-agent"!==e.runtime?.loaderType&&(t[r]=(...t)=>{const n=e[r](...t);return i?i(...t):n})})}(e),e.runtime.loaderType=n,e.ee=A.ee.get(e.agentIdentifier),e.exposed=f,(0,x.W)({drained:!!e.runtime.activatedFeatures,type:"lifecycle",name:"initialize",feature:void 0,data:e.config}),e.init.api.register.allow_iframe_bridge&&h.gm.addEventListener("message",t=>{"string"==typeof t.data?.type&&t.data.type.startsWith(k)&&(0,S.p)("iframe-message",[t],void 0,"IFRAME",e.ee)}),e.runtime.configured=!0)}var j=r(1863),P=r(4261),N=r(1738);var O=r(1687),M=r(4234),I=r(5289),D=r(7767);function V(e){return!!(0,i.dV)().o.MO&&(0,D.V)(e)&&!0===e?.session_trace.enabled}var W=r(6389),B=r(7699);const C=new WeakSet,K=new WeakMap;class U extends M.W{constructor(e,t){super(e,t),this.abortHandler=void 0,this.featAggregate=void 0,this.loadedSuccessfully=void 0,this.onAggregateImported=new Promise(e=>{this.loadedSuccessfully=e}),this.deferred=Promise.resolve(),!1===e.init[this.featureName].autoStart?this.deferred=new Promise((t,r)=>{this.ee.on("manual-start-all",(0,W.J)(()=>{(0,O.Ak)(e,this.featureName),t()}))}):(0,O.Ak)(e,t)}importAggregator(e,t,n={}){if(this.featAggregate)return;const i=async()=>{if(await this.deferred,this.#t(e),!(0,s.f)(e.info))return(0,f.R)(43),e.ee.abort(),void this.loadedSuccessfully(!1);try{await async function(e,t,n){if(K.has(e))return K.get(e);const i=(async()=>{if((0,D.V)(e.init))try{const{setupAgentSession:t}=await r.e(296).then(r.bind(r,1768));t(e)}catch(e){(0,f.R)(20,e),t.emit("internal-error",[e]),(0,S.p)(B.qh,[e],void 0,n,t)}if(e.init.api.register.allow_iframe_bridge)try{const{setupIframeMFEMessageListener:t}=await Promise.resolve().then(function(){const e=new Error("Cannot find module '../../loaders/configure/iframe-message-handler'");throw e.code="MODULE_NOT_FOUND",e});t(e)}catch(e){(0,f.R)(23,e)}const[{Connector:i},{Harvester:a}]=await Promise.all([r.e(296).then(r.bind(r,6589)),r.e(296).then(r.bind(r,5237))]);e.runtime.connector=new i(e),e.runtime.harvester=new a(e);const s=Object.values(e.features).filter(t=>e.runtime.drainRegistry.has(t.featureName));Promise.all(s.map(e=>e.onAggregateImported)).then(()=>e.runtime.harvester.startTimer())})();K.set(e,i),await i}(e,this.ee,this.featureName)}catch(e){return(0,f.R)(79,e),this.ee.abort(),void this.loadedSuccessfully(!1)}try{if(!this.#r(this.featureName,e.runtime.session,e.init))return this.abortHandler?.(),(0,O.Ze)(this.agentRef,this.featureName),void this.loadedSuccessfully(!1);const{Aggregate:r}=await t();this.featAggregate=new r(e,n),e.runtime.harvester.initializedAggregates.push(this.featAggregate),this.loadedSuccessfully(!0)}catch(e){(0,f.R)(34,e),this.abortHandler?.(),(0,O.Ze)(this.agentRef,this.featureName,!0),this.loadedSuccessfully(!1)}};h.RI?(0,I.GG)(()=>i(),!0):i()}#r(e,r,n){if(this.blocked)return!1;switch(e){case t.K7.sessionReplay:return V(n)&&!!r;case t.K7.sessionTrace:return!!r;default:return!0}}#t(e){if(!C.has(e)&&(C.add(e),!(0,s.f)(e.info))){const t=(0,i.pV)();let r={...t.info?.jsAttributes};try{r={...r,...e.info?.jsAttributes}}catch(e){}T(e,{...t,info:{...t.info,jsAttributes:r},runtime:e.runtime},e.runtime.loaderType)}}}var L=r(6630);class F extends U{static featureName=L.T;constructor(e){var t;super(e,L.T),this.setupInspectionEvents(),t=e,(0,N.Y)(P.Fw,function(e,r){"string"==typeof e&&("/"!==e.charAt(0)&&(e="/"+e),t.runtime.customTransaction=(r||"http://custom.transaction")+e,(0,S.p)("api-"+P.Fw,[(0,j.t)()],void 0,void 0,t.ee))},t),this.importAggregator(e,()=>e.init.feature_flags.includes("rum_v2")?r.e(296).then(r.bind(r,908)):r.e(296).then(r.bind(r,7927)))}setupInspectionEvents(){const e=(e,t)=>{e&&(0,x.W)({timeStamp:e.timeStamp,loaded:"complete"===e.target.readyState,type:"window",name:t,data:e.target.location+""})};(0,I.sB)(t=>{e(t,"DOMContentLoaded")}),(0,I.GG)(t=>{e(t,"load")}),(0,I.Qr)(t=>{e(t,"navigate")}),this.ee.on(l.tS.UPDATE,(e,t)=>{(0,x.W)({type:"lifecycle",name:"session",data:t})})}}class G extends e.d{constructor(e){var t;(super(),h.gm)?(this.features={},(0,i.bQ)(this.agentIdentifier,this),this.desiredFeatures=new Set(e.features||[]),this.desiredFeatures.add(F),T(this,e,e.loaderType||"agent"),t=this,(0,N.Y)(P.cD,function(e,r,n=!1){if("string"==typeof e){if(["string","number","boolean"].includes(typeof r)||null===r)return(0,N.U)(t,e,r,P.cD,n);(0,f.R)(40,typeof r)}else(0,f.R)(39,typeof e)},t),function(e){(0,N.Y)(P.Dl,function(t,r=!1){if("string"!=typeof t&&null!==t)return void(0,f.R)(41,typeof t);const n=e.info.jsAttributes["enduser.id"];r&&null!=n&&n!==t?(0,S.p)("api-setUserIdAndResetSession",[t],void 0,"session",e.ee):(0,N.U)(e,"enduser.id",t,P.Dl,!0)},e)}(this),function(e){(0,N.Y)(P.nb,function(t){if("string"==typeof t||null===t)return(0,N.U)(e,"application.version",t,P.nb,!1);(0,f.R)(42,typeof t)},e)}(this),function(e){(0,N.Y)("start",function(){e.ee.emit("manual-start-all")},e)}(this),function(e){(0,N.Y)(P.Pv,function(t=!0){if("boolean"==typeof t){if((0,S.p)("api-"+P.Pv,[t],void 0,"session",e.ee),e.runtime.consented=t,t){const t=e.features.page_view_event;t.onAggregateImported.then(e=>{const r=t.featAggregate;e&&!r.sentRum&&r.sendRum?.()})}}else(0,f.R)(65,typeof t)},e)}(this),this.run()):(0,f.R)(21)}get config(){return{info:this.info,init:this.init,loader_config:this.loader_config,runtime:this.runtime}}get api(){return this}run(){try{const e=function(e){const t={};return n.forEach(r=>{t[r]=!!e[r]?.enabled}),t}(this.init),r=[...this.desiredFeatures],i=this.init.feature_flags.includes("rum_v2");r.sort((e,r)=>t.P3[e.featureName]-t.P3[r.featureName]),r.forEach(r=>{if(!e[r.featureName]&&(i||r.featureName!==t.K7.pageViewEvent))return;const n=function(e){switch(e){case t.K7.ajax:return[t.K7.jserrors];case t.K7.sessionTrace:return[t.K7.ajax,t.K7.pageViewEvent];case t.K7.sessionReplay:return[t.K7.sessionTrace];case t.K7.pageViewTiming:return[t.K7.pageViewEvent];default:return[]}}(r.featureName).filter(e=>!(e in this.features));n.length>0&&(0,f.R)(36,{targetFeature:r.featureName,missingDependencies:n}),this.features[r.featureName]=new r(this)})}catch(e){(0,f.R)(22,e);for(const e in this.features)this.features[e].abortHandler?.();const t=(0,i.Zm)();delete t.initializedAgents[this.agentIdentifier]?.features,delete this.sharedAggregator;return t.ee.get(this.agentIdentifier).abort(),!1}}}var H=r(2843),z=r(782);class Y extends U{static featureName=z.T;constructor(e){super(e,z.T),h.RI&&((0,H.u)(()=>(0,S.p)("docHidden",[(0,j.t)()],void 0,z.T,this.ee),!0),(0,H.G)(()=>(0,S.p)("winPagehide",[(0,j.t)()],void 0,z.T,this.ee)),this.importAggregator(e,()=>r.e(296).then(r.bind(r,9981))))}}var Z=r(3969);class q extends U{static featureName=Z.TZ;constructor(e){super(e,Z.TZ),this.importAggregator(e,()=>r.e(296).then(r.bind(r,9623)))}}new G({features:[F,Y,q],loaderType:"lite"})})()})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0"/> <!--320-->
+<meta content="all" name="robots" />
+<meta content="global" name="distribution" />
+<meta content="7 days" name="Revisit" />
+<meta name="AUTHOR" content="Tokko Broker">
+<script nonce="aT0CaLEPzYiSrSjjJoMCTg" type="text/javascript" src="https://static.tokkobroker.com/tfw/js/utils.eb8929bff3ac.js"></script>
+<script nonce="aT0CaLEPzYiSrSjjJoMCTg">
+
+var is_home = false
+var is_listado = false
+
+</script>
+
+
+
+
+
+<!-- Google tag (gtag.js) -->
+<script nonce="aT0CaLEPzYiSrSjjJoMCTg" async src="https://www.googletagmanager.com/gtag/js?id=G-17PZHDHJZ9"></script>
+<script nonce="aT0CaLEPzYiSrSjjJoMCTg">
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  
+</script>
+
+
+
+
+
+<meta property="og:locale" content="es_ar" />
+
+
+  <meta property="og:title" content="ALICANDRO SRL – Venta y Alquiler de Propiedades - Inmobiliaria"/>
+  <meta property="og:image" content="https://static.tokkobroker.com/tfw_images/5912_ALICANDRO%20SRL/PNG%20blanco.png">
+  
+    <meta property="og:description" content="ALICANDRO SRL – Venta y Alquiler de Propiedades - Inmobiliaria"/>
+  
+
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="ALICANDRO SRL – Venta y Alquiler de Propiedades - Inmobiliaria"/>
+  
+    <meta name="twitter:description" content="ALICANDRO SRL – Venta y Alquiler de Propiedades - Inmobiliaria"/>
+  
+
+  <meta name="twitter:image" content="https://static.tokkobroker.com/tfw_images/5912_ALICANDRO%20SRL/PNG%20blanco.png"/>
+
+
+
+  <meta name="title" content="Propiedades en alquiler en ALICANDRO SRL" />
+  <meta name="description" content="En ALICANDRO SRL podemos ofrecerte Propiedades en alquiler. Encuentre la propiedad más adecuada para usted y consúltenos." />
+
+
+<meta name="keywords" content="inmobiliaria venta, casas, terreno, emprendimientos, agencias inmobiliarias, venta, alquiler" />
+
+
+
+<link href="https://fonts.googleapis.com/css?family=Montserrat:400,700|PT+Sans" rel="stylesheet">
+
+<title>ALICANDRO SRL - Resultados de búsqueda </title>
+<link href="https://static.tokkobroker.com/tfw/css/normalize.7caceed67722.css" rel="stylesheet" />
+
+<link href="https://static.tokkobroker.com/tfw/css/estilo.bb94cb6be3a2.css" rel="stylesheet" />
+<link href="https://static.tokkobroker.com/tfw/css/animate.404020c62cd1.css" rel="stylesheet" />
+<link href="https://static.tokkobroker.com/tfw/css/print.1a52917c062b.css" rel="stylesheet" />
+
+
+
+<link href="https://static.tokkobroker.com/tfw/css/menu.603c9091183e.css" rel="stylesheet" />
+<link href="https://static.tokkobroker.com/tfw/css/ace-responsive-menu.3d6527247c1f.css" rel="stylesheet" />
+<link href="https://static.tokkobroker.com/tfw/css/bootstrap.min.522a5b913ddf.css" rel="stylesheet" />
+<link href="https://static.tokkobroker.com/tfw/css/bootstrap-select.min.84f8a5442cb8.css" rel="stylesheet" />
+<link href="https://static.tokkobroker.com/tfw/css/style.817db1911cde.css" rel="stylesheet" />
+<link href="https://static.tokkobroker.com/tfw/css/responsive.d2b0f25c5309.css" rel="stylesheet" />
+<link href="https://static.tokkobroker.com/tfw/css/owl.4d8d2adddb4d.css" rel="stylesheet" />
+<link href="https://static.tokkobroker.com/tfw/css/magnific-popup.288ca5de6370.css" rel="stylesheet" />
+<script src="https://cdn.jsdelivr.net/npm/treeselectjs@0.10.0/dist/treeselectjs.umd.js" defer></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/treeselectjs@0.10.0/dist/treeselectjs.css" />
+<link rel="stylesheet" href="https://unpkg.com/photoswipe@5/dist/photoswipe.css" />
+<link href="https://static.tokkobroker.com/tfw/css/fh_custom_styles.77321914b67a.css" rel="stylesheet" />
+
+
+
+
+
+
+<link rel="icon" type="image/png" href="/favicon.ico"/>
+<link rel="stylesheet" href="https://static.tokkobroker.com/tfw/css/font-awesome.min.bf0c425cdb73.css">
+<link rel="stylesheet" href="https://static.tokkobroker.com/tfw/css/tokko-icons.982773fa9f2d.css">
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,wght@0,200;0,300;0,400;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link href='https://fonts.googleapis.com/css?family=Yanone+Kaffeesatz:400,300' rel='stylesheet' type='text/css'>
+<link href='https://fonts.googleapis.com/css?family=Open+Sans:400,300,700' rel='stylesheet' type='text/css'>
+<link href="https://static.tokkobroker.com/tfw/css/jquery.bxslider.dd2e67415640.css" rel="stylesheet" />
+<link href="https://static.tokkobroker.com/tfw/css/jquery-ui-1.11.14.201a8b5fc41b.css" />
+<script nonce="aT0CaLEPzYiSrSjjJoMCTg" src="https://static.tokkobroker.com/tfw/js/jquery-1.10.1.min.4b5f62f5d972.js"></script>
+<script nonce="aT0CaLEPzYiSrSjjJoMCTg" src="https://static.tokkobroker.com/tfw/js/jquery-ui-1.11.14.42fbc7043183.js"></script>
+<script nonce="aT0CaLEPzYiSrSjjJoMCTg" type="text/javascript" src="https://static.tokkobroker.com/tfw/js/jquery.sticky.112dbba9abde.js"></script>
+<script nonce="aT0CaLEPzYiSrSjjJoMCTg" type="text/javascript">var switchTo5x=true;</script>
+
+
+<script nonce="aT0CaLEPzYiSrSjjJoMCTg" type="text/javascript" src="https://static.tokkobroker.com/tfw/js/jquery.youtubebackground.80e8f9c0ae6c.js"></script>
+
+<script nonce="aT0CaLEPzYiSrSjjJoMCTg" defer type="text/javascript" src="https://static.tokkobroker.com/tfw/js/popper.min.2385337f1a10.js"></script>
+<script nonce="aT0CaLEPzYiSrSjjJoMCTg" defer type="text/javascript" src="https://static.tokkobroker.com/tfw/js/bootstrap.min.61f338f870fc.js"></script>
+<script nonce="aT0CaLEPzYiSrSjjJoMCTg" type="text/javascript" src="https://static.tokkobroker.com/tfw/js/jquery.mmenu.all.8d0904b680fb.js"></script>
+<script nonce="aT0CaLEPzYiSrSjjJoMCTg" defer type="text/javascript" src="https://static.tokkobroker.com/tfw/js/bootstrap-select.min.e6190469e8f5.js"></script>
+<script nonce="aT0CaLEPzYiSrSjjJoMCTg" defer type="text/javascript" src="https://static.tokkobroker.com/tfw/js/jquery-scrolltofixed-min.75f93940f763.js"></script>
+<script nonce="aT0CaLEPzYiSrSjjJoMCTg" defer type="text/javascript" src="https://static.tokkobroker.com/tfw/js/wow.min.36050285bfee.js"></script>
+<script nonce="aT0CaLEPzYiSrSjjJoMCTg" type="text/javascript" src="https://static.tokkobroker.com/tfw/js/script.b3ffc70144db.js"></script>
+<script nonce="aT0CaLEPzYiSrSjjJoMCTg" defer type="text/javascript" src="https://static.tokkobroker.com/tfw/js/photoswipe.umd.min.80574f1ec448.js"></script>
+<script nonce="aT0CaLEPzYiSrSjjJoMCTg" defer type="text/javascript" src="https://static.tokkobroker.com/tfw/js/photoswipe-lightbox.umd.min.96c2a65aa83c.js"></script>
+
+<script nonce="aT0CaLEPzYiSrSjjJoMCTg">
+  function fh_star_unstar_prop(evt, prop_id ){
+    evt.preventDefault();
+    star_unstar_prop(prop_id);
+  }
+
+  function star_unstar_prop(id){
+    if ($('.star-'+id).is(":visible")){
+        star_remove_prop(id)
+    }else{
+        star_prop(id)
+    }
+  }
+
+  function star_prop(id){
+    /**
+     * Marca una propiedad como Favorita.
+     * Agrega 1 al contador de Propiedades Favoritas de la página.
+     * En los templates viejos, muestra el contador, si no era visible.
+     * En los templates nuevos, cambia el valor también para el contador del menu mobile.
+    */
+    $('.star-'+id).show();
+    var jqxhr = $.ajax('/add_star/'+id)
+    .done(function(result){
+        let old_value = parseInt($('#favcounter').html())
+        let new_value = old_value + 1
+        $('#favcounter').html(new_value)
+
+        //si hay menu mobile (nuevos templates)
+        if($('#m-favcounter').length > 0){
+            $('#m-favcounter').html(`(${new_value})`)
+        }else{
+            $('#fav-btn').show();
+        }
+    })
+}
+
+function star_remove_prop(id){
+    /**
+     * Desmarca una propiedad como Favorita.
+     * Resta 1 al contador de Propiedades Favoritas de la página.
+     * En los templates viejos, oculta el contador, si se llegó a 0 favoritas.
+     * En los templates nuevos, cambia el valor también para el contador del menu mobile.
+    */
+    $('.star-'+id).hide();
+    var jqxhr = $.ajax('/remove_star/'+id)
+    .done(function(result){
+        let old_value = parseInt($('#favcounter').html())
+        let new_value = old_value - 1
+        $('#favcounter').html(new_value)
+        if($('#m-favcounter').length > 0){
+            if(new_value == 0){
+                $('#m-favcounter').html('')
+            }else{
+                $('#m-favcounter').html(`(${new_value})`)
+            }
+        }else{
+            if (new_value < 1){ $('#fav-btn').hide();}
+        }
+        if($('#favprop_'+id).length > 0)
+          $('#favprop_'+id).remove()
+        if(new_value == 0){
+          $('#no-favourites-message').show();
+        }
+    })
+}
+
+</script>
+
+</head>
+
+<style nonce="aT0CaLEPzYiSrSjjJoMCTg">
+  :root {
+  --color-background-b: #c10b0b;
+  --color-opposite-b: #FFFFFF;
+}
+.bgcolorB {background-color: var(--color-background-b) !important; }
+.colorOppositeB{color: var(--color-opposite-b) !important;}
+.bgcolorA {background-color: #f9f8f1 !important; }
+.bgcolorC {background-color: #8c8c8c !important; border-color: #ffffff !important; }
+.bgcolorCwithText {background-color: #8c8c8c !important; color: #000000!important;}
+.textColorC{color: #8c8c8c!important;}
+.textColorCopositte{color: #000000!important;}
+.detalleColor { background-color: #ffffff !important ; color: #000000 !important ;}
+.colorDetalleAfter::after { color: #ffffff !important ; }
+.detalleColorText { color: #ffffff !important ; }
+#buscador02 .selectbox .selected {
+  background-color: #ffffff !important ;
+  color: #000000 !important ;
+}
+.detallefocus option:selected,
+.detallefocus option:active,
+.detallefocus option:focus,
+.detallefocus option:checked  {
+  background-color: #ffffff !important ;
+  color: #000000 !important ;
+}
+
+.multiple_selected {
+   background-color: #ffffff !important ;
+   color: #000000 !important ;
+}
+.btn.stroke-btn{
+  color:  #8c8c8c !important;
+  border: 2px solid #8c8c8c !important;
+}
+
+.btn.stroke-opposite-btn{
+  color:  #000000 !important;
+  border: 2px solid #000000 !important;
+}
+
+.detalleColor a { color: #000000 !important; }
+.detalleColorC { color: #ffffff !important; }
+
+
+#map-canvas button, #map-canvas input[type="button"] { background-color: inherit !important ; color: inherit !important; }
+.home_adv_srch_opt .nav-pills li.nav-item a.nav-link.active:before{
+  background-color: #8c8c8c;
+}
+</style>
+<body class="
+  
+  show-wa-widget
+  ">
+  
+
+<div class="wrapper" style="overflow-x: hidden;">
+  <div class="preloader"></div>
+
+
+
+
+  
+
+
+<!-- Main Header Nav -->
+<header class="bgcolorB header-nav menu_style_home_one style2 navbar-scrolltofixed stricky main-menu">
+  <div class="container-fluid p0">
+      <!-- Ace Responsive Menu -->
+      <nav>
+          <!-- Menu Toggle btn-->
+          <!-- <div class="menu-toggle">
+              <img class="nav_logo_img img-fluid" src="https://static.tokkobroker.com/tfw_images/5912_ALICANDRO%20SRL/PNG%20blanco.png" alt="header-logo.png">
+              <button type="button" id="menu-btn">
+                  <span class="icon-bar"></span>
+                  <span class="icon-bar"></span>
+                  <span class="icon-bar"></span>
+              </button>
+          </div> -->
+          <a href="/" class="navbar_brand float-left dn-smd">
+              <img class="logo1"  alt="header-logo.png" style="max-height: 70px;"
+                 src="https://static.tokkobroker.com/tfw_images/5912_ALICANDRO%20SRL/PNG%20blanco.png" >
+              <img class="logo2" alt="header-logo2.png" style="max-height: 70px;" 
+                src="https://static.tokkobroker.com/tfw_images/5912_ALICANDRO%20SRL/PNG%20blanco.png" >
+          </a>
+          <!-- Responsive Menu Structure-->
+          <!--Note: declare the Menu style in the data-menu-style="horizontal" (options: horizontal, vertical, accordion) -->
+          <ul id="respMenu" class="ace-responsive-menu text-right" data-menu-style="horizontal">
+            
+              <li class="menu-bar-section" data-menu-order="1" id="menu-bar-1">
+                <a href="/Propiedades"class="colorOppositeB">Propiedades</a>                  
+              </li>
+            
+              <li class="menu-bar-section" data-menu-order="2" id="menu-bar-2">
+                <a href="/Emprendimientos"class="colorOppositeB">Emprendimientos</a>                  
+              </li>
+            
+              <li class="menu-bar-section" data-menu-order="3" id="menu-bar-3">
+                <a href="/Alquiler"class="colorOppositeB">Alquiler</a>                  
+              </li>
+            
+              <li class="menu-bar-section" data-menu-order="4" id="menu-bar-4">
+                <a href="/Venta"class="colorOppositeB">Venta</a>                  
+              </li>
+            
+              <li class="menu-bar-section" data-menu-order="5" id="menu-bar-5">
+                <a href="/s/La-Empresa"class="colorOppositeB">La Empresa</a>                  
+              </li>
+            
+              <li class="menu-bar-section" data-menu-order="6" id="menu-bar-6">
+                <a href="/Tasacion"class="colorOppositeB">Tasación</a>                  
+              </li>
+            
+              <li class="menu-bar-section" data-menu-order="7" id="menu-bar-7">
+                <a href="/Contacto"class="colorOppositeB">Contacto</a>                  
+              </li>
+            
+              <li class="menu-bar-section" data-menu-order="8" id="menu-bar-8">
+                <a href="/s/DPTO-LEGALES"class="colorOppositeB">DPTO LEGALES</a>                  
+              </li>
+            
+            <li class="menu-more-section hidden">
+              <a href="#" class="colorOppositeB">Más</a>
+              <!-- Level Two-->
+              <ul>
+                
+                  <li class="menu-dropdown-section" data-dropdown-order="1" id="menu-dropdown-1">
+                    <a href="/Propiedades">Propiedades</a>                  
+                  </li>
+                
+                  <li class="menu-dropdown-section" data-dropdown-order="2" id="menu-dropdown-2">
+                    <a href="/Emprendimientos">Emprendimientos</a>                  
+                  </li>
+                
+                  <li class="menu-dropdown-section" data-dropdown-order="3" id="menu-dropdown-3">
+                    <a href="/Alquiler">Alquiler</a>                  
+                  </li>
+                
+                  <li class="menu-dropdown-section" data-dropdown-order="4" id="menu-dropdown-4">
+                    <a href="/Venta">Venta</a>                  
+                  </li>
+                
+                  <li class="menu-dropdown-section" data-dropdown-order="5" id="menu-dropdown-5">
+                    <a href="/s/La-Empresa">La Empresa</a>                  
+                  </li>
+                
+                  <li class="menu-dropdown-section" data-dropdown-order="6" id="menu-dropdown-6">
+                    <a href="/Tasacion">Tasación</a>                  
+                  </li>
+                
+                  <li class="menu-dropdown-section" data-dropdown-order="7" id="menu-dropdown-7">
+                    <a href="/Contacto">Contacto</a>                  
+                  </li>
+                
+                  <li class="menu-dropdown-section" data-dropdown-order="8" id="menu-dropdown-8">
+                    <a href="/s/DPTO-LEGALES">DPTO LEGALES</a>                  
+                  </li>
+                
+              </ul>
+            </li>
+         
+            <li class="list-inline-item bgcolorCwithText menu-favs">
+              <a href='/Favoritos' class="menu-favs-a textColorCopositte">
+                <i class="fa fa-star"></i>
+                
+                <span id="favcounter">0</span>
+                
+              </a>
+            </li>
+            
+          </ul>
+      </nav>
+  </div>
+</header>
+<div id="page" class="stylehome1 h0">
+  <div class="mobile-menu">
+    <div class="header stylehome1 bgcolorB">
+      <div class="d-flex justify-content-between">
+        <a class="mobile-menu-trigger " href="#menu">
+          <img src="https://static.tokkobroker.com/tfw/img/dark-nav-icon.58066d8c6c82.svg" alt="" style="filter: invert(1);" >
+        </a>
+        <a class="mobile-menu-back d-none" onclick="window.history.back()" style="z-index: 1;"><i class="flaticon-back"></i></a>
+        <a class="nav_logo_img" href="/"><img class="img-fluid mt10" alt="header-logo2.png" style="max-height: 70px;" src="https://static.tokkobroker.com/tfw_images/5912_ALICANDRO%20SRL/PNG%20blanco.png"></a>
+      </div>
+    </div>
+  </div><!-- /.mobile-menu -->
+  <nav id="menu" class="stylehome1 mob-menu-sections">
+    <ul>
+      
+        <li>
+          <a href="/Propiedades"><span class="title">Propiedades</span></a>                  
+        </li>
+      
+        <li>
+          <a href="/Emprendimientos"><span class="title">Emprendimientos</span></a>                  
+        </li>
+      
+        <li>
+          <a href="/Alquiler"><span class="title">Alquiler</span></a>                  
+        </li>
+      
+        <li>
+          <a href="/Venta"><span class="title">Venta</span></a>                  
+        </li>
+      
+        <li>
+          <a href="/s/La-Empresa"><span class="title">La Empresa</span></a>                  
+        </li>
+      
+        <li>
+          <a href="/Tasacion"><span class="title">Tasación</span></a>                  
+        </li>
+      
+        <li>
+          <a href="/Contacto"><span class="title">Contacto</span></a>                  
+        </li>
+      
+        <li>
+          <a href="/s/DPTO-LEGALES"><span class="title">DPTO LEGALES</span></a>                  
+        </li>
+      
+      <li>
+        <a href="/Favoritos" >          
+          Favoritos
+          <span id="m-favcounter">
+            
+          </span> 
+        </a>
+      </li>
+    </ul>
+  </nav>
+    
+</div>
+
+<script nonce="aT0CaLEPzYiSrSjjJoMCTg">
+  const more_section_width = 85
+  
+  function calculateMenu(){
+    if(document.querySelector('body').getBoundingClientRect().width > 992 ){
+      const logo_width = document.querySelector('.navbar_brand').offsetWidth 
+      const favs_width = document.querySelector('.menu-favs').offsetWidth
+      let gtranslate_widget_width = 0;
+      const gtranslate_space = document.querySelector('.white-box-gtranslate')
+      if(gtranslate_space != null) gtranslate_widget_width = gtranslate_space.offsetWidth
+
+      const menu_width = document.querySelector('.header-nav nav').offsetWidth - logo_width - favs_width - gtranslate_widget_width
+      let sections_width_sum = favs_width + gtranslate_widget_width;
+      
+      //calculate if chow/hide each section in main menu and dropdown
+      document.querySelector('.menu-more-section').classList.add('hidden')
+      document.querySelectorAll('#respMenu .menu-dropdown-section').forEach(el => el.classList.remove('dn'))
+      document.querySelectorAll('#respMenu .menu-bar-section').forEach(el => {
+        el.classList.remove("hide-menu-section")
+        let elem_order = el.dataset.menuOrder
+
+        if(sections_width_sum + el.scrollWidth < menu_width){
+          sections_width_sum += el.scrollWidth
+          document.querySelector(`[data-dropdown-order="${elem_order}"]`).classList.add('dn')
+        }else{
+          el.classList.add("hide-menu-section")
+        }
+      })
+      // calculate if show More section
+      if(document.querySelectorAll(".hide-menu-section").length > 0){
+        if(sections_width_sum + more_section_width > menu_width){
+          let last_visible_section = Array.from(document.querySelectorAll('.menu-bar-section:not(.hide-menu-section)')).slice(-1)[0]
+          last_visible_section.classList.add("hide-menu-section")
+          document.querySelector(`[data-dropdown-order="${last_visible_section.dataset['menuOrder']}"]`).classList.remove('dn')
+        }
+        document.querySelector('.menu-more-section').classList.remove('hidden')
+      }
+    }
+  }
+
+  calculateMenu() 
+
+  document.addEventListener("DOMContentLoaded", () => {
+      const MenuResizeObserver = new ResizeObserver((entries) => {
+        if(entries[0].contentRect.width > 992){
+            calculateMenu()
+        }        
+      });
+
+      MenuResizeObserver.observe(document.querySelector('body'));
+  });
+</script>
+
+
+
+
+
+
+<script nonce="aT0CaLEPzYiSrSjjJoMCTg">
+const TFW_SEARCH_PATH = "/Buscar";
+const TFW_CREDIT_ELIGIBLE_NOT_SPECIFIED = 0;
+const TFW_SEARCH_PARAM_ORDER = [
+  'q', 'currency', 'min-price', 'max-price',
+  'min-roofed', 'max-roofed', 'min-surface', 'max-surface',
+  'min-total_surface', 'max-total_surface',
+  'min-front_measure', 'max-front_measure',
+  'min-depth_measure', 'max-depth_measure',
+  'min-age', 'max-age', 'age', 'rooms', 'suites',
+  'credit_eligible', 'is_exclusive', 'reference_code',
+  'tags', 'operation', 'ptypes', 'locations', 'location_type',
+  'o', 'limit', 'p'
+];
+
+// Commas are legal in a query string and separate every id list of the
+// contract, so they are kept readable instead of percent-encoded.
+function tfwRenderQuery(params) {
+  return params.toString().replace(/%2C/g, ',');
+}
+
+function tfwBuildSearchUrl(basePath, values) {
+  const params = new URLSearchParams();
+
+  TFW_SEARCH_PARAM_ORDER.forEach(function(key) {
+    let value = values[key];
+    if (value === null || value === undefined || value === '') {
+      return;
+    }
+    if (key === 'is_exclusive' || key === 'reference_code') {
+      if (!value) {
+        return;
+      }
+      value = 'true';
+    } else if (Array.isArray(value)) {
+      if (value.length === 0) {
+        return;
+      }
+      value = value.join(',');
+    }
+    params.set(key, String(value));
+  });
+
+  const query = tfwRenderQuery(params);
+  return query ? basePath + '?' + query : basePath;
+}
+
+function tfwListingUrl(searchQuery, values) {
+  const params = new URLSearchParams(searchQuery);
+  Object.keys(values).forEach(function(key) {
+    params.set(key, String(values[key]));
+  });
+  return '?' + tfwRenderQuery(params);
+}
+
+function tfwSelectedOptionIds($root, containerSelector) {
+  const ids = [];
+  $root.find(containerSelector + ' .filter-selected-option').each(function() {
+    ids.push($(this).data().id);
+  });
+  return ids;
+}
+
+function tfwCollectPremiumSearchParams(rootSelector, options) {
+  options = options || {};
+  const prefix = options.idPrefix || '';
+  const $root = $(rootSelector);
+  const params = {};
+
+  function byId(name) {
+    return '#' + prefix + name;
+  }
+
+  const operations = tfwSelectedOptionIds($root, byId('operation-type-cont'));
+  if (operations.length > 0) {
+    params.operation = operations;
+  }
+
+  const ptypes = tfwSelectedOptionIds($root, byId('property-type-cont'));
+  if (ptypes.length > 0) {
+    params.ptypes = ptypes;
+  }
+
+  const locations = [];
+  $root.find('.treeselect-input__tags-element').each(function() {
+    locations.push($(this).attr('tag-id').replace(/,$/, ''));
+  });
+  if (locations.length > 0) {
+    params.locations = locations;
+  }
+
+  const tags = [];
+  let hasExclusive = false;
+  $root.find(byId('features-cont') + ' .filter-selected-option').each(function() {
+    const featureId = $(this).data().id;
+    if (featureId == 'exclusive') {
+      hasExclusive = true;
+    } else {
+      tags.push(featureId);
+    }
+  });
+  if (tags.length > 0) {
+    params.tags = tags;
+  }
+  if (hasExclusive) {
+    params.is_exclusive = true;
+  }
+
+  function selectedValue(containerName) {
+    return $root.find(byId(containerName) + ' select').val();
+  }
+
+  const rooms = selectedValue('rooms-q-cont');
+  if (rooms != null) {
+    params.rooms = rooms;
+  }
+  const age = selectedValue('age-cont');
+  if (age != null) {
+    params.age = age;
+  }
+  const suites = selectedValue('suites-q-cont');
+  if (suites != null) {
+    params.suites = suites;
+  }
+
+  const creditEligible = selectedValue('credit-eligible-cont');
+  if (creditEligible != null) {
+    const creditValue = Array.isArray(creditEligible) ? creditEligible[0] : creditEligible;
+    if (String(creditValue) != String(TFW_CREDIT_ELIGIBLE_NOT_SPECIFIED)) {
+      params.credit_eligible = creditEligible;
+    }
+  }
+
+  function setRange(containerName, minKey, maxKey) {
+    const selected = selectedValue(containerName);
+    if (selected == null) {
+      return;
+    }
+    const bounds = (Array.isArray(selected) ? selected[0] : selected).split(':');
+    if (bounds[0]) {
+      params[minKey] = bounds[0];
+    }
+    if (bounds[1]) {
+      params[maxKey] = bounds[1];
+    }
+  }
+
+  setRange('roofed-surf-cont', 'min-roofed', 'max-roofed');
+  setRange('surface-cont', 'min-surface', 'max-surface');
+  setRange('total-surf-cont', 'min-total_surface', 'max-total_surface');
+  setRange('front-m-cont', 'min-front_measure', 'max-front_measure');
+  setRange('depth-m-cont', 'min-depth_measure', 'max-depth_measure');
+
+  if ($('#prices-filter').length > 0) {
+    const priceFrom = $root.find(byId('input_price_from')).val();
+    const priceTo = $root.find(byId('input_price_to')).val();
+    const currencyName = prefix ? 'm_radio_price_currency' : 'radio_price_currency';
+    const currencyVal = $root.find('input[name=' + currencyName + ']:checked').val();
+    if (!(priceFrom == '' && priceTo == '') && currencyVal != undefined) {
+      if (priceFrom) {
+        params['min-price'] = priceFrom;
+      }
+      if (priceTo) {
+        params['max-price'] = priceTo;
+      }
+      if (currencyVal != undefined && (priceFrom || priceTo)) {
+        params.currency = currencyVal;
+      }
+    }
+  }
+
+  const $refcode = $(byId('refcode_li'));
+  if ($refcode.length > 0) {
+    params.reference_code = true;
+    params.q = $refcode.find('.refcode_q')[0].innerText;
+  }
+
+  return params;
+}
+
+function tfwNavigateToSearch(params) {
+  must_get_next_page = false;
+  $('#propiedades').remove();
+  $('.pagination').css('float', 'right');
+  $('.pagination').css('width', '79%');
+  window.location = tfwBuildSearchUrl(TFW_SEARCH_PATH, params);
+  window.scrollTo({
+    top: 0,
+    behavior: 'smooth',
+  });
+}
+</script>
+
+
+<div id="propertylist_wrapper" class="content_wrapper">
+
+    <div id="propertylist_content">
+    
+    
+    
+    
+    
+        
+            
+
+
+
+
+<script nonce="aT0CaLEPzYiSrSjjJoMCTg">
+  let price_from = ""
+  let price_to = ""
+  
+    price_from = 0
+  
+  
+</script>
+<section class="our-listing bgc-f7 pb30-991 pt0">
+  <div class="container map-results-layout m0">
+    <div class="row layout-m-filters-drawer">
+      <div class="col-lg-12">
+        <div class="listing_sidebar dn db-991">
+          <div class="sidebar_content_details style3">
+            <div class="sidebar_listing_list style2 mobile_sytle_sidebar mb0">
+              <div class="sidebar_advanced_search_widget results-mobile-filters-cont">
+                <h4 class="mb25" style="height: 65px; border-bottom: solid 1px rgba(232, 232, 232, 1);">
+                  <a class="filter_closed_btn mr15 " href="#">
+                    <span class="flaticon-close"></span>
+                  </a> 
+                  <span class="filter-subtitle" style="font-size: 16px;">Filtros</span>
+                </h4>
+                
+
+
+
+<ul class="sasw_list mb0 filter-list">
+  
+  <li id="m_operation-type-cont" class="filter-cont apply-btn-no-tick">
+    <div class="search_option_two">
+      <div class="candidate_revew_select">
+        <p class="filter-subtitle">Tipo de Operación</p>
+        <select id="m_operation-type-select" class="selectpicker show-tick" title="Tipo de Operación"
+           data-width="100%" multiple>
+          
+            
+              <option value="1" 
+                
+                title="<span data-id='1' class='filter-selected-option'>Venta <span class='flaticon-close' onclick='m_remove_operation_filter(1)'></span></span>">
+                Venta
+              </option>
+            
+            
+            
+          
+            
+            
+              <option value="2" 
+                selected
+                title="<span data-id='2' class='filter-selected-option'>Alquiler <span class='flaticon-close' onclick='m_remove_operation_filter(2)'></span></span>">
+                Alquiler
+              </option>
+            
+            
+          
+            
+            
+            
+              <option value="3" 
+                
+                title="<span data-id='3' class='filter-selected-option'>Temporario <span class='flaticon-close' onclick='m_remove_operation_filter(3)'></span></span>">
+                Alquiler Temporario
+              </option>
+            
+          
+        </select>
+      </div>
+    </div>
+  </li>
+
+   
+    
+    <p class="filter-subtitle">Tipo de Propiedad</p>   
+    <li id="m_property-type-cont" class="filter-cont apply-btn-no-tick">
+      <div class="search_option_two">
+        <div class="candidate_revew_select">
+          <select id="m_property-type-select" class="selectpicker show-tick" title="Tipo de Propiedad" 
+            multiple data-width="100%">
+            
+              <option value="2"
+              
+              title="<span data-id='2' class='filter-selected-option'>Departamento <span class='flaticon-close' onclick='m_remove_property_type_filter(2)'></span></span>">
+                Departamento (6)
+              </option>
+            
+              <option value="7"
+              
+              title="<span data-id='7' class='filter-selected-option'>Local <span class='flaticon-close' onclick='m_remove_property_type_filter(7)'></span></span>">
+                Local (4)
+              </option>
+            
+              <option value="1"
+              
+              title="<span data-id='1' class='filter-selected-option'>Terreno <span class='flaticon-close' onclick='m_remove_property_type_filter(1)'></span></span>">
+                Terreno (2)
+              </option>
+             
+            
+          </select>
+        </div>
+      </div>
+    </li>
+    
+  
+
+  
+  <li class="filter-cont">
+    <div class="form-group">
+        <p class="filter-subtitle">Ubicación</p>                     
+        <div class="locations-tree-select-cont">
+        </div>                  
+    </div>
+  </li>
+  
+
+  
+  <p id="prices-filter" class="filter-subtitle mt25">Rango de precio</p>
+  
+  <div class="d-flex align-items-center">
+    <li class="list-inline-item mt5 mb15">
+      <div class="custom-control custom-radio d-flex">
+        <input class="form-check-input" type="radio" name="m_radio_price_currency" id="radioCurrency1" value="ARS"
+        >
+        <label class="form-check-label" for="radioCurrency1">
+          ARS
+        </label>
+      </div>
+    </li>
+    <li class="list-inline-item mt5 mb15">
+      <div class="custom-control custom-radio d-flex">
+        <input class="form-check-input" type="radio" name="m_radio_price_currency" id="radioCurrency2" value="USD"
+        checked>
+        <label class="form-check-label" for="radioCurrency2">
+          USD
+        </label>
+      </div>
+    </li>
+  </div>
+  
+  <div class="row mb30">
+    <div class="col mb-0 pr-0">
+      <li class="list-inline-item d-block">
+        <div class="form-group mb-0">
+          <input type="number" min="0" value="" step="1000" class="form-control input_price" id="m_input_price_from" placeholder="Desde">
+        </div>
+      </li>
+    </div>
+    <div class="col">
+      <li class="list-inline-item d-block">
+        <div class="form-group mb-0">
+          <input type="number" min="0" value="" step="1000" class="form-control input_price" id="m_input_price_to" placeholder="Hasta">
+        </div>
+      </li>
+    </div>
+  </div>
+  
+
+  
+  <p class="filter-subtitle">Apto crédito</p>
+  <li id="m_credit-eligible-cont" class="filter-cont">
+    <div class="search_option_two">
+      <div class="candidate_revew_select">
+        <select class="selectpicker show-tick" title="Apto crédito" 
+          id="m_credit-eligible-select" data-width="100%" multiple data-max-options="1">
+          <option value="0"
+            title="<span data-id='0' class=''>No especificado</span>"
+            selected>
+            No especificado
+          </option>
+          <option value="1"
+            title="<span data-id='1' class=''>Apto crédito</span>"
+            >
+            Apto crédito
+          </option>
+          <option value="2"
+            title="<span data-id='2' class=''>No apto crédito</span>"
+            >
+            No apto crédito
+          </option>
+        </select>
+      </div>
+    </div>
+  </li>
+  
+  
+   
+  
+    <p class="filter-subtitle">Ambientes</p>
+    <li id="m_rooms-q-cont" class="filter-cont">
+      <div class="search_option_two">
+        <div class="candidate_revew_select">
+          <select class="selectpicker show-tick" title="Ambientes" 
+            id="m_rooms-q-select" data-width="100%" multiple data-max-options="1">
+              
+                
+                
+                  <option value="1"  
+                  title="<span data-id='1' class=''>1 Monoambiente</span>" >
+                    1 Monoambiente (5)
+                  </option>                            
+                
+                                        
+              
+                
+                
+                  <option value="2"
+                     
+                    title="<span data-id='2' class=''>2 Ambientes</span>" >
+                    2 Ambientes (2)
+                  </option>
+                
+                                        
+              
+                
+                
+                  <option value="3"
+                     
+                    title="<span data-id='3' class=''>3 Ambientes</span>" >
+                    3 Ambientes (2)
+                  </option>
+                
+                                        
+              
+                
+                
+                  <option value="4"
+                     
+                    title="<span data-id='4' class=''>4 Ambientes</span>" >
+                    4 Ambientes (1)
+                  </option>
+                
+                                        
+              
+                
+                
+                  <option value="6"
+                     
+                    title="<span data-id='6' class=''>6+ Ambientes</span>" >
+                    6+ Ambientes (1)
+                  </option>
+                
+                                        
+               
+                         
+          </select>
+        </div>
+      </div>
+    </li>
+  
+  
+
+   
+  
+  <p class="filter-subtitle">Dormitorios</p>              
+  <li id="m_suites-q-cont" class="filter-cont">
+    <div class="search_option_two">
+      <div class="candidate_revew_select">
+        <select class="selectpicker show-tick" title="Dormitorios" 
+          id="m_suites-q-select" data-width="100%" multiple data-max-options="1">
+          
+              <option value="1"
+              title="<span data-id='1' class=''>1 Dormitorio</span>"
+              
+              >
+                1 Dormitorio (1)
+              </option>
+          
+              <option value="2"
+              title="<span data-id='2' class=''>2 Dormitorio</span>"
+              
+              >
+                2 Dormitorio (4)
+              </option>
+          
+          
+        </select>
+      </div>
+    </div>
+  </li>
+  
+  
+
+   
+  
+  <p class="filter-subtitle">Antigüedad</p>          
+  <li id="m_age-cont" class="filter-cont">
+    <div class="search_option_two">
+      <div class="candidate_revew_select">
+        <select class="selectpicker show-tick" title="Antigüedad" 
+          id="m_age-select" data-size="8" data-width="100%" multiple data-max-options="1">
+          
+            <option value="0"
+            title="<span data-id='0' class=''>
+              
+              
+                  A Estrenar
+              
+              
+              
+            </span>"
+            
+            >
+              
+              
+                  A Estrenar
+              
+              
+              
+              (6)
+            </option>
+          
+            <option value="5"
+            title="<span data-id='5' class=''>
+              
+              
+              
+              
+                  5 Años
+              
+            </span>"
+            
+            >
+              
+              
+              
+              
+                  5 Años
+              
+              (2)
+            </option>
+          
+            <option value="20"
+            title="<span data-id='20' class=''>
+              
+              
+              
+              
+                  20 Años
+              
+            </span>"
+            
+            >
+              
+              
+              
+              
+                  20 Años
+              
+              (2)
+            </option>
+          
+            <option value="30"
+            title="<span data-id='30' class=''>
+              
+              
+              
+              
+                  30 Años
+              
+            </span>"
+            
+            >
+              
+              
+              
+              
+                  30 Años
+              
+              (1)
+            </option>
+          
+            <option value="40"
+            title="<span data-id='40' class=''>
+              
+              
+              
+              
+                  40 Años
+              
+            </span>"
+            
+            >
+              
+              
+              
+              
+                  40 Años
+              
+              (1)
+            </option>
+          
+          
+        </select>
+      </div>
+    </div>
+  </li>
+  
+  
+
+
+   
+  
+  <p class="filter-subtitle">Superficie Cubierta</p>
+  <li id="m_roofed-surf-cont" class="filter-cont">
+    <div class="search_option_two">
+      <div class="candidate_revew_select">
+        <select class="selectpicker show-tick" title="Superficie Cubierta" 
+          id="m_roofed-surf-select" data-size="8" data-width="100%" multiple data-max-options="1">
+                          
+          
+             <option  value=":30"                         
+              title="<span data-id=':30' class=''>Hasta 30m²</span>"
+              >
+                Hasta 30m² (10)
+              </option>
+          
+             <option  value="50:70"                         
+              title="<span data-id='50:70' class=''>Desde 50m² hasta 70m²</span>"
+              >
+                Desde 50m² hasta 70m² (1)
+              </option>
+          
+             <option  value="70:90"                         
+              title="<span data-id='70:90' class=''>Desde 70m² hasta 90m²</span>"
+              >
+                Desde 70m² hasta 90m² (1)
+              </option>
+                       
+        </select>
+      </div>
+    </div>
+  </li>
+  
+  
+
+   
+  
+  <p class="filter-subtitle">Medida de frente</p>
+  <li id="m_front-m-cont" class="filter-cont">
+    <div class="search_option_two">
+      <div class="candidate_revew_select">
+        <select class="selectpicker show-tick" title="Medida de frente" 
+          id="m_front-m-select" data-size="8" data-width="100%" multiple data-max-options="1">
+          
+              <option value=":30"
+              title="<span data-id=':30' class=''>Hasta 30m</span>"
+              
+              >
+                Hasta 30m (12)
+              </option>
+          
+            
+        </select>
+      </div>
+    </div>
+  </li>
+  
+  
+
+   
+  
+  <p class="filter-subtitle">Medida de fondo</p>
+  <li id="m_depth-m-cont" class="filter-cont">
+    <div class="search_option_two">
+      <div class="candidate_revew_select">
+        <select class="selectpicker show-tick" title="Medida de fondo" 
+          id="m_depth-m-select" data-size="8" data-width="100%" multiple data-max-options="1">
+          
+              <option value=":30"
+              title="<span data-id=':30' class=''>Hasta 30m</span>"
+              
+              >
+                Hasta 30m (10)
+              </option>
+          
+              <option value="30:50"
+              title="<span data-id='30:50' class=''>Desde 30m hasta 50m</span>"
+              
+              >
+                Desde 30m hasta 50m (1)
+              </option>
+          
+              <option value="70:90"
+              title="<span data-id='70:90' class=''>Desde 70m hasta 90m</span>"
+              
+              >
+                Desde 70m hasta 90m (1)
+              </option>
+          
+           
+        </select>
+      </div>
+    </div>
+  </li>
+  
+  
+
+   
+  
+  <p class="filter-subtitle">Superficies</p>
+  <li id="m_surface-cont" class="filter-cont">
+    <div class="search_option_two">
+      <div class="candidate_revew_select">
+        <select class="selectpicker show-tick" title="Superficies" 
+          id="m_surface-select" data-size="8" data-width="100%" multiple data-max-options="1">
+          
+              <option value=":30"
+              title="<span data-id=':30' class=''>Hasta 30m²</span>"
+              
+              >
+                Hasta 30m² (10)
+              </option>
+          
+              <option value="420:480"
+              title="<span data-id='420:480' class=''>Desde 420m² hasta 480m²</span>"
+              
+              >
+                Desde 420m² hasta 480m² (1)
+              </option>
+          
+              <option value="800:10000"
+              title="<span data-id='800:10000' class=''>Desde 800m² hasta 10000m²</span>"
+              
+              >
+                Desde 800m² hasta 10000m² (1)
+              </option>
+          
+           
+        </select>
+      </div>
+    </div>
+  </li>
+  
+  
+
+   
+  
+  <p class="filter-subtitle">Superficie Total</p>
+  <li id="m_total-surf-cont" class="filter-cont">
+    <div class="search_option_two">
+      <div class="candidate_revew_select">
+        <select class="selectpicker show-tick" title="Superficie Total" 
+          id="m_total-surf-select" data-size="8" data-width="100%" multiple data-max-options="1">
+          
+              <option value=":30"
+              title="<span data-id=':30' class=''>Hasta 30m²</span>"
+              
+              >
+                Hasta 30m² (11)
+              </option>
+          
+              <option value="30:50"
+              title="<span data-id='30:50' class=''>Desde 30m² hasta 50m²</span>"
+              
+              >
+                Desde 30m² hasta 50m² (1)
+              </option>
+          
+           
+        </select>
+      </div>
+    </div>
+  </li>
+  
+  
+
+   
+                
+  <li id="m_features-cont" class="filter-cont apply-btn-no-tick">
+    <p class="filter-subtitle">Características</p>
+    <div class="search_option_two">
+      <div class="candidate_revew_select">
+        <select class="selectpicker show-tick" title="Características" 
+          multiple id="m_features-select" data-size="10" data-width="100%">
+          
+            
+              <option 
+              title="<span data-id='1' class='filter-selected-option'>Agua Corriente<span class='flaticon-close' onclick='m_remove_feature_filter(1)'></span></span>"
+              
+              value="1"
+              >
+                Agua Corriente (10)
+              </option>
+            
+          
+            
+              <option 
+              title="<span data-id='2' class='filter-selected-option'>Cloaca<span class='flaticon-close' onclick='m_remove_feature_filter(2)'></span></span>"
+              
+              value="2"
+              >
+                Cloaca (7)
+              </option>
+            
+          
+            
+              <option 
+              title="<span data-id='3' class='filter-selected-option'>Gas Natural<span class='flaticon-close' onclick='m_remove_feature_filter(3)'></span></span>"
+              
+              value="3"
+              >
+                Gas Natural (6)
+              </option>
+            
+          
+            
+              <option 
+              title="<span data-id='4' class='filter-selected-option'>Internet<span class='flaticon-close' onclick='m_remove_feature_filter(4)'></span></span>"
+              
+              value="4"
+              >
+                Internet (1)
+              </option>
+            
+          
+            
+              <option 
+              title="<span data-id='5' class='filter-selected-option'>Electricidad<span class='flaticon-close' onclick='m_remove_feature_filter(5)'></span></span>"
+              
+              value="5"
+              >
+                Electricidad (11)
+              </option>
+            
+          
+            
+              <option 
+              title="<span data-id='6' class='filter-selected-option'>Pavimento<span class='flaticon-close' onclick='m_remove_feature_filter(6)'></span></span>"
+              
+              value="6"
+              >
+                Pavimento (7)
+              </option>
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+              <option 
+              title="<span data-id='28' class='filter-selected-option'>Aire Acondicionado individual<span class='flaticon-close' onclick='m_remove_feature_filter(28)'></span></span>"
+              
+              value="28"
+              >
+                Aire Acondicionado individual (1)
+              </option>
+            
+          
+            
+              <option 
+              title="<span data-id='31' class='filter-selected-option'>Calefacción<span class='flaticon-close' onclick='m_remove_feature_filter(31)'></span></span>"
+              
+              value="31"
+              >
+                Calefacción (1)
+              </option>
+            
+          
+            
+              <option 
+              title="<span data-id='35' class='filter-selected-option'>Parrilla<span class='flaticon-close' onclick='m_remove_feature_filter(35)'></span></span>"
+              
+              value="35"
+              >
+                Parrilla (1)
+              </option>
+            
+          
+            
+              <option 
+              title="<span data-id='36' class='filter-selected-option'>Quincho<span class='flaticon-close' onclick='m_remove_feature_filter(36)'></span></span>"
+              
+              value="36"
+              >
+                Quincho (1)
+              </option>
+            
+          
+            
+              <option 
+              title="<span data-id='41' class='filter-selected-option'>SUM<span class='flaticon-close' onclick='m_remove_feature_filter(41)'></span></span>"
+              
+              value="41"
+              >
+                SUM (1)
+              </option>
+            
+          
+            
+              <option 
+              title="<span data-id='1443' class='filter-selected-option'>Agua Potable<span class='flaticon-close' onclick='m_remove_feature_filter(1443)'></span></span>"
+              
+              value="1443"
+              >
+                Agua Potable (8)
+              </option>
+            
+          
+            
+              <option 
+              title="<span data-id='1513' class='filter-selected-option'>Calefacción por aire<span class='flaticon-close' onclick='m_remove_feature_filter(1513)'></span></span>"
+              
+              value="1513"
+              >
+                Calefacción por aire (1)
+              </option>
+            
+          
+            
+              <option 
+              title="<span data-id='1524' class='filter-selected-option'>Seguridad 24hs<span class='flaticon-close' onclick='m_remove_feature_filter(1524)'></span></span>"
+              
+              value="1524"
+              >
+                Seguridad 24hs (1)
+              </option>
+            
+          
+            
+              <option 
+              title="<span data-id='1526' class='filter-selected-option'>Seguridad portería<span class='flaticon-close' onclick='m_remove_feature_filter(1526)'></span></span>"
+              
+              value="1526"
+              >
+                Seguridad portería (1)
+              </option>
+            
+          
+            
+              <option 
+              title="<span data-id='1630' class='filter-selected-option'>Garagistas<span class='flaticon-close' onclick='m_remove_feature_filter(1630)'></span></span>"
+              
+              value="1630"
+              >
+                Garagistas (2)
+              </option>
+            
+          
+          
+          
+        </select>
+      </div>
+    </div>
+  </li>
+      
+  
+</ul>
+
+<script nonce="aT0CaLEPzYiSrSjjJoMCTg">
+  $(document).ready(function(){
+    $('#loading').hide();
+    
+    $('.results-mobile-filters-cont #m_operation-type-select').selectpicker({multipleSeparator: ' '})    
+    $('.results-mobile-filters-cont #m_property-type-select').selectpicker({multipleSeparator: ' '})    
+    $('.results-mobile-filters-cont #m_features-select').selectpicker({multipleSeparator: ' '})    
+
+    if($('#prices-filter').length > 0){
+      if(price_from != ""){
+        $('.results-mobile-filters-cont #m_input_price_from').val(price_from)
+      }
+      if(price_to != ""){
+        $('.results-mobile-filters-cont #m_input_price_to').val(price_to)
+      }
+    }
+
+    // keep selected currency between desktop and mobile filters
+    document.querySelectorAll('[name=m_radio_price_currency]').forEach(el => 
+      el.addEventListener('change', () => {
+        let selected_val = document.querySelector('input[name="m_radio_price_currency"]:checked').value
+          document.querySelectorAll(`[name=radio_price_currency][value=${selected_val}]`).forEach(radio => 
+            radio.checked=true
+          )
+        })
+    )
+    
+    
+    if($('#m_refcode_li').length > 0){
+      let refcode_elem = document.querySelector('#m_refcode_li')
+      refcode_elem.addEventListener('click', function(event){            
+        document.querySelector('#m_refcode_li').remove()
+      })
+    }
+
+  
+    let search_btn = document.getElementById('apply_search')
+    search_btn.addEventListener('click', function(){
+      m_reload_search()
+    })
+  })           
+   
+  function remove_from_array(arr, val){
+    const index = arr.indexOf(val.toString());
+    arr.splice(index, 1)
+  }
+
+  function m_remove_operation_filter(remove_id){
+      let selected_values = $('.results-mobile-filters-cont #m_operation-type-select').selectpicker('val');
+      remove_from_array(selected_values, remove_id)
+      $('.results-mobile-filters-cont #m_operation-type-select').selectpicker('val', selected_values)
+  }
+
+  function m_remove_property_type_filter(remove_id){
+      let selected_values = $('.results-mobile-filters-cont #m_property-type-select').selectpicker('val');
+      remove_from_array(selected_values, remove_id)
+      $('.results-mobile-filters-cont #m_property-type-select').selectpicker('val', selected_values)
+  }
+
+  function m_remove_feature_filter(remove_id){
+    let selected_values = $('.results-mobile-filters-cont #m_features-select').selectpicker('val');
+      remove_from_array(selected_values, remove_id)
+      $('.results-mobile-filters-cont #m_features-select').selectpicker('val', selected_values)
+  }
+
+  function m_remove_exclusive_feature_filter(){
+    let selected_values = $('.results-mobile-filters-cont #m_features-select').selectpicker('val');
+      remove_from_array(selected_values, 'exclusive')
+      $('.results-mobile-filters-cont #m_features-select').selectpicker('val', selected_values)
+  }
+
+
+  function m_reload_search(){
+    $('.results-area').addClass('white-overlay')
+    $('.overlay-loading').css('display', 'block')
+    m_applyFilters()
+  } 
+
+  function m_applyFilters(){
+      window.stop();
+      const params = tfwCollectPremiumSearchParams('.results-mobile-filters-cont', {
+        idPrefix: 'm_',
+      });
+      params.o = $('#sort-by-select').val();
+      tfwNavigateToSearch(params);
+  }
+  
+  </script>
+
+              </div>
+            </div>
+            <div class="sticky-btn-cont">
+              <button id="apply_search" class="mobile-filters-btn m-apply-filters-btn detalleColor">Buscar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="row layout-title m0">
+      <div class="col-lg-12 pl10 pr10">
+        <div class="breadcrumb_content title-margins">
+          <h2 class="breadcrumb_title">
+            
+              Propiedades en alquiler
+            
+            
+          </h2>          
+          
+          <div class="resultadosB-subtitulo mt20 mb20"></div>
+        </div>      
+          
+      </div>
+    </div>
+
+    <div class="row layout-m-filters-btn m0">
+      <div class="col-lg-12 pr10 pl10">              
+        <div class="dn db-991">
+          <div>
+            <span id="open2" class="filter_open_btn mobile-filters-btn detalleColor"> Filtros (<span class="filters-count">1</span>)</span>
+          </div>
+        </div>  
+      </div>
+    </div>
+
+    <div class="row layout-filters m0">      
+        <div class="dn-991">
+          <div class="sidebar_advanced_search_widget results-filters-cont">
+            
+
+
+
+<div class="sasw_list mb0 filter-list">
+  
+  <div id="operation-type-cont" class="filter-cont apply-btn-no-tick m0 mr10">
+    
+      <div class="candidate_revew_select">
+        <p class="filter-subtitle">Tipo de Operación</p>
+        <select id="operation-type-select" class="selectpicker show-tick" title="Seleccionar"
+           data-width="100%" multiple>
+          
+            
+              <option value="1" 
+                
+                title="<span data-id='1' class='filter-selected-option'>Venta <span class='flaticon-close' onclick='remove_operation_filter(1)'></span></span>">
+                Venta
+              </option>
+            
+            
+            
+          
+            
+            
+              <option value="2" 
+                selected
+                title="<span data-id='2' class='filter-selected-option'>Alquiler <span class='flaticon-close' onclick='remove_operation_filter(2)'></span></span>">
+                Alquiler
+              </option>
+            
+            
+          
+            
+            
+            
+              <option value="3" 
+                
+                title="<span data-id='3' class='filter-selected-option'>Temporario <span class='flaticon-close' onclick='remove_operation_filter(3)'></span></span>">
+                Alquiler Temporario
+              </option>
+            
+          
+          
+            <option disabled style="height: 40px;"></option>
+            <option title="<span></span>" value="0" class="apply-filter-btn apply-btn-multi">Aplicar</option>
+          
+        </select>
+      </div>
+    
+  </div>
+
+   
+        
+    
+    <div id="property-type-cont" class="filter-cont apply-btn-no-tick m0 mr10">
+      <p class="filter-subtitle">Tipo de Propiedad</p>
+      
+        <div class="candidate_revew_select">
+          <select id="property-type-select" class="selectpicker show-tick" title="Seleccionar" 
+            multiple data-width="100%">            
+            
+              
+                <option value="2"
+                
+                title="<span data-id='2' class='filter-selected-option'>Departamento <span class='flaticon-close' onclick='remove_property_type_filter(2)'></span></span>">
+                  Departamento (6)
+                </option>
+              
+                <option value="7"
+                
+                title="<span data-id='7' class='filter-selected-option'>Local <span class='flaticon-close' onclick='remove_property_type_filter(7)'></span></span>">
+                  Local (4)
+                </option>
+              
+                <option value="1"
+                
+                title="<span data-id='1' class='filter-selected-option'>Terreno <span class='flaticon-close' onclick='remove_property_type_filter(1)'></span></span>">
+                  Terreno (2)
+                </option>
+               
+            
+            
+              <option disabled style="height: 40px;"></option>
+              <option title="<span></span>" value="0" class="apply-filter-btn apply-btn-multi" >Aplicar</option>                                             
+            
+          </select>
+        </div>
+      
+    </div>
+    
+  
+
+  
+  <div id="locations-filter-cont" class="filter-cont m0 mr10">
+    <div class="form-group m0">
+      <p class="filter-subtitle">Ubicación</p>                  
+        <div class="locations-tree-select-cont">
+        </div>                  
+    </div>
+  </div>
+  
+
+
+  <div class="dropdown dropdown-filters-cont" style="display: inline-block;">
+    <button class="dropdown-toggle" type="button" id="mapFiltersBtn" data-toggle="dropdown" aria-expanded="false">
+      Más filtros
+      <i class="flaticon-more pl10 flr-520"></i>
+    </button>
+    <div class="dropdown-filters dropdown-menu dropdown-menu-right d-none" aria-labelledby="mapFiltersBtn">
+      <ul class="map-more-filters-cont">
+        
+
+        
+        <div id="prices-filter" class="mb10">
+          
+          <div>
+            <p class="filter-subtitle">Rango de precio</p>
+            <li class="list-inline-item mt5 mb15">
+              <div class="custom-control custom-radio d-flex">
+                <input class="form-check-input" type="radio" name="radio_price_currency" id="flexRadioDefault1" value="ARS"
+                >
+                <label class="form-check-label" for="flexRadioDefault1">
+                  ARS
+                </label>
+              </div>
+            </li>
+            <li class="list-inline-item mt5 mb15">
+              <div class="custom-control custom-radio d-flex">
+                <input class="form-check-input" type="radio" name="radio_price_currency" id="flexRadioDefault2" value="USD"
+                checked>
+                <label class="form-check-label" for="flexRadioDefault2">
+                  USD
+                </label>
+              </div>
+            </li>
+          </div>
+          
+          <div class="row">
+            <div class="col mb-0 pr-0">
+              <li class="list-inline-item">
+                <div class="form-group mb-0">
+                  <input type="number" min="0" value="" step="1000" class="form-control input_price" id="input_price_from" placeholder="Desde">
+                </div>
+              </li>
+            </div>
+            <div class="col">
+              <li class="list-inline-item">
+                <div class="form-group mb-0">
+                  <input type="number" min="0" value="" step="1000" class="form-control input_price" id="input_price_to" placeholder="Hasta">
+                </div>
+              </li>
+            </div>
+          </div>
+
+
+        </div>
+        
+
+        
+        <li id="credit-eligible-cont" class="filter-cont">
+          <p class="filter-subtitle">Apto crédito</p>
+          <div class="search_option_two">
+            <div class="candidate_revew_select">
+              <select class="selectpicker show-tick" title="Seleccionar" 
+                id="credit-eligible-select" data-width="100%" multiple data-max-options="1">
+                <option value="0"
+                  title="<span data-id='0' class=''>No especificado</span>"
+                  selected>
+                  No especificado
+                </option>
+                <option value="1"
+                  title="<span data-id='1' class=''>Apto crédito</span>"
+                  >
+                  Apto crédito
+                </option>
+                <option value="2"
+                  title="<span data-id='2' class=''>No apto crédito</span>"
+                  >
+                  No apto crédito
+                </option>
+              </select>
+            </div>
+          </div>
+        </li>
+        
+
+         
+        
+          
+          <li id="rooms-q-cont" class="filter-cont">
+            <p class="filter-subtitle">Ambientes</p>
+            <div class="search_option_two">
+              <div class="candidate_revew_select">
+                <select class="selectpicker show-tick" title="Seleccionar" 
+                  id="rooms-q-select" data-width="100%" multiple data-max-options="1">
+                    
+                      
+                      
+                        <option value="1"  
+                        title="<span data-id='1' class=''>1 Monoambiente</span>" >
+                          1 Monoambiente (5)
+                        </option>                            
+                      
+                                              
+                    
+                      
+                      
+                        <option value="2"
+                           
+                          title="<span data-id='2' class=''>2 Ambientes</span>" >
+                          2 Ambientes (2)
+                        </option>
+                      
+                                              
+                    
+                      
+                      
+                        <option value="3"
+                           
+                          title="<span data-id='3' class=''>3 Ambientes</span>" >
+                          3 Ambientes (2)
+                        </option>
+                      
+                                              
+                    
+                      
+                      
+                        <option value="4"
+                           
+                          title="<span data-id='4' class=''>4 Ambientes</span>" >
+                          4 Ambientes (1)
+                        </option>
+                      
+                                              
+                    
+                      
+                      
+                        <option value="6"
+                           
+                          title="<span data-id='6' class=''>6+ Ambientes</span>" >
+                          6+ Ambientes (1)
+                        </option>
+                      
+                                              
+                     
+                               
+                </select>
+              </div>
+            </div>
+          </li>
+        
+        
+    
+         
+                        
+        
+        <li id="suites-q-cont" class="filter-cont">
+          <p class="filter-subtitle">Dormitorios</p>
+          <div class="search_option_two">
+            <div class="candidate_revew_select">
+              <select class="selectpicker show-tick" title="Seleccionar" 
+                id="suites-q-select" data-width="100%" multiple data-max-options="1">
+                
+                    <option value="1"
+                    title="<span data-id='1' class=''>1 Dormitorio</span>"
+                    
+                    >
+                      1 Dormitorio (1)
+                    </option>
+                
+                    <option value="2"
+                    title="<span data-id='2' class=''>2 Dormitorio</span>"
+                    
+                    >
+                      2 Dormitorio (4)
+                    </option>
+                
+                
+              </select>
+            </div>
+          </div>
+        </li>
+        
+        
+    
+         
+                        
+        
+        <li id="age-cont" class="filter-cont">
+          
+          <div class="search_option_two">
+            <p class="filter-subtitle">Antigüedad</p>
+            <div class="candidate_revew_select">
+              <select class="selectpicker show-tick" title="Seleccionar" 
+                id="age-select" data-size="8" data-width="100%" multiple data-max-options="1">
+                
+                  <option value="0"
+                  title="<span data-id='0' class=''>
+                    
+                    
+                        A Estrenar
+                    
+                    
+                    
+                  </span>"
+                  
+                  >
+                    
+                    
+                        A Estrenar
+                    
+                    
+                    
+                    (6)
+                  </option>
+                
+                  <option value="5"
+                  title="<span data-id='5' class=''>
+                    
+                    
+                    
+                    
+                        5 Años
+                    
+                  </span>"
+                  
+                  >
+                    
+                    
+                    
+                    
+                        5 Años
+                    
+                    (2)
+                  </option>
+                
+                  <option value="20"
+                  title="<span data-id='20' class=''>
+                    
+                    
+                    
+                    
+                        20 Años
+                    
+                  </span>"
+                  
+                  >
+                    
+                    
+                    
+                    
+                        20 Años
+                    
+                    (2)
+                  </option>
+                
+                  <option value="30"
+                  title="<span data-id='30' class=''>
+                    
+                    
+                    
+                    
+                        30 Años
+                    
+                  </span>"
+                  
+                  >
+                    
+                    
+                    
+                    
+                        30 Años
+                    
+                    (1)
+                  </option>
+                
+                  <option value="40"
+                  title="<span data-id='40' class=''>
+                    
+                    
+                    
+                    
+                        40 Años
+                    
+                  </span>"
+                  
+                  >
+                    
+                    
+                    
+                    
+                        40 Años
+                    
+                    (1)
+                  </option>
+                
+                
+              </select>
+            </div>
+          </div>
+        </li>
+        
+        
+    
+         
+        
+        
+        <li id="roofed-surf-cont" class="filter-cont">
+          <p class="filter-subtitle">Superficie Cubierta</p>
+          <div class="search_option_two">
+            <div class="candidate_revew_select">
+              <select class="selectpicker show-tick" title="Seleccionar" 
+                id="roofed-surf-select" data-size="8" data-width="100%" multiple data-max-options="1">
+                                
+                
+                  <option  value=":30"                         
+                    title="<span data-id=':30' class=''>Hasta 30m²</span>"
+                    >
+                      Hasta 30m² (10)
+                    </option>
+                
+                  <option  value="50:70"                         
+                    title="<span data-id='50:70' class=''>Desde 50m² hasta 70m²</span>"
+                    >
+                      Desde 50m² hasta 70m² (1)
+                    </option>
+                
+                  <option  value="70:90"                         
+                    title="<span data-id='70:90' class=''>Desde 70m² hasta 90m²</span>"
+                    >
+                      Desde 70m² hasta 90m² (1)
+                    </option>
+                             
+              </select>
+            </div>
+          </div>
+        </li>
+        
+        
+    
+         
+        
+        
+        <li id="front-m-cont" class="filter-cont">
+          <p class="filter-subtitle">Medida de frente</p>
+          <div class="search_option_two">
+            <div class="candidate_revew_select">
+              <select class="selectpicker show-tick" title="Seleccionar" 
+                id="front-m-select" data-size="8" data-width="100%" multiple data-max-options="1">
+                
+                    <option value=":30"
+                    title="<span data-id=':30' class=''>Hasta 30m</span>"
+                    
+                    >
+                      Hasta 30m (12)
+                    </option>
+                
+                  
+              </select>
+            </div>
+          </div>
+        </li>
+        
+        
+    
+         
+        
+        
+        <li id="depth-m-cont" class="filter-cont">
+          <p class="filter-subtitle">Medida de fondo</p>
+          <div class="search_option_two">
+            <div class="candidate_revew_select">
+              <select class="selectpicker show-tick" title="Seleccionar" 
+                id="depth-m-select" data-size="8" data-width="100%" multiple data-max-options="1">
+                
+                    <option value=":30"
+                    title="<span data-id=':30' class=''>Hasta 30m</span>"
+                    
+                    >
+                      Hasta 30m (10)
+                    </option>
+                
+                    <option value="30:50"
+                    title="<span data-id='30:50' class=''>Desde 30m hasta 50m</span>"
+                    
+                    >
+                      Desde 30m hasta 50m (1)
+                    </option>
+                
+                    <option value="70:90"
+                    title="<span data-id='70:90' class=''>Desde 70m hasta 90m</span>"
+                    
+                    >
+                      Desde 70m hasta 90m (1)
+                    </option>
+                
+                 
+              </select>
+            </div>
+          </div>
+        </li>
+        
+        
+    
+         
+        
+        
+        <li id="surface-cont" class="filter-cont">
+          <p class="filter-subtitle">Superficies</p>
+          <div class="search_option_two">
+            <div class="candidate_revew_select">
+              <select class="selectpicker show-tick" title="Seleccionar" 
+                id="surface-select" data-size="8" data-width="100%" multiple data-max-options="1">
+                
+                    <option value=":30"
+                    title="<span data-id=':30' class=''>Hasta 30m²</span>"
+                    
+                    >
+                      Hasta 30m² (10)
+                    </option>
+                
+                    <option value="420:480"
+                    title="<span data-id='420:480' class=''>Desde 420m² hasta 480m²</span>"
+                    
+                    >
+                      Desde 420m² hasta 480m² (1)
+                    </option>
+                
+                    <option value="800:10000"
+                    title="<span data-id='800:10000' class=''>Desde 800m² hasta 10000m²</span>"
+                    
+                    >
+                      Desde 800m² hasta 10000m² (1)
+                    </option>
+                
+                 
+              </select>
+            </div>
+          </div>
+        </li>
+        
+        
+    
+         
+        
+        
+        <li id="total-surf-cont" class="filter-cont">
+          <p class="filter-subtitle">Superficie Total</p>
+          <div class="search_option_two">
+            <div class="candidate_revew_select">
+              <select class="selectpicker show-tick dropup" title="Seleccionar" 
+                id="total-surf-select" data-size="8" data-width="100%" multiple data-max-options="1" data-dropup-auto="false">
+                
+                    <option value=":30"
+                    title="<span data-id=':30' class=''>Hasta 30m²</span>"
+                    
+                    >
+                      Hasta 30m² (11)
+                    </option>
+                
+                    <option value="30:50"
+                    title="<span data-id='30:50' class=''>Desde 30m² hasta 50m²</span>"
+                    
+                    >
+                      Desde 30m² hasta 50m² (1)
+                    </option>
+                
+                 
+              </select>
+            </div>
+          </div>
+        </li>
+        
+        
+    
+         
+                      
+        <li id="features-cont" class="filter-cont apply-btn-no-tick">
+          <p class="filter-subtitle">Características</p>
+          <div class="search_option_two">
+            <div class="candidate_revew_select">
+              <select class="selectpicker show-tick dropup" title="Seleccionar" 
+                multiple id="features-select" data-size="10" data-width="100%" data-dropup-auto="false">
+                
+                  
+                    <option 
+                    title="<span data-id='1' class='filter-selected-option'>Agua Corriente<span class='flaticon-close' onclick='remove_feature_filter(1)'></span></span>"
+                    
+                    value="1"
+                    >
+                      Agua Corriente (10)
+                    </option>
+                  
+                
+                  
+                    <option 
+                    title="<span data-id='2' class='filter-selected-option'>Cloaca<span class='flaticon-close' onclick='remove_feature_filter(2)'></span></span>"
+                    
+                    value="2"
+                    >
+                      Cloaca (7)
+                    </option>
+                  
+                
+                  
+                    <option 
+                    title="<span data-id='3' class='filter-selected-option'>Gas Natural<span class='flaticon-close' onclick='remove_feature_filter(3)'></span></span>"
+                    
+                    value="3"
+                    >
+                      Gas Natural (6)
+                    </option>
+                  
+                
+                  
+                    <option 
+                    title="<span data-id='4' class='filter-selected-option'>Internet<span class='flaticon-close' onclick='remove_feature_filter(4)'></span></span>"
+                    
+                    value="4"
+                    >
+                      Internet (1)
+                    </option>
+                  
+                
+                  
+                    <option 
+                    title="<span data-id='5' class='filter-selected-option'>Electricidad<span class='flaticon-close' onclick='remove_feature_filter(5)'></span></span>"
+                    
+                    value="5"
+                    >
+                      Electricidad (11)
+                    </option>
+                  
+                
+                  
+                    <option 
+                    title="<span data-id='6' class='filter-selected-option'>Pavimento<span class='flaticon-close' onclick='remove_feature_filter(6)'></span></span>"
+                    
+                    value="6"
+                    >
+                      Pavimento (7)
+                    </option>
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                    <option 
+                    title="<span data-id='28' class='filter-selected-option'>Aire Acondicionado individual<span class='flaticon-close' onclick='remove_feature_filter(28)'></span></span>"
+                    
+                    value="28"
+                    >
+                      Aire Acondicionado individual (1)
+                    </option>
+                  
+                
+                  
+                    <option 
+                    title="<span data-id='31' class='filter-selected-option'>Calefacción<span class='flaticon-close' onclick='remove_feature_filter(31)'></span></span>"
+                    
+                    value="31"
+                    >
+                      Calefacción (1)
+                    </option>
+                  
+                
+                  
+                    <option 
+                    title="<span data-id='35' class='filter-selected-option'>Parrilla<span class='flaticon-close' onclick='remove_feature_filter(35)'></span></span>"
+                    
+                    value="35"
+                    >
+                      Parrilla (1)
+                    </option>
+                  
+                
+                  
+                    <option 
+                    title="<span data-id='36' class='filter-selected-option'>Quincho<span class='flaticon-close' onclick='remove_feature_filter(36)'></span></span>"
+                    
+                    value="36"
+                    >
+                      Quincho (1)
+                    </option>
+                  
+                
+                  
+                    <option 
+                    title="<span data-id='41' class='filter-selected-option'>SUM<span class='flaticon-close' onclick='remove_feature_filter(41)'></span></span>"
+                    
+                    value="41"
+                    >
+                      SUM (1)
+                    </option>
+                  
+                
+                  
+                    <option 
+                    title="<span data-id='1443' class='filter-selected-option'>Agua Potable<span class='flaticon-close' onclick='remove_feature_filter(1443)'></span></span>"
+                    
+                    value="1443"
+                    >
+                      Agua Potable (8)
+                    </option>
+                  
+                
+                  
+                    <option 
+                    title="<span data-id='1513' class='filter-selected-option'>Calefacción por aire<span class='flaticon-close' onclick='remove_feature_filter(1513)'></span></span>"
+                    
+                    value="1513"
+                    >
+                      Calefacción por aire (1)
+                    </option>
+                  
+                
+                  
+                    <option 
+                    title="<span data-id='1524' class='filter-selected-option'>Seguridad 24hs<span class='flaticon-close' onclick='remove_feature_filter(1524)'></span></span>"
+                    
+                    value="1524"
+                    >
+                      Seguridad 24hs (1)
+                    </option>
+                  
+                
+                  
+                    <option 
+                    title="<span data-id='1526' class='filter-selected-option'>Seguridad portería<span class='flaticon-close' onclick='remove_feature_filter(1526)'></span></span>"
+                    
+                    value="1526"
+                    >
+                      Seguridad portería (1)
+                    </option>
+                  
+                
+                  
+                    <option 
+                    title="<span data-id='1630' class='filter-selected-option'>Garagistas<span class='flaticon-close' onclick='remove_feature_filter(1630)'></span></span>"
+                    
+                    value="1630"
+                    >
+                      Garagistas (2)
+                    </option>
+                  
+                
+                
+                
+      
+                
+                  <option disabled style="height: 40px;"></option>
+                  <option title="<span></span>" value="0" class="apply-filter-btn apply-btn-multi">Aplicar</option>
+                
+              </select>
+            </div>
+          </div>
+        </li>
+            
+            
+      </ul>
+      
+      <div class="apply-filters-cont">
+        <button id="applyMapFilters" class="detalleColor">
+          Buscar
+        </button>
+      </div>
+      
+    </div>
+  </div>
+        
+
+</div>
+
+
+<script nonce="aT0CaLEPzYiSrSjjJoMCTg">
+  let m_treeselect;
+  let treeselect;
+  let treeselect_values;
+  
+  let selected_op = []
+  let selected_types = []
+  let selected_features = []
+  
+  function debounce(func, timeout = 300){
+    let timer;
+    return (...args) => {
+      clearTimeout(timer);
+      timer = setTimeout(() => { func.apply(this, args); }, timeout);
+    };
+  }
+  
+  function hide_locations_and_search(){
+    treeselect.toggleOpenClose()
+    reload_search()
+  }
+
+  function addOverlay(){
+    $('.results-area').addClass('white-overlay')
+    $('.overlay-loading').css('display', 'block')
+  }
+  
+  function reload_search(){
+    addOverlay()
+    delay_search()
+  } 
+  const delay_search = debounce( ()=> applyFilters(), 3000 );
+  
+  function get_value_or_empty_array(xs){
+    if(xs == null) return []
+    return xs
+  }
+  
+  function same_values(xs, ys){
+    let set_ys = new Set(ys)
+    return (xs.length === ys.length && (xs.length == 0 || xs.every((x) => set_ys.has(x))))
+  }
+  
+  $(document).ready(function(){
+    load_locations_tree();
+    $('#loading').hide();
+    
+    $('.results-filters-cont #operation-type-select').selectpicker({multipleSeparator: ' '})
+    $('.results-filters-cont #operation-type-select').on('changed.bs.select', function (e, clickedIndex, isSelected, previousValue) {
+      if(clickedIndex == $(`.results-filters-cont #operation-type-select option`).length - 1){
+        $('.results-filters-cont #operation-type-select').selectpicker('toggle');
+        reload_search()
+      }
+    });
+    $('.results-filters-cont #property-type-select').selectpicker({multipleSeparator: ' '})
+    $('.results-filters-cont #property-type-select').on('changed.bs.select', function (e, clickedIndex, isSelected, previousValue) {
+      if(clickedIndex == $(`.results-filters-cont #property-type-select option`).length - 1){
+        $('.results-filters-cont #property-type-select').selectpicker('toggle');
+        reload_search()
+      }
+    });
+    
+    if($('.results-filters-cont #features-select option').length > 2){
+      $('#features-select').selectpicker({multipleSeparator: ' '})
+      $('.results-filters-cont #features-select').on('changed.bs.select', function (e, clickedIndex, isSelected, previousValue) {
+        if(clickedIndex == $(`.results-filters-cont #features-select option`).length - 1){
+          $('.results-filters-cont #features-select').selectpicker('toggle');
+        }
+      });
+    }else{
+      $('.results-filters-cont #features-cont').hide();
+    }
+  
+    $('.results-filters-cont #operation-type-select').on('show.bs.select', function (e, clickedIndex, isSelected, previousValue) {
+        selected_op = get_value_or_empty_array($('.results-filters-cont #operation-type-select').selectpicker('val'))
+    });
+    $('.results-filters-cont #property-type-select').on('show.bs.select', function (e, clickedIndex, isSelected, previousValue) {
+        selected_types = get_value_or_empty_array($('.results-filters-cont #property-type-select').selectpicker('val'))
+    });  
+    $('.results-filters-cont #features-select').on('show.bs.select', function (e, clickedIndex, isSelected, previousValue) {
+        selected_features = get_value_or_empty_array($('.results-filters-cont #features-select').selectpicker('val'))
+    });
+  
+    $('.results-filters-cont #operation-type-select').on('hide.bs.select', function (e, clickedIndex, isSelected, previousValue) {
+        let new_values = get_value_or_empty_array($('.results-filters-cont #operation-type-select').selectpicker('val'))
+        if(!same_values(selected_op, new_values)){
+          reload_search()
+        }
+    });
+  
+    $('.results-filters-cont #property-type-select').on('hide.bs.select', function (e, clickedIndex, isSelected, previousValue) {
+        let new_values = get_value_or_empty_array($('.results-filters-cont #property-type-select').selectpicker('val'))
+        if(!same_values(selected_types, new_values)){
+          reload_search()
+        }
+    });  
+  
+    $('.results-filters-cont #features-select').on('hide.bs.select', function (e, clickedIndex, isSelected, previousValue) {
+        let new_values = get_value_or_empty_array($('.results-filters-cont #features-select').selectpicker('val'))
+    });
+  
+    if($('#prices-filter').length > 0){
+      if(price_from != ""){
+        $('.results-filters-cont #input_price_from').val(price_from)
+      }
+      if(price_to != ""){
+        $('.results-filters-cont #input_price_to').val(price_to)
+      }
+    }
+   
+    // keep selected currency between desktop and mobile filters
+    document.querySelectorAll('[name=radio_price_currency]').forEach(el => 
+      el.addEventListener('change', () => {
+        let selected_val = document.querySelector('input[name="radio_price_currency"]:checked').value
+          document.querySelector(`[name=m_radio_price_currency][value=${selected_val}]`).checked=true
+        })
+    )
+  
+    // mobile
+    let locations_amount = document.querySelectorAll('.results-filters-cont .treeselect-input__tags-element').length
+    let filters_amount = Number(document.querySelector('.filters-count').innerText)
+    document.querySelector('.filters-count').innerText = filters_amount + locations_amount    
+  })
+
+  document.addEventListener('click', e => {
+    if(!e.target.closest('.dropdown-filters-cont')){
+      document.querySelector(".dropdown-filters").classList.add('d-none')
+    }
+  }, false)
+  
+    function load_locations_tree(){
+      
+        var locations_response = [{"location_id": 1, "location_name": "Argentina", "children": [{"location_id": 170, "location_name": "Santa Fe", "parent_id": 1, "children": [{"location_id": 45625, "location_name": "La Capital", "parent_id": 170, "children": [{"count": 0, "location_id": 45627, "location_name": "Angel Gallardo", "parent_id": 45625, "state_id": 170, "state_name": "Santa Fe"}, {"count": 0, "location_id": 45630, "location_name": "Arroyo Leyes", "parent_id": 45625, "state_id": 170, "state_name": "Santa Fe"}, {"count": 0, "location_id": 45639, "location_name": "Candioti", "parent_id": 45625, "state_id": 170, "state_name": "Santa Fe"}, {"count": 0, "location_id": 253484, "location_name": "San Jose", "parent_id": 45625, "state_id": 170, "state_name": "Santa Fe"}, {"count": 0, "location_id": 45675, "location_name": "San Jose Del Rincon", "parent_id": 45625, "state_id": 170, "state_name": "Santa Fe"}, {"count": 11, "location_id": 45679, "location_name": "Santa Fe", "parent_id": 45625, "state_id": 170, "state_name": "Santa Fe", "children": [{"count": 2, "location_id": 80770, "location_name": "Centro", "parent_id": 45679, "state_id": 170, "state_name": "Santa Fe"}, {"count": 0, "location_id": 45641, "location_name": "Colastine Norte", "parent_id": 45679, "state_id": 170, "state_name": "Santa Fe"}, {"count": 0, "location_id": 80777, "location_name": "Guadalupe", "parent_id": 45679, "state_id": 170, "state_name": "Santa Fe"}, {"count": 0, "location_id": 82334, "location_name": "Guadalupe este", "parent_id": 45679, "state_id": 170, "state_name": "Santa Fe"}, {"count": 0, "location_id": 570567, "location_name": "La Esmeralda", "parent_id": 45679, "state_id": 170, "state_name": "Santa Fe"}, {"count": 1, "location_id": 240765, "location_name": "Mar\u00eda Selva", "parent_id": 45679, "state_id": 170, "state_name": "Santa Fe"}, {"count": 0, "location_id": 80781, "location_name": "Norte", "parent_id": 45679, "state_id": 170, "state_name": "Santa Fe"}, {"count": 1, "location_id": 82341, "location_name": "Sargento Cabral", "parent_id": 45679, "state_id": 170, "state_name": "Santa Fe"}, {"count": 1, "location_id": 80783, "location_name": "Sur", "parent_id": 45679, "state_id": 170, "state_name": "Santa Fe"}]}, {"count": 0, "location_id": 45680, "location_name": "Santo Tome", "parent_id": 45625, "state_id": 170, "state_name": "Santa Fe"}, {"count": 0, "location_id": 45681, "location_name": "Sauce Viejo", "parent_id": 45625, "state_id": 170, "state_name": "Santa Fe"}, {"count": 1, "location_id": 253491, "location_name": "Villa Maria Selva", "parent_id": 45625, "state_id": 170, "state_name": "Santa Fe"}], "count": 12}], "count": 12}], "count": 12}]
+      
+  
+      
+        let active_locations = []
+      
+      
+      if(locations_response != undefined && locations_response.length > 0){
+        let new_tree = []
+        if(locations_response.length == 1){
+          js_tree(locations_response[0].children, new_tree, active_locations, '')
+        }else{
+          js_tree(locations_response, new_tree, active_locations, '')
+        }
+  
+        const apply_btn = document.createElement('button')
+        apply_btn.classList = 'apply-filter-btn apply-locations-filter-btn'
+        apply_btn.id="apply-location-filter"
+        apply_btn.textContent = "Aplicar"
+        apply_btn.onclick = hide_locations_and_search
+
+        treeselect = new Treeselect({
+          parentHtmlContainer: document.querySelector('.results-filters-cont .locations-tree-select-cont'),
+          options: new_tree,
+          grouped: true,
+          value: active_locations,
+          listSlotHtmlComponent: apply_btn,
+          showTags: true,
+          isIndependentNodes: false,
+          clearable: false,
+          emptyText: "No hay resultados",
+          placeholder: "Buscar",
+          direction: "bottom"
+        })
+
+        m_treeselect = new Treeselect({
+          parentHtmlContainer: document.querySelector('.results-mobile-filters-cont .locations-tree-select-cont'),
+          options: new_tree,
+          grouped: true,
+          value: active_locations,
+          showTags: true,
+          isIndependentNodes: false,
+          clearable: false,
+          emptyText: "No hay resultados",
+          placeholder: "Ubicación"
+        })
+          
+        
+        treeselect.srcElement.addEventListener('search', (e) => {
+          let re = new RegExp("(" + e.detail + ")", "gi");
+          $('.results-filters-cont .treeselect-list__item:not(.treeselect-list__item--hidden) .treeselect-list__item-label').html((i, html_text) => {
+            html_text = html_text.replace(/<[^>]*>/g, "")
+            html_text = html_text.replace(re, "<b>$1</b>")
+            return html_text
+          });
+        })
+
+        m_treeselect.srcElement.addEventListener('search', (e) => {
+          let re = new RegExp("(" + e.detail + ")", "gi");
+          $('.results-mobile-filters-cont .treeselect-list__item:not(.treeselect-list__item--hidden) .treeselect-list__item-label').html((i, html_text) => {
+            html_text = html_text.replace(/<[^>]*>/g, "")
+            html_text = html_text.replace(re, "<b>$1</b>")
+            return html_text
+          });
+        })
+  
+
+        //next 4 functions are only for tree that fires search when closed
+        treeselect.srcElement.addEventListener('search', (e) => {
+          toggleApplyLocationBtn(e)
+        })      
+  
+        treeselect.srcElement.addEventListener('open', (e) => {
+          treeselect_values = e.detail;
+        })
+  
+        treeselect.srcElement.addEventListener('close', (e) => {
+          let set_ys = new Set(treeselect_values)
+  
+          if(!(e.detail.length === treeselect_values.length &&
+              (e.detail.length == 0 || e.detail.every((x) => set_ys.has(x))))){
+            reload_search()
+          }
+        })
+  
+        
+        treeselect.srcElement.addEventListener('input', (e) => {
+          if(!$('.treeselect-input').hasClass('treeselect-input--opened')){
+            setTimeout(function(){
+              reload_search()
+            },300)          
+            
+          }else{
+            $('.treeselect-input__edit').val('')
+          }
+        })
+      }
+    }
+  
+    function checkApplyBtn(e){
+      if($('.treeselect-list__item:not(.treeselect-list__item--hidden)').length == 0){
+        $('#apply-location-filter').hide()
+      }
+      if(e.detail == '' || $('.treeselect-list__item:not(.treeselect-list__item--hidden)').length > 0){
+        $('#apply-location-filter').show()
+      }
+    }
+  
+    const toggleApplyLocationBtn = debounce((e) => checkApplyBtn(e), 400)            
+    const includesAny = (arr, values) => values.some(v => arr.includes(v));
+
+    function js_tree(locations, parent, active_locations, parent_id){
+  
+      locations.forEach(l => {
+        let children_ids =  []
+        let node_location = l.location_id;
+        if(l.location_id < 10000){
+          children_ids = l.children.map(c => c.location_id )
+          node_location = children_ids.toString() + ','
+        }
+        l_count = ''
+        if(active_locations.length == 0 || 
+          active_locations.includes(l.location_id) || 
+          active_locations.includes(parent_id) || 
+          includesAny(active_locations,children_ids)) {
+            l_count = `(${l.count})`
+        }
+        let new_node = {
+          "name": `${l.location_name} ${l_count}`,
+          "value": node_location,
+          "htmlAttr": {'data-children-ids': children_ids.toString()},
+          "children": []
+        }
+        if(l.children != undefined && l.children.length > 0){
+          js_tree(l.children, new_node.children, active_locations, l.location_id)
+          if( children_ids[0] < 10000){
+            let children_divisions = new_node.children.map( c => c.htmlAttr['data-children-ids'])            
+            new_node.htmlAttr =  {'data-children-ids': children_divisions.join(',')}
+            new_node.value =  children_divisions.join(',') + `,${l.location_id}`
+          }
+        }
+  
+        parent.push(new_node)
+      })
+    }
+  
+    if($('#refcode_li').length > 0){
+      let refcode_elem = document.querySelector('#refcode_li')
+      refcode_elem.addEventListener('click', function(event){                
+        document.querySelector('.refcode_dummy').remove()    
+        document.querySelector('#refcode_li').remove()
+      })
+    }
+  
+    function remove_from_array(arr, val){
+      const index = arr.indexOf(val.toString());
+      arr.splice(index, 1)
+    }
+  
+    function remove_operation_filter(remove_id){
+        let selected_values = $('.results-filters-cont #operation-type-select').selectpicker('val');
+        remove_from_array(selected_values, remove_id)
+        $('.results-filters-cont #operation-type-select').selectpicker('val', selected_values)
+        reload_search()
+    }
+  
+    function remove_property_type_filter(remove_id){
+        let selected_values = $('.results-filters-cont #property-type-select').selectpicker('val');
+        remove_from_array(selected_values, remove_id)
+        $('.results-filters-cont #property-type-select').selectpicker('val', selected_values)
+        reload_search()
+    }
+  
+    function remove_feature_filter(remove_id){
+      let selected_values = $('.results-filters-cont #features-select').selectpicker('val');
+        remove_from_array(selected_values, remove_id)
+        $('.results-filters-cont #features-select').selectpicker('val', selected_values)
+        // reload_search()
+    }
+
+    function remove_exclusive_feature_filter(){
+      let selected_values = $('.results-filters-cont #features-select').selectpicker('val');
+        remove_from_array(selected_values, 'exclusive')
+        $('.results-filters-cont #features-select').selectpicker('val', selected_values)
+        // reload_search()
+    }
+  
+    document.getElementById('applyMapFilters').addEventListener('click', () => {
+      document.querySelector(".dropdown-filters").classList.add('d-none')
+      addOverlay();
+      applyFilters()  
+    })
+  
+  function applyFilters(){
+      window.stop();
+      const params = tfwCollectPremiumSearchParams('.results-filters-cont');
+      params.o = $('#sort-by-select').val();
+      tfwNavigateToSearch(params);
+  }
+  
+  </script>
+  
+          </div>
+        </div>      
+    </div>
+
+    
+
+
+<div class="row layout-top-bar">	
+  <div class="col-lg-12 top-bar-paddings">
+    <div class="grid_list_search_result list_filter_banner" style="max-height: 58px;">
+      <div class="col-sm-12 col-md-6 col-lg-5 col-xl-5 left-area-cont">
+        <div class="left_area tac-xsd total-show-hide">
+          <p>12 Resultados de búsqueda</p>
+          <span id="mapOptions">
+            <button id="showCards"><img src="https://static.tokkobroker.com/tfw/img/listadocontactos.94bcd8c51d6d.svg" style="width: 22px;"></button>
+            <button id="showMap"><span class="option-icon flaticon-placeholder"></span> </button>            
+          </span>
+        </div>
+      </div>
+      
+      <div class="col-sm-12 col-md-6 col-lg-7 col-xl-7 sort-by-section">
+        <div class="right_area text-right tac-xsd">
+          <ul>										
+            <li class="list-inline-item">
+              <span class="sortby">Ordenar por:</span>
+              <span class="results-sortby-cont">
+                <select id="sort-by-select" class="selectpicker show-tick" data-dropdown-align-right="true"
+                onchange="reorderProps()">
+                  <option value="1,1" >Precio más bajo</option>
+                  <option value="1,2" >Precio más alto</option>
+                  <option value="3,1" >Ambientes Ascendente</option>
+                  <option value="3,2" >Ambientes Descendente</option>
+                  <option value="4,1" >Zona</option>
+                  <option value="2,2" selected>Última actualización</option>
+                  <option value="5,2" >Destacadas primero</option>
+                </select>
+              </span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</div>
+<script nonce="aT0CaLEPzYiSrSjjJoMCTg">
+
+function reorderProps(){
+    $('.results-area').addClass('white-overlay')
+    $('.overlay-loading').css('display', 'block')
+    window.location=tfwListingUrl('operation\u003D2', {o: $('#sort-by-select').val()})
+  }
+</script> 
+
+    <div class="row layout-map mr10 ml10 mb25">
+      <div class="half_map_area" style="width: 100%;">
+        <div class="home_two_map style2">
+          <div class="map-canvas skin2 half_style" id="contact-google-map" data-map-title="Awesome Place" data-map-zoom="12"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="row layout-props m0">     
+      <div class="results-area map-results">
+              
+          <div class="row premium-list results-area" id="propiedades">
+            
+              
+                <div class="col-md-6 col-lg-6" prop-id="14999800">
+                    
+
+<a class="item" href="/p/14999800-Local-en-Alquiler-en-Villa-Maria-Selva-Avenida-Galicia-al-1800">
+  <div class="feat_property home7 style4">
+    <div class="thumb mb0 ">      
+      <img class="img-whp" 
+            loading="lazy"
+            src="https://static.tokkobroker.com/pictures/14999800_98126852619261952046847446219189512640543418433147789713929948644483301722717.jpg" 
+            alt="Foto Local en Alquiler en Villa Maria Selva, La Capital Avenida Galicia al 1800" title="Foto Local en Alquiler en Villa Maria Selva, La Capital Avenida Galicia al 1800" 
+          />
+        
+      <div class="thmb_cntnt style2">
+        <ul class="tag mb0">
+          
+            <li class="list-inline-item prop-card-tag prop-card-operation-tag">Alquiler</li>
+          
+          
+        </ul>
+      </div>
+      <div class="thmb_cntnt style3">
+        <ul class="icon mb0" style="cursor:pointer" onclick="fh_star_unstar_prop(event, 14999800)">
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaSi star-14999800" 
+              style="display:none!important">
+              <i class="fa fa-star" ></i>
+          </li>
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaNo"><i class="fa fa-star-o"></i></li>
+        </ul>
+        <span class="fp_price">
+          
+            <p>$550.000</p>
+          
+        </span>
+      </div>
+      
+    </div>
+    
+    <div class="details">      
+        <div class="type_and_code">
+          <p class="prop-card-red-text">Local</p>
+          <p class="">ALO14999800</p>
+        </div>
+        <h4>Local comercial en Santa Fe</h4>
+        
+        <p class="card-address"><span class="flaticon-placeholder"></span> Avenida Galicia al 1800</p>
+        <ul class="prop_details mb0">
+          
+            <li class="list-inline-item">Área total construida: 0 m²</li>
+          
+            <li class="list-inline-item">Disposición: -</li>
+          
+        </ul>          
+    </div>    
+  </div>
+</a>
+                </div>
+              
+            
+              
+                <div class="col-md-6 col-lg-6" prop-id="6383591">
+                    
+
+<a class="item" href="/p/6383591-Departamento-en-Alquiler-en-Santa-Fe-PEDRO-VITTORI-al-4300-3RO-PISO-AL-FRENTE">
+  <div class="feat_property home7 style4">
+    <div class="thumb mb0 ">      
+      <img class="img-whp" 
+            loading="lazy"
+            src="https://static.tokkobroker.com/pictures/6383591_114060853556839103178325695585482457778287239516286190364865599148949914123397.jpg" 
+            alt="Foto Departamento en Alquiler en Santa Fe, La Capital PEDRO VITTORI al 4300 3RO PISO AL FRENTE" title="Foto Departamento en Alquiler en Santa Fe, La Capital PEDRO VITTORI al 4300 3RO PISO AL FRENTE" 
+          />
+        
+      <div class="thmb_cntnt style2">
+        <ul class="tag mb0">
+          
+            <li class="list-inline-item prop-card-tag prop-card-operation-tag">Alquiler</li>
+          
+          
+        </ul>
+      </div>
+      <div class="thmb_cntnt style3">
+        <ul class="icon mb0" style="cursor:pointer" onclick="fh_star_unstar_prop(event, 6383591)">
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaSi star-6383591" 
+              style="display:none!important">
+              <i class="fa fa-star" ></i>
+          </li>
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaNo"><i class="fa fa-star-o"></i></li>
+        </ul>
+        <span class="fp_price">
+          
+            <p>$700.000</p>
+          
+        </span>
+      </div>
+      
+    </div>
+    
+    <div class="details">      
+        <div class="type_and_code">
+          <p class="prop-card-red-text">Departamento</p>
+          <p class="">AAP6383591</p>
+        </div>
+        <h4>Departamento en  2 DORMITORIOS Y COCHERA</h4>
+        
+        <p class="card-address"><span class="flaticon-placeholder"></span> PEDRO VITTORI al 4300 3RO PISO AL FRENTE</p>
+        <ul class="prop_details mb0">
+          
+            <li class="list-inline-item">Área total construida: 0 m²</li>
+          
+            <li class="list-inline-item">Ambientes: 3</li>
+          
+        </ul>          
+    </div>    
+  </div>
+</a>
+                </div>
+              
+            
+              
+                <div class="col-md-6 col-lg-6" prop-id="5725063">
+                    
+
+<a class="item" href="/p/5725063-Local-en-Alquiler-en-Santa-Fe-AV-GRAL-PAZ-al-6200">
+  <div class="feat_property home7 style4">
+    <div class="thumb mb0 ">      
+      <img class="img-whp" 
+            loading="lazy"
+            src="https://static.tokkobroker.com/pictures/5725063_111788468755416113503934462167463993123148785686778553670036657569595354368515.jpg" 
+            alt="Foto Local en Alquiler en Santa Fe, La Capital AV GRAL PAZ al 6200" title="Foto Local en Alquiler en Santa Fe, La Capital AV GRAL PAZ al 6200" 
+          />
+        
+      <div class="thmb_cntnt style2">
+        <ul class="tag mb0">
+          
+            <li class="list-inline-item prop-card-tag prop-card-operation-tag">Alquiler</li>
+          
+          
+        </ul>
+      </div>
+      <div class="thmb_cntnt style3">
+        <ul class="icon mb0" style="cursor:pointer" onclick="fh_star_unstar_prop(event, 5725063)">
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaSi star-5725063" 
+              style="display:none!important">
+              <i class="fa fa-star" ></i>
+          </li>
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaNo"><i class="fa fa-star-o"></i></li>
+        </ul>
+        <span class="fp_price">
+          
+            <p>$400.000</p>
+          
+        </span>
+      </div>
+      
+    </div>
+    
+    <div class="details">      
+        <div class="type_and_code">
+          <p class="prop-card-red-text">Local</p>
+          <p class="">ALO5725063</p>
+        </div>
+        <h4>Local en Santa Fe</h4>
+        
+        <p class="card-address"><span class="flaticon-placeholder"></span> AV GRAL PAZ al 6200</p>
+        <ul class="prop_details mb0">
+          
+            <li class="list-inline-item">Área total construida: 18 m²</li>
+          
+            <li class="list-inline-item">Disposición: -</li>
+          
+        </ul>          
+    </div>    
+  </div>
+</a>
+                </div>
+              
+            
+              
+                <div class="col-md-6 col-lg-6" prop-id="14988908">
+                    
+
+<a class="item" href="/p/14988908-Departamento-en-Alquiler-en-Centro-SAAVEDRA-al-2700">
+  <div class="feat_property home7 style4">
+    <div class="thumb mb0 ">      
+      <img class="img-whp" 
+            loading="lazy"
+            src="https://static.tokkobroker.com/pictures/14988908_75808562830448116295558340489883094096565662934299029513550570558757384238321.jpg" 
+            alt="Foto Departamento en Alquiler en Centro, Santa Fe SAAVEDRA al 2700" title="Foto Departamento en Alquiler en Centro, Santa Fe SAAVEDRA al 2700" 
+          />
+        
+      <div class="thmb_cntnt style2">
+        <ul class="tag mb0">
+          
+            <li class="list-inline-item prop-card-tag prop-card-operation-tag">Alquiler</li>
+          
+          
+        </ul>
+      </div>
+      <div class="thmb_cntnt style3">
+        <ul class="icon mb0" style="cursor:pointer" onclick="fh_star_unstar_prop(event, 14988908)">
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaSi star-14988908" 
+              style="display:none!important">
+              <i class="fa fa-star" ></i>
+          </li>
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaNo"><i class="fa fa-star-o"></i></li>
+        </ul>
+        <span class="fp_price">
+          
+            <p>$550.000</p>
+          
+        </span>
+      </div>
+      
+    </div>
+    
+    <div class="details">      
+        <div class="type_and_code">
+          <p class="prop-card-red-text">Departamento</p>
+          <p class="">AAP14988908</p>
+        </div>
+        <h4>Departamento en Centro</h4>
+        
+        <p class="card-address"><span class="flaticon-placeholder"></span> SAAVEDRA al 2700</p>
+        <ul class="prop_details mb0">
+          
+            <li class="list-inline-item">Área total construida: 35 m²</li>
+          
+            <li class="list-inline-item">Ambientes: 2</li>
+          
+        </ul>          
+    </div>    
+  </div>
+</a>
+                </div>
+              
+            
+              
+                <div class="col-md-6 col-lg-6" prop-id="3683720">
+                    
+
+<a class="item" href="/p/3683720-Departamento-en-Alquiler-en-Sargento-Cabral-Las-Heras-al-5400">
+  <div class="feat_property home7 style4">
+    <div class="thumb mb0 ">      
+      <img class="img-whp" 
+            loading="lazy"
+            src="https://static.tokkobroker.com/pictures/3683720_46535982911042112394716505626912836139353358816217654643252245786289113961148.jpg" 
+            alt="Foto Departamento en Alquiler en Sargento Cabral, Santa Fe Las Heras al 5400" title="Foto Departamento en Alquiler en Sargento Cabral, Santa Fe Las Heras al 5400" 
+          />
+        
+      <div class="thmb_cntnt style2">
+        <ul class="tag mb0">
+          
+            <li class="list-inline-item prop-card-tag prop-card-operation-tag">Alquiler</li>
+          
+          
+        </ul>
+      </div>
+      <div class="thmb_cntnt style3">
+        <ul class="icon mb0" style="cursor:pointer" onclick="fh_star_unstar_prop(event, 3683720)">
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaSi star-3683720" 
+              style="display:none!important">
+              <i class="fa fa-star" ></i>
+          </li>
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaNo"><i class="fa fa-star-o"></i></li>
+        </ul>
+        <span class="fp_price">
+          
+            <p>$650.000</p>
+          
+        </span>
+      </div>
+      
+    </div>
+    
+    <div class="details">      
+        <div class="type_and_code">
+          <p class="prop-card-red-text">Departamento</p>
+          <p class="">AAP3683720</p>
+        </div>
+        <h4>Departamento - Sargento Cabral</h4>
+        
+        <p class="card-address"><span class="flaticon-placeholder"></span> Las Heras al 5400</p>
+        <ul class="prop_details mb0">
+          
+            <li class="list-inline-item">Área total construida: 0 m²</li>
+          
+            <li class="list-inline-item">Ambientes: 3</li>
+          
+        </ul>          
+    </div>    
+  </div>
+</a>
+                </div>
+              
+            
+              
+                <div class="col-md-6 col-lg-6" prop-id="6430700">
+                    
+
+<a class="item" href="/p/6430700-Departamento-en-Alquiler-en-Centro-Rivadavia-al-2800">
+  <div class="feat_property home7 style4">
+    <div class="thumb mb0 ">      
+      <img class="img-whp" 
+            loading="lazy"
+            src="https://static.tokkobroker.com/pictures/6430700_111803247807406712190916016240205672513936992613760261499643842603789051673615.jpg" 
+            alt="Foto Departamento en Alquiler en Centro, Santa Fe Rivadavia al 2800" title="Foto Departamento en Alquiler en Centro, Santa Fe Rivadavia al 2800" 
+          />
+        
+      <div class="thmb_cntnt style2">
+        <ul class="tag mb0">
+          
+            <li class="list-inline-item prop-card-tag prop-card-operation-tag">Alquiler</li>
+          
+          
+        </ul>
+      </div>
+      <div class="thmb_cntnt style3">
+        <ul class="icon mb0" style="cursor:pointer" onclick="fh_star_unstar_prop(event, 6430700)">
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaSi star-6430700" 
+              style="display:none!important">
+              <i class="fa fa-star" ></i>
+          </li>
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaNo"><i class="fa fa-star-o"></i></li>
+        </ul>
+        <span class="fp_price">
+          
+            <p>$800.000</p>
+          
+        </span>
+      </div>
+      
+    </div>
+    
+    <div class="details">      
+        <div class="type_and_code">
+          <p class="prop-card-red-text">Departamento</p>
+          <p class="">AAP6430700</p>
+        </div>
+        <h4>Departamento en Santa Fe</h4>
+        
+        <p class="card-address"><span class="flaticon-placeholder"></span> Rivadavia al 2800</p>
+        <ul class="prop_details mb0">
+          
+            <li class="list-inline-item">Área total construida: 0 m²</li>
+          
+            <li class="list-inline-item">Ambientes: 4</li>
+          
+        </ul>          
+    </div>    
+  </div>
+</a>
+                </div>
+              
+            
+              
+                <div class="col-md-6 col-lg-6" prop-id="14401586">
+                    
+
+<a class="item" href="/p/14401586-Departamento-en-Alquiler-en-María-Selva-Angel-Casanello-al-1200">
+  <div class="feat_property home7 style4">
+    <div class="thumb mb0 ">      
+      <img class="img-whp" 
+            loading="lazy"
+            src="https://static.tokkobroker.com/pictures/14401586_112216050214010618900935919649420901971344894159673030754015530678973105749171.jpg" 
+            alt="Foto Departamento en Alquiler en María Selva, Santa Fe Angel Casanello al 1200" title="Foto Departamento en Alquiler en María Selva, Santa Fe Angel Casanello al 1200" 
+          />
+        
+      <div class="thmb_cntnt style2">
+        <ul class="tag mb0">
+          
+            <li class="list-inline-item prop-card-tag prop-card-operation-tag">Alquiler</li>
+          
+          
+        </ul>
+      </div>
+      <div class="thmb_cntnt style3">
+        <ul class="icon mb0" style="cursor:pointer" onclick="fh_star_unstar_prop(event, 14401586)">
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaSi star-14401586" 
+              style="display:none!important">
+              <i class="fa fa-star" ></i>
+          </li>
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaNo"><i class="fa fa-star-o"></i></li>
+        </ul>
+        <span class="fp_price">
+          
+            <p>$800.000</p>
+          
+        </span>
+      </div>
+      
+    </div>
+    
+    <div class="details">      
+        <div class="type_and_code">
+          <p class="prop-card-red-text">Departamento</p>
+          <p class="">AAP14401586</p>
+        </div>
+        <h4>Departamento en Santa Fe</h4>
+        
+        <p class="card-address"><span class="flaticon-placeholder"></span> Angel Casanello al 1200</p>
+        <ul class="prop_details mb0">
+          
+            <li class="list-inline-item">Área total construida: 0 m²</li>
+          
+            <li class="list-inline-item">Ambientes: 6</li>
+          
+        </ul>          
+    </div>    
+  </div>
+</a>
+                </div>
+              
+            
+              
+                <div class="col-md-6 col-lg-6" prop-id="4642421">
+                    
+
+<a class="item" href="/p/4642421-Departamento-en-Alquiler-en-Sur-FRANCIA-al-1200">
+  <div class="feat_property home7 style4">
+    <div class="thumb mb0 ">      
+      <img class="img-whp" 
+            loading="lazy"
+            src="https://static.tokkobroker.com/pictures/4642421_96587143797879676633158472418370701773237134387351639211286495066808419396927.jpg" 
+            alt="Foto Departamento en Alquiler en Sur, Santa Fe FRANCIA al 1200" title="Foto Departamento en Alquiler en Sur, Santa Fe FRANCIA al 1200" 
+          />
+        
+      <div class="thmb_cntnt style2">
+        <ul class="tag mb0">
+          
+            <li class="list-inline-item prop-card-tag prop-card-operation-tag">Alquiler</li>
+          
+          
+        </ul>
+      </div>
+      <div class="thmb_cntnt style3">
+        <ul class="icon mb0" style="cursor:pointer" onclick="fh_star_unstar_prop(event, 4642421)">
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaSi star-4642421" 
+              style="display:none!important">
+              <i class="fa fa-star" ></i>
+          </li>
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaNo"><i class="fa fa-star-o"></i></li>
+        </ul>
+        <span class="fp_price">
+          
+            <p>$430.000</p>
+          
+        </span>
+      </div>
+      
+    </div>
+    
+    <div class="details">      
+        <div class="type_and_code">
+          <p class="prop-card-red-text">Departamento</p>
+          <p class="">AAP4642421</p>
+        </div>
+        <h4>Departamento - Sur</h4>
+        
+        <p class="card-address"><span class="flaticon-placeholder"></span> FRANCIA al 1200</p>
+        <ul class="prop_details mb0">
+          
+            <li class="list-inline-item">Área total construida: 0 m²</li>
+          
+            <li class="list-inline-item">Ambientes: 1</li>
+          
+        </ul>          
+    </div>    
+  </div>
+</a>
+                </div>
+              
+            
+              
+                <div class="col-md-6 col-lg-6" prop-id="8648384">
+                    
+
+<a class="item" href="/p/8648384-Local-en-Alquiler-en-Santa-Fe-SARMIENTO-al-5400">
+  <div class="feat_property home7 style4">
+    <div class="thumb mb0 ">      
+      <img class="img-whp" 
+            loading="lazy"
+            src="https://static.tokkobroker.com/pictures/8648384_49204680640435430064696710410420828457605296837799277145867983914287042268114.jpg" 
+            alt="Foto Local en Alquiler en Santa Fe, La Capital SARMIENTO al 5400" title="Foto Local en Alquiler en Santa Fe, La Capital SARMIENTO al 5400" 
+          />
+        
+      <div class="thmb_cntnt style2">
+        <ul class="tag mb0">
+          
+            <li class="list-inline-item prop-card-tag prop-card-operation-tag">Alquiler</li>
+          
+          
+        </ul>
+      </div>
+      <div class="thmb_cntnt style3">
+        <ul class="icon mb0" style="cursor:pointer" onclick="fh_star_unstar_prop(event, 8648384)">
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaSi star-8648384" 
+              style="display:none!important">
+              <i class="fa fa-star" ></i>
+          </li>
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaNo"><i class="fa fa-star-o"></i></li>
+        </ul>
+        <span class="fp_price">
+          
+            <p>$350.000</p>
+          
+        </span>
+      </div>
+      
+    </div>
+    
+    <div class="details">      
+        <div class="type_and_code">
+          <p class="prop-card-red-text">Local</p>
+          <p class="">ALO8648384</p>
+        </div>
+        <h4>Local en Santa Fe</h4>
+        
+        <p class="card-address"><span class="flaticon-placeholder"></span> SARMIENTO al 5400</p>
+        <ul class="prop_details mb0">
+          
+            <li class="list-inline-item">Área total construida: 0 m²</li>
+          
+            <li class="list-inline-item">Disposición: -</li>
+          
+        </ul>          
+    </div>    
+  </div>
+</a>
+                </div>
+              
+            
+              
+                <div class="col-md-6 col-lg-6" prop-id="7451418">
+                    
+
+<a class="item" href="/p/7451418-Local-en-Alquiler-en-Santa-Fe-AV-GRAL-PAZ---6200-LOCAL-2-al-6200">
+  <div class="feat_property home7 style4">
+    <div class="thumb mb0 ">      
+      <img class="img-whp" 
+            loading="lazy"
+            src="https://static.tokkobroker.com/pictures/7451418_82167726907546295791093377418587085813125141910742578850179316359310364834921.jpg" 
+            alt="Foto Local en Alquiler en Santa Fe, La Capital AV GRAL PAZ   6200 LOCAL 2 al 6200" title="Foto Local en Alquiler en Santa Fe, La Capital AV GRAL PAZ   6200 LOCAL 2 al 6200" 
+          />
+        
+      <div class="thmb_cntnt style2">
+        <ul class="tag mb0">
+          
+            <li class="list-inline-item prop-card-tag prop-card-operation-tag">Alquiler</li>
+          
+          
+        </ul>
+      </div>
+      <div class="thmb_cntnt style3">
+        <ul class="icon mb0" style="cursor:pointer" onclick="fh_star_unstar_prop(event, 7451418)">
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaSi star-7451418" 
+              style="display:none!important">
+              <i class="fa fa-star" ></i>
+          </li>
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaNo"><i class="fa fa-star-o"></i></li>
+        </ul>
+        <span class="fp_price">
+          
+            <p>$590.000</p>
+          
+        </span>
+      </div>
+      
+    </div>
+    
+    <div class="details">      
+        <div class="type_and_code">
+          <p class="prop-card-red-text">Local</p>
+          <p class="">ALO7451418</p>
+        </div>
+        <h4>AV GRAL PAZ   6200 LOCAL 2 al 6200</h4>
+        
+        <p class="card-address"><span class="flaticon-placeholder"></span> AV GRAL PAZ   6200 LOCAL 2 al 6200</p>
+        <ul class="prop_details mb0">
+          
+            <li class="list-inline-item">Área total construida: 0 m²</li>
+          
+            <li class="list-inline-item">Disposición: -</li>
+          
+        </ul>          
+    </div>    
+  </div>
+</a>
+                </div>
+              
+            
+              
+                <div class="col-md-6 col-lg-6" prop-id="5608458">
+                    
+
+<a class="item" href="/p/5608458-Terreno-en-Alquiler-en-Santa-Fe-Ruta-1-KM-0,1-SOBRE-RUTA">
+  <div class="feat_property home7 style4">
+    <div class="thumb mb0 ">      
+      <img class="img-whp" 
+            loading="lazy"
+            src="https://static.tokkobroker.com/pictures/5608458_110270947743758206164779298781755741248106595051790884806081226241577409157065.jpg" 
+            alt="Foto Terreno en Alquiler en Santa Fe, La Capital Ruta 1 KM 0,1 SOBRE RUTA" title="Foto Terreno en Alquiler en Santa Fe, La Capital Ruta 1 KM 0,1 SOBRE RUTA" 
+          />
+        
+      <div class="thmb_cntnt style2">
+        <ul class="tag mb0">
+          
+            <li class="list-inline-item prop-card-tag prop-card-operation-tag">Alquiler</li>
+          
+          
+        </ul>
+      </div>
+      <div class="thmb_cntnt style3">
+        <ul class="icon mb0" style="cursor:pointer" onclick="fh_star_unstar_prop(event, 5608458)">
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaSi star-5608458" 
+              style="display:none!important">
+              <i class="fa fa-star" ></i>
+          </li>
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaNo"><i class="fa fa-star-o"></i></li>
+        </ul>
+        <span class="fp_price">
+          
+            <p>$500.000</p>
+          
+        </span>
+      </div>
+      
+    </div>
+    
+    <div class="details">      
+        <div class="type_and_code">
+          <p class="prop-card-red-text">Terreno</p>
+          <p class="">ALA5608458</p>
+        </div>
+        <h4>Terreno con doble frente.</h4>
+        
+        <p class="card-address"><span class="flaticon-placeholder"></span> Ruta 1 KM 0,1 SOBRE RUTA</p>
+        <ul class="prop_details mb0">
+          
+            <li class="list-inline-item">Superficie total: 420.0 m²</li>
+          
+            <li class="list-inline-item">Orientación: -</li>
+          
+        </ul>          
+    </div>    
+  </div>
+</a>
+                </div>
+              
+            
+              
+                <div class="col-md-6 col-lg-6" prop-id="4451141">
+                    
+
+<a class="item" href="/p/4451141-Terreno-en-Alquiler-en-Santa-Fe-A-DEL-VALLE-al-8400">
+  <div class="feat_property home7 style4">
+    <div class="thumb mb0 ">      
+      <img class="img-whp" 
+            loading="lazy"
+            src="https://static.tokkobroker.com/pictures/67942206020372314551971934690934822981272224429865473979936453179590010478153.jpg" 
+            alt="Foto Terreno en Alquiler en Santa Fe, La Capital A DEL VALLE al 8400" title="Foto Terreno en Alquiler en Santa Fe, La Capital A DEL VALLE al 8400" 
+          />
+        
+      <div class="thmb_cntnt style2">
+        <ul class="tag mb0">
+          
+            <li class="list-inline-item prop-card-tag prop-card-operation-tag">Alquiler</li>
+          
+          
+        </ul>
+      </div>
+      <div class="thmb_cntnt style3">
+        <ul class="icon mb0" style="cursor:pointer" onclick="fh_star_unstar_prop(event, 4451141)">
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaSi star-4451141" 
+              style="display:none!important">
+              <i class="fa fa-star" ></i>
+          </li>
+          <li class="list-inline-item prop-card-tag resultadosB-favoritaNo"><i class="fa fa-star-o"></i></li>
+        </ul>
+        <span class="fp_price">
+          
+            <p>$700.000</p>
+          
+        </span>
+      </div>
+      
+    </div>
+    
+    <div class="details">      
+        <div class="type_and_code">
+          <p class="prop-card-red-text">Terreno</p>
+          <p class="">ALA4451141</p>
+        </div>
+        <h4>Terreno - Santa Fe</h4>
+        
+        <p class="card-address"><span class="flaticon-placeholder"></span> A DEL VALLE al 8400</p>
+        <ul class="prop_details mb0">
+          
+            <li class="list-inline-item">Superficie total: 1725.0 m²</li>
+          
+            <li class="list-inline-item">Orientación: -</li>
+          
+        </ul>          
+    </div>    
+  </div>
+</a>
+                </div>
+              
+                          
+          </div>
+          <div id="loading" class="bgc-f7 pt20 pb80" style="margin: 0;"><img src="https://static.tokkobroker.com/tfw/img/bx_loader.ee978a81e0c9.gif" width="50"></div>
+        
+        <div class="overlay-loading"></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<script nonce="aT0CaLEPzYiSrSjjJoMCTg">
+// cambiar display block por flex
+  $('#showMap').on('click', function(){
+    $('.row.layout-props').hide()
+    $('.sort-by-section').hide()
+    $('.row.layout-map').show();
+  })
+  $('#showCards').on('click', function(){
+    $('.row.layout-props').show()
+    $('.sort-by-section').show()
+    $('.row.layout-map').hide();
+  })
+
+  
+  /* New Map CustomCode */
+  "use strict";
+  var markers = {};
+  var open_window = null;
+
+  function gMapHome () {
+    if ($('.map-canvas').length) {
+      $('.map-canvas').each(function () {
+        // getting options from html 
+        var Self = $(this);
+        var mapName = Self.attr('id');
+        var mapLat = Self.data('map-lat');
+        var mapLng = Self.data('map-lng');
+        var bounds = new google.maps.LatLngBounds();
+        var mapZoom = Self.data('map-zoom');          
+      
+        if (!mapZoom) {
+          var mapZoom = 12;
+        };
+
+        // init map
+        var maxLat = Math.atan(Math.sinh(Math.PI)) * 180 / Math.PI;
+        var map;
+        map = new google.maps.Map(document.getElementById(mapName),{
+            scrollwheel: true,
+            minZoom:2,
+            center: {lat: -34.610, lng: -58.44},
+            restriction: {
+              latLngBounds: {north: maxLat, south: -maxLat, west:-180, east:180},
+              strictBounds: true,
+            },
+            zoom: mapZoom,
+            mapId: "RESULTS_MAP",
+            gestureHandling: "cooperative",
+        });
+        
+        let m_position;
+        
+                  
+                add_map_marker_with_card(map, -31.61881090187187, -60.692302002227784, '3683720')
+                
+                m_position = {lat: -31.61881090187187, lng: -60.692302002227784}
+                bounds.extend(m_position);
+            
+        
+                  
+                add_map_marker_with_card(map, -31.589841404, -60.6924231084, '4451141')
+                
+                m_position = {lat: -31.589841404, lng: -60.6924231084}
+                bounds.extend(m_position);
+            
+        
+                  
+                add_map_marker_with_card(map, -31.65940002281479, -60.718655112594604, '4642421')
+                
+                m_position = {lat: -31.65940002281479, lng: -60.718655112594604}
+                bounds.extend(m_position);
+            
+        
+                  
+                add_map_marker_with_card(map, -31.6380258255, -60.6256540441, '5608458')
+                
+                m_position = {lat: -31.6380258255, lng: -60.6256540441}
+                bounds.extend(m_position);
+            
+        
+                  
+                add_map_marker_with_card(map, -31.6138822, -60.6807337, '5725063')
+                
+                m_position = {lat: -31.6138822, lng: -60.6807337}
+                bounds.extend(m_position);
+            
+        
+                  
+                add_map_marker_with_card(map, -31.6259096, -60.6978699, '6383591')
+                
+                m_position = {lat: -31.6259096, lng: -60.6978699}
+                bounds.extend(m_position);
+            
+        
+                  
+                add_map_marker_with_card(map, -31.643207915446816, -60.703346692837535, '6430700')
+                
+                m_position = {lat: -31.643207915446816, lng: -60.703346692837535}
+                bounds.extend(m_position);
+            
+        
+                  
+                add_map_marker_with_card(map, -31.613833125, -60.6809344924, '7451418')
+                
+                m_position = {lat: -31.613833125, lng: -60.6809344924}
+                bounds.extend(m_position);
+            
+        
+                  
+                add_map_marker_with_card(map, -31.6199299, -60.6883491, '8648384')
+                
+                m_position = {lat: -31.6199299, lng: -60.6883491}
+                bounds.extend(m_position);
+            
+        
+                  
+                add_map_marker_with_card(map, -31.61229240529967, -60.68011936686477, '14401586')
+                
+                m_position = {lat: -31.61229240529967, lng: -60.68011936686477}
+                bounds.extend(m_position);
+            
+        
+                  
+                add_map_marker_with_card(map, -31.6427023, -60.7150956, '14988908')
+                
+                m_position = {lat: -31.6427023, lng: -60.7150956}
+                bounds.extend(m_position);
+            
+        
+                  
+                add_map_marker_with_card(map, -31.6067352, -60.68488989999999, '14999800')
+                
+                m_position = {lat: -31.6067352, lng: -60.68488989999999}
+                bounds.extend(m_position);
+            
+                   
+        
+        map.fitBounds(bounds);
+      });  
+    };
+  }
+
+
+  function add_map_marker_with_card(map, lat, long, prop_id){
+    
+    marker = new google.maps.marker.AdvancedMarkerElement({
+                  position: {lat: lat, lng: long},
+                  map: map,
+                  draggable: false,
+              })
+
+    markers[prop_id] = {'marker': marker, 'info': null};
+
+    google.maps.event.addListener(markers[prop_id].marker, 'click', function() {
+        if (open_window) { open_window.close();}
+        
+        if (!markers[prop_id].info) {
+            let loading_text = "Cargando...";
+            infoWindow = new google.maps.InfoWindow({
+                content:"<div style='height: auto; min-height:110px; min-width: 260px;' id='prop_tooltip_"+prop_id+"' class='map_view'><span>"+loading_text+"</span></div>"
+            });
+
+            var jqxhr = $.ajax('/infowindow_premium/'+prop_id)
+                .done(function(result) {
+                    $("#prop_tooltip_"+prop_id).html(result);
+                    markers[prop_id]['info'] = new google.maps.InfoWindow({
+                      content: result
+                    });
+                });
+            markers[prop_id]['info'] = infoWindow;
+        }
+        markers[prop_id].info.open(map, markers[prop_id].marker);
+        open_window = markers[prop_id].info;
+    });    
+  }
+</script>
+<script nonce="aT0CaLEPzYiSrSjjJoMCTg" src="https://maps.googleapis.com/maps/api/js?key=&callback=gMapHome&libraries=marker&loading=async"></script>
+            
+        
+    
+
+    </div>
+
+</div>
+
+<script nonce="aT0CaLEPzYiSrSjjJoMCTg">
+//Save operations searched by, to use in property_detail contact form
+let operations_searched_by = [2];
+let original_price_from = ""
+let original_price_to = "";
+
+let jsonObject = JSON.stringify(operations_searched_by);
+sessionStorage.setItem('operations_searched_by', jsonObject);
+
+jsonObject = JSON.stringify(original_price_from)
+sessionStorage.setItem('filter_price_from', jsonObject);
+jsonObject = JSON.stringify(original_price_to)
+sessionStorage.setItem('filter_price_to', jsonObject);
+
+let loaded_props_ids 
+
+
+must_get_next_page = true;
+loaded_props_ids = new Set(JSON.parse("[14999800, 6383591, 5725063, 14988908, 3683720, 6430700, 14401586, 4642421, 8648384, 7451418, 5608458, 4451141]"))
+
+
+is_loading = false;
+var current_page = 2;
+
+function get_next_page(){
+    if (must_get_next_page && !is_loading){
+        $("#loading").show();
+        is_loading = true;
+
+        var jqxhr = $.ajax(tfwListingUrl('operation\u003D2', {o: '2,2', p: current_page}))
+        .done(function(result){
+            if(result.indexOf("--NoMoreProperties--") != -1){
+                $("#loading").hide();
+                must_get_next_page = false;
+            }else{
+                if (must_get_next_page){
+                    $("#propiedades").append(result);
+                    $("#loading").hide();
+                    current_page = current_page+1;
+                    var newH = (600/800) * $(".resultados-list li").width();
+                    $(".prop-img").height( newH );
+                }
+            }
+            is_loading = false;
+        })
+    }
+}
+
+$(window).scroll(function(){
+       if($(this).scrollTop()+$(this).height()+800 >= $(document).height() && must_get_next_page && is_loading == false){
+           get_next_page();
+       }
+   });
+get_next_page();
+</script>
+
+
+
+
+  
+    
+
+
+
+
+<section class="footer_one" style="background-color: #24324a; color: #B2C0D9;">
+  <div class="container">
+    <div class="row">
+
+      <div class="col-sm-6 col-md-6 col-lg-3 col-xl-3 pr0">
+        <div class="footer_about_widget">
+          <div class="footer-logo-cont"><img src="https://static.tokkobroker.com/tfw_images/5912_ALICANDRO%20SRL/PNG%20blanco.png"></div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-6 col-lg-3 col-xl-3">
+        <div class="footer_contact_widget">
+          
+            <h4>Acerca de nosotros</h4>
+            <p>
+              <p>CORREDORES INMOBILIARIOS :</p><p><span style="font-family: Arimo, sans-serif; font-size: 18px;">ALICANDRO Patricia&nbsp; Matricula: 157</span></p><p><span style="font-family: Arimo, sans-serif; font-size: 18px;">BORGIA Martin Matricula : 377</span></p><p><span style="font-family: Arimo, sans-serif; font-size: 18px;"><br></span></p><p><span style="font-family: Arimo, sans-serif; font-size: 18px;"><br></span></p>            
+            </p>
+          
+          
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-6 col-lg-3 col-xl-3">
+        <div class="footer_contact_widget">
+          
+          <h4>Contacto</h4>
+          <ul class="list-unstyled">
+             
+              <li>
+                <a href="mailto:info@alicandro.com.ar" rel="nofollow">
+                  info@alicandro.com.ar
+                </a>
+              </li>
+            
+            
+                <li><p>Av. GENERAL PAZ 5825 - SANTA FE</p></li>
+            
+             
+            <li><a href="tel:(0342) 4607004">
+              (0342) 4607004
+            </a></li>
+            
+            
+              <li><a href="https://api.whatsapp.com/send?phone=5493425559064&text=Me%20gustar%C3%ADa%20contactar" target="_blank">
+                +5493425559064
+              </a></li>
+          
+          </ul>  
+                
+          
+        </div>
+        
+      </div>
+      <div class="col-sm-6 col-md-6 col-lg-3 col-xl-3">
+        <div class="footer_social_widget">
+          
+            <h4>Seguinos</h4>
+            <ul class="mb30">
+              
+                <li class="list-inline-item">
+                  <a href="https://www.facebook.com/alicandroinmobiliara" target="_blank" style="color: #B2C0D9;">
+                    <i class="fa fa-facebook"></i>
+                  </a>
+                </li>
+              
+              
+              
+                <li class="list-inline-item">
+                  <a href="inmobiliaria.alicandrosrl" target="_blank" style="color: #B2C0D9;">
+                    <i class="fa fa-instagram"></i>
+                  </a>
+                </li>
+              
+              
+
+              
+
+              
+
+              
+
+            </ul>
+          
+          
+          
+            <h4>Asociados con</h4>
+            <div class="footer_asociated">                 
+                
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                
+                  
+                    
+                  
+                
+                  
+                    
+                  
+                
+                  
+                    
+                  
+                    
+                  
+                
+                  
+                    
+                  
+                
+                  
+                    
+                  
+                    
+                  
+                
+            </div>
+                  
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Disclaimer -->
+<section class="footer_disclaimer_area pt0 pb40" style="background-color: #24324a; color: #B2C0D9;">
+  <div class="container">
+    <div class="row footer_disclaimer pl15 pr15">
+      <p>Todas las medidas enunciadas son meramente orientativas, las medidas exactas serán las que se expresen en el respectivo título de propiedad de cada inmueble. Todas las fotos, imagenes y videos son meramente ilustrativos y no contractuales. Los precios enunciados son meramente orientativos y no contractuales.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Copyright info -->
+<section class="footer_copyright pt40 pb40" style="background-color: #24324a; color: #B2C0D9;">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-6 col-xl-6 pl0">     
+        <div class="copyright-widget" style="display: inline-block;">
+          <p>© 2026 ALICANDRO SRL.</p>
+        </div>
+        
+      </div>
+      <div class="col-lg-6 col-xl-6">
+        <div class="copyright-widget text-right">
+          <a href="https://www.tokkobroker.com/crm-sistema-inmobiliario?n=ALICANDRO SRL" target="_blank" alt="Software Inmobiliario Tokko Broker">Software inmobiliario - Tokko Broker</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+  
+
+
+
+<!-- close wrapper -->
+</div>
+
+
+
+
+<script nonce="aT0CaLEPzYiSrSjjJoMCTg" defer type="text/javascript" src="https://static.tokkobroker.com/tfw/js/ace-responsive-menu.0fbd082bfabe.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.vercel/
+# copia local de los datos para desarrollo y para el primer deploy (en producción se leen de GitHub)
+public/datos/
+
+.vercel
+.env*

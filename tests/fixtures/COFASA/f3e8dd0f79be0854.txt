@@ -1,0 +1,195 @@
+
+
+
+
+
+
+
+
+    
+        
+
+
+       <li prop-id="3842248">
+              <a href="/p/3842248-Departamento-en-Alquiler-en-San-Justo-URQUIZA-2485--2º-D.5-¡¡¡-PROMOCION-PRIMEROS-2-MESES-$300.000!!!">
+                <div class="prop-img">
+                
+                <div class="detalleColor resultadosB-favoritaSi animated bounceIn star-3842248" ><i class="fa fa-star" ></i></div>
+                <div class="resultadosB-favoritaNo animated fadeInUp"><i class="fa fa-star-o"></i></div>
+                <div class="prop-data"><div>51 m²</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/suptotalconst.6dc67aaa9732.png"></div><div class="prop-data2"><div>3</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/ambientes.293a107dbbca.png"></div>
+                <div class="prop-img-bg animated fadeIn "><div class="ver-ficha-box animated fadeInUp">VER DETALLES</div></div><img class="dest-img" src="https://static.tokkobroker.com/w_pics/392083842248_1096172281986604883792856187061241684874322999688376242912859661269323610330.jpg" alt="Foto Departamento en Alquiler en San Justo, San Justo URQUIZA 2485  2º D.5 ¡¡¡ PROMOCION PRIMEROS 2 MESES $300.000!!!" title="Foto Departamento en Alquiler en San Justo, San Justo URQUIZA 2485  2º D.5 ¡¡¡ PROMOCION PRIMEROS 2 MESES $300.000!!!"/></div>
+
+                <div class="prop-desc">
+                    <div class="prop-desc-tipo-ub">Departamento en Alquiler   en San Justo, San Justo</div>
+                    <div class="prop-desc-dir">URQUIZA 2485  2º D.5 ¡¡¡ PROMOCION PRIMEROS 2 MESES $300.000!!!</div>
+                </div>
+</a>
+                <div class="prop-valor-nro" style="cursor:pointer" onclick="star_unstar_prop(3842248)">
+                    $350.000
+                    <div class="codref detalleColorText">GF 17</div>
+                    <div class="detalleColor resultadosB-interesa animated fadeInUp">
+                        <i class="fa fa-star"></i> +/- Favorito
+                    </div>
+                </div>
+            </li>
+
+       <li prop-id="10335456">
+              <a href="/p/10335456-Casa-en-Alquiler-en-San-Justo-Gdor-Cabal-2563-¡¡¡BAJO-DE-PRECIOOOO!!!">
+                <div class="prop-img">
+                
+                <div class="detalleColor resultadosB-favoritaSi animated bounceIn star-10335456" ><i class="fa fa-star" ></i></div>
+                <div class="resultadosB-favoritaNo animated fadeInUp"><i class="fa fa-star-o"></i></div>
+                <div class="prop-data"><div>0 m²</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/suptotalconst.6dc67aaa9732.png"></div><div class="prop-data2"><div>3</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/dormitorios.37b1923375d9.png"></div>
+                <div class="prop-img-bg animated fadeIn "><div class="ver-ficha-box animated fadeInUp">VER DETALLES</div></div><img class="dest-img" src="https://static.tokkobroker.com/w_pics/10335456_97492687563783075689062491332553499681213940971339210290855210976948871573550.jpg" alt="Foto Casa en Alquiler en San Justo, San Justo Gdor Cabal 2563 ¡¡¡BAJO DE PRECIOOOO!!!" title="Foto Casa en Alquiler en San Justo, San Justo Gdor Cabal 2563 ¡¡¡BAJO DE PRECIOOOO!!!"/></div>
+
+                <div class="prop-desc">
+                    <div class="prop-desc-tipo-ub">Casa en Alquiler   en San Justo, San Justo</div>
+                    <div class="prop-desc-dir">Gdor Cabal 2563 ¡¡¡BAJO DE PRECIOOOO!!!</div>
+                </div>
+</a>
+                <div class="prop-valor-nro" style="cursor:pointer" onclick="star_unstar_prop(10335456)">
+                    $800.000
+                    <div class="codref detalleColorText">GF 18</div>
+                    <div class="detalleColor resultadosB-interesa animated fadeInUp">
+                        <i class="fa fa-star"></i> +/- Favorito
+                    </div>
+                </div>
+            </li>
+
+       <li prop-id="13728993">
+              <a href="/p/13728993-Cochera-en-Alquiler-en-Santa-Fe-Francia-2357---Cochera-en-alquiler">
+                <div class="prop-img">
+                
+                <div class="detalleColor resultadosB-favoritaSi animated bounceIn star-13728993" ><i class="fa fa-star" ></i></div>
+                <div class="resultadosB-favoritaNo animated fadeInUp"><i class="fa fa-star-o"></i></div>
+                <div class="prop-data"><div>12 m²</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/supcubierta.5c8efabba174.png"></div><div class="prop-data2"><div>$ 30.000</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/expensas.15322d0bc5f3.png"></div>
+                <div class="prop-img-bg animated fadeIn "><div class="ver-ficha-box animated fadeInUp">VER DETALLES</div></div><img class="dest-img" src="https://static.tokkobroker.com/w_pics/13728993_18495529329002477180358454458508626635201058771942110708572636684495351239853.jpg" alt="Foto Cochera en Alquiler en Santa Fe, La Capital Francia 2357 - Cochera en alquiler" title="Foto Cochera en Alquiler en Santa Fe, La Capital Francia 2357 - Cochera en alquiler"/></div>
+
+                <div class="prop-desc">
+                    <div class="prop-desc-tipo-ub">Cochera en Alquiler   en Santa Fe, La Capital</div>
+                    <div class="prop-desc-dir">Francia 2357 - Cochera en alquiler</div>
+                </div>
+</a>
+                <div class="prop-valor-nro" style="cursor:pointer" onclick="star_unstar_prop(13728993)">
+                    $95.000
+                    <div class="codref detalleColorText">A MD 156</div>
+                    <div class="detalleColor resultadosB-interesa animated fadeInUp">
+                        <i class="fa fa-star"></i> +/- Favorito
+                    </div>
+                </div>
+            </li>
+
+       <li prop-id="13113660">
+              <a href="/p/13113660-Galpón-en-Alquiler-en-San-Justo-Bv.-R.-Saenz-Peña-2031">
+                <div class="prop-img">
+                
+                <div class="detalleColor resultadosB-favoritaSi animated bounceIn star-13113660" ><i class="fa fa-star" ></i></div>
+                <div class="resultadosB-favoritaNo animated fadeInUp"><i class="fa fa-star-o"></i></div>
+                <div class="prop-data"><div>153 m²</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/suptotalconst.6dc67aaa9732.png"></div><div class="prop-data2"><div>-</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/dormitorios.37b1923375d9.png"></div>
+                <div class="prop-img-bg animated fadeIn "><div class="ver-ficha-box animated fadeInUp">VER DETALLES</div></div><img class="dest-img" src="https://static.tokkobroker.com/w_pics/13113660_25762371382466094874449415605571182119692755465551395058919113678916239451436.jpg" alt="Foto Galpón en Alquiler en San Justo, San Justo Bv. R. Saenz Peña 2031" title="Foto Galpón en Alquiler en San Justo, San Justo Bv. R. Saenz Peña 2031"/></div>
+
+                <div class="prop-desc">
+                    <div class="prop-desc-tipo-ub">Galpón en Alquiler   en San Justo, San Justo</div>
+                    <div class="prop-desc-dir">Bv. R. Saenz Peña 2031</div>
+                </div>
+</a>
+                <div class="prop-valor-nro" style="cursor:pointer" onclick="star_unstar_prop(13113660)">
+                    $450.000
+                    <div class="codref detalleColorText">GF 22</div>
+                    <div class="detalleColor resultadosB-interesa animated fadeInUp">
+                        <i class="fa fa-star"></i> +/- Favorito
+                    </div>
+                </div>
+            </li>
+
+       <li prop-id="7052412">
+              <a href="/p/7052412-Departamento-en-Alquiler-en-San-Justo-CABAL-2555-2º-U.17">
+                <div class="prop-img">
+                
+                <div class="detalleColor resultadosB-favoritaSi animated bounceIn star-7052412" ><i class="fa fa-star" ></i></div>
+                <div class="resultadosB-favoritaNo animated fadeInUp"><i class="fa fa-star-o"></i></div>
+                <div class="prop-data"><div>0 m²</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/suptotalconst.6dc67aaa9732.png"></div><div class="prop-data2"><div>2</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/ambientes.293a107dbbca.png"></div>
+                <div class="prop-img-bg animated fadeIn "><div class="ver-ficha-box animated fadeInUp">VER DETALLES</div></div><img class="dest-img" src="https://static.tokkobroker.com/w_pics/392087052412_47750599350255121819411246583492393402902662716476968857056687793438777016202.jpg" alt="Foto Departamento en Alquiler en San Justo, San Justo CABAL 2555 2º U.17" title="Foto Departamento en Alquiler en San Justo, San Justo CABAL 2555 2º U.17"/></div>
+
+                <div class="prop-desc">
+                    <div class="prop-desc-tipo-ub">Departamento en Alquiler   en San Justo, San Justo</div>
+                    <div class="prop-desc-dir">CABAL 2555 2º U.17</div>
+                </div>
+</a>
+                <div class="prop-valor-nro" style="cursor:pointer" onclick="star_unstar_prop(7052412)">
+                    $440.000
+                    <div class="codref detalleColorText">GF 20</div>
+                    <div class="detalleColor resultadosB-interesa animated fadeInUp">
+                        <i class="fa fa-star"></i> +/- Favorito
+                    </div>
+                </div>
+            </li>
+
+       <li prop-id="8506298">
+              <a href="/p/8506298-Local-en-Alquiler-en-San-Justo-AVENIDA-9-DE-JULIO-2359">
+                <div class="prop-img">
+                
+                <div class="detalleColor resultadosB-favoritaSi animated bounceIn star-8506298" ><i class="fa fa-star" ></i></div>
+                <div class="resultadosB-favoritaNo animated fadeInUp"><i class="fa fa-star-o"></i></div>
+                <div class="prop-data"><div>0 m²</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/suptotalconst.6dc67aaa9732.png"></div><div class="prop-data2"><div>-</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/disposicion.08d661c89399.png"></div>
+                <div class="prop-img-bg animated fadeIn "><div class="ver-ficha-box animated fadeInUp">VER DETALLES</div></div><img class="dest-img" src="https://static.tokkobroker.com/w_pics/392088506298_638610125163278575273416512744071457528974230119132791462559824883970442359.jpg" alt="Foto Local en Alquiler en San Justo, San Justo AVENIDA 9 DE JULIO 2359" title="Foto Local en Alquiler en San Justo, San Justo AVENIDA 9 DE JULIO 2359"/></div>
+
+                <div class="prop-desc">
+                    <div class="prop-desc-tipo-ub">Local en Alquiler   en San Justo, San Justo</div>
+                    <div class="prop-desc-dir">AVENIDA 9 DE JULIO 2359</div>
+                </div>
+</a>
+                <div class="prop-valor-nro" style="cursor:pointer" onclick="star_unstar_prop(8506298)">
+                    $800.000
+                    <div class="codref detalleColorText">GF 11</div>
+                    <div class="detalleColor resultadosB-interesa animated fadeInUp">
+                        <i class="fa fa-star"></i> +/- Favorito
+                    </div>
+                </div>
+            </li>
+
+       <li prop-id="12432213">
+              <a href="/p/12432213-Local-en-Alquiler-en-San-Justo-9-de-julio-2351">
+                <div class="prop-img">
+                
+                <div class="detalleColor resultadosB-favoritaSi animated bounceIn star-12432213" ><i class="fa fa-star" ></i></div>
+                <div class="resultadosB-favoritaNo animated fadeInUp"><i class="fa fa-star-o"></i></div>
+                <div class="prop-data"><div>0 m²</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/suptotalconst.6dc67aaa9732.png"></div><div class="prop-data2"><div>-</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/disposicion.08d661c89399.png"></div>
+                <div class="prop-img-bg animated fadeIn "><div class="ver-ficha-box animated fadeInUp">VER DETALLES</div></div><img class="dest-img" src="https://static.tokkobroker.com/w_pics/12432213_79367047616677991622413420081897826819115412293224090726326484632336384481913.jpg" alt="Foto Local en Alquiler en San Justo, San Justo 9 de julio 2351" title="Foto Local en Alquiler en San Justo, San Justo 9 de julio 2351"/></div>
+
+                <div class="prop-desc">
+                    <div class="prop-desc-tipo-ub">Local en Alquiler   en San Justo, San Justo</div>
+                    <div class="prop-desc-dir">9 de julio 2351</div>
+                </div>
+</a>
+                <div class="prop-valor-nro" style="cursor:pointer" onclick="star_unstar_prop(12432213)">
+                    $500.000
+                    <div class="codref detalleColorText">GF 19</div>
+                    <div class="detalleColor resultadosB-interesa animated fadeInUp">
+                        <i class="fa fa-star"></i> +/- Favorito
+                    </div>
+                </div>
+            </li>
+
+
+
+    
+
+
+<script nonce="8e2_RTSzqOgvI46PAPPNbA">
+    $(document).ready(function(){
+    const new_props_ids = JSON.parse("[3842248, 10335456, 13728993, 13113660, 7052412, 8506298, 12432213]")
+    const intersection = Array.from(loaded_props_ids).filter(num => new_props_ids.includes(num));
+    
+    if(intersection.length > 0){
+        intersection.forEach(id => {
+            document.querySelectorAll(`[prop-id='${id}']`)
+            .forEach(el => el.classList.add("hidden")) 
+            document.querySelector(`[prop-id='${id}']`).classList.remove("hidden")            
+        });
+    }
+    loaded_props_ids = new Set([...loaded_props_ids, ...new_props_ids])
+    })
+    
+</script>
+

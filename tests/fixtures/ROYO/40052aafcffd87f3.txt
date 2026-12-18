@@ -1,0 +1,310 @@
+
+
+
+
+
+
+
+
+    
+        
+
+
+       <li prop-id="6324484">
+              <a href="/p/6324484-Cochera-en-Alquiler-en-Candioti-Sur-Ituzaingo-1142">
+                <div class="prop-img">
+                
+                <div class="detalleColor resultadosB-favoritaSi animated bounceIn star-6324484" ><i class="fa fa-star" ></i></div>
+                <div class="resultadosB-favoritaNo animated fadeInUp"><i class="fa fa-star-o"></i></div>
+                <div class="prop-data"><div>8 m²</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/supcubierta.5c8efabba174.png"></div><div class="prop-data2"><div>$ 10.000</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/expensas.15322d0bc5f3.png"></div>
+                <div class="prop-img-bg animated fadeIn "><div class="ver-ficha-box animated fadeInUp">VER DETALLES</div></div><img class="dest-img" src="https://static.tokkobroker.com/pictures/6324484_84183667723472768569604456402241158694886352974411947300003238072412826552102.jpg" alt="Foto Cochera en Alquiler en Candioti Sur, Santa Fe Ituzaingo 1142" title="Foto Cochera en Alquiler en Candioti Sur, Santa Fe Ituzaingo 1142"/></div>
+
+                <div class="prop-desc">
+                    <div class="prop-desc-tipo-ub">Cochera en Alquiler   en Candioti Sur, Santa Fe</div>
+                    <div class="prop-desc-dir">Ituzaingo 1142</div>
+                </div>
+</a>
+                <div class="prop-valor-nro" style="cursor:pointer" onclick="star_unstar_prop(6324484)">
+                    $80.000
+                    <div class="codref detalleColorText">RGA6324484</div>
+                    <div class="detalleColor resultadosB-interesa animated fadeInUp">
+                        <i class="fa fa-star"></i> +/- Favorito
+                    </div>
+                </div>
+            </li>
+
+       <li prop-id="13220271">
+              <a href="/p/13220271-Local-en-Alquiler-en-Centro-Francia-2276">
+                <div class="prop-img">
+                
+                <div class="detalleColor resultadosB-favoritaSi animated bounceIn star-13220271" ><i class="fa fa-star" ></i></div>
+                <div class="resultadosB-favoritaNo animated fadeInUp"><i class="fa fa-star-o"></i></div>
+                <div class="prop-data"><div>31 m²</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/suptotalconst.6dc67aaa9732.png"></div><div class="prop-data2"><div>-</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/disposicion.08d661c89399.png"></div>
+                <div class="prop-img-bg animated fadeIn "><div class="ver-ficha-box animated fadeInUp">VER DETALLES</div></div><img class="dest-img" src="https://static.tokkobroker.com/pictures/13220271_114789966561337022590577961070056902175496115270199079595550986614363501711900.jpg" alt="Foto Local en Alquiler en Centro, Santa Fe Francia 2276" title="Foto Local en Alquiler en Centro, Santa Fe Francia 2276"/></div>
+
+                <div class="prop-desc">
+                    <div class="prop-desc-tipo-ub">Local en Alquiler   en Centro, Santa Fe</div>
+                    <div class="prop-desc-dir">Francia 2276</div>
+                </div>
+</a>
+                <div class="prop-valor-nro" style="cursor:pointer" onclick="star_unstar_prop(13220271)">
+                    $400.000
+                    <div class="codref detalleColorText">RLO13220271</div>
+                    <div class="detalleColor resultadosB-interesa animated fadeInUp">
+                        <i class="fa fa-star"></i> +/- Favorito
+                    </div>
+                </div>
+            </li>
+
+       <li prop-id="2158872">
+              <a href="/p/2158872-Departamento-en-Alquiler-en-Centro-9-de-julio-1937--Piso-2--Depto-B">
+                <div class="prop-img">
+                
+                <div class="detalleColor resultadosB-favoritaSi animated bounceIn star-2158872" ><i class="fa fa-star" ></i></div>
+                <div class="resultadosB-favoritaNo animated fadeInUp"><i class="fa fa-star-o"></i></div>
+                <div class="prop-data"><div>60 m²</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/suptotalconst.6dc67aaa9732.png"></div><div class="prop-data2"><div>4</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/ambientes.293a107dbbca.png"></div>
+                <div class="prop-img-bg animated fadeIn "><div class="ver-ficha-box animated fadeInUp">VER DETALLES</div></div><img class="dest-img" src="https://static.tokkobroker.com/pictures/2158872_53789570283643285833101981901557692359402824266765736974302369868013061394792.jpg" alt="Foto Departamento en Alquiler en Centro, Santa Fe 9 de julio 1937  Piso 2  Depto B" title="Foto Departamento en Alquiler en Centro, Santa Fe 9 de julio 1937  Piso 2  Depto B"/></div>
+
+                <div class="prop-desc">
+                    <div class="prop-desc-tipo-ub">Departamento en Alquiler   en Centro, Santa Fe</div>
+                    <div class="prop-desc-dir">9 de julio 1937  Piso 2  Depto B</div>
+                </div>
+</a>
+                <div class="prop-valor-nro" style="cursor:pointer" onclick="star_unstar_prop(2158872)">
+                    $790.000
+                    <div class="codref detalleColorText">RAP2158872</div>
+                    <div class="detalleColor resultadosB-interesa animated fadeInUp">
+                        <i class="fa fa-star"></i> +/- Favorito
+                    </div>
+                </div>
+            </li>
+
+       <li prop-id="3323003">
+              <a href="/p/3323003-Departamento-en-Alquiler-en-Candioti-Sur-Ituzaingo-1392---Piso-2---Dpto-C">
+                <div class="prop-img">
+                
+                <div class="detalleColor resultadosB-favoritaSi animated bounceIn star-3323003" ><i class="fa fa-star" ></i></div>
+                <div class="resultadosB-favoritaNo animated fadeInUp"><i class="fa fa-star-o"></i></div>
+                <div class="prop-data"><div>65 m²</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/suptotalconst.6dc67aaa9732.png"></div><div class="prop-data2"><div>4</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/ambientes.293a107dbbca.png"></div>
+                <div class="prop-img-bg animated fadeIn "><div class="ver-ficha-box animated fadeInUp">VER DETALLES</div></div><img class="dest-img" src="https://static.tokkobroker.com/pictures/3323003_72811507962482835940190274966289512061907956563969067729642664341377549551808.jpg" alt="Foto Departamento en Alquiler en Candioti Sur, Santa Fe Ituzaingo 1392 - Piso 2 - Dpto C" title="Foto Departamento en Alquiler en Candioti Sur, Santa Fe Ituzaingo 1392 - Piso 2 - Dpto C"/></div>
+
+                <div class="prop-desc">
+                    <div class="prop-desc-tipo-ub">Departamento en Alquiler   en Candioti Sur, Santa Fe</div>
+                    <div class="prop-desc-dir">Ituzaingo 1392 - Piso 2 - Dpto C</div>
+                </div>
+</a>
+                <div class="prop-valor-nro" style="cursor:pointer" onclick="star_unstar_prop(3323003)">
+                    $800.000
+                    <div class="codref detalleColorText">RAP3323003</div>
+                    <div class="detalleColor resultadosB-interesa animated fadeInUp">
+                        <i class="fa fa-star"></i> +/- Favorito
+                    </div>
+                </div>
+            </li>
+
+       <li prop-id="2196111">
+              <a href="/p/2196111-Departamento-en-Alquiler-en-Sur-Av-Freyre-1041---Piso-1---Depto-2">
+                <div class="prop-img">
+                
+                <div class="detalleColor resultadosB-favoritaSi animated bounceIn star-2196111" ><i class="fa fa-star" ></i></div>
+                <div class="resultadosB-favoritaNo animated fadeInUp"><i class="fa fa-star-o"></i></div>
+                <div class="prop-data"><div>38 m²</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/suptotalconst.6dc67aaa9732.png"></div><div class="prop-data2"><div>2</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/ambientes.293a107dbbca.png"></div>
+                <div class="prop-img-bg animated fadeIn "><div class="ver-ficha-box animated fadeInUp">VER DETALLES</div></div><img class="dest-img" src="https://static.tokkobroker.com/pictures/69658141092059259462541196976062753042580654308744792139512874450319941962284.jpg" alt="Foto Departamento en Alquiler en Sur, Santa Fe Av Freyre 1041 - Piso 1 - Depto 2" title="Foto Departamento en Alquiler en Sur, Santa Fe Av Freyre 1041 - Piso 1 - Depto 2"/></div>
+
+                <div class="prop-desc">
+                    <div class="prop-desc-tipo-ub">Departamento en Alquiler   en Sur, Santa Fe</div>
+                    <div class="prop-desc-dir">Av Freyre 1041 - Piso 1 - Depto 2</div>
+                </div>
+</a>
+                <div class="prop-valor-nro" style="cursor:pointer" onclick="star_unstar_prop(2196111)">
+                    $370.000
+                    <div class="codref detalleColorText">RAP2196111</div>
+                    <div class="detalleColor resultadosB-interesa animated fadeInUp">
+                        <i class="fa fa-star"></i> +/- Favorito
+                    </div>
+                </div>
+            </li>
+
+       <li prop-id="7178554">
+              <a href="/p/7178554-Local-en-Alquiler-en-Candioti-Sur-Mitre-3370---Local-Comercial-PB">
+                <div class="prop-img">
+                
+                <div class="detalleColor resultadosB-favoritaSi animated bounceIn star-7178554" ><i class="fa fa-star" ></i></div>
+                <div class="resultadosB-favoritaNo animated fadeInUp"><i class="fa fa-star-o"></i></div>
+                <div class="prop-data"><div>200.28 m²</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/suptotalconst.6dc67aaa9732.png"></div><div class="prop-data2"><div>-</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/disposicion.08d661c89399.png"></div>
+                <div class="prop-img-bg animated fadeIn "><div class="ver-ficha-box animated fadeInUp">VER DETALLES</div></div><img class="dest-img" src="https://static.tokkobroker.com/pictures/7178554_45073028100290459142262629678994702664995139957338674819785544410846807613600.jpg" alt="Foto Local en Alquiler en Candioti Sur, Santa Fe Mitre 3370 - Local Comercial PB" title="Foto Local en Alquiler en Candioti Sur, Santa Fe Mitre 3370 - Local Comercial PB"/></div>
+
+                <div class="prop-desc">
+                    <div class="prop-desc-tipo-ub">Local en Alquiler   en Candioti Sur, Santa Fe</div>
+                    <div class="prop-desc-dir">Mitre 3370 - Local Comercial PB</div>
+                </div>
+</a>
+                <div class="prop-valor-nro" style="cursor:pointer" onclick="star_unstar_prop(7178554)">
+                    $3.600.000
+                    <div class="codref detalleColorText">RBU65297 LO7178554</div>
+                    <div class="detalleColor resultadosB-interesa animated fadeInUp">
+                        <i class="fa fa-star"></i> +/- Favorito
+                    </div>
+                </div>
+            </li>
+
+       <li prop-id="13194242">
+              <a href="/p/13194242-Local-en-Alquiler-en-Centro-Mendoza-3343">
+                <div class="prop-img">
+                
+                <div class="detalleColor resultadosB-favoritaSi animated bounceIn star-13194242" ><i class="fa fa-star" ></i></div>
+                <div class="resultadosB-favoritaNo animated fadeInUp"><i class="fa fa-star-o"></i></div>
+                <div class="prop-data"><div>610 m²</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/suptotalconst.6dc67aaa9732.png"></div><div class="prop-data2"><div>-</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/disposicion.08d661c89399.png"></div>
+                <div class="prop-img-bg animated fadeIn "><div class="ver-ficha-box animated fadeInUp">VER DETALLES</div></div><img class="dest-img" src="https://static.tokkobroker.com/pictures/13194242_26559064471980632541159592877414356818095733964345698269463274832451583081551.jpg" alt="Foto Local en Alquiler en Centro, Santa Fe Mendoza 3343" title="Foto Local en Alquiler en Centro, Santa Fe Mendoza 3343"/></div>
+
+                <div class="prop-desc">
+                    <div class="prop-desc-tipo-ub">Local en Alquiler   en Centro, Santa Fe</div>
+                    <div class="prop-desc-dir">Mendoza 3343</div>
+                </div>
+</a>
+                <div class="prop-valor-nro" style="cursor:pointer" onclick="star_unstar_prop(13194242)">
+                    $6.000.000
+                    <div class="codref detalleColorText">RLO13194242</div>
+                    <div class="detalleColor resultadosB-interesa animated fadeInUp">
+                        <i class="fa fa-star"></i> +/- Favorito
+                    </div>
+                </div>
+            </li>
+
+       <li prop-id="2473670">
+              <a href="/p/2473670-Cochera-en-Alquiler-en-Centro-9-de-julio-2735-Cocheras-semicubiertas-(disponible-Nro-18)">
+                <div class="prop-img">
+                
+                <div class="detalleColor resultadosB-favoritaSi animated bounceIn star-2473670" ><i class="fa fa-star" ></i></div>
+                <div class="resultadosB-favoritaNo animated fadeInUp"><i class="fa fa-star-o"></i></div>
+                <div class="prop-data"><div>15 m²</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/supcubierta.5c8efabba174.png"></div><div class="prop-data2"><div>$ 32.000</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/expensas.15322d0bc5f3.png"></div>
+                <div class="prop-img-bg animated fadeIn "><div class="ver-ficha-box animated fadeInUp">VER DETALLES</div></div><img class="dest-img" src="https://static.tokkobroker.com/pictures/56372432194944499985140824614119965049158390403012703477278962919852869393749.jpg" alt="Foto Cochera en Alquiler en Centro, Santa Fe 9 de julio 2735 Cocheras semicubiertas (disponible Nro 18)" title="Foto Cochera en Alquiler en Centro, Santa Fe 9 de julio 2735 Cocheras semicubiertas (disponible Nro 18)"/></div>
+
+                <div class="prop-desc">
+                    <div class="prop-desc-tipo-ub">Cochera en Alquiler   en Centro, Santa Fe</div>
+                    <div class="prop-desc-dir">9 de julio 2735 Cocheras semicubiertas (disponible Nro 18)</div>
+                </div>
+</a>
+                <div class="prop-valor-nro" style="cursor:pointer" onclick="star_unstar_prop(2473670)">
+                    $110.000
+                    <div class="codref detalleColorText">RGA2473670</div>
+                    <div class="detalleColor resultadosB-interesa animated fadeInUp">
+                        <i class="fa fa-star"></i> +/- Favorito
+                    </div>
+                </div>
+            </li>
+
+       <li prop-id="7487665">
+              <a href="/p/7487665-Cochera-en-Alquiler-en-Santa-Fe-san-jerónimo-3058">
+                <div class="prop-img">
+                
+                <div class="detalleColor resultadosB-favoritaSi animated bounceIn star-7487665" ><i class="fa fa-star" ></i></div>
+                <div class="resultadosB-favoritaNo animated fadeInUp"><i class="fa fa-star-o"></i></div>
+                <div class="prop-data"><div>0 m²</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/supcubierta.5c8efabba174.png"></div><div class="prop-data2"><div>$ -</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/expensas.15322d0bc5f3.png"></div>
+                <div class="prop-img-bg animated fadeIn "><div class="ver-ficha-box animated fadeInUp">VER DETALLES</div></div><img class="dest-img" src="https://static.tokkobroker.com/pictures/7487665_74733062342454482433129967546851125292264401749147068508669068878415389516847.jpg" alt="Foto Cochera en Alquiler en Santa Fe, La Capital san jerónimo 3058" title="Foto Cochera en Alquiler en Santa Fe, La Capital san jerónimo 3058"/></div>
+
+                <div class="prop-desc">
+                    <div class="prop-desc-tipo-ub">Cochera en Alquiler   en Santa Fe, La Capital</div>
+                    <div class="prop-desc-dir">san jerónimo 3058</div>
+                </div>
+</a>
+                <div class="prop-valor-nro" style="cursor:pointer" onclick="star_unstar_prop(7487665)">
+                    $80.000
+                    <div class="codref detalleColorText">RGA7487665</div>
+                    <div class="detalleColor resultadosB-interesa animated fadeInUp">
+                        <i class="fa fa-star"></i> +/- Favorito
+                    </div>
+                </div>
+            </li>
+
+       <li prop-id="3715615">
+              <a href="/p/3715615-Departamento-en-Alquiler-en-Centro-Monseñor-Zaspe-3477---P.A.---Dpto-4">
+                <div class="prop-img">
+                
+                <div class="detalleColor resultadosB-favoritaSi animated bounceIn star-3715615" ><i class="fa fa-star" ></i></div>
+                <div class="resultadosB-favoritaNo animated fadeInUp"><i class="fa fa-star-o"></i></div>
+                <div class="prop-data"><div>37 m²</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/suptotalconst.6dc67aaa9732.png"></div><div class="prop-data2"><div>2</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/ambientes.293a107dbbca.png"></div>
+                <div class="prop-img-bg animated fadeIn "><div class="ver-ficha-box animated fadeInUp">VER DETALLES</div></div><img class="dest-img" src="https://static.tokkobroker.com/pictures/90304752818817319286142883640012919975677622991737702519380643873084315054544.jpg" alt="Foto Departamento en Alquiler en Centro, Santa Fe Monseñor Zaspe 3477 - P.A. - Dpto 4" title="Foto Departamento en Alquiler en Centro, Santa Fe Monseñor Zaspe 3477 - P.A. - Dpto 4"/></div>
+
+                <div class="prop-desc">
+                    <div class="prop-desc-tipo-ub">Departamento en Alquiler   en Centro, Santa Fe</div>
+                    <div class="prop-desc-dir">Monseñor Zaspe 3477 - P.A. - Dpto 4</div>
+                </div>
+</a>
+                <div class="prop-valor-nro" style="cursor:pointer" onclick="star_unstar_prop(3715615)">
+                    $450.000
+                    <div class="codref detalleColorText">RAP3715615</div>
+                    <div class="detalleColor resultadosB-interesa animated fadeInUp">
+                        <i class="fa fa-star"></i> +/- Favorito
+                    </div>
+                </div>
+            </li>
+
+       <li prop-id="4522149">
+              <a href="/p/4522149-Departamento-en-Alquiler-en-Fomento-9-de-Julio-Av.-Aristóbulo-del-Valle-4761---Piso-2---Dpto-2">
+                <div class="prop-img">
+                
+                <div class="detalleColor resultadosB-favoritaSi animated bounceIn star-4522149" ><i class="fa fa-star" ></i></div>
+                <div class="resultadosB-favoritaNo animated fadeInUp"><i class="fa fa-star-o"></i></div>
+                <div class="prop-data"><div>44 m²</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/suptotalconst.6dc67aaa9732.png"></div><div class="prop-data2"><div>2</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/ambientes.293a107dbbca.png"></div>
+                <div class="prop-img-bg animated fadeIn "><div class="ver-ficha-box animated fadeInUp">VER DETALLES</div></div><img class="dest-img" src="https://static.tokkobroker.com/pictures/110449956756781718969657697969070380473719348765657188202739990886838034844433.jpg" alt="Foto Departamento en Alquiler en Fomento 9 de Julio, Santa Fe Av. Aristóbulo del Valle 4761 - Piso 2 - Dpto 2" title="Foto Departamento en Alquiler en Fomento 9 de Julio, Santa Fe Av. Aristóbulo del Valle 4761 - Piso 2 - Dpto 2"/></div>
+
+                <div class="prop-desc">
+                    <div class="prop-desc-tipo-ub">Departamento en Alquiler   en Fomento 9 de Julio, Santa Fe</div>
+                    <div class="prop-desc-dir">Av. Aristóbulo del Valle 4761 - Piso 2 - Dpto 2</div>
+                </div>
+</a>
+                <div class="prop-valor-nro" style="cursor:pointer" onclick="star_unstar_prop(4522149)">
+                    $450.000
+                    <div class="codref detalleColorText">RAP4522149</div>
+                    <div class="detalleColor resultadosB-interesa animated fadeInUp">
+                        <i class="fa fa-star"></i> +/- Favorito
+                    </div>
+                </div>
+            </li>
+
+       <li prop-id="4954304">
+              <a href="/p/4954304-Oficina-en-Alquiler-en-Recoleta-25-de-mayo-3607--oficina-frente">
+                <div class="prop-img">
+                
+                <div class="detalleColor resultadosB-favoritaSi animated bounceIn star-4954304" ><i class="fa fa-star" ></i></div>
+                <div class="resultadosB-favoritaNo animated fadeInUp"><i class="fa fa-star-o"></i></div>
+                <div class="prop-data"><div>40 m²</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/suptotalconst.6dc67aaa9732.png"></div><div class="prop-data2"><div>1</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/ambientes.293a107dbbca.png"></div>
+                <div class="prop-img-bg animated fadeIn "><div class="ver-ficha-box animated fadeInUp">VER DETALLES</div></div><img class="dest-img" src="https://static.tokkobroker.com/pictures/4954304_44285984193373168514782471397931112520547834299207082177181731713265806156525.jpg" alt="Foto Oficina en Alquiler en Recoleta, Santa Fe 25 de mayo 3607  oficina frente" title="Foto Oficina en Alquiler en Recoleta, Santa Fe 25 de mayo 3607  oficina frente"/></div>
+
+                <div class="prop-desc">
+                    <div class="prop-desc-tipo-ub">Oficina en Alquiler   en Recoleta, Santa Fe</div>
+                    <div class="prop-desc-dir">25 de mayo 3607  oficina frente</div>
+                </div>
+</a>
+                <div class="prop-valor-nro" style="cursor:pointer" onclick="star_unstar_prop(4954304)">
+                    $750.000
+                    <div class="codref detalleColorText">RBU48997 LO4954304</div>
+                    <div class="detalleColor resultadosB-interesa animated fadeInUp">
+                        <i class="fa fa-star"></i> +/- Favorito
+                    </div>
+                </div>
+            </li>
+
+
+
+    
+
+
+<script nonce="MX2SsqAFBTTWFpXd6ZEeMQ">
+    $(document).ready(function(){
+    const new_props_ids = JSON.parse("[6324484, 13220271, 2158872, 3323003, 2196111, 7178554, 13194242, 2473670, 7487665, 3715615, 4522149, 4954304]")
+    const intersection = Array.from(loaded_props_ids).filter(num => new_props_ids.includes(num));
+    
+    if(intersection.length > 0){
+        intersection.forEach(id => {
+            document.querySelectorAll(`[prop-id='${id}']`)
+            .forEach(el => el.classList.add("hidden")) 
+            document.querySelector(`[prop-id='${id}']`).classList.remove("hidden")            
+        });
+    }
+    loaded_props_ids = new Set([...loaded_props_ids, ...new_props_ids])
+    })
+    
+</script>
+

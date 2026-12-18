@@ -1,0 +1,23 @@
+{
+ "POST https://www.orcuinmobiliaria.com.ar/resultados #{\"operacion\": \"A\", \"tipos[]\": [\"1\"]}": {
+  "archivo": "561bcb067d6287c0.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=UTF-8"
+  }
+ },
+ "POST https://www.orcuinmobiliaria.com.ar/resultados #{\"operacion\": \"A\", \"tipos[]\": [\"2\"]}": {
+  "archivo": "f2ceee8c1664996c.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=UTF-8"
+  }
+ },
+ "GET https://www.orcuinmobiliaria.com.ar/propiedades/detalles/12071/FACUNDO-ZUVIRIA-5772": {
+  "archivo": "1d36f30d305a242e.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=UTF-8"
+  }
+ }
+}

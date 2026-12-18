@@ -1,96 +1,56 @@
-import requests
-from bs4 import BeautifulSoup
-from .base_scraper import BaseScraper
+"""Ureta Cortes (WordPress con tema propio, sin API REST pública): /page/N/?operacion=alquiler.
+Cada tarjeta (.box.propiedad) trae tipo y barrio en sus clases CSS y los rasgos con title=..."""
 import re
 
+from bs4 import BeautifulSoup
+
+from src.plataformas.comun import recorrer_paginas
+from src.plataformas.wordpress_api import tipo_desde_slug
+from .base_scraper import BaseScraper
+
+URL = "https://uretacortes.com.ar"
+
+
 class UretacortesScraper(BaseScraper):
+    def __init__(self, url_base=URL):
+        super().__init__(url_base.rstrip('/'))
+
     def scrapear(self):
         print(f"Buscando en Ureta Cortes ({self.url_base})...")
-        resultados_normalizados = []
-        
-        try:
-            # Using browser User-Agent
-            headers = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'}
-            
-            response = requests.get(self.url_base, headers=headers)
-            
-            if response.status_code != 200:
-                print(f"Error {response.status_code} al conectar con Ureta Cortes")
-                return []
+        return recorrer_paginas(
+            'Ureta Cortes',
+            lambda _, pag: ('GET', f"{self.url_base}/{f'page/{pag}/' if pag > 1 else ''}"
+                                   f"?s=&tipo=&operacion=alquiler&location=santa-fe&moneda=&price_low=&price_high=",
+                            None),
+            self._parsear, max_paginas=30)
 
-            soup = BeautifulSoup(response.text, 'html.parser')
-            
-            # Based on inspection, items are likely in col-md-9 inside a row
-            # But let's look for common property classes or just the structure containing 'h4 a'
-            
-            # The structure for Ureta seems to be a list of divs in a .row in .col-md-9
-            # Since we don't have a unique class for the card, let's iterate over typical containers or find by title tag
-            
-            # Try to find all h4 links which seemed to be the titles
-            title_links = soup.select('h4 a')
-            
-            # We will traverse up from title links to find the "card" container
-            processed_links = set()
-
-            for link_tag in title_links:
-                try:
-                    href = link_tag['href']
-                    if href in processed_links:
-                        continue
-                    processed_links.add(href)
-
-                    # Title
-                    titulo = link_tag.text.strip()
-                    
-                    # Link
-                    link = href
-
-                    # Container: The parent of h4, usually a div or the h4 itself is inside the card
-                    # Let's assume the hierarchy is roughly div.card > div.body > h4 > a
-                    # We can search for price in the siblings or parent
-                    
-                    # Go up to find a container that has text content
-                    card = link_tag.find_parent('div', class_='row') # Maybe a row per item?
-                    if not card:
-                         card = link_tag.find_parent('div', class_='col-sm-6') # Grid item?
-                    if not card:
-                         # Fallback: look at immediate parent's parent
-                         card = link_tag.parent.parent
-
-                    # Price
-                    # Search for price pattern in the card text
-                    # Pattern: $ 123.456
-                    card_text = card.get_text(" ", strip=True) if card else ""
-                    price_match = re.search(r'\$\s*[\d\.,]+', card_text)
-                    precio = price_match.group(0) if price_match else "Consultar"
-
-                    # ID
-                    # Extract from link if possible /propiedad/ID/
-                    # or look for wp post id class
-                    id_publicacion = link.strip('/').split('/')[-1]
-                    if not id_publicacion or id_publicacion.startswith('?'):
-                         # Try previous segment
-                         parts = link.strip('/').split('/')
-                         if len(parts) > 1: s = parts[-2]
-                         id_publicacion = s if s else "unknown_" + titulo[:10]
-
-                    # Description
-                    descripcion = titulo # Default to title as it usually contains info
-
-                    resultados_normalizados.append({
-                        'id': f"URETACORTES_{id_publicacion}",
-                        'titulo': titulo,
-                        'precio': precio,
-                        'descripcion': descripcion,
-                        'link': link,
-                        'portal': 'Ureta Cortes Inmobiliaria'
-                    })
-
-                except Exception as e:
-                    print(f"Error parseando tarjeta Ureta Cortes: {e}")
-                    continue
-
-        except Exception as e:
-            print(f"Error scrapeando Ureta Cortes: {e}")
-
-        return resultados_normalizados
+    def _parsear(self, html, _):
+        avisos = []
+        for box in BeautifulSoup(html, 'html.parser').select('.box.propiedad'):
+            clases = box.get('class', [])
+            id_post = next((c[5:] for c in clases if re.match(r'post-\d+$', c)), None)
+            a = box.select_one('.title-container a[href]')
+            if not id_post or not a:
+                continue
+            slug_tipo = next((c[5:] for c in clases if c.startswith('tipo-')), '')
+            barrios = [c[9:] for c in clases if c.startswith('location-') and c != 'location-santa-fe']
+            rasgo = lambda t: (box.find('span', title=t).get_text(strip=True) if box.find('span', title=t) else None)
+            precio_tag = box.select_one('.price-block .highlight')
+            titulo = a.get_text(strip=True)
+            avisos.append({
+                'id': f"URETACORTES_{id_post}",
+                'titulo': titulo,
+                'precio': precio_tag.get_text(strip=True) if precio_tag else 'Consultar',
+                'descripcion': titulo,
+                'direccion': titulo,
+                'barrio': barrios[0].replace('-', ' ') if barrios else None,
+                # sin clase tipo-*: se infiere del texto en el normalizador
+                'tipo': tipo_desde_slug(slug_tipo) if slug_tipo else None,
+                'tipo_desconocido': not slug_tipo,
+                'dormitorios': rasgo('Dormitorios'),
+                'ambientes': rasgo('Ambientes'),
+                'link': a['href'],
+                'portal': 'Ureta Cortes Inmobiliaria',
+            })
+        # descartar locales, cocheras, etc. (los que sí tienen tipo y no es vivienda)
+        return [dict(p, tipo=p['tipo']) for p in avisos if p.pop('tipo_desconocido') or p['tipo']]

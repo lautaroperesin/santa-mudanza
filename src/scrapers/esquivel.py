@@ -1,88 +1,61 @@
-import requests
-from bs4 import BeautifulSoup
-from .base_scraper import BaseScraper
+"""Esquivel Inmobiliaria: resultados.php sin paginación; la tarjeta trae tipo, barrio y
+dirección, y la ficha precio, dormitorios y coordenadas."""
 import re
+from urllib.parse import urljoin
+
+from bs4 import BeautifulSoup
+
+from src.plataformas.comun import coordenadas_en_html, entero, get, recorrer_paginas
+from .base_scraper import BaseScraper
+
+URL = "https://www.esquivelinmobiliaria.com.ar/resultados.php"
+TIPOS = {'1': 'departamento', '2': 'casa'}
+
 
 class EsquivelScraper(BaseScraper):
+    def __init__(self, url_base=URL):
+        super().__init__(url_base)
+
     def scrapear(self):
         print(f"Buscando en Esquivel ({self.url_base})...")
-        resultados_normalizados = []
-        
-        try:
-            headers = {
-                'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36'
-            }
-            
-            response = requests.get(self.url_base, headers=headers)
-            
-            if response.status_code != 200:
-                print(f"Error {response.status_code} al conectar con Esquivel")
-                return []
+        return recorrer_paginas(
+            'Esquivel',
+            lambda tipo, pag: ('GET', f"{self.url_base}?bus=av&op=A&tipo={tipo}&zona=&dor=", None) if pag == 1 else None,
+            self._parsear, tipos=list(TIPOS))
 
-            soup = BeautifulSoup(response.text, 'html.parser')
-            
-            # Selector for property cards based on browser analysis
-            cards = soup.select('.product-item')
+    def _parsear(self, html, codigo_tipo):
+        avisos = []
+        for card in BeautifulSoup(html, 'html.parser').select('.product-item'):
+            a = card.find('a', href=re.compile(r'propiedad\.php\?id='))
+            if not a:
+                continue
+            id_prop = re.search(r'id=(\d+)', a['href']).group(1)
+            detalle = card.select_one('.propiedad-detalle p')
+            # "<icono> Candioti <br/> Velez Sársfield 3466"
+            lineas = [s.strip() for s in detalle.stripped_strings] if detalle else []
+            barrio = lineas[0] if len(lineas) > 1 else None
+            direccion = lineas[-1] if lineas else ''
+            avisos.append({
+                'id': f"ESQUIVEL_{id_prop}",
+                'titulo': f"{TIPOS[codigo_tipo].capitalize()} en {direccion}",
+                'precio': 'Consultar',
+                'descripcion': direccion,
+                'direccion': direccion,
+                'barrio': barrio,
+                'tipo': TIPOS[codigo_tipo],
+                'link': urljoin(self.url_base, a['href']),
+                'portal': 'Esquivel Inmobiliaria',
+            })
+        return avisos
 
-            for card in cards:
-                try:
-                    # Title: Property Type
-                    title_tag = card.select_one('.propiedad-tipo span')
-                    tipo_propiedad = title_tag.text.strip() if title_tag else "Departamento"
-                    
-                    # Link
-                    link_tag = card.select_one('a[href^="propiedad.php"]')
-                    if not link_tag:
-                        continue
-                    link = link_tag['href']
-                    if not link.startswith('http'):
-                        link = f"https://www.esquivelinmobiliaria.com.ar/{link}"
-                        
-                    # ID from Link
-                    # link is usually property.php?id=414
-                    try:
-                        id_match = re.search(r'id=(\d+)', link)
-                        if id_match:
-                            prop_id = id_match.group(1)
-                        else:
-                            prop_id = link[-10:]
-                    except:
-                        prop_id = "UNKNOWN"
-
-                    # Location/Address (Description)
-                    location_tag = card.select_one('.propiedad-detalle p')
-                    # format is: <span class...></span>&nbsp;&nbsp;Area<br>Address
-                    # We can get text and clean it
-                    if location_tag:
-                        full_text = location_tag.get_text(" ", strip=True)
-                        descripcion = full_text
-                        ubicacion = full_text
-                    else:
-                        descripcion = ""
-                        ubicacion = ""
-                    
-                    # Construct a better title like "Departamento en [Location]"
-                    titulo = f"{tipo_propiedad} en {ubicacion}"
-
-                    # Price - Not available in list view, so default to Consultar
-                    # We could try to fetch detail page but that's expensive and not requested yet.
-                    precio = "Consultar"
-                    
-                    resultados_normalizados.append({
-                        'id': f"ESQUIVEL_{prop_id}",
-                        'titulo': titulo,
-                        'descripcion': descripcion,
-                        'precio': precio,
-                        'ubicacion': ubicacion,
-                        'link': link,
-                        'portal': 'Esquivel Inmobiliaria'
-                    })
-
-                except Exception as e:
-                    print(f"Error parseando tarjeta Esquivel: {e}")
-                    continue
-
-        except Exception as e:
-            print(f"Error scrapeando Esquivel: {e}")
-
-        return resultados_normalizados
+    def enriquecer(self, prop):
+        r = get(prop['link'])
+        if r.status_code != 200:
+            return prop
+        texto = ' '.join(BeautifulSoup(r.text, 'html.parser').get_text(' ', strip=True).split())
+        prop['lat'], prop['lng'] = coordenadas_en_html(r.text)
+        m = re.search(r'Precio:\s*((?:U\$S|USD|\$)\s*[\d.,]+)', texto)
+        if m:
+            prop['precio'] = m.group(1)
+        prop['dormitorios'] = entero(r'Dormitorios:\s*(\d+)', texto)
+        return prop

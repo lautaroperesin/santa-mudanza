@@ -1,0 +1,2348 @@
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es-ar">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0"/> <!--320-->
+<meta content="all" name="robots" />
+<meta content="global" name="distribution" />
+<meta content="7 days" name="Revisit" />
+<meta name="AUTHOR" content="Tokko Broker">
+<script nonce="IaNLT2L3n90hCquzvaK5tw" type="text/javascript" src="https://static.tokkobroker.com/tfw/js/utils.eb8929bff3ac.js"></script>
+<script nonce="IaNLT2L3n90hCquzvaK5tw">
+
+var is_home = false
+var is_listado = false
+
+</script>
+
+
+
+
+
+<!-- Google tag (gtag.js) -->
+<script nonce="IaNLT2L3n90hCquzvaK5tw" async src="https://www.googletagmanager.com/gtag/js?id=G-17PZHDHJZ9"></script>
+<script nonce="IaNLT2L3n90hCquzvaK5tw">
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  
+</script>
+
+
+
+
+
+<meta property="og:locale" content="es_ar" />
+
+
+  <meta property="og:url" content="https://conceptonegociosinmobiliarios.com.ar/p/7842509-Departamento-en-Alquiler-en-Centro-25-de-Mayo-2059"/>
+  <meta property="og:title" content="Departamento en Alquiler en Centro - 25 de Mayo 2059"/>
+  <meta property="og:image" content="https://static.tokkobroker.com/sm_pics/7842509_104183989128156270568083159992400079848867372190841134293486454528123702828291_og.jpg"/>
+  <meta property="og:type" content="article">
+  
+    <meta property="og:description" content="                                Excelente Departamento ubicado en zona centrosur cercano a la Facultad de Ciencias Económicas de la UNL y metros de la peatonal. Comodidades: living-comedor, cocina sectorizada con lavadero integrado, dormitorio con placard, baño completo y balcón con asador. Todos los servicios. Cuenta con dos ascensores y portero eléctrico.
+            
+
+            "/>
+  
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Departamento en Alquiler en Centro - 25 de Mayo 2059" />
+  
+    <meta name="twitter:description" content="                                Excelente Departamento ubicado en zona centrosur cercano a la Facultad de Ciencias Económicas de la UNL y metros de la peatonal. Comodidades: living-comedor, cocina sectorizada con lavadero integrado, dormitorio con placard, baño completo y balcón con asador. Todos los servicios. Cuenta con dos ascensores y portero eléctrico.
+            
+
+            " />
+  
+
+  <meta name="twitter:image" content="https://static.tokkobroker.com/sm_pics/7842509_104183989128156270568083159992400079848867372190841134293486454528123702828291_og.jpg" />
+
+
+
+  <meta name="title" content="Concepto Negocios Inmobiliarios  - Departamento en Alquiler en Centro - 25 de Mayo 2059" />
+  <meta name="description" content="Concepto Negocios Inmobiliarios  - Departamento en Alquiler en Centro - 25 de Mayo 2059" />
+
+
+<meta name="keywords" content="Propiedades en Venta y Alquiler" />
+
+
+
+<link href="https://fonts.googleapis.com/css?family=Montserrat:400,700|PT+Sans" rel="stylesheet">
+
+<title>Concepto Negocios Inmobiliarios - Departamento en Alquiler en Centro - 25 de Mayo 2059</title>
+<link href="https://static.tokkobroker.com/tfw/css/normalize.7caceed67722.css" rel="stylesheet" />
+
+<link href="https://static.tokkobroker.com/tfw/css/estilo.bb94cb6be3a2.css" rel="stylesheet" />
+<link href="https://static.tokkobroker.com/tfw/css/animate.404020c62cd1.css" rel="stylesheet" />
+<link href="https://static.tokkobroker.com/tfw/css/print.1a52917c062b.css" rel="stylesheet" />
+
+
+
+
+
+
+
+<style nonce="IaNLT2L3n90hCquzvaK5tw">.footerB-tel a { font-size:19px; }
+.footerB-address { font-size:13px }</style>
+
+
+<link rel="icon" type="image/png" href="/favicon.ico"/>
+<link rel="stylesheet" href="https://static.tokkobroker.com/tfw/css/font-awesome.min.bf0c425cdb73.css">
+<link rel="stylesheet" href="https://static.tokkobroker.com/tfw/css/tokko-icons.982773fa9f2d.css">
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,wght@0,200;0,300;0,400;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link href='https://fonts.googleapis.com/css?family=Yanone+Kaffeesatz:400,300' rel='stylesheet' type='text/css'>
+<link href='https://fonts.googleapis.com/css?family=Open+Sans:400,300,700' rel='stylesheet' type='text/css'>
+<link href="https://static.tokkobroker.com/tfw/css/jquery.bxslider.dd2e67415640.css" rel="stylesheet" />
+<link href="https://static.tokkobroker.com/tfw/css/jquery-ui-1.11.14.201a8b5fc41b.css" />
+<script nonce="IaNLT2L3n90hCquzvaK5tw" src="https://static.tokkobroker.com/tfw/js/jquery-1.10.1.min.4b5f62f5d972.js"></script>
+<script nonce="IaNLT2L3n90hCquzvaK5tw" src="https://static.tokkobroker.com/tfw/js/jquery-ui-1.11.14.42fbc7043183.js"></script>
+<script nonce="IaNLT2L3n90hCquzvaK5tw" type="text/javascript" src="https://static.tokkobroker.com/tfw/js/jquery.sticky.112dbba9abde.js"></script>
+<script nonce="IaNLT2L3n90hCquzvaK5tw" type="text/javascript">var switchTo5x=true;</script>
+
+
+<script nonce="IaNLT2L3n90hCquzvaK5tw" type="text/javascript" src="https://static.tokkobroker.com/tfw/js/jquery.youtubebackground.80e8f9c0ae6c.js"></script>
+
+<script src="https://ss.sharethis.com/loader.js"></script>
+<script src="https://ws.sharethis.com/button/buttons.js"></script>
+
+<script nonce="IaNLT2L3n90hCquzvaK5tw">
+  function fh_star_unstar_prop(evt, prop_id ){
+    evt.preventDefault();
+    star_unstar_prop(prop_id);
+  }
+
+  function star_unstar_prop(id){
+    if ($('.star-'+id).is(":visible")){
+        star_remove_prop(id)
+    }else{
+        star_prop(id)
+    }
+  }
+
+  function star_prop(id){
+    /**
+     * Marca una propiedad como Favorita.
+     * Agrega 1 al contador de Propiedades Favoritas de la página.
+     * En los templates viejos, muestra el contador, si no era visible.
+     * En los templates nuevos, cambia el valor también para el contador del menu mobile.
+    */
+    $('.star-'+id).show();
+    var jqxhr = $.ajax('/add_star/'+id)
+    .done(function(result){
+        let old_value = parseInt($('#favcounter').html())
+        let new_value = old_value + 1
+        $('#favcounter').html(new_value)
+
+        //si hay menu mobile (nuevos templates)
+        if($('#m-favcounter').length > 0){
+            $('#m-favcounter').html(`(${new_value})`)
+        }else{
+            $('#fav-btn').show();
+        }
+    })
+}
+
+function star_remove_prop(id){
+    /**
+     * Desmarca una propiedad como Favorita.
+     * Resta 1 al contador de Propiedades Favoritas de la página.
+     * En los templates viejos, oculta el contador, si se llegó a 0 favoritas.
+     * En los templates nuevos, cambia el valor también para el contador del menu mobile.
+    */
+    $('.star-'+id).hide();
+    var jqxhr = $.ajax('/remove_star/'+id)
+    .done(function(result){
+        let old_value = parseInt($('#favcounter').html())
+        let new_value = old_value - 1
+        $('#favcounter').html(new_value)
+        if($('#m-favcounter').length > 0){
+            if(new_value == 0){
+                $('#m-favcounter').html('')
+            }else{
+                $('#m-favcounter').html(`(${new_value})`)
+            }
+        }else{
+            if (new_value < 1){ $('#fav-btn').hide();}
+        }
+        if($('#favprop_'+id).length > 0)
+          $('#favprop_'+id).remove()
+        if(new_value == 0){
+          $('#no-favourites-message').show();
+        }
+    })
+}
+
+</script>
+
+</head>
+
+<style nonce="IaNLT2L3n90hCquzvaK5tw">
+  :root {
+  --color-background-b: #ffffff;
+  --color-opposite-b: #000000;
+}
+.bgcolorB {background-color: var(--color-background-b) !important; }
+.colorOppositeB{color: var(--color-opposite-b) !important;}
+.bgcolorA {background-color: #0000ff !important; }
+.bgcolorC {background-color: #ff8000 !important; border-color: #ff8000 !important; }
+.bgcolorCwithText {background-color: #ff8000 !important; color: #000000!important;}
+.textColorC{color: #ff8000!important;}
+.textColorCopositte{color: #000000!important;}
+.detalleColor { background-color: #ff8000 !important ; color: #000000 !important ;}
+.colorDetalleAfter::after { color: #ff8000 !important ; }
+.detalleColorText { color: #ff8000 !important ; }
+#buscador02 .selectbox .selected {
+  background-color: #ff8000 !important ;
+  color: #000000 !important ;
+}
+.detallefocus option:selected,
+.detallefocus option:active,
+.detallefocus option:focus,
+.detallefocus option:checked  {
+  background-color: #ff8000 !important ;
+  color: #000000 !important ;
+}
+
+.multiple_selected {
+   background-color: #ff8000 !important ;
+   color: #000000 !important ;
+}
+.btn.stroke-btn{
+  color:  #ff8000 !important;
+  border: 2px solid #ff8000 !important;
+}
+
+.btn.stroke-opposite-btn{
+  color:  #000000 !important;
+  border: 2px solid #000000 !important;
+}
+
+.detalleColor a { color: #000000 !important; }
+.detalleColorC { color: #ff8000 !important; }
+
+
+button, input[type="button"] {
+  background-color: #ff8000 !important;
+  color: #000000 !important ;
+}
+
+#map-canvas button, #map-canvas input[type="button"] { background-color: inherit !important ; color: inherit !important; }
+.home_adv_srch_opt .nav-pills li.nav-item a.nav-link.active:before{
+  background-color: #ff8000;
+}
+</style>
+<body class="
+  
+    bgcolorA
+    
+      header-lateral
+     
+    
+      header-whatsapp
+    
+  
+  show-wa-widget
+  ">
+  
+
+
+
+
+  
+  
+      
+
+
+
+<div id="datahead_box" class="bgcolorC">
+    <div id="datahead" class="invert" style="color: #000000">
+    	 <a href="tel:Oficina: 4525534 - Cel: 3426335999" style="color: #000000"><i class="fa fa-phone" style="font-size:16px;"></i> <div style="filter: none;">Oficina: 4525534 - Cel: 3426335999</div></a> 
+         <div>|</div> 
+         <div id="email"><a style="color: #000000" href="mailto:concepto@conceptonegociosinmobiliarios.com.ar" rel="nofollow">concepto@conceptonegociosinmobiliarios.com.ar</a></div> 
+        
+            <div id="tel2">
+                <a href="https://api.whatsapp.com/send?phone=5493426335999&text=Me%20gustar%C3%ADa%20contactar" target="_blank" style="color: #000000">
+                    <div id="whatsapp2" style="zoom:0.85"></div>
+                    <span>+5493426335999</span>
+                </a>
+            </div>
+        
+
+        
+        <a href="https://www.facebook.com/conceptonegociosinmobiliarios" target="_blank" rel="nofollow"><div id="fb2"></div></a>
+        
+        
+        
+        
+        <a href="https://www.instagram.com/conceptoinmobiliariastafe/" target="_blank" class="redes" rel="nofollow"><div id="ig2"></div></a>
+        
+    </div>
+</div>
+
+
+
+<header id="header_box" class="bgcolorB borderColorC">
+	<div id="header">
+    	<div id="logo"><a href="/"><img src="https://static.tokkobroker.com/tfw_images/766_Concepto%20Negocios%20Inmobiliarios/Screenshot_12.jpg" /></a></div>
+        <div id="mobile_menu" class="noprint">
+	        
+        		<a href="tel:Oficina: 4525534 - Cel: 3426335999">
+                    <span class="fa-stack fa-lg">
+                      <i class="fa fa-circle fa-stack-2x"></i>
+                      <i class="fa fa-phone fa-stack-1x fa-inverse"></i>
+                    </span>
+        		</a>
+			
+        	<span class="fa-stack fa-lg" id="openmenu">
+	          <i class="fa fa-circle fa-stack-2x"></i>
+	          <i class="fa fa-bars fa-stack-1x fa-inverse"></i>
+	        </span>
+        </div>
+	    <div id="mobile-menu-mini" style="color: #000000">MENÚ</div>
+        <nav id="menu_lateral" class="show_on_menu">
+            <ul id="menu">
+		        
+                    <li class="mobile-mini-item">
+                        <a href="tel:Oficina: 4525534 - Cel: 3426335999" style="color: #000000">
+                            LLAMAR
+                        </a>
+                    </li> 
+                
+                
+                    <li>
+                        <a href="/s/La-Empresa" style="color: #000000">
+                            La Empresa
+                        </a>
+                    </li>
+                
+                    <li>
+                        <a href="/Venta" style="color: #000000">
+                            Venta
+                        </a>
+                    </li>
+                
+                    <li>
+                        <a href="/Alquiler" style="color: #000000">
+                            Alquiler
+                        </a>
+                    </li>
+                
+                    <li>
+                        <a href="/Alquiler-temporario" style="color: #000000">
+                            Alquiler temporario
+                        </a>
+                    </li>
+                
+                    <li>
+                        <a href="/Propiedades" style="color: #000000">
+                            Propiedades
+                        </a>
+                    </li>
+                
+                    <li>
+                        <a href="/Contacto" style="color: #000000">
+                            Contacto
+                        </a>
+                    </li>
+                
+                    <li>
+                        <a href="/s/VENDA-ALQUILE-AQUI-" style="color: #000000">
+                            VENDA/ALQUILE AQUÍ 
+                        </a>
+                    </li>
+                
+                    <li>
+                        <a href="/s/SERVICIOS" style="color: #000000">
+                            SERVICIOS
+                        </a>
+                    </li>
+                
+                
+
+            </ul>
+        </nav>
+
+    </div>
+</header>
+
+  
+
+
+
+
+
+<link href="https://fonts.googleapis.com/css?family=Oswald:400,300" rel="stylesheet" type="text/css">
+<link rel="stylesheet" href="https://static.tokkobroker.com/tfw/css/jquery.mCustomScrollbar.e1994d46305b.css" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<style nonce="IaNLT2L3n90hCquzvaK5tw">
+    @media (max-width: 800.98px) {
+        .show-wa-widget .whatsapp-widget{
+            bottom: 60px!important;
+        }
+        .show-cliengo-widget #chatIframe.collapsed-height{
+            bottom: 40px !important;   
+        }
+        .show-wa-widget.show-cliengo-widget .whatsapp-widget{
+            bottom: 124px!important;
+        }
+    }
+
+    .book-visit-btn {
+        display: inline-block;
+        background-color: #DF1517;
+        color: white !important;
+        padding: 10px 16px;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: 700;
+        font-size: 14px;
+        margin: 15px 0;
+        transition: background-color 0.3s ease;
+        text-align: center;
+        width: 100%;
+        box-sizing: border-box;
+    }
+    
+    .book-visit-btn:hover {
+        background-color: #e53e3e;
+        color: white !important;
+        text-decoration: none;
+    }
+    
+    .book-visit-btn i {
+        margin-right: 8px;
+        font-size: 20px;
+    }
+</style>
+
+<div id="big_slides_container" style="display:none;">
+	<div id="big_slides_close" onClick="close_enlarged()"></div>
+	<div id="big_slides_prev" onClick="prev_enlarged()"></div>
+	<div id="big_slides_next" onClick="next_enlarged()"></div>
+    <img id="big_img" onload="center()">
+</div>
+
+<script nonce="IaNLT2L3n90hCquzvaK5tw">
+$("body").addClass("prop-detail");
+function center(){
+var parent_height = $('#big_img').parent().height();
+var parent_width = $('#big_img').parent().width();
+
+var image_height = $('#big_img').height();
+var image_width = $('#big_img').width();
+
+var top_margin = (parent_height - image_height)/2;
+var left_margin = (parent_width - image_width)/2;
+
+var next_margin = left_margin + image_width - 50;
+var close_margin = left_margin + image_width - 40;
+var close_top = top_margin - 40;
+
+$('#big_img').css( 'margin-top' , top_margin);
+$('#big_img').css( 'margin-left' , left_margin);
+$('#big_slides_prev').css( 'margin-left' , left_margin);
+$('#big_slides_next').css( 'margin-left' , next_margin);
+$('#big_slides_close').css ( 'margin-top', close_top);
+$('#big_slides_close').css ( 'margin-left', close_margin);
+}
+
+function star_unstar_property(id){
+    if ($('#starprop i').hasClass('fa-star')){
+        star_remove_property(id)
+    }else{
+        star_property(id)
+    }
+}
+
+function star_property(id){
+var jqxhr = $.ajax('/add_star/'+id)
+.done(function(result){
+    $('#starprop i').removeClass('fa-star-o')
+    $('#starprop i').addClass('fa-star')
+    $('#starprop div').html("Remover De <br/>Favoritos")
+    $('#favcounter').html(parseInt($('#favcounter').html())+1)
+    $('#fav-btn').show();
+
+})
+}
+
+function star_remove_property(id){
+$('.star-'+id).hide();
+var jqxhr = $.ajax('/remove_star/'+id)
+.done(function(result){
+    $('#starprop i').addClass('fa-star-o')
+    $('#starprop i').removeClass('fa-star')
+    $('#starprop div').html("Agregar a<br/>Favoritos")
+    $('#favcounter').html(parseInt($('#favcounter').html())-1)
+    if (parseInt($('#favcounter').html()) < 1){ $('#fav-btn').hide();}
+})
+}
+
+</script>
+
+
+
+
+<a class="whatsappcontact-box" href="https://wa.me/5493426335999?text=Hola%2C%20estoy%20interesado%20en%20la%20propiedad%2025%20de%20Mayo%202059%20%28CAP7842509%29%20que%20vi%20en%20el%20sitio%20web.%20Hac%C3%A9%20clic%20para%20ver%3A%20https%3A//conceptonegociosinmobiliarios.com.ar/p/7842509-Departamento-en-Alquiler-en-Centro-25-de-Mayo-2059">
+  <div id="whatsappcontact">
+        <img src="https://static.tokkobroker.com/tfw/img/whatsappconnect.64202ba07afd.svg" />
+        <div id="whatsappcontacttxt">Consultar por Whatsapp</div>
+  </div>
+</a>
+
+
+
+
+
+
+
+
+
+
+<style nonce="IaNLT2L3n90hCquzvaK5tw" type="text/css">
+    #modal-overlay{
+        position: fixed;
+        z-index: 9998;
+        top: 0;
+        right:0;
+        bottom:0;
+        left: 0;
+        background-color: rgba(0, 0, 0, 0.4);
+        display: flex;
+    }
+
+    #modal, #modal-success{
+        z-index: 9999 !important;
+        width:600px;
+        height:400px;
+        background-color:white;
+        border-radius:16px;
+        padding: 30px;
+        margin:auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #modal-success { justify-content: center;}
+
+    .feedback-icon {
+        height: 80px !important;
+        padding:4px;
+    }
+
+    .feedback-like-sentece {
+        font-style: normal;
+        font-weight: bold;
+        font-size: 20px;
+        line-height: 27px;
+        color: #1A4958;
+    }
+
+    .feedback-like-caption {
+        font-style: normal;
+        font-weight: bold;
+        font-size: 10px;
+        line-height: 12px;
+        align-items: center;
+        text-align: center;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+        color: #386DF4;
+        margin-top: 10px;
+    }
+
+    textarea{
+        padding-left: 30px;
+        padding-top: 20px;
+        font-size: 20px;
+        font-style: normal;
+        font-weight: normal;
+        font-size: 14px;
+        line-height: 19px;
+        color: #1A4958;
+    }
+
+    textarea::placeholder {
+        font-style: normal;
+        font-weight: normal;
+        font-size: 14px;
+        line-height: 19px;
+        color: #82919A;
+      }
+
+    #feedback_comment{
+        background-color: #F4F6F8;
+        width: 100%;
+        height: 120px;
+        border-radius:16px;
+        border: none;
+        resize: none;
+        margin-top: 30px;
+        padding:20px;
+        font-size:14px !important;
+    }
+    .send-button{
+        color: white;
+        background-color: #DF1E02;
+        padding: 11px 24px;
+        border-radius:10px;
+        font-size: 14px;
+        font-weight:bold;
+    }    
+    
+    .cancel-button{
+        color: #DF1E02;
+        padding: 11px 24px;
+        border-radius:10px;
+        font-size: 14px;
+        font-weight:bold;
+    }
+
+    .success-text{
+        font-size: 20px;
+        font-weight: bold;
+        color: #068B5B;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+    .feedback-success{ width: 70px; margin-bottom: 20px;}
+
+    .review-buttons{
+        display: flex;
+        align-self: end;
+        margin-top: 20px;
+    }
+
+    /* @media (max-width: 850px) {
+
+        #modal-overlay{
+            background-color: transparent;
+        }
+        
+        #modal, #modal-success{
+            z-index: 9999 !important;
+            width:100%;
+            height:auto;
+            background-color:white;
+            border-radius: 70px 70px 0 0;
+            padding: 30px;
+            margin:auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: absolute;
+            bottom: 0;
+            justify-content: space-between;
+            box-shadow: 12px 0px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        #st-2 {
+            z-index: 8000 !important;
+        }
+
+        #modal-success { justify-content: center;}
+
+        .review-buttons{
+            display: flex;
+            flex-direction: column-reverse;
+            margin-top: 20px;
+            align-self: center;
+            width:100%;
+        }
+
+        .cancel-button, .send-button{
+            width: 100%;
+            line-height: 20px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        #feedback_comment{
+            min-height: 110px;
+        }
+
+        .feedback-icon {
+            height: 100px !important;
+            padding:4px;
+            margin-top: 20px;
+        }
+
+        .review-button{
+            padding: 10px 10px !important;
+            font-size: 12px !important;
+        }
+        .feedback-icon-selected{
+            padding: 0 !important;
+        }
+    } */
+    #modal, 
+    #modal-success {
+        margin: auto 20px;
+    }
+    @media (min-width: 576px) {
+        #modal, 
+        #modal-success {
+            margin: auto auto;
+        }
+    }
+</style>
+
+<div id="modal-overlay" style="display: none">
+    <div id="modal">
+        <img class="feedback-icon" alt="Me gusta" />
+        <div class="feedback-like-sentece"></div>
+        <textarea type="text" id="feedback_comment" name="name"></textarea>
+        <div class="feedback-like-caption"> Tu feedback sólo será visible por el agente que te envió la propiedad</div>
+        <div class="review-buttons">
+            <div style="cursor: pointer;" onclick="$('#modal-overlay').hide();" class="cancel-button">Cancelar</div>
+            <div style="cursor: pointer;" onclick="" class="send-button">Calificar</div>
+        </div>
+    </div>
+    <div id="modal-success" style="display: none">
+        <img class="feedback-success" />
+        <div class="success-text"></div>
+    </div>
+</div>
+
+<script nonce="IaNLT2L3n90hCquzvaK5tw">
+
+    let feedback;
+
+    function show_feedback_modal(like) {
+	    $('#modal-overlay').show();
+        $('#modal').show();
+        if (like) {
+            feedback = "like"
+            $(".feedback-icon").attr("src","https://static.tokkobroker.com/tfw/img/iconFeedback.177ddae3a89b.svg");
+	        $('.feedback-like-sentece').html("Me gusta esta propiedad");
+            $("#feedback_comment").attr("placeholder","Podes dejar un comentario");
+        } else {
+            feedback = "dislike"
+            $(".feedback-icon").attr("src","https://static.tokkobroker.com/tfw/img/iconFeedbackNo.f8821c8cb0f1.svg");
+	        $('.feedback-like-sentece').html("No me gusta esta propiedad");
+            $("#feedback_comment").attr("placeholder","Podes dejar un comentario");
+        }
+    }
+
+
+    
+    $(".send-button").click(function(){
+        let comment = $("#feedback_comment").val();
+        var clientStorage = window.localStorage;
+        let client_id = clientStorage.getItem('clientID')
+        let agent_id = clientStorage.getItem('agentID')
+        if (!agent_id) {
+            agent_id = '7094'
+        }
+
+        $.ajax({
+            url: "https://tokkobroker.com/property/feedback_ficha_info_from_contact?feedback="+feedback+"&comment="+comment+"&ficha_hash=&client_id="+client_id+"&agent_id="+agent_id+"&prop_id=7842509",
+            type: "GET",
+            crossDomain: true,
+            success: function (result) {
+                $(".feedback-success").attr("src","https://static.tokkobroker.com/tfw/img/exito.da5eddd14b02.svg");
+	            $('.success-text').html("¡Tu calificación ha sido enviada!");
+                $('#modal').hide();
+                $('#modal-success').show();
+                setTimeout(function(){
+                $('#modal-overlay').hide();
+                $('#modal-success').hide();
+                if (feedback == "like") {
+                    show_like_feedback();
+                } else {
+                    show_dislike_feedback();
+                }
+                $("#feedback_comment").val("");
+                }, 2000)
+            },
+            error: function (xhr, status) {
+                $("#feedback_comment").val("");
+                $('#modal-overlay').hide();
+                $('#modal').hide();
+            }
+        });
+    })
+</script>
+
+<div id="property_detail_wrapper" class="content_wrapper">
+    <div id="property_detail_content">
+            <div id="header_ficha">
+                <div id="ficha_iconos_header_box" class="noprint" style="text-transform:uppercase;">
+                    <div onclick="window.history.back()" class="ficha_iconos_header" style="color: #FFFFFF !important;"><i class="fa fa-toggle-left"></i> <div> Volver a<br/>Resultados</div></div>
+                    
+                        <div id="starprop" class="ficha_iconos_header" onclick="star_unstar_property(7842509)" style="color: #FFFFFF !important;"><i class="fa fa-star-o"></i> <div>Agregar a<br />Favoritos</div></div>
+                    
+                    
+                    
+
+                    
+
+                    
+
+
+
+
+
+
+
+
+                </div>
+
+                <div class="titulo_header" style="color: #FFFFFF">
+                    <div>
+                        <div class="title-address">25 de Mayo 2059</div>
+                        <div class="detalleColorC operations-box">
+                        
+                            
+                                <div class="operation-div"><div class='operation-type-div operation-type-div-alquiler'>ALQUILER</div></div>
+                            
+                                <div class="operation-div"><div id='ask_for_price'>Consulte el precio</div></div>
+                            
+                        
+                        </div>
+                    </div>
+                    <div style="width: 34%;" id="show_or_hide_feedback" class="tfw-classic">
+                        
+
+
+
+<style nonce="IaNLT2L3n90hCquzvaK5tw">
+    #feedback_buttons, #feedback_liked, #feedback_disliked {
+        display: flex;
+        align-items: center;
+        background-color: white;
+        padding: 10px 20px;
+        border-radius: 16px;
+        justify-content: space-between;
+    }
+
+    .feedback-button {
+        background-color: #F7F8FA;
+        border-radius: 50%;
+        cursor: pointer;
+        height: 40px;
+    }
+
+    .img-and-text-feedback{
+        display: flex;
+        align-items: center;
+    }
+    .feedback-icon-selected {
+        padding:4px;
+        height: 40px;
+    }
+
+    .feedback-question {
+        font-style: normal;
+        font-weight: bold;
+        font-size: 12px;
+        line-height: 19px;
+        color:#000000!important;
+    }
+
+    .review-button{
+        color: #DF1E02;
+        padding: 11px 12px;
+        border-radius:12px;
+        font-size: 10px;
+        font-weight:bold;
+        border: 2px solid #DF1E02;
+    }
+
+    
+
+    
+   
+    @media (max-width: 850px) {
+        .tfw-classic #feedback_buttons, 
+        .tfw-classic #feedback_liked, 
+        .tfw-classic #feedback_disliked {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: white;
+            border-radius: 16px 16px 0 0;
+            z-index: 9990 !important;
+            justify-content: flex-start;
+            box-shadow: 6px 0px 8px 0px rgba(92, 4, 4, 0.15);    
+        }
+        .tfw-classic .feedback-question {
+            font-size: 12px;
+            width: 35%;
+        }
+        .tfw-classic .feedback-answer {
+            font-size: 12px;
+            width: 50%;
+        }
+        .tfw-classic .review-button {
+            border: none;
+        }
+    }
+
+
+</style>
+
+<div id="feedback_buttons">
+    <div class="feedback-question">
+        <span>, </span><span>¿te gusta esta propiedad?</span></div>
+    <div style="display: flex;">
+        <div onclick="show_feedback_modal(true);" style="margin-right: 10px;" class=""><img class="feedback-button" alt="Me gusta" src="https://static.tokkobroker.com/tfw/img/iconFeedback.177ddae3a89b.svg" /></div>
+        <div onclick="show_feedback_modal(false);" class=""><img class="feedback-button" alt="No me gusta" src="https://static.tokkobroker.com/tfw/img/iconFeedbackNo.f8821c8cb0f1.svg" /></div>
+    </div>
+</div>
+
+<div id="feedback_liked" style="display: none;">
+    <div class="img-and-text-feedback">
+        <img class="feedback-icon-selected" alt="Me gusta" src="https://static.tokkobroker.com/tfw/img/iconFeedback.177ddae3a89b.svg" />
+        <div class="feedback-question feedback-answer">Te gusta esta propiedad</div>
+    </div>
+    <div style="cursor: pointer;" onclick="reset_feedback_buttons();" class="review-button">Volver a calificar</div>
+</div>
+
+<div id="feedback_disliked" style="display: none;">
+    <div class="img-and-text-feedback">
+        <img class="feedback-icon-selected" alt="No me gusta" src="https://static.tokkobroker.com/tfw/img/iconFeedbackNo.f8821c8cb0f1.svg" />
+        <div class="feedback-question feedback-answer">No te gusta esta propiedad</div>
+    </div>
+    <div style="cursor: pointer;" onclick="reset_feedback_buttons();" class="review-button">Volver a calificar</div>
+</div>
+
+
+<script nonce="IaNLT2L3n90hCquzvaK5tw">
+
+    function reset_feedback_buttons() {
+        $("#feedback_buttons").show();
+        $("#feedback_liked").hide();
+        $("#feedback_disliked").hide();
+    }
+
+    function show_like_feedback(){
+        $("#feedback_buttons").hide();
+        $("#feedback_liked").show();
+        $("#feedback_disliked").hide();
+    }
+
+    function show_dislike_feedback(){
+        $("#feedback_buttons").hide();
+        $("#feedback_liked").hide();
+        $("#feedback_disliked").show();
+    }
+
+
+    function show_feedback_buttons(){
+        if ("" == "liked") {
+            show_like_feedback();
+        } else if ("" == "disliked") {
+            show_dislike_feedback();
+        } else {
+            reset_feedback_buttons();
+        }
+    }
+
+    show_feedback_buttons();
+
+    var clientStorage = window.localStorage;
+    if('' == 'true') {
+        clientStorage.setItem('clientID', '');
+        clientStorage.setItem('agentID', '');
+        clientStorage.setItem('agent_name', '');
+        clientStorage.setItem('agent_phone', '');
+        clientStorage.setItem('agent_cellphone', '');
+        clientStorage.setItem('agent_email', '');
+        clientStorage.setItem('agent_picture', '');
+        clientStorage.setItem('branch_name', '');
+        clientStorage.setItem('branch_phone', '');
+        clientStorage.setItem('branch_email', '');
+    } else {
+        $('#feedback_buttons').hide();
+    }
+
+    $(document).ready(function() {
+        let clientID = clientStorage.getItem('clientID')
+        let agentID = clientStorage.getItem('agentID')
+        if (agentID && clientID != 'None') {
+            let agent_name = clientStorage.getItem('agent_name')
+            let agent_phone = clientStorage.getItem('agent_phone')
+            let agent_cellphone = clientStorage.getItem('agent_cellphone')
+            let agent_email = clientStorage.getItem('agent_email')
+            let agent_picture = clientStorage.getItem('agent_picture')
+            let branch_name = clientStorage.getItem('branch_name')
+            let branch_phone = clientStorage.getItem('branch_phone')
+            let branch_email = clientStorage.getItem('branch_email')
+
+            $(".producer-img img").attr('src', agent_picture)
+            $("#producer_name").html(agent_name)
+            $(".producer-email").attr("title", agent_email)
+            $(".producer-email a").attr("href", agent_email)
+            $(".producer-email a div").html(agent_email)
+            $(".producer-phone a").attr("href", agent_phone)
+            $(".producer-phone a div").html(agent_phone)
+            $(".producer-cellphone a").attr("href", agent_cellphone)
+            $(".producer-cellphone a div").html(agent_cellphone)
+
+            $("#branch_name").html("Sucursal" +" "+ branch_name)
+            $(".branch-email").attr("title", branch_email)
+            $(".branch-email a").attr("href", branch_email)
+            $(".branch-email a div").html(branch_email)
+            $(".branch-phone a").attr("href", branch_phone)
+            $(".branch-phone a div").html(branch_phone)
+        }
+    
+        if (clientID != 'None' && agentID && '' != 'liked' && '' != 'disliked') {
+            $('#feedback_buttons').show();
+            
+        } else {
+            $('#feedback_buttons').hide();
+            $(".prop_contact_btn").addClass('db-xsd')
+        }
+
+        
+        if (window.innerWidth < 850) {
+            $('#feedback_buttons').hide();
+            $('#feedback_liked').hide();
+            $('#feedback_disliked').hide();
+            if (clientID != 'None' && agentID) {
+                window.addEventListener("scroll", function () {
+                    var value = window.scrollY + window.innerHeight;
+                    var mobile_property_detail = $('#ficha_detalle_mobile').offset().top + $('#ficha_detalle_mobile').outerHeight();
+                    if (value > mobile_property_detail) {
+                        $('#st-2').css({top: mobile_property_detail, position:'absolute', width: '90%', margin:'0 auto'});
+                        $('#ficha_informacion_basica').css({margin: '75px 0 0 0'});
+                        $('#ficha_alqtemp_table').css({margin: '75px 0 0 0'});
+                        show_feedback_buttons()
+                    } else {
+                        $('#feedback_buttons').hide();
+                        $('#feedback_liked').hide();
+                        $('#feedback_disliked').hide();
+                        $('#st-2').css({bottom: '0', position:'fixed', top: 'initial', width: '100%', 'z-index': 'auto'});
+                        $('#ficha_informacion_basica').css({margin: '0px'});
+                        $('#ficha_alqtemp_table').css({margin: '0px'});
+                    }
+                })
+            }
+        }
+        
+    })
+
+</script>
+
+
+                    </div>
+                </div>
+            </div>
+<script nonce="IaNLT2L3n90hCquzvaK5tw">
+
+$(document).ready(function() {
+    if ($('.operation-type-div-alquiler-temporario').length){
+        $("#ficha_alqtemp_table").show()
+    }
+    has_temp_rent = 'False'
+    if($('#ask_for_price').length!==0 | has_temp_rent != 'True'){
+        $('#btn_show').hide()
+        $('#ficha_alqtemp_table').hide()
+    }else{
+        $('#btn_show').show()
+        $('#ficha_alqtemp_table').show()
+    }
+})
+
+function show_temp_rent() {
+    $('html, body').animate({
+        scrollTop: ($('#ficha_alqtemp_table').offset().top - $("#header_box").height() - $("#datahead_box").height() - 30)
+    }, 1000);
+}
+</script>
+
+<div class="container-ficha">
+    <div id="ficha-left">
+        <div id="ficha_multimedia_container">
+            <div id="ficha_slider">
+                <ul class="slides" onClick="enlarge()">
+                    
+                        
+                            
+                                <li data-thumb="https://static.tokkobroker.com/w_pics/7842509_104183989128156270568083159992400079848867372190841134293486454528123702828291.jpg"> <img src="https://static.tokkobroker.com/w_pics/7842509_104183989128156270568083159992400079848867372190841134293486454528123702828291.jpg"  class="zoomImg" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 1" /></li>
+                            
+                                <li data-thumb="https://static.tokkobroker.com/pictures/7842509_74679092759037229186264475169311695301939091270046315271810455675030712644975.jpg"> <img src="https://static.tokkobroker.com/pictures/7842509_74679092759037229186264475169311695301939091270046315271810455675030712644975.jpg"  class="zoomImg" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 2" /></li>
+                            
+                                <li data-thumb="https://static.tokkobroker.com/w_pics/7842509_20044933173789358867839300102816031417220343880119958032089248868203516241721.jpg"> <img src="https://static.tokkobroker.com/w_pics/7842509_20044933173789358867839300102816031417220343880119958032089248868203516241721.jpg"  class="zoomImg" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 3" /></li>
+                            
+                                <li data-thumb="https://static.tokkobroker.com/w_pics/7842509_68460126569106912948282779571424276037725023358595276432894472564469575463031.jpg"> <img src="https://static.tokkobroker.com/w_pics/7842509_68460126569106912948282779571424276037725023358595276432894472564469575463031.jpg"  class="zoomImg" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 4" /></li>
+                            
+                                <li data-thumb="https://static.tokkobroker.com/w_pics/7842509_96290974691419676756556608740267950960444453266967950554642310421215715887623.jpg"> <img src="https://static.tokkobroker.com/w_pics/7842509_96290974691419676756556608740267950960444453266967950554642310421215715887623.jpg"  class="zoomImg" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 5" /></li>
+                            
+                                <li data-thumb="https://static.tokkobroker.com/w_pics/7842509_54986683307672615091296474659814447968395782902434872489669765240823241365620.jpg"> <img src="https://static.tokkobroker.com/w_pics/7842509_54986683307672615091296474659814447968395782902434872489669765240823241365620.jpg"  class="zoomImg" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 6" /></li>
+                            
+                                <li data-thumb="https://static.tokkobroker.com/w_pics/7842509_67472402339867717572033618651522816784565118986204686888684788633649661161665.jpg"> <img src="https://static.tokkobroker.com/w_pics/7842509_67472402339867717572033618651522816784565118986204686888684788633649661161665.jpg"  class="zoomImg" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 7" /></li>
+                            
+                                <li data-thumb="https://static.tokkobroker.com/w_pics/7842509_44194187553772901703911989292437874676692731530964639693548449934967665984889.jpg"> <img src="https://static.tokkobroker.com/w_pics/7842509_44194187553772901703911989292437874676692731530964639693548449934967665984889.jpg"  class="zoomImg" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 8" /></li>
+                            
+                                <li data-thumb="https://static.tokkobroker.com/w_pics/7842509_113001105477747404687128177235382367696184244583977124385020111235083282129686.jpg"> <img src="https://static.tokkobroker.com/w_pics/7842509_113001105477747404687128177235382367696184244583977124385020111235083282129686.jpg"  class="zoomImg" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 9" /></li>
+                            
+                                <li data-thumb="https://static.tokkobroker.com/w_pics/7842509_15952083761284189597960683258468600045106275830433905208539187767646851599194.jpg"> <img src="https://static.tokkobroker.com/w_pics/7842509_15952083761284189597960683258468600045106275830433905208539187767646851599194.jpg"  class="zoomImg" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 10" /></li>
+                            
+                                <li data-thumb="https://static.tokkobroker.com/w_pics/7842509_37430948619114332159599027640667374655742001348090635102361410818271229483392.jpg"> <img src="https://static.tokkobroker.com/w_pics/7842509_37430948619114332159599027640667374655742001348090635102361410818271229483392.jpg"  class="zoomImg" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 11" /></li>
+                            
+                                <li data-thumb="https://static.tokkobroker.com/w_pics/7842509_35064969576538086923546213179467884468961011920983802542434134892787261586613.jpg"> <img src="https://static.tokkobroker.com/w_pics/7842509_35064969576538086923546213179467884468961011920983802542434134892787261586613.jpg"  class="zoomImg" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 12" /></li>
+                            
+                                <li data-thumb="https://static.tokkobroker.com/w_pics/7842509_106575889575923480057987209184025896318347772073456031695208638691145557143929.jpg"> <img src="https://static.tokkobroker.com/w_pics/7842509_106575889575923480057987209184025896318347772073456031695208638691145557143929.jpg"  class="zoomImg" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 13" /></li>
+                            
+                                <li data-thumb="https://static.tokkobroker.com/w_pics/7842509_67548290970614591365187651453250387077747265533485770561602734403492578135929.jpg"> <img src="https://static.tokkobroker.com/w_pics/7842509_67548290970614591365187651453250387077747265533485770561602734403492578135929.jpg"  class="zoomImg" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 14" /></li>
+                            
+                                <li data-thumb="https://static.tokkobroker.com/w_pics/7842509_65824167901257310918269613048052647394454113076804137023782165320693927257113.jpg"> <img src="https://static.tokkobroker.com/w_pics/7842509_65824167901257310918269613048052647394454113076804137023782165320693927257113.jpg"  class="zoomImg" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 15" /></li>
+                            
+                                <li data-thumb="https://static.tokkobroker.com/w_pics/7842509_103086781310894873785685055878255530450260193606969260203401815300323672084341.jpg"> <img src="https://static.tokkobroker.com/w_pics/7842509_103086781310894873785685055878255530450260193606969260203401815300323672084341.jpg"  class="zoomImg" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 16" /></li>
+                            
+                                <li data-thumb="https://static.tokkobroker.com/w_pics/7842509_15911707964860824377966913322280347542964148888722011928543676189726426804236.jpg"> <img src="https://static.tokkobroker.com/w_pics/7842509_15911707964860824377966913322280347542964148888722011928543676189726426804236.jpg"  class="zoomImg" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 17" /></li>
+                            
+                                <li data-thumb="https://static.tokkobroker.com/w_pics/7842509_24613887513289628969502184728264117280036645453453555965380136582839748051432.jpg"> <img src="https://static.tokkobroker.com/w_pics/7842509_24613887513289628969502184728264117280036645453453555965380136582839748051432.jpg"  class="zoomImg" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 18" /></li>
+                            
+                                <li data-thumb="https://static.tokkobroker.com/w_pics/7842509_73712321222777883271623866555973917268925338387977309669324397008943893218460.jpg"> <img src="https://static.tokkobroker.com/w_pics/7842509_73712321222777883271623866555973917268925338387977309669324397008943893218460.jpg"  class="zoomImg" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 19" /></li>
+                            
+                                <li data-thumb="https://static.tokkobroker.com/w_pics/7842509_83669864940771487409415619181590679518950935448191472690327172946329792489833.jpg"> <img src="https://static.tokkobroker.com/w_pics/7842509_83669864940771487409415619181590679518950935448191472690327172946329792489833.jpg"  class="zoomImg" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 20" /></li>
+                            
+                                <li data-thumb="https://static.tokkobroker.com/w_pics/7842509_16284956318659166848445427118800533399426485793267567588352402164307251774619.jpg"> <img src="https://static.tokkobroker.com/w_pics/7842509_16284956318659166848445427118800533399426485793267567588352402164307251774619.jpg"  class="zoomImg" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 21" /></li>
+                            
+                                <li data-thumb="https://static.tokkobroker.com/w_pics/7842509_99150145036745939894239506632613967432166625521553121088257716430511976044439.jpg"> <img src="https://static.tokkobroker.com/w_pics/7842509_99150145036745939894239506632613967432166625521553121088257716430511976044439.jpg"  class="zoomImg" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 22" /></li>
+                            
+                                <li data-thumb="https://static.tokkobroker.com/w_pics/7842509_46130509832323094557915977553289555821355961855861829455754301354226017105120.jpg"> <img src="https://static.tokkobroker.com/w_pics/7842509_46130509832323094557915977553289555821355961855861829455754301354226017105120.jpg"  class="zoomImg" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 23" /></li>
+                            
+                                <li data-thumb="https://static.tokkobroker.com/w_pics/7842509_84434592760568000027323656790904676710796702722812721080877211085252610880573.jpg"> <img src="https://static.tokkobroker.com/w_pics/7842509_84434592760568000027323656790904676710796702722812721080877211085252610880573.jpg"  class="zoomImg" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 24" /></li>
+                            
+                                <li data-thumb="https://static.tokkobroker.com/w_pics/7842509_68725656536956994453326929694599552806815442740068631057201581530256519648262.jpg"> <img src="https://static.tokkobroker.com/w_pics/7842509_68725656536956994453326929694599552806815442740068631057201581530256519648262.jpg"  class="zoomImg" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 25" /></li>
+                            
+                                <li data-thumb="https://static.tokkobroker.com/w_pics/7842509_50739369992843711294658674780521816933369536022066120611487457819541683864257.jpg"> <img src="https://static.tokkobroker.com/w_pics/7842509_50739369992843711294658674780521816933369536022066120611487457819541683864257.jpg"  class="zoomImg" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 26" /></li>
+                            
+                                <li data-thumb="https://static.tokkobroker.com/w_pics/7842509_83562456287999850353059519509216339956684047255176022793940593289931850000843.jpg"> <img src="https://static.tokkobroker.com/w_pics/7842509_83562456287999850353059519509216339956684047255176022793940593289931850000843.jpg"  class="zoomImg" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 27" /></li>
+                                                        
+                        
+                    
+                </ul>
+            </div>
+            <div id="ficha_slider_video" style="display:none">
+                <div class="video_slides" style="height:100% !important">
+                    
+                </div>
+            </div>
+        </div>
+        <div id="ficha_detalle_mobile" style="color:#000 !important;">
+            <div id="ficha_detalle_head_mobile" class="bgcolorC">Detalles de la Propiedad</div>
+            <div id="ficha_detalle_cuerpo_mobile">
+                <div class="ficha_detalle_item"><b>Dirección</b><br/>25 de Mayo 2059</div>
+                <div class="ficha_detalle_item"><b>Ubicación</b><br/>Centro</div>
+                
+                
+                    
+                        <div class="ficha_detalle_item"><b>Superficie cubierta</b><br/>50 m²</div>
+                    
+                
+                    
+                        <div class="ficha_detalle_item"><b>Ambientes</b><br/>2</div>
+                    
+                
+                    
+                        <div class="ficha_detalle_item"><b>Total construido</b><br/>50 m²</div>
+                    
+                
+                    
+                        <div class="ficha_detalle_item"><b>Dormitorios</b><br/>1</div>
+                    
+                
+                    
+                        <div class="ficha_detalle_item"><b>Apto profesional</b><br/>No</div>
+                    
+                
+                <div id="ficha_detalle_ref_mobile">(REF. CAP7842509)</div>
+            </div>
+        </div>
+        <script nonce="IaNLT2L3n90hCquzvaK5tw">
+            var current_ix = 0;
+            function enlarge(){
+                src = $("#slider_thumbs").find(".active").find(".slider-thumb").data("big");
+                if (src == undefined){
+                    src = 'images/no_image.jpg';
+                }
+                $('#big_img').attr('src', src);
+                $("#big_slides_container").height($(window).height());
+                $("#big_slides_container").width($(window).width());
+                current_ix = $("#slider_thumbs").find("a").index($("#slider_thumbs").find(".active"));
+                $("#big_slides_container").show();
+                next_enlarged()
+                prev_enlarged()
+            }
+            function next_enlarged(){
+                if ($("#slider_thumbs").find("a").length-1 == current_ix){
+                    next_ix = 0;
+                }else{
+                    next_ix = current_ix + 1;
+                }
+                $('#big_img').attr('src', $("#slider_thumbs").find("a").eq(next_ix).find('img').data("big"));
+                current_ix = next_ix;
+            }
+
+            function prev_enlarged(){
+                if (current_ix == 0){
+                    next_ix = $("#slider_thumbs").find("a").length-1;
+                }else{
+                    next_ix = current_ix - 1;
+                }
+                $('#big_img').attr('src', $("#slider_thumbs").find("a").eq(next_ix).find('img').data("big"));
+                current_ix = next_ix;
+            }
+
+            function close_enlarged(){
+                $("#big_slides_container").hide();
+            }
+        </script>
+        <div id="ficha_desc" style="color: #FFFFFF !important;">
+            
+            
+
+
+<section id="ficha_informacion_basica" style="color: #FFFFFF !important; width: 100%;">
+<div class="titulo2">INFORMACIÓN BÁSICA</div>
+    <ul class="ficha_ul" id="lista_informacion_basica">
+        
+          <li><i class="fa fa-check detalleColorC"></i>Ambientes : 2</li>
+        
+
+        
+          <li><i class="fa fa-check detalleColorC"></i>Dormitorios : 1</li>
+        
+
+        
+          <li><i class="fa fa-check detalleColorC"></i>Baños : 1</li>
+        
+
+        
+
+        
+
+        
+
+        
+          <li><i class="fa fa-check detalleColorC"></i>Condición: Excelente</li>
+        
+
+        
+
+        
+          
+              <li><i class="fa fa-check detalleColorC"></i>Antigüedad : 15 Años</li>
+          
+        
+
+        
+
+        
+          <li><i class="fa fa-check detalleColorC"></i>Expensas: $ 90.000</li>
+        
+
+        
+
+        
+
+        
+
+        
+
+        
+          <li><i class="fa fa-check detalleColorC"></i>Crédito: No especificado</li>
+        
+    </ul>
+</section>
+<script nonce="IaNLT2L3n90hCquzvaK5tw">
+  if( $("#lista_informacion_basica li").length == 0 ){ $("#ficha_informacion_basica").hide(); }
+</script>
+
+
+            
+
+
+<section id="ficha_superficies" style="color: #FFFFFF !important; width: 100%;">
+<div class="titulo2">SUPERFICIES Y MEDIDAS</div>
+    <ul class="ficha_ul" id="lista_superficies">
+      
+
+      
+        <li><i class="fa fa-check detalleColorC"></i>Cubierta: 50 m²</li>
+      
+
+      
+
+      
+
+      
+        <li><i class="fa fa-check detalleColorC"></i>Total Construido: 50 m²</li>
+      
+
+      
+
+      
+
+    </ul>
+</section>
+<script nonce="IaNLT2L3n90hCquzvaK5tw">
+  if( $("#lista_superficies li").length == 0 ){ $("#ficha_superficies").hide(); }
+</script>
+            
+
+
+
+
+            
+                <div class="prop-desc-box">
+                    <div class="titulo2">DESCRIPCIÓN</div>
+                    
+                        <div id="prop-desc">                                Excelente Departamento ubicado en zona centrosur cercano a la Facultad de Ciencias Económicas de la UNL y metros de la peatonal. Comodidades: living-comedor, cocina sectorizada con lavadero integrado, dormitorio con placard, baño completo y balcón con asador. Todos los servicios. Cuenta con dos ascensores y portero eléctrico.&lt;br&gt;            
+
+            </div>
+                    
+                </div>
+                <script nonce="IaNLT2L3n90hCquzvaK5tw">
+                    var prop_desc = proccess_prop_desc($('#prop-desc').text());
+                    $('#prop-desc').html(prop_desc);
+                </script>
+            
+            
+        </div>
+        <script nonce="IaNLT2L3n90hCquzvaK5tw">
+            // using jQuery
+            function getCookie(name) {
+                var cookieValue = null;
+                if (document.cookie && document.cookie != '') {
+                    var cookies = document.cookie.split(';');
+                    for (var i = 0; i < cookies.length; i++) {
+                        var cookie = jQuery.trim(cookies[i]);
+                        if (cookie.substring(0, name.length + 1) == (name + '=')) {
+                            cookieValue = decodeURIComponent(cookie.substring(name.length + 1));
+                            break;
+                        }
+                    }
+                }
+                return cookieValue;
+            }
+
+            function csrfSafeMethod(method) {
+                return (/^(GET|HEAD|OPTIONS|TRACE)$/.test(method));
+            }
+
+            $.ajaxSetup({
+                beforeSend: function(xhr, settings) {
+                    if (!csrfSafeMethod(settings.type) && !this.crossDomain) {
+                        xhr.setRequestHeader("X-CSRFToken", 'jq39M81vMWiBeKsPDoEMtFI8OI46s6GimA50f4HchBZWtRXZWjyj4qfrgURzibMu');
+                    }
+                }
+            });
+
+            var sending = false;
+
+            function validate_mail(mail){
+                var filter = /[\w-\.]{1,}@([\w-]{1,}\.)*([\w-]{1,}\.)[\w-]{2,4}/;
+                if(filter.test(mail))
+                    return true;
+                else
+                    return false;
+            }
+
+
+            function is_form_valid(){
+                if ($("#contact_name").val().trim() == "" & $("#contact_phone").val().trim() == "" & $("#contact_cellphone").val().trim() == "" & $("#contact_email").val().trim() == ""){
+                    $("#contact_name").attr("placeholder", "Por favor complete su nombre");
+                    $("#contact_phone").attr("placeholder", "Por favor complete su teléfono");
+                    $("#contact_cellphone").attr("placeholder", "Por favor complete su celular");
+                    $("#contact_email").attr("placeholder", "Por favor complete su e-mail");
+                    return false;
+                }
+
+                if( validate_mail($("#contact_email").val()) == false ){
+                    $("#contact_email").attr("style","border-color:red");
+                    $("#error_email").show();
+                    return false;
+                }
+
+                return true
+            }
+
+            function send_webcontact(){
+                if (!sending & is_form_valid()){
+                    $("#error_email").hide();
+                    sending = true;
+                    $("#ficha_send").html("ENVIANDO")
+                    data = {"property_id": '7842509',
+                            "name": $("#contact_name").val(),
+                            "phone": $("#contact_phone").val(),
+                            "cellphone": $("#contact_cellphone").val(),
+                            "email": $("#contact_email").val(),
+                            "operation": $("#contact_operation").val(),
+                            "text": $("#contact_text").val(),
+                            "pin": $("#contact_pin").val(),
+                            };
+                    var jqxhr = $.ajax( '/webcontact/', {'type':"POST", 'data': data} )
+                        .done(function(result) {
+                                if (result == "Error"){
+                                    $("#ficha_send").html("ENVIAR")
+                                    alert("Ocurrió un error. Por favor reintente en unos minutos.")
+                                }else{
+                                    $("#ficha_send").hide()
+                                    $(".ficha_contacto_item").hide();
+                                    $("#ficha_gracias").show();
+                                    $("#ficha_gracias").append('<iframe frameborder="0" height="1" width="1" src="/gracias"></iframe>');
+                                }
+                                sending = false;
+                            })
+                        .fail(function() {
+                            })
+                }
+            }
+        </script>
+
+        
+
+
+
+
+        
+            
+
+
+
+<section id="ficha_servicios" style="color: #FFFFFF !important; width: 100%;">
+<div class="titulo2">SERVICIOS</div>
+        <ul class="ficha_ul">
+                
+                <li><i class="fa fa-check detalleColorC"></i>Agua Corriente</li>
+                
+                <li><i class="fa fa-check detalleColorC"></i>Cloaca</li>
+                
+                <li><i class="fa fa-check detalleColorC"></i>Gas Natural</li>
+                
+                <li><i class="fa fa-check detalleColorC"></i>Electricidad</li>
+                
+                <li><i class="fa fa-check detalleColorC"></i>Pavimento</li>
+                
+        </ul>
+</section>
+
+
+        
+        
+            
+
+
+
+<section id="ficha_ambientes" style="color: #FFFFFF !important; width: 100%;">
+<div class="titulo2">AMBIENTES</div>
+        <ul class="ficha_ul">
+                
+                <li><i class="fa fa-check detalleColorC"></i>Balcón</li>
+                
+                <li><i class="fa fa-check detalleColorC"></i>Cocina</li>
+                
+        </ul>
+</section>
+
+
+        
+        
+            
+
+
+
+<section id="ficha_adicionales" style="color: #FFFFFF !important; width: 100%;">
+<div class="titulo2">ADICIONALES</div>
+        <ul class="ficha_ul">
+                
+                <li><i class="fa fa-check detalleColorC"></i>Cochera fija</li>
+                
+                <li><i class="fa fa-check detalleColorC"></i>Parrilla techada</li>
+                
+                <li><i class="fa fa-check detalleColorC"></i>Ascensor</li>
+                
+                <li><i class="fa fa-check detalleColorC"></i>Luminoso</li>
+                
+        </ul>
+</section>
+
+
+        
+    </div>
+    <div class="ficha-right">
+        <div id="ficha_detalle">    
+            <div id="ficha_detalle_head" class="bgcolorC">DETALLES DE LA PROPIEDAD</div>
+            <div id="ficha_detalle_cuerpo">
+                <div class="ficha_detalle_item"><b>Tipo de Propiedad</b><br/>Departamento</div>
+                <div class="ficha_detalle_item"><b>Ubicación</b><br/>Centro</div>
+                
+                
+                    
+                        <div class="ficha_detalle_item"><b>Superficie cubierta</b><br/>50 m²</div>
+                    
+                
+                    
+                        <div class="ficha_detalle_item"><b>Ambientes</b><br/>2</div>
+                    
+                
+                    
+                        <div class="ficha_detalle_item"><b>Total construido</b><br/>50 m²</div>
+                    
+                
+                    
+                        <div class="ficha_detalle_item"><b>Dormitorios</b><br/>1</div>
+                    
+                
+                    
+                        <div class="ficha_detalle_item"><b>Apto profesional</b><br/>No</div>
+                    
+                
+                <div id="ficha_detalle_ref">(REF. CAP7842509)</div>
+            </div>
+
+
+            
+            <div id="slider_thumbs" class="noprint switch_multimedia_on">
+                
+                    
+                        <a data-slide-index="0" href=""><img src="https://static.tokkobroker.com/thumbs/7842509_104183989128156270568083159992400079848867372190841134293486454528123702828291_th.jpg" data-big="https://static.tokkobroker.com/w_pics/7842509_104183989128156270568083159992400079848867372190841134293486454528123702828291.jpg" class="slider-thumb" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 1"></a>
+                    
+                        <a data-slide-index="1" href=""><img src="https://static.tokkobroker.com/thumbs/7842509_74679092759037229186264475169311695301939091270046315271810455675030712644975_thumb.jpg" data-big="https://static.tokkobroker.com/pictures/7842509_74679092759037229186264475169311695301939091270046315271810455675030712644975.jpg" class="slider-thumb" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 2"></a>
+                    
+                        <a data-slide-index="2" href=""><img src="https://static.tokkobroker.com/thumbs/7842509_20044933173789358867839300102816031417220343880119958032089248868203516241721_thumb.jpg" data-big="https://static.tokkobroker.com/w_pics/7842509_20044933173789358867839300102816031417220343880119958032089248868203516241721.jpg" class="slider-thumb" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 3"></a>
+                    
+                        <a data-slide-index="3" href=""><img src="https://static.tokkobroker.com/thumbs/7842509_68460126569106912948282779571424276037725023358595276432894472564469575463031_thumb.jpg" data-big="https://static.tokkobroker.com/w_pics/7842509_68460126569106912948282779571424276037725023358595276432894472564469575463031.jpg" class="slider-thumb" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 4"></a>
+                    
+                        <a data-slide-index="4" href=""><img src="https://static.tokkobroker.com/thumbs/7842509_96290974691419676756556608740267950960444453266967950554642310421215715887623_thumb.jpg" data-big="https://static.tokkobroker.com/w_pics/7842509_96290974691419676756556608740267950960444453266967950554642310421215715887623.jpg" class="slider-thumb" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 5"></a>
+                    
+                        <a data-slide-index="5" href=""><img src="https://static.tokkobroker.com/thumbs/7842509_54986683307672615091296474659814447968395782902434872489669765240823241365620_thumb.jpg" data-big="https://static.tokkobroker.com/w_pics/7842509_54986683307672615091296474659814447968395782902434872489669765240823241365620.jpg" class="slider-thumb" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 6"></a>
+                    
+                        <a data-slide-index="6" href=""><img src="https://static.tokkobroker.com/thumbs/7842509_67472402339867717572033618651522816784565118986204686888684788633649661161665_thumb.jpg" data-big="https://static.tokkobroker.com/w_pics/7842509_67472402339867717572033618651522816784565118986204686888684788633649661161665.jpg" class="slider-thumb" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 7"></a>
+                    
+                        <a data-slide-index="7" href=""><img src="https://static.tokkobroker.com/thumbs/7842509_44194187553772901703911989292437874676692731530964639693548449934967665984889_thumb.jpg" data-big="https://static.tokkobroker.com/w_pics/7842509_44194187553772901703911989292437874676692731530964639693548449934967665984889.jpg" class="slider-thumb" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 8"></a>
+                    
+                        <a data-slide-index="8" href=""><img src="https://static.tokkobroker.com/thumbs/7842509_113001105477747404687128177235382367696184244583977124385020111235083282129686_thumb.jpg" data-big="https://static.tokkobroker.com/w_pics/7842509_113001105477747404687128177235382367696184244583977124385020111235083282129686.jpg" class="slider-thumb" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 9"></a>
+                    
+                        <a data-slide-index="9" href=""><img src="https://static.tokkobroker.com/thumbs/7842509_15952083761284189597960683258468600045106275830433905208539187767646851599194_thumb.jpg" data-big="https://static.tokkobroker.com/w_pics/7842509_15952083761284189597960683258468600045106275830433905208539187767646851599194.jpg" class="slider-thumb" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 10"></a>
+                    
+                        <a data-slide-index="10" href=""><img src="https://static.tokkobroker.com/thumbs/7842509_37430948619114332159599027640667374655742001348090635102361410818271229483392_thumb.jpg" data-big="https://static.tokkobroker.com/w_pics/7842509_37430948619114332159599027640667374655742001348090635102361410818271229483392.jpg" class="slider-thumb" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 11"></a>
+                    
+                        <a data-slide-index="11" href=""><img src="https://static.tokkobroker.com/thumbs/7842509_35064969576538086923546213179467884468961011920983802542434134892787261586613_thumb.jpg" data-big="https://static.tokkobroker.com/w_pics/7842509_35064969576538086923546213179467884468961011920983802542434134892787261586613.jpg" class="slider-thumb" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 12"></a>
+                    
+                        <a data-slide-index="12" href=""><img src="https://static.tokkobroker.com/thumbs/7842509_106575889575923480057987209184025896318347772073456031695208638691145557143929_thumb.jpg" data-big="https://static.tokkobroker.com/w_pics/7842509_106575889575923480057987209184025896318347772073456031695208638691145557143929.jpg" class="slider-thumb" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 13"></a>
+                    
+                        <a data-slide-index="13" href=""><img src="https://static.tokkobroker.com/thumbs/7842509_67548290970614591365187651453250387077747265533485770561602734403492578135929_thumb.jpg" data-big="https://static.tokkobroker.com/w_pics/7842509_67548290970614591365187651453250387077747265533485770561602734403492578135929.jpg" class="slider-thumb" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 14"></a>
+                    
+                        <a data-slide-index="14" href=""><img src="https://static.tokkobroker.com/thumbs/7842509_65824167901257310918269613048052647394454113076804137023782165320693927257113_thumb.jpg" data-big="https://static.tokkobroker.com/w_pics/7842509_65824167901257310918269613048052647394454113076804137023782165320693927257113.jpg" class="slider-thumb" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 15"></a>
+                    
+                        <a data-slide-index="15" href=""><img src="https://static.tokkobroker.com/thumbs/7842509_103086781310894873785685055878255530450260193606969260203401815300323672084341_thumb.jpg" data-big="https://static.tokkobroker.com/w_pics/7842509_103086781310894873785685055878255530450260193606969260203401815300323672084341.jpg" class="slider-thumb" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 16"></a>
+                    
+                        <a data-slide-index="16" href=""><img src="https://static.tokkobroker.com/thumbs/7842509_15911707964860824377966913322280347542964148888722011928543676189726426804236_thumb.jpg" data-big="https://static.tokkobroker.com/w_pics/7842509_15911707964860824377966913322280347542964148888722011928543676189726426804236.jpg" class="slider-thumb" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 17"></a>
+                    
+                        <a data-slide-index="17" href=""><img src="https://static.tokkobroker.com/thumbs/7842509_24613887513289628969502184728264117280036645453453555965380136582839748051432_thumb.jpg" data-big="https://static.tokkobroker.com/w_pics/7842509_24613887513289628969502184728264117280036645453453555965380136582839748051432.jpg" class="slider-thumb" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 18"></a>
+                    
+                        <a data-slide-index="18" href=""><img src="https://static.tokkobroker.com/thumbs/7842509_73712321222777883271623866555973917268925338387977309669324397008943893218460_thumb.jpg" data-big="https://static.tokkobroker.com/w_pics/7842509_73712321222777883271623866555973917268925338387977309669324397008943893218460.jpg" class="slider-thumb" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 19"></a>
+                    
+                        <a data-slide-index="19" href=""><img src="https://static.tokkobroker.com/thumbs/7842509_83669864940771487409415619181590679518950935448191472690327172946329792489833_thumb.jpg" data-big="https://static.tokkobroker.com/w_pics/7842509_83669864940771487409415619181590679518950935448191472690327172946329792489833.jpg" class="slider-thumb" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 20"></a>
+                    
+                        <a data-slide-index="20" href=""><img src="https://static.tokkobroker.com/thumbs/7842509_16284956318659166848445427118800533399426485793267567588352402164307251774619_thumb.jpg" data-big="https://static.tokkobroker.com/w_pics/7842509_16284956318659166848445427118800533399426485793267567588352402164307251774619.jpg" class="slider-thumb" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 21"></a>
+                    
+                        <a data-slide-index="21" href=""><img src="https://static.tokkobroker.com/thumbs/7842509_99150145036745939894239506632613967432166625521553121088257716430511976044439_thumb.jpg" data-big="https://static.tokkobroker.com/w_pics/7842509_99150145036745939894239506632613967432166625521553121088257716430511976044439.jpg" class="slider-thumb" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 22"></a>
+                    
+                        <a data-slide-index="22" href=""><img src="https://static.tokkobroker.com/thumbs/7842509_46130509832323094557915977553289555821355961855861829455754301354226017105120_thumb.jpg" data-big="https://static.tokkobroker.com/w_pics/7842509_46130509832323094557915977553289555821355961855861829455754301354226017105120.jpg" class="slider-thumb" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 23"></a>
+                    
+                        <a data-slide-index="23" href=""><img src="https://static.tokkobroker.com/thumbs/7842509_84434592760568000027323656790904676710796702722812721080877211085252610880573_thumb.jpg" data-big="https://static.tokkobroker.com/w_pics/7842509_84434592760568000027323656790904676710796702722812721080877211085252610880573.jpg" class="slider-thumb" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 24"></a>
+                    
+                        <a data-slide-index="24" href=""><img src="https://static.tokkobroker.com/thumbs/7842509_68725656536956994453326929694599552806815442740068631057201581530256519648262_thumb.jpg" data-big="https://static.tokkobroker.com/w_pics/7842509_68725656536956994453326929694599552806815442740068631057201581530256519648262.jpg" class="slider-thumb" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 25"></a>
+                    
+                        <a data-slide-index="25" href=""><img src="https://static.tokkobroker.com/thumbs/7842509_50739369992843711294658674780521816933369536022066120611487457819541683864257_thumb.jpg" data-big="https://static.tokkobroker.com/w_pics/7842509_50739369992843711294658674780521816933369536022066120611487457819541683864257.jpg" class="slider-thumb" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 26"></a>
+                    
+                        <a data-slide-index="26" href=""><img src="https://static.tokkobroker.com/thumbs/7842509_83562456287999850353059519509216339956684047255176022793940593289931850000843_thumb.jpg" data-big="https://static.tokkobroker.com/w_pics/7842509_83562456287999850353059519509216339956684047255176022793940593289931850000843.jpg" class="slider-thumb" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059 número 27"></a>
+                    
+                
+            </div>
+            
+
+            <div id="video_thumbs" class="noprint switch_multimedia_off">
+                
+            </div>
+
+            
+        </div>
+
+        
+
+
+
+<style nonce="IaNLT2L3n90hCquzvaK5tw">
+    .book-visit-btn {
+        display: inline-block;
+        background-color: #DF1517;
+        color: white !important;
+        padding: 10px 16px;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: 700;
+        font-size: 14px;
+        margin: 15px 0;
+        transition: background-color 0.3s ease;
+        text-align: center;
+        width: 100%;
+        box-sizing: border-box;
+    }
+    
+    .book-visit-btn:hover {
+        background-color: #e53e3e;
+        color: white !important;
+        text-decoration: none;
+    }
+    
+    .book-visit-btn i {
+        margin-right: 8px;
+        font-size: 20px;
+    }
+</style>
+
+
+
+        
+
+                                
+                                    <div id="ficha_contacto" style="color: #FFFFFF !important;" class="noprint">
+                                        <div class="titulo2">Contacto</div>
+                                        <div id="ficha_gracias" style="height:300px; display:none; color: #FFFFFF !important;">
+                                        Gracias por su consulta. Será contactado a la brevedad.
+                                        </div>
+                                        <div class="ficha_contacto_item"><label>Nombre</label> <input id="contact_name" type="text" /></div>
+                                        <div class="ficha_contacto_item"><label>Teléfono</label> <input id="contact_phone" type="text" /></div>
+                                        <div class="ficha_contacto_item hidden"><label>PIN</label> <input id="contact_pin" type="text" /></div>
+                                <div class="ficha_contacto_item"><label>Celular</label> <input id="contact_cellphone" type="text" /></div>
+                                        <div class="ficha_contacto_item"><label>Email</label> <input id="contact_email" type="text"/></div>
+                                        <div id = "error_email" style="display:none; font-size: 12px;text-align: right;color: red;margin-top: 2px;">El e-mail es inválido</div>				                    
+                                        
+                                            <input type="hidden" id="contact_operation" value="Alquiler">
+                                        
+
+                                        <div class="ficha_contacto_item"><label>Mensaje</label> <textarea id="contact_text">Estoy interesado en esta propiedad.</textarea></div>
+                                        <div id="ficha_send" class="detalleColor" style="cursor:pointer;" onclick="send_webcontact()">Enviar</div>
+                                    </div>
+                                
+
+                                            
+
+                                
+
+                                <div id="branch_container">
+
+                                <div class="branch_logo">
+                                    <img src="https://static.tokkobroker.com/branch_logos/2419/perfil%20logo%20nuevo.jpg">
+                                </div>
+
+                                <div id="branch_info">
+
+                                    <div id="branch_name">
+                                        Sucursal
+                                        
+                                            Concepto
+                                        
+                                    </div>
+                                    
+                                    
+                                        <div class="branch_email">
+                                            <a style="display: flex; align-items: center;" href="mailto:concepto@conceptonegociosinmobiliarios.com.ar">
+                                                <img src="https://static.tokkobroker.com/tfw/img/mail.44660016f743.svg">
+                                                <div>concepto@conceptonegociosinmobiliarios.com.ar</div>
+                                            </a>
+                                        </div>
+                                    
+
+                                    
+                                        <div class="branch_phone">
+                                            <a style="display: flex; align-items: center;" href="tel:03424525534">
+                                                <img src="https://static.tokkobroker.com/tfw/img/phone-black.a8f7f8cd7212.svg">
+                                                <div>
+                                                    
+                                                    
+                                                        0342
+                                                    
+                                                    4525534
+                                                    
+                                                </div>
+                                            </a>
+                                        </div>
+                                    
+                                    
+                                    
+                                        <div><a href="tel:+5493426335999"><img src="https://static.tokkobroker.com/tfw/img/r_whatsapp.bc77fba18b32.svg">+549 342 6335999 </a></div>
+                                    
+                                </div>
+                                </div>
+                                
+
+                    </div> <!-- ficha right -->
+
+        </div>
+
+        
+            
+
+
+
+
+
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.6.0/dist/leaflet.css" integrity="sha512-xwE/Az9zrjBIphAcBb3F6JVqxf46+CDLwfLMHloNu6KEQCAWi6HcDUbeOfBIptF7tcCzusKFjFw2yuvEpDL9wQ==" crossorigin="anonymous" />
+  <!-- Make sure you put this AFTER Leaflet's CSS -->
+  <script src="https://unpkg.com/leaflet@1.6.0/dist/leaflet.js" integrity="sha512-gZwIG9x3wUXg2hdXF6+rVkLF/0Vi9U8D2Ntg4Ga5I5BZpVkVxlJWbSQtXPSiUTtC0TjtGOmxa1AJPuV0CPthew==" crossorigin="anonymous"></script>
+
+  
+    <section id="ficha_mapa" style="color: #FFFFFF !important;" class="noprint">
+      <div class="titulo2">UBICACIÓN</div>
+    
+      <div id="openstreetmap_box" style="width:100%;height:500px"></div>
+
+  <script nonce="IaNLT2L3n90hCquzvaK5tw" type="text/javascript">
+
+    function load_openstreetmap(){
+      var map = L.map(document.getElementById("openstreetmap_box")).setView([-31.65211283230692, -60.70701679140167], 15);
+
+      L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+      }).addTo(map);
+
+      var circle = L.circle([-31.65211283230692, -60.70701679140167], 400, {
+        color: 'red',
+        fillColor: '#f03',
+        fillOpacity: 0.5,
+      }).addTo(map);      
+    }
+
+
+    function rgb2hex(orig){
+    var rgb = orig.replace(/\s/g,'').match(/^rgba?\((\d+),(\d+),(\d+)/i);
+    return (rgb && rgb.length === 4) ? "#" +
+      ("0" + parseInt(rgb[1],10).toString(16)).slice(-2) +
+      ("0" + parseInt(rgb[2],10).toString(16)).slice(-2) +
+      ("0" + parseInt(rgb[3],10).toString(16)).slice(-2) : orig;
+    }
+
+
+    load_openstreetmap()
+
+
+  </script>
+  
+    </section>
+  
+
+
+
+        
+
+        
+
+        <!--
+        Properati API does not work (03/10/2023)
+
+        
+        -->
+
+        
+            <section id="seccion-similares" style="display:none" class="noprint">
+                <div class="titulo2" style="color: #FFFFFF !important;">PUEDE INTERESARTE</div>
+                <div id="prop-list" style="width:100%;padding:0">
+                    <ul id="propiedades" class="resultados-list-home"></ul>
+                </div>
+            </section>
+        
+        <script nonce="IaNLT2L3n90hCquzvaK5tw" src="https://static.tokkobroker.com/tfw/js/jquery.fitvids.675541500386.js"></script>
+        <script nonce="IaNLT2L3n90hCquzvaK5tw" src="https://static.tokkobroker.com/tfw/js/jquery.bxslider.min.697d69a48e53.js"></script>
+        <script nonce="IaNLT2L3n90hCquzvaK5tw" src="https://static.tokkobroker.com/tfw/js/jquery.mCustomScrollbar.concat.min.dbc3c109e327.js"></script>
+
+        <script nonce="IaNLT2L3n90hCquzvaK5tw">
+
+            (function($){
+                $(window).load(function(){
+                    $("#slider_thumbs").mCustomScrollbar({
+                    axis:"x",
+                    theme:"dark-thin",
+                    autoExpandScrollbar:true,
+                    advanced:{autoExpandHorizontalScroll:true}
+                    });
+                    $("#slider_thumbs").slideDown();
+                });
+            })(jQuery);
+
+
+            $(document).ready(function(){
+                $('.slides').bxSlider({
+                    pagerCustom: '#slider_thumbs'
+                });
+
+                $(".separeted-quater-with-price").remove();
+                $(".img-ellipse-zona-medium-big").remove();
+                if( $("body").hasClass('header-lateral') ){
+                    const header_bottom = Number(document.querySelector('#header').getClientRects()[0].bottom)
+                    $("#whatsappcontact").sticky({topSpacing:header_bottom});
+                }else{
+                    $("#whatsappcontact").sticky();
+                }
+
+                $('.bx-prev').click(function (evt) {
+                    evt.stopPropagation();
+                    if($( "#mCSB_1_container" ).position().left > -40){
+                    $( "#mCSB_1_container" ).animate({ "left": (349-$( "#mCSB_1_container" ).width())}, "slow");
+                    }else{
+                    $( "#mCSB_1_container" ).animate({ "left": "+=94px" }, "slow" );
+                    }
+                });
+
+                $('.bx-next').click(function (evt) {
+                    evt.stopPropagation();
+                    if($( "#mCSB_1_container" ).position().left <  (360-$( "#mCSB_1_container" ).width())){
+                    $( "#mCSB_1_container" ).animate({ "left":"0"}, "slow");
+                    }else{
+                    $( "#mCSB_1_container" ).animate({ "left": "-=94px" }, "slow" );
+                    }
+                });
+
+                
+                    var jqxhr = $.ajax('/p/similar?operation=2&locations=80770&ptypes=2&p=2&limit=5&prop_id=7842509')
+                            .done(function(result){
+                                if(result.indexOf("--NoMoreProperties--") != -1){
+                                    $("#seccion-similares").hide();
+                                }else{
+                                    $("#propiedades").html(result);
+                                    $("#seccion-similares").show();
+                                }
+                            });
+                
+            });
+
+
+            $( window ).resize(function() {
+                $("#big_slides_container").height($(window).height());
+                $("#big_slides_container").width($(window).width());
+                center();
+                if ( ($(".resultados-list-home").find("li").length) > 0 ) {
+                    var newH = (600/800) * $(".resultados-list-home li").width();
+                    $(".prop-img").height( newH );
+                }
+                
+            });
+
+
+                    
+        </script>
+    </div>
+</div>
+
+<script nonce="IaNLT2L3n90hCquzvaK5tw" type="text/javascript">stLight.options({publisher: "a548dc5b-dfd6-4039-9e0d-ef641e863157", doNotHash: false, doNotCopy: false, hashAddressBar: false});</script>
+<script nonce="IaNLT2L3n90hCquzvaK5tw">
+//    var options={ "publisher": "a548dc5b-dfd6-4039-9e0d-ef641e863157", "position": "left", "ad": { "visible": false, "openDelay": 5, "closeDelay": 0}, "chicklets": { "items": ["facebook", "twitter", "whatsapp", "linkedin", "pinterest", "googleplus"]}};
+//    var st_hover_widget = new sharethis.widgets.hoverbuttons(options);
+</script>
+
+<script src="https://platform-api.sharethis.com/js/sharethis.js#property=58f62100edbc200011b3c4e9&amp;product=sticky-share-buttons"></script>
+
+<script nonce="IaNLT2L3n90hCquzvaK5tw" type="text/javascript">
+  $('#switch_photo_video').one( "click", function(){
+    $('.video_slides').bxSlider({
+        pagerCustom: '#video_thumbs',
+    });
+  });
+
+  function activateVideoSlider(){
+
+    $("#video_thumbs").mCustomScrollbar({
+        axis:"x",
+        theme:"dark-thin",
+        autoExpandScrollbar:true,
+        advanced:{autoExpandHorizontalScroll:true}
+    });
+
+    $('.bx-prev').click(function (evt) {
+        evt.stopPropagation();
+        if($( "#mCSB_2_container" ).position().left > -40){
+            $( "#mCSB_2_container" ).animate({ "left": (349-$( "#mCSB_2_container" ).width())}, "slow");
+        }else{
+            $( "#mCSB_2_container" ).animate({ "left": "+=94px" }, "slow" );
+        }
+    });
+
+    $('.bx-next').click(function (evt) {
+        evt.stopPropagation();
+        if($( "#mCSB_2_container" ).position().left <  (360-$( "#mCSB_2_container" ).width())){
+            $( "#mCSB_2_container" ).animate({ "left":"0"}, "slow");
+        }else{
+            $( "#mCSB_2_container" ).animate({ "left": "-=94px" }, "slow" );
+        }
+    });
+  }
+
+  function multimediaSwitch(){
+    var multimediaOn = $('#slider_thumbs').hasClass("switch_multimedia_on")
+
+    if(multimediaOn){
+      $('#slider_thumbs').removeClass("switch_multimedia_on").addClass("switch_multimedia_off");
+      $('#video_thumbs').removeClass("switch_multimedia_off").addClass("switch_multimedia_on");
+      $('#ficha_slider').hide();
+      $('#ficha_slider_video').fadeIn();
+      $('#switch_photo_video > div.switch-camera').show();
+      $('#switch_photo_video > div.switch-video-camera').hide();
+      activateVideoSlider()
+    }else{
+      $('#video_thumbs').removeClass("switch_multimedia_on").addClass("switch_multimedia_off");
+      $('#slider_thumbs').removeClass("switch_multimedia_off").addClass("switch_multimedia_on");
+      $('#ficha_slider_video').hide();
+      $('#ficha_slider').fadeIn();
+      $('#switch_photo_video > div.switch-camera').hide();
+      $('#switch_photo_video > div.switch-video-camera').show();
+    }
+  }
+
+  $('#switch_photo_video').click(function(){
+    multimediaSwitch()
+  })
+
+</script>
+
+
+
+
+  
+    
+
+
+
+
+
+
+    <div style="display:block" onclick="window.location='/Favoritos'" id="fav-btn" class="animated bounceIn detalleColor" rel="nofollow"><i class="fa fa-star"></i><span id="favcounter">0</span></div>
+
+
+<footer id="footerB-box" class="noprint">
+        <div id="footerB">
+            <div class="footerB-col logo">
+                <div class="footerB-logo"><img src="https://static.tokkobroker.com/tfw_images/766_Concepto%20Negocios%20Inmobiliarios/Screenshot_12.jpg" width="200"></div>
+                
+                    <br>Encontranos en
+                    <div class="footerB-tel"><a href="tel:Oficina: 4525534 - Cel: 3426335999"><img src="https://static.tokkobroker.com/tfw/img/phone.604342640ae9.png">Oficina: 4525534 - Cel: 3426335999</a></div>
+                
+                
+                    <div class="footerB-address">La Rioja 2841- Santa Fe Capital</div>
+                
+            </div>
+
+        <div class="footerB-col footerB-col-txt">
+          <div class="footerB-txt">
+            
+            <p>Servicio personalizado de excelencia. Nuestro compromiso es cumplir con los mas altos estándares de calidad en atención al cliente.&nbsp; CCI Santa Fe Matricula N°474</p><p><br></p><p><img src="data:image/jpeg;base64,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" data-filename="descarga.jpg" style="width: 212px;"><br></p><p><style>
+.footerB-col.logo {
+    filter: inherit;
+}
+
+footer#footerB-box {
+    background-color: #0045b7;
+}
+#headerfull_box #menu a {
+    font-weight: 500;
+}
+
+#headerfull_box #logo img {
+    max-height: 100px;
+}
+</style></p>
+            
+            
+           </div>
+        </div>
+
+        <div class="footerB-col footerB-col-redes">
+        
+            <b>Seguinos en</b><br>
+            <div class="footerB-redes">
+                
+                <a href="https://www.facebook.com/conceptonegociosinmobiliarios" target="_blank"><img src="https://static.tokkobroker.com/tfw/img/r-facebook.956838008eb8.svg" width="40" height="40"></a>
+                
+                
+                
+                <a href="https://www.instagram.com/conceptoinmobiliariastafe/" target="_blank"><img src="https://static.tokkobroker.com/tfw/img/r-instagram.a5a5678e02c4.svg" width="40" height="40"></a>
+                
+                
+                
+                
+                
+            </div>
+        
+                                
+            <b>Asociados con</b><br>                
+            <div class="asociaciones">                
+                
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                
+                    
+                        
+                    
+                
+                    
+                        
+                    
+                
+                    
+                        
+                    
+                        
+                    
+                
+                    
+                        
+                    
+                
+                    
+                        
+                    
+                        
+                    
+                
+            </div>              
+        
+        </div>
+        <div class="footerB-col qr footerB-col-nav">            
+            
+                <b>¿Qué estás buscando?</b><br><br>
+                    
+
+
+  
+      · <a href="/Terrenos">Terrenos</a></br>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+      · <a href="/Departamentos">Departamentos</a></br>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+  
+  
+      · <a href="/Casas">Casas</a></br>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+  
+  
+  
+      · <a href="/Oficinas">Oficinas</a></br>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+      · <a href="/locales">Locales</a></br>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+            
+                <br>
+            
+            
+        </div>
+
+        <div class="footerB-full aclaracion">
+            Todas las medidas enunciadas son meramente orientativas, las medidas exactas serán las que se expresen en el respectivo título de propiedad de cada inmueble. Todas las fotos, imagenes y videos son meramente ilustrativos y no contractuales. Los precios enunciados son meramente orientativos y no contractuales.
+        </div>
+        <div class="footerB-full bottom">
+            <div class="footerB-copyright" style="display: inline-block;">© 2026 Concepto Negocios Inmobiliarios.</div>
+            
+            <div class="footerB-powered"><a href="https://www.tokkobroker.com/crm-sistema-inmobiliario?n=Concepto Negocios Inmobiliarios" target="_blank" alt="Software Inmobiliario Tokko Broker">Software inmobiliario - Tokko Broker</a></div>
+        </div>
+    </div>
+</footer>
+<script nonce="IaNLT2L3n90hCquzvaK5tw">
+
+    $('#openmenu').click( function() { $('#menu_lateral').slideToggle() })
+    $('#mobile-menu-mini').click( function() { $('#menu_lateral').slideToggle() })
+
+</script>
+
+
+
+
+  <a href="https://api.whatsapp.com/send?phone=5493426335999&text=Hola%2C%20estoy%20interesado%20en%20la%20propiedad%20https%3A//www.conceptonegociosinmobiliarios.com.ar/p/7842509-Departamento-en-Alquiler-en-Centro-25-de-Mayo-2059" class="whatsapp-widget" target="_blank">
+    <i class="fa fa-whatsapp whatsapp-icon"></i>
+  </a>
+
+
+
+
+  
+
+
+
+
+
+
+</body>
+</html>

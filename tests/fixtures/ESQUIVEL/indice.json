@@ -1,0 +1,23 @@
+{
+ "GET https://www.esquivelinmobiliaria.com.ar/resultados.php?bus=av&op=A&tipo=1&zona=&dor=": {
+  "archivo": "e00e13de56f0711b.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=UTF-8"
+  }
+ },
+ "GET https://www.esquivelinmobiliaria.com.ar/resultados.php?bus=av&op=A&tipo=2&zona=&dor=": {
+  "archivo": "0b8aa0418ae747ce.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=UTF-8"
+  }
+ },
+ "GET https://www.esquivelinmobiliaria.com.ar/propiedad.php?id=114": {
+  "archivo": "5204bea0e278af8e.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=UTF-8"
+  }
+ }
+}

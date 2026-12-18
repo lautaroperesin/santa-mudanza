@@ -1,0 +1,2583 @@
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es-ar">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0"/> <!--320-->
+<meta content="all" name="robots" />
+<meta content="global" name="distribution" />
+<meta content="7 days" name="Revisit" />
+<meta name="AUTHOR" content="Tokko Broker">
+<script nonce="fbJtaFrYh48Woy4PWN7-yQ" type="text/javascript" src="https://static.tokkobroker.com/tfw/js/utils.eb8929bff3ac.js"></script>
+<script nonce="fbJtaFrYh48Woy4PWN7-yQ">
+
+var is_home = false
+var is_listado = false
+
+</script>
+
+
+
+
+
+<!-- Google tag (gtag.js) -->
+<script nonce="fbJtaFrYh48Woy4PWN7-yQ" async src="https://www.googletagmanager.com/gtag/js?id=G-17PZHDHJZ9"></script>
+<script nonce="fbJtaFrYh48Woy4PWN7-yQ">
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  
+</script>
+
+
+
+
+
+<meta property="og:locale" content="es_ar" />
+
+
+  <meta property="og:url" content="https://alicandro.com.ar/p/6383591-Departamento-en-Alquiler-en-Santa-Fe-PEDRO-VITTORI-al-4300-3RO-PISO-AL-FRENTE"/>
+  <meta property="og:title" content="Departamento en Alquiler en Santa Fe - PEDRO VITTORI al 4300 3RO PISO AL FRENTE"/>
+  <meta property="og:image" content="https://static.tokkobroker.com/sm_pics/6383591_114060853556839103178325695585482457778287239516286190364865599148949914123397_og.jpg"/>
+  <meta property="og:type" content="article">
+  
+    <meta property="og:description" content="                                Alquila un amplio departamento en el 3°piso, al frente, en un moderno edificio.            
+        
+Este encantador departamento ofrece:* Living-comedor espacioso* 2 dormitorios cómodos 
+* Cocina
+* Cochera propia
+Todos los servicios disponibles.Alquiler + impuestos, servicios y expensas.
+REQUISITOS de ALQUILER:• 1 SOLICITANTE CON RECIBO DE SUELDO O CERTIFICADO DE INGRESO
+• 4 GARANTE CON RECIBO DE SUELDO O CERTIFICADO DE INGRESO
+• OPCIONAL: GARANTE CON PROPIEDAD Remplaza a 2 recibos de sueldo ( QUE NO SEA VIVIENDA UNICA )
+Plazo de contrato 2 años con ajustes trimestrales por IPC.
+
+
+
+
+            
+
+            
+
+Comunícate con nosotros.
+ Av. Gral. Paz 5825
+ 0342-4607004
+ 3424734480
+ 3425559064"/>
+  
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Departamento en Alquiler en Santa Fe - PEDRO VITTORI al 4300 3RO PISO AL FRENTE" />
+  
+    <meta name="twitter:description" content="                                Alquila un amplio departamento en el 3°piso, al frente, en un moderno edificio.            
+        
+Este encantador departamento ofrece:* Living-comedor espacioso* 2 dormitorios cómodos 
+* Cocina
+* Cochera propia
+Todos los servicios disponibles.Alquiler + impuestos, servicios y expensas.
+REQUISITOS de ALQUILER:• 1 SOLICITANTE CON RECIBO DE SUELDO O CERTIFICADO DE INGRESO
+• 4 GARANTE CON RECIBO DE SUELDO O CERTIFICADO DE INGRESO
+• OPCIONAL: GARANTE CON PROPIEDAD Remplaza a 2 recibos de sueldo ( QUE NO SEA VIVIENDA UNICA )
+Plazo de contrato 2 años con ajustes trimestrales por IPC.
+
+
+
+
+            
+
+            
+
+Comunícate con nosotros.
+ Av. Gral. Paz 5825
+ 0342-4607004
+ 3424734480
+ 3425559064" />
+  
+
+  <meta name="twitter:image" content="https://static.tokkobroker.com/sm_pics/6383591_114060853556839103178325695585482457778287239516286190364865599148949914123397_og.jpg" />
+
+
+
+  <meta name="title" content="ALICANDRO SRL  - Departamento en Alquiler en Santa Fe - PEDRO VITTORI al 4300 3RO PISO AL FRENTE" />
+  <meta name="description" content="ALICANDRO SRL  - Departamento en Alquiler en Santa Fe - PEDRO VITTORI al 4300 3RO PISO AL FRENTE" />
+
+
+<meta name="keywords" content="inmobiliaria venta, casas, terreno, emprendimientos, agencias inmobiliarias, venta, alquiler" />
+
+
+
+<link href="https://fonts.googleapis.com/css?family=Montserrat:400,700|PT+Sans" rel="stylesheet">
+
+<title>ALICANDRO SRL - Departamento en Alquiler en Santa Fe - PEDRO VITTORI al 4300 3RO PISO AL FRENTE</title>
+<link href="https://static.tokkobroker.com/tfw/css/normalize.7caceed67722.css" rel="stylesheet" />
+
+<link href="https://static.tokkobroker.com/tfw/css/estilo.bb94cb6be3a2.css" rel="stylesheet" />
+<link href="https://static.tokkobroker.com/tfw/css/animate.404020c62cd1.css" rel="stylesheet" />
+<link href="https://static.tokkobroker.com/tfw/css/print.1a52917c062b.css" rel="stylesheet" />
+
+
+
+<link href="https://static.tokkobroker.com/tfw/css/menu.603c9091183e.css" rel="stylesheet" />
+<link href="https://static.tokkobroker.com/tfw/css/ace-responsive-menu.3d6527247c1f.css" rel="stylesheet" />
+<link href="https://static.tokkobroker.com/tfw/css/bootstrap.min.522a5b913ddf.css" rel="stylesheet" />
+<link href="https://static.tokkobroker.com/tfw/css/bootstrap-select.min.84f8a5442cb8.css" rel="stylesheet" />
+<link href="https://static.tokkobroker.com/tfw/css/style.817db1911cde.css" rel="stylesheet" />
+<link href="https://static.tokkobroker.com/tfw/css/responsive.d2b0f25c5309.css" rel="stylesheet" />
+<link href="https://static.tokkobroker.com/tfw/css/owl.4d8d2adddb4d.css" rel="stylesheet" />
+<link href="https://static.tokkobroker.com/tfw/css/magnific-popup.288ca5de6370.css" rel="stylesheet" />
+<script src="https://cdn.jsdelivr.net/npm/treeselectjs@0.10.0/dist/treeselectjs.umd.js" defer></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/treeselectjs@0.10.0/dist/treeselectjs.css" />
+<link rel="stylesheet" href="https://unpkg.com/photoswipe@5/dist/photoswipe.css" />
+<link href="https://static.tokkobroker.com/tfw/css/fh_custom_styles.77321914b67a.css" rel="stylesheet" />
+
+
+
+
+
+
+<link rel="icon" type="image/png" href="/favicon.ico"/>
+<link rel="stylesheet" href="https://static.tokkobroker.com/tfw/css/font-awesome.min.bf0c425cdb73.css">
+<link rel="stylesheet" href="https://static.tokkobroker.com/tfw/css/tokko-icons.982773fa9f2d.css">
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,wght@0,200;0,300;0,400;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link href='https://fonts.googleapis.com/css?family=Yanone+Kaffeesatz:400,300' rel='stylesheet' type='text/css'>
+<link href='https://fonts.googleapis.com/css?family=Open+Sans:400,300,700' rel='stylesheet' type='text/css'>
+<link href="https://static.tokkobroker.com/tfw/css/jquery.bxslider.dd2e67415640.css" rel="stylesheet" />
+<link href="https://static.tokkobroker.com/tfw/css/jquery-ui-1.11.14.201a8b5fc41b.css" />
+<script nonce="fbJtaFrYh48Woy4PWN7-yQ" src="https://static.tokkobroker.com/tfw/js/jquery-1.10.1.min.4b5f62f5d972.js"></script>
+<script nonce="fbJtaFrYh48Woy4PWN7-yQ" src="https://static.tokkobroker.com/tfw/js/jquery-ui-1.11.14.42fbc7043183.js"></script>
+<script nonce="fbJtaFrYh48Woy4PWN7-yQ" type="text/javascript" src="https://static.tokkobroker.com/tfw/js/jquery.sticky.112dbba9abde.js"></script>
+<script nonce="fbJtaFrYh48Woy4PWN7-yQ" type="text/javascript">var switchTo5x=true;</script>
+
+
+<script nonce="fbJtaFrYh48Woy4PWN7-yQ" type="text/javascript" src="https://static.tokkobroker.com/tfw/js/jquery.youtubebackground.80e8f9c0ae6c.js"></script>
+
+<script nonce="fbJtaFrYh48Woy4PWN7-yQ" defer type="text/javascript" src="https://static.tokkobroker.com/tfw/js/popper.min.2385337f1a10.js"></script>
+<script nonce="fbJtaFrYh48Woy4PWN7-yQ" defer type="text/javascript" src="https://static.tokkobroker.com/tfw/js/bootstrap.min.61f338f870fc.js"></script>
+<script nonce="fbJtaFrYh48Woy4PWN7-yQ" type="text/javascript" src="https://static.tokkobroker.com/tfw/js/jquery.mmenu.all.8d0904b680fb.js"></script>
+<script nonce="fbJtaFrYh48Woy4PWN7-yQ" defer type="text/javascript" src="https://static.tokkobroker.com/tfw/js/bootstrap-select.min.e6190469e8f5.js"></script>
+<script nonce="fbJtaFrYh48Woy4PWN7-yQ" defer type="text/javascript" src="https://static.tokkobroker.com/tfw/js/jquery-scrolltofixed-min.75f93940f763.js"></script>
+<script nonce="fbJtaFrYh48Woy4PWN7-yQ" defer type="text/javascript" src="https://static.tokkobroker.com/tfw/js/wow.min.36050285bfee.js"></script>
+<script nonce="fbJtaFrYh48Woy4PWN7-yQ" type="text/javascript" src="https://static.tokkobroker.com/tfw/js/script.b3ffc70144db.js"></script>
+<script nonce="fbJtaFrYh48Woy4PWN7-yQ" defer type="text/javascript" src="https://static.tokkobroker.com/tfw/js/photoswipe.umd.min.80574f1ec448.js"></script>
+<script nonce="fbJtaFrYh48Woy4PWN7-yQ" defer type="text/javascript" src="https://static.tokkobroker.com/tfw/js/photoswipe-lightbox.umd.min.96c2a65aa83c.js"></script>
+
+<script nonce="fbJtaFrYh48Woy4PWN7-yQ">
+  function fh_star_unstar_prop(evt, prop_id ){
+    evt.preventDefault();
+    star_unstar_prop(prop_id);
+  }
+
+  function star_unstar_prop(id){
+    if ($('.star-'+id).is(":visible")){
+        star_remove_prop(id)
+    }else{
+        star_prop(id)
+    }
+  }
+
+  function star_prop(id){
+    /**
+     * Marca una propiedad como Favorita.
+     * Agrega 1 al contador de Propiedades Favoritas de la página.
+     * En los templates viejos, muestra el contador, si no era visible.
+     * En los templates nuevos, cambia el valor también para el contador del menu mobile.
+    */
+    $('.star-'+id).show();
+    var jqxhr = $.ajax('/add_star/'+id)
+    .done(function(result){
+        let old_value = parseInt($('#favcounter').html())
+        let new_value = old_value + 1
+        $('#favcounter').html(new_value)
+
+        //si hay menu mobile (nuevos templates)
+        if($('#m-favcounter').length > 0){
+            $('#m-favcounter').html(`(${new_value})`)
+        }else{
+            $('#fav-btn').show();
+        }
+    })
+}
+
+function star_remove_prop(id){
+    /**
+     * Desmarca una propiedad como Favorita.
+     * Resta 1 al contador de Propiedades Favoritas de la página.
+     * En los templates viejos, oculta el contador, si se llegó a 0 favoritas.
+     * En los templates nuevos, cambia el valor también para el contador del menu mobile.
+    */
+    $('.star-'+id).hide();
+    var jqxhr = $.ajax('/remove_star/'+id)
+    .done(function(result){
+        let old_value = parseInt($('#favcounter').html())
+        let new_value = old_value - 1
+        $('#favcounter').html(new_value)
+        if($('#m-favcounter').length > 0){
+            if(new_value == 0){
+                $('#m-favcounter').html('')
+            }else{
+                $('#m-favcounter').html(`(${new_value})`)
+            }
+        }else{
+            if (new_value < 1){ $('#fav-btn').hide();}
+        }
+        if($('#favprop_'+id).length > 0)
+          $('#favprop_'+id).remove()
+        if(new_value == 0){
+          $('#no-favourites-message').show();
+        }
+    })
+}
+
+</script>
+
+</head>
+
+<style nonce="fbJtaFrYh48Woy4PWN7-yQ">
+  :root {
+  --color-background-b: #c10b0b;
+  --color-opposite-b: #FFFFFF;
+}
+.bgcolorB {background-color: var(--color-background-b) !important; }
+.colorOppositeB{color: var(--color-opposite-b) !important;}
+.bgcolorA {background-color: #f9f8f1 !important; }
+.bgcolorC {background-color: #8c8c8c !important; border-color: #ffffff !important; }
+.bgcolorCwithText {background-color: #8c8c8c !important; color: #000000!important;}
+.textColorC{color: #8c8c8c!important;}
+.textColorCopositte{color: #000000!important;}
+.detalleColor { background-color: #ffffff !important ; color: #000000 !important ;}
+.colorDetalleAfter::after { color: #ffffff !important ; }
+.detalleColorText { color: #ffffff !important ; }
+#buscador02 .selectbox .selected {
+  background-color: #ffffff !important ;
+  color: #000000 !important ;
+}
+.detallefocus option:selected,
+.detallefocus option:active,
+.detallefocus option:focus,
+.detallefocus option:checked  {
+  background-color: #ffffff !important ;
+  color: #000000 !important ;
+}
+
+.multiple_selected {
+   background-color: #ffffff !important ;
+   color: #000000 !important ;
+}
+.btn.stroke-btn{
+  color:  #8c8c8c !important;
+  border: 2px solid #8c8c8c !important;
+}
+
+.btn.stroke-opposite-btn{
+  color:  #000000 !important;
+  border: 2px solid #000000 !important;
+}
+
+.detalleColor a { color: #000000 !important; }
+.detalleColorC { color: #ffffff !important; }
+
+
+#map-canvas button, #map-canvas input[type="button"] { background-color: inherit !important ; color: inherit !important; }
+.home_adv_srch_opt .nav-pills li.nav-item a.nav-link.active:before{
+  background-color: #8c8c8c;
+}
+</style>
+<body class="
+  
+  show-wa-widget
+  ">
+  
+
+<div class="wrapper" style="overflow-x: hidden;">
+  <div class="preloader"></div>
+
+
+
+
+  
+
+
+<!-- Main Header Nav -->
+<header class="bgcolorB header-nav menu_style_home_one style2 navbar-scrolltofixed stricky main-menu">
+  <div class="container-fluid p0">
+      <!-- Ace Responsive Menu -->
+      <nav>
+          <!-- Menu Toggle btn-->
+          <!-- <div class="menu-toggle">
+              <img class="nav_logo_img img-fluid" src="https://static.tokkobroker.com/tfw_images/5912_ALICANDRO%20SRL/PNG%20blanco.png" alt="header-logo.png">
+              <button type="button" id="menu-btn">
+                  <span class="icon-bar"></span>
+                  <span class="icon-bar"></span>
+                  <span class="icon-bar"></span>
+              </button>
+          </div> -->
+          <a href="/" class="navbar_brand float-left dn-smd">
+              <img class="logo1"  alt="header-logo.png" style="max-height: 70px;"
+                 src="https://static.tokkobroker.com/tfw_images/5912_ALICANDRO%20SRL/PNG%20blanco.png" >
+              <img class="logo2" alt="header-logo2.png" style="max-height: 70px;" 
+                src="https://static.tokkobroker.com/tfw_images/5912_ALICANDRO%20SRL/PNG%20blanco.png" >
+          </a>
+          <!-- Responsive Menu Structure-->
+          <!--Note: declare the Menu style in the data-menu-style="horizontal" (options: horizontal, vertical, accordion) -->
+          <ul id="respMenu" class="ace-responsive-menu text-right" data-menu-style="horizontal">
+            
+              <li class="menu-bar-section" data-menu-order="1" id="menu-bar-1">
+                <a href="/Propiedades"class="colorOppositeB">Propiedades</a>                  
+              </li>
+            
+              <li class="menu-bar-section" data-menu-order="2" id="menu-bar-2">
+                <a href="/Emprendimientos"class="colorOppositeB">Emprendimientos</a>                  
+              </li>
+            
+              <li class="menu-bar-section" data-menu-order="3" id="menu-bar-3">
+                <a href="/Alquiler"class="colorOppositeB">Alquiler</a>                  
+              </li>
+            
+              <li class="menu-bar-section" data-menu-order="4" id="menu-bar-4">
+                <a href="/Venta"class="colorOppositeB">Venta</a>                  
+              </li>
+            
+              <li class="menu-bar-section" data-menu-order="5" id="menu-bar-5">
+                <a href="/s/La-Empresa"class="colorOppositeB">La Empresa</a>                  
+              </li>
+            
+              <li class="menu-bar-section" data-menu-order="6" id="menu-bar-6">
+                <a href="/Tasacion"class="colorOppositeB">Tasación</a>                  
+              </li>
+            
+              <li class="menu-bar-section" data-menu-order="7" id="menu-bar-7">
+                <a href="/Contacto"class="colorOppositeB">Contacto</a>                  
+              </li>
+            
+              <li class="menu-bar-section" data-menu-order="8" id="menu-bar-8">
+                <a href="/s/DPTO-LEGALES"class="colorOppositeB">DPTO LEGALES</a>                  
+              </li>
+            
+            <li class="menu-more-section hidden">
+              <a href="#" class="colorOppositeB">Más</a>
+              <!-- Level Two-->
+              <ul>
+                
+                  <li class="menu-dropdown-section" data-dropdown-order="1" id="menu-dropdown-1">
+                    <a href="/Propiedades">Propiedades</a>                  
+                  </li>
+                
+                  <li class="menu-dropdown-section" data-dropdown-order="2" id="menu-dropdown-2">
+                    <a href="/Emprendimientos">Emprendimientos</a>                  
+                  </li>
+                
+                  <li class="menu-dropdown-section" data-dropdown-order="3" id="menu-dropdown-3">
+                    <a href="/Alquiler">Alquiler</a>                  
+                  </li>
+                
+                  <li class="menu-dropdown-section" data-dropdown-order="4" id="menu-dropdown-4">
+                    <a href="/Venta">Venta</a>                  
+                  </li>
+                
+                  <li class="menu-dropdown-section" data-dropdown-order="5" id="menu-dropdown-5">
+                    <a href="/s/La-Empresa">La Empresa</a>                  
+                  </li>
+                
+                  <li class="menu-dropdown-section" data-dropdown-order="6" id="menu-dropdown-6">
+                    <a href="/Tasacion">Tasación</a>                  
+                  </li>
+                
+                  <li class="menu-dropdown-section" data-dropdown-order="7" id="menu-dropdown-7">
+                    <a href="/Contacto">Contacto</a>                  
+                  </li>
+                
+                  <li class="menu-dropdown-section" data-dropdown-order="8" id="menu-dropdown-8">
+                    <a href="/s/DPTO-LEGALES">DPTO LEGALES</a>                  
+                  </li>
+                
+              </ul>
+            </li>
+         
+            <li class="list-inline-item bgcolorCwithText menu-favs">
+              <a href='/Favoritos' class="menu-favs-a textColorCopositte">
+                <i class="fa fa-star"></i>
+                
+                <span id="favcounter">0</span>
+                
+              </a>
+            </li>
+            
+          </ul>
+      </nav>
+  </div>
+</header>
+<div id="page" class="stylehome1 h0">
+  <div class="mobile-menu">
+    <div class="header stylehome1 bgcolorB">
+      <div class="d-flex justify-content-between">
+        <a class="mobile-menu-trigger d-none" href="#menu">
+          <img src="https://static.tokkobroker.com/tfw/img/dark-nav-icon.58066d8c6c82.svg" alt="" style="filter: invert(1);" >
+        </a>
+        <a class="mobile-menu-back " onclick="window.history.back()" style="z-index: 1;"><i class="flaticon-back"></i></a>
+        <a class="nav_logo_img" href="/"><img class="img-fluid mt10" alt="header-logo2.png" style="max-height: 70px;" src="https://static.tokkobroker.com/tfw_images/5912_ALICANDRO%20SRL/PNG%20blanco.png"></a>
+      </div>
+    </div>
+  </div><!-- /.mobile-menu -->
+  <nav id="menu" class="stylehome1 mob-menu-sections">
+    <ul>
+      
+        <li>
+          <a href="/Propiedades"><span class="title">Propiedades</span></a>                  
+        </li>
+      
+        <li>
+          <a href="/Emprendimientos"><span class="title">Emprendimientos</span></a>                  
+        </li>
+      
+        <li>
+          <a href="/Alquiler"><span class="title">Alquiler</span></a>                  
+        </li>
+      
+        <li>
+          <a href="/Venta"><span class="title">Venta</span></a>                  
+        </li>
+      
+        <li>
+          <a href="/s/La-Empresa"><span class="title">La Empresa</span></a>                  
+        </li>
+      
+        <li>
+          <a href="/Tasacion"><span class="title">Tasación</span></a>                  
+        </li>
+      
+        <li>
+          <a href="/Contacto"><span class="title">Contacto</span></a>                  
+        </li>
+      
+        <li>
+          <a href="/s/DPTO-LEGALES"><span class="title">DPTO LEGALES</span></a>                  
+        </li>
+      
+      <li>
+        <a href="/Favoritos" >          
+          Favoritos
+          <span id="m-favcounter">
+            
+          </span> 
+        </a>
+      </li>
+    </ul>
+  </nav>
+    
+</div>
+
+<script nonce="fbJtaFrYh48Woy4PWN7-yQ">
+  const more_section_width = 85
+  
+  function calculateMenu(){
+    if(document.querySelector('body').getBoundingClientRect().width > 992 ){
+      const logo_width = document.querySelector('.navbar_brand').offsetWidth 
+      const favs_width = document.querySelector('.menu-favs').offsetWidth
+      let gtranslate_widget_width = 0;
+      const gtranslate_space = document.querySelector('.white-box-gtranslate')
+      if(gtranslate_space != null) gtranslate_widget_width = gtranslate_space.offsetWidth
+
+      const menu_width = document.querySelector('.header-nav nav').offsetWidth - logo_width - favs_width - gtranslate_widget_width
+      let sections_width_sum = favs_width + gtranslate_widget_width;
+      
+      //calculate if chow/hide each section in main menu and dropdown
+      document.querySelector('.menu-more-section').classList.add('hidden')
+      document.querySelectorAll('#respMenu .menu-dropdown-section').forEach(el => el.classList.remove('dn'))
+      document.querySelectorAll('#respMenu .menu-bar-section').forEach(el => {
+        el.classList.remove("hide-menu-section")
+        let elem_order = el.dataset.menuOrder
+
+        if(sections_width_sum + el.scrollWidth < menu_width){
+          sections_width_sum += el.scrollWidth
+          document.querySelector(`[data-dropdown-order="${elem_order}"]`).classList.add('dn')
+        }else{
+          el.classList.add("hide-menu-section")
+        }
+      })
+      // calculate if show More section
+      if(document.querySelectorAll(".hide-menu-section").length > 0){
+        if(sections_width_sum + more_section_width > menu_width){
+          let last_visible_section = Array.from(document.querySelectorAll('.menu-bar-section:not(.hide-menu-section)')).slice(-1)[0]
+          last_visible_section.classList.add("hide-menu-section")
+          document.querySelector(`[data-dropdown-order="${last_visible_section.dataset['menuOrder']}"]`).classList.remove('dn')
+        }
+        document.querySelector('.menu-more-section').classList.remove('hidden')
+      }
+    }
+  }
+
+  calculateMenu() 
+
+  document.addEventListener("DOMContentLoaded", () => {
+      const MenuResizeObserver = new ResizeObserver((entries) => {
+        if(entries[0].contentRect.width > 992){
+            calculateMenu()
+        }        
+      });
+
+      MenuResizeObserver.observe(document.querySelector('body'));
+  });
+</script>
+
+
+
+
+
+<style nonce="fbJtaFrYh48Woy4PWN7-yQ">
+		@media (max-width: 767.98px) {
+				.show-wa-widget .whatsapp-widget{
+						bottom: 100px!important;
+				}
+				.show-cliengo-widget #chatIframe.collapsed-height{
+						bottom: 66px !important;   
+				}
+				.show-wa-widget.show-cliengo-widget .whatsapp-widget{
+						bottom: 164px!important;
+				}
+		}
+</style>
+
+	<!-- Listing Single Property -->
+	<section class="listing-title-area">
+		<div class="container">
+			<div class="row go-back mb15">
+				<div onclick="window.history.back()" style="cursor: pointer;">
+					<i class="flaticon-back"></i>
+					<span> Volver a resultados</span>
+				</div>
+			</div>
+			<div class="row mb30">
+				<div class="col-11 col-md-8 col-lg-7 col-xl-8">
+					<div class="single_property_title mt30-767">
+						<span class="prop-ref-code" style=""> AAP6383591 | Departamento </span>
+						<h2 class="mt10">Departamento en  2 DORMITORIOS Y COCHERA</h2>
+						<p>PEDRO VITTORI al 4300 3RO PISO AL FRENTE |  Santa Fe |  La Capital  | Santa Fe </p>
+					</div>
+				</div>
+				<div class="col-1 col-md-4 col-lg-5 col-xl-4 right-area prop-title-star">
+					<div class="single-prop-fav mt20-767">
+						
+							<div style="float: right;" onclick="star_click(event, 6383591)">
+								<div id="prop-starred" style="display:none!important">
+									<span class="text dn-xsd">Remover de favoritos</span>									
+									<i class="fa fa-star" ></i>
+								</div>
+								<div id="prop-unstarred"  style="display:flex!important">
+									<span class="text dn-xsd">Agregar a favoritos</span>
+									<i class="fa fa-star-o"></i>
+								</div>
+							</div>
+						
+					</div>
+				</div>
+			</div>
+			<div class="row prop-detail-prices">
+				
+					<p class="mb0 xs-col-prices"> 
+						<span class="prop-card-tag prop-card-operation-tag prop-detail-op-tag">Alquiler</span>
+						
+							
+								<span class="prop-detail-price-list">
+																	
+										<span class="price-number">$ 700.000</span>									
+										
+									
+								</span>
+							
+						
+					</p>
+				
+			</div>
+
+      
+         		
+          <div class="row">
+						<!-- carousel for mobile  -->
+						<div class="col-lg-12 dev-photo-carousel">
+							<div class="feature_property_slider owl-carousel owl-theme m-pswp-gallery">
+								
+								<a href="https://static.tokkobroker.com/pictures/6383591_114060853556839103178325695585482457778287239516286190364865599148949914123397.jpg" class="pswp-elem" data-pswp-width="1" data-pswp-height="1">
+									<img class="img-fluid w100" src="https://static.tokkobroker.com/pictures/6383591_114060853556839103178325695585482457778287239516286190364865599148949914123397.jpg" alt="" style="border-radius: 8px;height: 184px;object-fit: cover;">
+								</a>
+								
+								<a href="https://static.tokkobroker.com/pictures/6383591_19867320033596883554463217026169243802596782698109421368780478138241220528903.jpg" class="pswp-elem" data-pswp-width="1" data-pswp-height="1">
+									<img class="img-fluid w100" src="https://static.tokkobroker.com/pictures/6383591_19867320033596883554463217026169243802596782698109421368780478138241220528903.jpg" alt="" style="border-radius: 8px;height: 184px;object-fit: cover;">
+								</a>
+								
+								<a href="https://static.tokkobroker.com/pictures/6383591_52112520489375497791703750223161326819099730500735985695927834488489437699595.jpg" class="pswp-elem" data-pswp-width="1" data-pswp-height="1">
+									<img class="img-fluid w100" src="https://static.tokkobroker.com/pictures/6383591_52112520489375497791703750223161326819099730500735985695927834488489437699595.jpg" alt="" style="border-radius: 8px;height: 184px;object-fit: cover;">
+								</a>
+								
+								<a href="https://static.tokkobroker.com/pictures/6383591_85031584133539519823235174051951544071858658314214464449095471951474792209385.jpg" class="pswp-elem" data-pswp-width="1" data-pswp-height="1">
+									<img class="img-fluid w100" src="https://static.tokkobroker.com/pictures/6383591_85031584133539519823235174051951544071858658314214464449095471951474792209385.jpg" alt="" style="border-radius: 8px;height: 184px;object-fit: cover;">
+								</a>
+								
+								<a href="https://static.tokkobroker.com/pictures/6383591_9219455490374798550876377263985651289492991040544762074105594816915432139178.jpg" class="pswp-elem" data-pswp-width="1" data-pswp-height="1">
+									<img class="img-fluid w100" src="https://static.tokkobroker.com/pictures/6383591_9219455490374798550876377263985651289492991040544762074105594816915432139178.jpg" alt="" style="border-radius: 8px;height: 184px;object-fit: cover;">
+								</a>
+								
+								<a href="https://static.tokkobroker.com/pictures/6383591_49823608015719786733634038285845808102440171122281108355313030432233395674018.jpg" class="pswp-elem" data-pswp-width="1" data-pswp-height="1">
+									<img class="img-fluid w100" src="https://static.tokkobroker.com/pictures/6383591_49823608015719786733634038285845808102440171122281108355313030432233395674018.jpg" alt="" style="border-radius: 8px;height: 184px;object-fit: cover;">
+								</a>
+								
+								<a href="https://static.tokkobroker.com/pictures/6383591_73740686478685847716051701404649900656643151855505941865476116355620115076087.jpg" class="pswp-elem" data-pswp-width="1" data-pswp-height="1">
+									<img class="img-fluid w100" src="https://static.tokkobroker.com/pictures/6383591_73740686478685847716051701404649900656643151855505941865476116355620115076087.jpg" alt="" style="border-radius: 8px;height: 184px;object-fit: cover;">
+								</a>
+								
+								<a href="https://static.tokkobroker.com/pictures/6383591_102819161181757762777455560466917082406562812744954732394240058121248180911052.jpg" class="pswp-elem" data-pswp-width="1" data-pswp-height="1">
+									<img class="img-fluid w100" src="https://static.tokkobroker.com/pictures/6383591_102819161181757762777455560466917082406562812744954732394240058121248180911052.jpg" alt="" style="border-radius: 8px;height: 184px;object-fit: cover;">
+								</a>
+								
+								<a href="https://static.tokkobroker.com/pictures/6383591_55552029383353327706304205685009811745625266276320168206604987789247754391288.jpg" class="pswp-elem" data-pswp-width="1" data-pswp-height="1">
+									<img class="img-fluid w100" src="https://static.tokkobroker.com/pictures/6383591_55552029383353327706304205685009811745625266276320168206604987789247754391288.jpg" alt="" style="border-radius: 8px;height: 184px;object-fit: cover;">
+								</a>
+								
+								<a href="https://static.tokkobroker.com/pictures/6383591_79960565712947305694570294269003814903418762868449737179838254633141152699499.jpg" class="pswp-elem" data-pswp-width="1" data-pswp-height="1">
+									<img class="img-fluid w100" src="https://static.tokkobroker.com/pictures/6383591_79960565712947305694570294269003814903418762868449737179838254633141152699499.jpg" alt="" style="border-radius: 8px;height: 184px;object-fit: cover;">
+								</a>
+								
+								<a href="https://static.tokkobroker.com/pictures/6383591_79255620047088720169277115988650614979761182199970752752132033985491992300965.jpg" class="pswp-elem" data-pswp-width="1" data-pswp-height="1">
+									<img class="img-fluid w100" src="https://static.tokkobroker.com/pictures/6383591_79255620047088720169277115988650614979761182199970752752132033985491992300965.jpg" alt="" style="border-radius: 8px;height: 184px;object-fit: cover;">
+								</a>
+								
+								<a href="https://static.tokkobroker.com/pictures/6383591_63174635047456440505611685731338726008656351528707568156123443293175454971454.jpg" class="pswp-elem" data-pswp-width="1" data-pswp-height="1">
+									<img class="img-fluid w100" src="https://static.tokkobroker.com/pictures/6383591_63174635047456440505611685731338726008656351528707568156123443293175454971454.jpg" alt="" style="border-radius: 8px;height: 184px;object-fit: cover;">
+								</a>
+								
+							</div>
+						</div>
+
+						<!-- grid for laptop and + -->
+						<div class="col-lg-12 dev-photo-grid pswp-gallery">
+							<!-- cover photo -->
+							<div class="col-sm-7 col-lg-8 ">
+								
+									<div class="row">
+										<div class="col-lg-12">
+											<div class="spls_style_two mb30-520 prop-cover-img dev-img ">
+												<a class="pswp-elem" href="https://static.tokkobroker.com/pictures/6383591_114060853556839103178325695585482457778287239516286190364865599148949914123397.jpg" data-pswp-width="1" data-pswp-height="1">
+													<img class="img-fluid w100" src="https://static.tokkobroker.com/pictures/6383591_114060853556839103178325695585482457778287239516286190364865599148949914123397.jpg" alt="1.jpg" >
+												</a>
+											</div>
+										</div>
+									</div>
+								  
+							</div>
+							<!-- grid with the rest of the photos -->
+							<div class="col-sm-5 col-lg-4">
+								<div class="row">
+								
+								
+									
+										<div class="col-sm-6 col-lg-6 pr0">
+											<div class="spls_style_two prop-mini-img">
+												<a class="pswp-elem" href="https://static.tokkobroker.com/pictures/6383591_19867320033596883554463217026169243802596782698109421368780478138241220528903.jpg" data-pswp-width="1" data-pswp-height="1">
+													<img class="img-fluid w100" src="https://static.tokkobroker.com/pictures/6383591_19867320033596883554463217026169243802596782698109421368780478138241220528903.jpg" alt="">
+												</a>
+											</div>
+										</div>
+																		
+								
+									
+										<div class="col-sm-6 col-lg-6 pr0">
+											<div class="spls_style_two prop-mini-img">
+												<a class="pswp-elem" href="https://static.tokkobroker.com/pictures/6383591_52112520489375497791703750223161326819099730500735985695927834488489437699595.jpg" data-pswp-width="1" data-pswp-height="1">
+													<img class="img-fluid w100" src="https://static.tokkobroker.com/pictures/6383591_52112520489375497791703750223161326819099730500735985695927834488489437699595.jpg" alt="">
+												</a>
+											</div>
+										</div>
+																		
+								
+									
+										<div class="col-sm-6 col-lg-6 pr0">
+											<div class="spls_style_two prop-mini-img">
+												<a class="pswp-elem" href="https://static.tokkobroker.com/pictures/6383591_85031584133539519823235174051951544071858658314214464449095471951474792209385.jpg" data-pswp-width="1" data-pswp-height="1">
+													<img class="img-fluid w100" src="https://static.tokkobroker.com/pictures/6383591_85031584133539519823235174051951544071858658314214464449095471951474792209385.jpg" alt="">
+												</a>
+											</div>
+										</div>
+																		
+								
+									
+										<div class="col-sm-6 col-lg-6 pr0">
+											<div class="spls_style_two prop-mini-img">
+												<a class="pswp-elem" href="https://static.tokkobroker.com/pictures/6383591_9219455490374798550876377263985651289492991040544762074105594816915432139178.jpg" data-pswp-width="1" data-pswp-height="1">
+													<img class="img-fluid w100" src="https://static.tokkobroker.com/pictures/6383591_9219455490374798550876377263985651289492991040544762074105594816915432139178.jpg" alt="">
+												</a>
+											</div>
+										</div>
+																		
+								
+									
+										<div class="col-sm-6 col-lg-6 pr0">
+											<div class="spls_style_two prop-mini-img">
+												<a class="pswp-elem" href="https://static.tokkobroker.com/pictures/6383591_49823608015719786733634038285845808102440171122281108355313030432233395674018.jpg" data-pswp-width="1" data-pswp-height="1">
+													<img class="img-fluid w100" src="https://static.tokkobroker.com/pictures/6383591_49823608015719786733634038285845808102440171122281108355313030432233395674018.jpg" alt="">
+												</a>
+											</div>
+										</div>
+																		
+								
+									
+									<!-- 6th photo with black layout and text -->
+										<div class="col-sm-6 col-lg-6 pr0">
+											<div class="spls_style_two end_style prop-mini-img">
+												<a class="pswp-elem" href="https://static.tokkobroker.com/pictures/6383591_73740686478685847716051701404649900656643151855505941865476116355620115076087.jpg" data-pswp-width="0" data-pswp-height="0">
+													<img class="img-fluid w100" src="https://static.tokkobroker.com/pictures/6383591_73740686478685847716051701404649900656643151855505941865476116355620115076087.jpg" alt="">
+												</a>
+												<h3 class="title">
+													<a href="https://static.tokkobroker.com/pictures/6383591_73740686478685847716051701404649900656643151855505941865476116355620115076087.jpg">+5</a>
+												</h3>
+											</div>
+										</div>
+																		
+								
+									
+										<div class="d-none">
+											<div class="spls_style_two prop-mini-img">
+												<a class="pswp-elem" href="https://static.tokkobroker.com/pictures/6383591_102819161181757762777455560466917082406562812744954732394240058121248180911052.jpg" data-pswp-width="1" data-pswp-height="1">
+													<img class="img-fluid w100" src="https://static.tokkobroker.com/pictures/6383591_102819161181757762777455560466917082406562812744954732394240058121248180911052.jpg" alt="">
+												</a>
+											</div>
+										</div>
+																		
+								
+									
+										<div class="d-none">
+											<div class="spls_style_two prop-mini-img">
+												<a class="pswp-elem" href="https://static.tokkobroker.com/pictures/6383591_55552029383353327706304205685009811745625266276320168206604987789247754391288.jpg" data-pswp-width="1" data-pswp-height="1">
+													<img class="img-fluid w100" src="https://static.tokkobroker.com/pictures/6383591_55552029383353327706304205685009811745625266276320168206604987789247754391288.jpg" alt="">
+												</a>
+											</div>
+										</div>
+																		
+								
+									
+										<div class="d-none">
+											<div class="spls_style_two prop-mini-img">
+												<a class="pswp-elem" href="https://static.tokkobroker.com/pictures/6383591_79960565712947305694570294269003814903418762868449737179838254633141152699499.jpg" data-pswp-width="1" data-pswp-height="1">
+													<img class="img-fluid w100" src="https://static.tokkobroker.com/pictures/6383591_79960565712947305694570294269003814903418762868449737179838254633141152699499.jpg" alt="">
+												</a>
+											</div>
+										</div>
+																		
+								
+									
+										<div class="d-none">
+											<div class="spls_style_two prop-mini-img">
+												<a class="pswp-elem" href="https://static.tokkobroker.com/pictures/6383591_79255620047088720169277115988650614979761182199970752752132033985491992300965.jpg" data-pswp-width="1" data-pswp-height="1">
+													<img class="img-fluid w100" src="https://static.tokkobroker.com/pictures/6383591_79255620047088720169277115988650614979761182199970752752132033985491992300965.jpg" alt="">
+												</a>
+											</div>
+										</div>
+																		
+								
+									
+										<div class="d-none">
+											<div class="spls_style_two prop-mini-img">
+												<a class="pswp-elem" href="https://static.tokkobroker.com/pictures/6383591_63174635047456440505611685731338726008656351528707568156123443293175454971454.jpg" data-pswp-width="1" data-pswp-height="1">
+													<img class="img-fluid w100" src="https://static.tokkobroker.com/pictures/6383591_63174635047456440505611685731338726008656351528707568156123443293175454971454.jpg" alt="">
+												</a>
+											</div>
+										</div>
+																		
+								
+								
+								</div>
+							</div>
+						</div>
+          </div>
+				
+      
+		</div>
+	</section>
+
+	<!-- Agent Single Grid View -->
+	<section class="prop-detail-page our-agent-single pt0 premium_tfw">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-12 col-lg-8">
+					<div class="row">
+						
+						<div class="col-lg-12">
+							<div class="additional_details prop-list-title-value prop-details-cont">
+								<div class="row">
+									<div class="col-lg-12">
+										<h4 class="mb15" style="font-weight: 600;">Detalles de propiedad</h4>
+									</div>
+									
+									
+									
+											
+													<div class="prop-detail-col">
+														<ul class="list-inline-item">
+															<li><p>Ambientes:</p></li>
+														</ul>
+														<ul class="list-inline-item">
+															<li><p><span>3</span></p></li>
+														</ul>
+													</div>
+											
+									
+											
+													<div class="prop-detail-col">
+														<ul class="list-inline-item">
+															<li><p>Dormitorios:</p></li>
+														</ul>
+														<ul class="list-inline-item">
+															<li><p><span>2</span></p></li>
+														</ul>
+													</div>
+											
+									
+											
+													<div class="prop-detail-col">
+														<ul class="list-inline-item">
+															<li><p>Apto profesional:</p></li>
+														</ul>
+														<ul class="list-inline-item">
+															<li><p><span>No</span></p></li>
+														</ul>
+													</div>
+											
+									
+								</div>
+							</div>
+						</div>
+
+						<div class="col-lg-12">
+							<div class="additional_details prop-list-title-value">
+								<div class="row">
+									<div class="col-lg-12">
+										<h4 class="mb15" style="font-weight: 600;">Información general</h4>
+									</div>
+
+									
+										<div class="col-md-4 col-lg-4 col-xl-4">
+											<ul class="list-inline-item">
+												<li><p>Ambientes:</p></li>
+											</ul>
+											<ul class="list-inline-item">
+												<li><p><span>3</span></p></li>
+											</ul>
+										</div>
+									
+
+									
+										<div class="col-md-4 col-lg-4 col-xl-4">
+											<ul class="list-inline-item">
+												<li><p>Dormitorios:</p></li>
+											</ul>
+											<ul class="list-inline-item">
+												<li><p><span>2</span></p></li>
+											</ul>
+										</div>
+									
+
+									
+										<div class="col-md-4 col-lg-4 col-xl-4">
+											<ul class="list-inline-item">
+												<li><p>Baños:</p></li>
+											</ul>
+											<ul class="list-inline-item">
+												<li><p><span>1</span></p></li>
+											</ul>
+										</div>
+									
+
+									
+
+									
+										<div class="col-md-4 col-lg-4 col-xl-4">
+											<ul class="list-inline-item">
+												<li><p>Cocheras:</p></li>
+											</ul>
+											<ul class="list-inline-item">
+												<li><p><span>1</span></p></li>
+											</ul>
+										</div>
+									
+
+									
+
+									
+										<div class="col-md-4 col-lg-4 col-xl-4">
+											<ul class="list-inline-item">
+												<li><p>Condición:</p></li>
+											</ul>
+											<ul class="list-inline-item">
+												<li><p><span>Muy bueno</span></p></li>
+											</ul>
+										</div>
+									
+
+									
+										<div class="col-md-4 col-lg-4 col-xl-4">
+											<ul class="list-inline-item">
+												<li><p>Plantas:</p></li>
+											</ul>
+											<ul class="list-inline-item">
+												<li><p><span>5</span></p></li>
+											</ul>
+										</div>
+									
+
+									
+										<div class="col-md-4 col-lg-4 col-xl-4">
+											<ul class="list-inline-item">
+												<li><p>Antigüedad:</p></li>
+											</ul>
+											<ul class="list-inline-item">
+											
+												<li><p><span>20 Años</span></p></li>
+																							
+											</ul>
+										</div>										
+									
+
+									
+										<div class="col-md-4 col-lg-4 col-xl-4">
+											<ul class="list-inline-item">
+												<li><p>Situación:</p></li>
+											</ul>
+											<ul class="list-inline-item">
+												<li><p><span>Vacía </span></p></li>
+											</ul>
+										</div>
+									
+
+									
+										<div class="col-md-4 col-lg-4 col-xl-4">
+											<ul class="list-inline-item">
+												<li><p>Expensas:</p></li>
+											</ul>
+											<ul class="list-inline-item">
+												<li><p><span>$ 150.000</span></p></li>
+											</ul>
+										</div>
+									
+
+									
+
+									
+										<div class="col-md-4 col-lg-4 col-xl-4">
+											<ul class="list-inline-item">
+												<li><p>Orientación:</p></li>
+											</ul>
+											<ul class="list-inline-item">
+												<li><p><span>Este</span></p></li>
+											</ul>
+										</div>
+									
+
+									
+										<div class="col-md-4 col-lg-4 col-xl-4">
+											<ul class="list-inline-item">
+												<li><p>Disposición:</p></li>
+											</ul>
+											<ul class="list-inline-item">
+												<li><p><span>Frente</span></p></li>
+											</ul>
+										</div>
+									
+
+									
+
+									
+										
+											<div class="col-md-4 col-lg-4 col-xl-4">
+												<ul class="list-inline-item">
+													<li><p>:</p></li>
+												</ul>
+												<ul class="list-inline-item">
+													<li><p><span></span></p></li>
+												</ul>
+											</div>
+										
+									
+									
+										<div class="col-md-4 col-lg-4 col-xl-4">
+											<ul class="list-inline-item">
+												<li><p>Crédito:</p></li>
+											</ul>
+											<ul class="list-inline-item">
+												<li><p><span>No especificado</span></p></li>
+											</ul>
+										</div>
+									
+									
+								</div>
+							</div>
+						</div>	
+
+							
+						
+						
+						<div class="col-lg-12 description-section">
+							<div class="listing_single_description">
+								<h4 class="mb30">Descripción</h4>
+									<div class="full-description white_goverlay mt10 mb10">												
+										                                Alquila un amplio departamento en el 3°piso, al frente, en un moderno edificio.            <br>        <div><br></div><div>Este encantador departamento ofrece:</div><div>* Living-comedor espacioso</div><div>* 2 dormitorios cómodos <br>* Cocina<br><span style="font-size: 14px;">* Cochera propia</span></div><div><span style="font-size: 14px;"><br></span></div><div>Todos los servicios disponibles.</div><div>Alquiler + impuestos, servicios y expensas.</div><div><span style="font-size: 14px;"><br></span></div><div><span style="font-size: 14px; font-weight: bold; text-decoration-line: underline;">REQUISITOS de ALQUILER:</span></div><div>• 1 SOLICITANTE CON RECIBO DE SUELDO O CERTIFICADO DE INGRESO<br></div><div>• 4 GARANTE CON RECIBO DE SUELDO O CERTIFICADO DE INGRESO<br><span style="font-size: 14px;">• OPCIONAL: GARANTE CON PROPIEDAD Remplaza a 2 recibos de sueldo ( QUE NO SEA VIVIENDA UNICA )</span></div><div><br></div><div>Plazo de contrato 2 años con ajustes trimestrales por IPC.</div><div><br></div><div><br></div><div><br></div><br><br>            
+
+            
+Comunícate con nosotros.
+ Av. Gral. Paz 5825
+ 0342-4607004
+ 3424734480
+ 3425559064									
+									</div>									
+									<p class="overlay_close">
+										<a class="text-thm fz14 d-flex" data-toggle="" href="#collapseExample" role="button" aria-expanded="false" aria-controls="collapseExample">
+											<span class="more-desc-more">Mostrar más</span> 
+											<span class="more-desc-less">Mostrar menos</span> 
+											<span class="flaticon-download-1 fz12 see-more-icon"></span>
+											</a>
+									</p>
+							</div>
+						</div>
+						
+
+						
+						<div class="col-lg-12 prop-check-list">
+							<div class="prop-lists-frame mt30">
+								<div class="row">
+									<div class="col-lg-12">
+										<h4 class="mb10" style="font-weight: 600;">Servicios</h4>
+									</div>
+									<div class="col-12">
+										<ul class="order_list">
+											
+											<li class="col-6 col-sm-4"><a href="#"><span class="flaticon-tick"></span>Agua Corriente</a></li>
+											
+											<li class="col-6 col-sm-4"><a href="#"><span class="flaticon-tick"></span>Electricidad</a></li>
+											
+											<li class="col-6 col-sm-4"><a href="#"><span class="flaticon-tick"></span>Agua Potable</a></li>
+											
+											<li class="col-6 col-sm-4"><a href="#"><span class="flaticon-tick"></span>Cloaca</a></li>
+											
+											<li class="col-6 col-sm-4"><a href="#"><span class="flaticon-tick"></span>Gas Natural</a></li>
+											
+											<li class="col-6 col-sm-4"><a href="#"><span class="flaticon-tick"></span>Garagistas</a></li>
+											
+											<li class="col-6 col-sm-4"><a href="#"><span class="flaticon-tick"></span>Pavimento</a></li>
+											
+										</ul>
+									</div>									
+								</div>
+							</div>
+						</div>
+						
+
+						
+						<div class="col-lg-12 prop-check-list">
+							<div class="prop-lists-frame mt30">
+								<div class="row">
+									<div class="col-lg-12">
+										<h4 class="mb10" style="font-weight: 600;">Ambientes</h4>
+									</div>
+									<div class="col-12">
+										<ul class="order_list">
+											
+												<li class="col-6 col-sm-4"><a href="#"><span class="flaticon-tick"></span>Balcón</a></li>
+											
+												<li class="col-6 col-sm-4"><a href="#"><span class="flaticon-tick"></span>Cocina</a></li>
+											
+												<li class="col-6 col-sm-4"><a href="#"><span class="flaticon-tick"></span>Comedor diario</a></li>
+											
+										</ul>
+									</div>									
+								</div>
+							</div>
+						</div>
+						
+
+						
+
+
+						 <!-- VIDEO -->
+						 
+
+						<!-- FILES -->
+						
+
+						<!-- LOCATION -->
+														
+							<div class="col-lg-12 maps-section">
+								<div class="application_statics mt30">
+									<h4 class="mb30">Ubicación</h4>
+									<div class="property_video p0">
+										
+												
+
+
+
+
+
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.6.0/dist/leaflet.css" integrity="sha512-xwE/Az9zrjBIphAcBb3F6JVqxf46+CDLwfLMHloNu6KEQCAWi6HcDUbeOfBIptF7tcCzusKFjFw2yuvEpDL9wQ==" crossorigin="anonymous" />
+  <!-- Make sure you put this AFTER Leaflet's CSS -->
+  <script src="https://unpkg.com/leaflet@1.6.0/dist/leaflet.js" integrity="sha512-gZwIG9x3wUXg2hdXF6+rVkLF/0Vi9U8D2Ntg4Ga5I5BZpVkVxlJWbSQtXPSiUTtC0TjtGOmxa1AJPuV0CPthew==" crossorigin="anonymous"></script>
+
+  
+      <div id="openstreetmap_box" style="width:100%;height:500px"></div>
+
+  <script nonce="fbJtaFrYh48Woy4PWN7-yQ" type="text/javascript">
+
+    function load_openstreetmap(){
+      var map = L.map(document.getElementById("openstreetmap_box")).setView([-31.6259096, -60.6978699], 15);
+
+      L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+      }).addTo(map);
+
+      var circle = L.circle([-31.6259096, -60.6978699], 400, {
+        color: 'red',
+        fillColor: '#f03',
+        fillOpacity: 0.5,
+      }).addTo(map);      
+    }
+
+
+    function rgb2hex(orig){
+    var rgb = orig.replace(/\s/g,'').match(/^rgba?\((\d+),(\d+),(\d+)/i);
+    return (rgb && rgb.length === 4) ? "#" +
+      ("0" + parseInt(rgb[1],10).toString(16)).slice(-2) +
+      ("0" + parseInt(rgb[2],10).toString(16)).slice(-2) +
+      ("0" + parseInt(rgb[3],10).toString(16)).slice(-2) : orig;
+    }
+
+
+    load_openstreetmap()
+
+
+  </script>
+  
+
+
+
+										
+
+										
+									</div>
+								</div>
+							</div>
+
+							
+										
+
+						
+					</div>
+				</div>
+
+				
+				<div class="col-lg-4 col-xl-4 prop-detail-contact">		
+					
+
+
+
+<style nonce="fbJtaFrYh48Woy4PWN7-yQ">
+    #feedback_buttons, #feedback_liked, #feedback_disliked {
+        display: flex;
+        align-items: center;
+        background-color: white;
+        padding: 10px 20px;
+        border-radius: 16px;
+        justify-content: space-between;
+    }
+
+    .feedback-button {
+        background-color: #F7F8FA;
+        border-radius: 50%;
+        cursor: pointer;
+        height: 40px;
+    }
+
+    .img-and-text-feedback{
+        display: flex;
+        align-items: center;
+    }
+    .feedback-icon-selected {
+        padding:4px;
+        height: 40px;
+    }
+
+    .feedback-question {
+        font-style: normal;
+        font-weight: bold;
+        font-size: 12px;
+        line-height: 19px;
+        color:#000000!important;
+    }
+
+    .review-button{
+        color: #DF1E02;
+        padding: 11px 12px;
+        border-radius:12px;
+        font-size: 10px;
+        font-weight:bold;
+        border: 2px solid #DF1E02;
+    }
+
+    
+
+    
+    .premium_tfw #feedback_buttons{
+        border-radius: 8px;
+        border: 1px solid var(--gris-6);
+        padding: 16px;
+        margin-bottom: 28px;
+    }
+    .premium_tfw #feedback_liked,
+    .premium_tfw #feedback_disliked{
+        margin-top: -16px;
+        margin-bottom: 28px;
+        padding: 0;
+    }
+    .premium_tfw .feedback-question{
+        font-size: 16px;
+    }
+    .premium_tfw .feedback-question span{
+        display: block;
+        line-height: 24px;
+    }
+    .premium_tfw .feedback-button{
+        height: 46px;
+    }
+    .premium_tfw img{
+        max-width: none;
+    }
+    .premium_tfw .img-and-text-feedback{
+        display: inline-block;
+    }
+    .premium_tfw .feedback-icon-selected{
+        height: 52px;
+        margin-left: -16px;
+    }
+    .premium_tfw .review-button{
+        align-self: end;
+        font-size: 14px;
+        padding: 10px 16px;
+    }
+    @media (max-width: 850px) {
+        .premium_tfw #feedback_liked,
+        .premium_tfw #feedback_disliked {
+            padding: 10px;
+        }
+    }
+    @media (max-width: 767.98px) {
+        .premium_tfw #feedback_buttons, 
+        .premium_tfw #feedback_liked, 
+        .premium_tfw #feedback_disliked {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: white;
+            border-radius: 16px 16px 0 0;
+            z-index: 9990 !important;
+            justify-content: flex-start;
+            box-shadow: 6px 0px 8px 0px rgba(92, 4, 4, 0.15);    
+        }
+        .premium_tfw #feedback_buttons,
+        .premium_tfw #feedback_liked,
+        .premium_tfw #feedback_disliked{ 
+            border-radius: 0;
+            margin: 0!important;
+            justify-content: space-between;
+            height: 82px;
+        }
+        .premium_tfw .review-button{
+            align-self: center!important;
+        }
+        .premium_tfw .feedback-icon-selected,
+        .premium_tfw .feedback-answer{
+            display: inline-block;
+        }
+    }
+    @media (max-width: 424.98px){
+        .premium_tfw .feedback-question{
+            font-size: 14px;
+        }
+        .premium_tfw .review-button{
+            padding: 10px;
+        }
+    }
+    @media (max-width: 365px){
+        .premium_tfw #feedback_buttons, 
+        .premium_tfw #feedback_liked, 
+        .premium_tfw #feedback_disliked{
+            height: 68px;
+        }
+        .premium_tfw .feedback-icon-selected{
+            height: 48px;
+            margin-left: -10px;
+        }
+        .premium_tfw .feedback-question{
+            font-size: 12px;
+            margin-left: -5px;
+        }
+        .premium_tfw .review-button{
+            padding: 6px 10px;
+            font-size: 11px;
+        }
+    }
+    
+   
+    @media (max-width: 850px) {
+        .tfw-classic #feedback_buttons, 
+        .tfw-classic #feedback_liked, 
+        .tfw-classic #feedback_disliked {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: white;
+            border-radius: 16px 16px 0 0;
+            z-index: 9990 !important;
+            justify-content: flex-start;
+            box-shadow: 6px 0px 8px 0px rgba(92, 4, 4, 0.15);    
+        }
+        .tfw-classic .feedback-question {
+            font-size: 12px;
+            width: 35%;
+        }
+        .tfw-classic .feedback-answer {
+            font-size: 12px;
+            width: 50%;
+        }
+        .tfw-classic .review-button {
+            border: none;
+        }
+    }
+
+
+</style>
+
+<div id="feedback_buttons">
+    <div class="feedback-question">
+        <span>, </span><span>¿te gusta esta propiedad?</span></div>
+    <div style="display: flex;">
+        <div onclick="show_feedback_modal(true);" style="margin-right: 10px;" class=""><img class="feedback-button" alt="Me gusta" src="https://static.tokkobroker.com/tfw/img/iconFeedback.177ddae3a89b.svg" /></div>
+        <div onclick="show_feedback_modal(false);" class=""><img class="feedback-button" alt="No me gusta" src="https://static.tokkobroker.com/tfw/img/iconFeedbackNo.f8821c8cb0f1.svg" /></div>
+    </div>
+</div>
+
+<div id="feedback_liked" style="display: none;">
+    <div class="img-and-text-feedback">
+        <img class="feedback-icon-selected" alt="Me gusta" src="https://static.tokkobroker.com/tfw/img/iconFeedback.177ddae3a89b.svg" />
+        <div class="feedback-question feedback-answer">Te gusta esta propiedad</div>
+    </div>
+    <div style="cursor: pointer;" onclick="reset_feedback_buttons();" class="review-button">Volver a calificar</div>
+</div>
+
+<div id="feedback_disliked" style="display: none;">
+    <div class="img-and-text-feedback">
+        <img class="feedback-icon-selected" alt="No me gusta" src="https://static.tokkobroker.com/tfw/img/iconFeedbackNo.f8821c8cb0f1.svg" />
+        <div class="feedback-question feedback-answer">No te gusta esta propiedad</div>
+    </div>
+    <div style="cursor: pointer;" onclick="reset_feedback_buttons();" class="review-button">Volver a calificar</div>
+</div>
+
+
+<script nonce="fbJtaFrYh48Woy4PWN7-yQ">
+
+    function reset_feedback_buttons() {
+        $("#feedback_buttons").show();
+        $("#feedback_liked").hide();
+        $("#feedback_disliked").hide();
+    }
+
+    function show_like_feedback(){
+        $("#feedback_buttons").hide();
+        $("#feedback_liked").show();
+        $("#feedback_disliked").hide();
+    }
+
+    function show_dislike_feedback(){
+        $("#feedback_buttons").hide();
+        $("#feedback_liked").hide();
+        $("#feedback_disliked").show();
+    }
+
+
+    function show_feedback_buttons(){
+        if ("" == "liked") {
+            show_like_feedback();
+        } else if ("" == "disliked") {
+            show_dislike_feedback();
+        } else {
+            reset_feedback_buttons();
+        }
+    }
+
+    show_feedback_buttons();
+
+    var clientStorage = window.localStorage;
+    if('' == 'true') {
+        clientStorage.setItem('clientID', '');
+        clientStorage.setItem('agentID', '');
+        clientStorage.setItem('agent_name', '');
+        clientStorage.setItem('agent_phone', '');
+        clientStorage.setItem('agent_cellphone', '');
+        clientStorage.setItem('agent_email', '');
+        clientStorage.setItem('agent_picture', '');
+        clientStorage.setItem('branch_name', '');
+        clientStorage.setItem('branch_phone', '');
+        clientStorage.setItem('branch_email', '');
+    } else {
+        $('#feedback_buttons').hide();
+    }
+
+    $(document).ready(function() {
+        let clientID = clientStorage.getItem('clientID')
+        let agentID = clientStorage.getItem('agentID')
+        if (agentID && clientID != 'None') {
+            let agent_name = clientStorage.getItem('agent_name')
+            let agent_phone = clientStorage.getItem('agent_phone')
+            let agent_cellphone = clientStorage.getItem('agent_cellphone')
+            let agent_email = clientStorage.getItem('agent_email')
+            let agent_picture = clientStorage.getItem('agent_picture')
+            let branch_name = clientStorage.getItem('branch_name')
+            let branch_phone = clientStorage.getItem('branch_phone')
+            let branch_email = clientStorage.getItem('branch_email')
+
+            $(".producer-img img").attr('src', agent_picture)
+            $("#producer_name").html(agent_name)
+            $(".producer-email").attr("title", agent_email)
+            $(".producer-email a").attr("href", agent_email)
+            $(".producer-email a div").html(agent_email)
+            $(".producer-phone a").attr("href", agent_phone)
+            $(".producer-phone a div").html(agent_phone)
+            $(".producer-cellphone a").attr("href", agent_cellphone)
+            $(".producer-cellphone a div").html(agent_cellphone)
+
+            $("#branch_name").html("Sucursal" +" "+ branch_name)
+            $(".branch-email").attr("title", branch_email)
+            $(".branch-email a").attr("href", branch_email)
+            $(".branch-email a div").html(branch_email)
+            $(".branch-phone a").attr("href", branch_phone)
+            $(".branch-phone a div").html(branch_phone)
+        }
+    
+        if (clientID != 'None' && agentID && '' != 'liked' && '' != 'disliked') {
+            $('#feedback_buttons').show();
+                        
+                $("#contact_container").hide();
+            
+        } else {
+            $('#feedback_buttons').hide();
+            $(".prop_contact_btn").addClass('db-xsd')
+        }
+
+        
+    })
+
+</script>
+
+	
+					
+					
+						<div class="dn prop_contact_btn">
+							<span class="contact_open_btn mobile-filters-btn detalleColor">Contacto</span>
+						</div>	
+						
+						<div class="listing_sidebar ">
+							<div class="m-slide-contact-cont">
+								<div class="m-slide-contact">
+									<div class="sidebar_advanced_search_widget results-mobile-filters-cont">
+										<h4 class="m-slide-title " style="">
+											<a class="contact_close_btn mr15 " href="#">
+												<span class="flaticon-back"></span>
+											</a> 
+											<span class="filter-subtitle" style="font-size: 16px;">Contacto</span>
+										</h4>
+										
+
+<div id="contact_container" class="contact_cont container mb25 sasw_list candidate_revew_select prop_contact_form" >
+  <div class="row" style="justify-content: center;"> 
+    <div class="" style="position:relative;">
+      <div class="form_success_cont">
+        
+        <h4 class="form-title">
+            Contacto
+        </h4>     
+        
+        <img class="form_success_img" src="https://static.tokkobroker.com/tfw/img/contact_form_success.ec5e5764f86f.png" />
+        <div class="form_feedback_text form_success_text">¡Tu mensaje fue enviado!</div>
+        <button class="form_success_btn btn btn-lg detalleColor " onclick="showFormAgain('contact', '')">Enviar otro mensaje</button>
+      </div>
+      <div class="form_fail_cont">
+        <img class="form_success_img" src="https://static.tokkobroker.com/tfw/img/contact_form_fail.27e8e95b5429.png" />
+        <div class="form_feedback_text form_fail_text">El mensaje no pudo ser enviado</div>
+        <button class="form_success_btn btn btn-lg detalleColor " onclick="showForm('contact', '')" style="border-radius: 30px;">Reintentar</button>
+      </div>
+      <div class="form_grid" style="max-width: 730px;">          
+        <h4 class="contact_form_title mb5">
+          
+            Contacto
+          
+        </h4>      
+        
+        <form class="contact_form" id="contact_form" name="contact_form" action="#" method="post" novalidate="novalidate">
+          <div class="row" style="max-width: 698px;">
+            <div class="col-md-12">
+                <div class="form-group mb5 form_input_responsive">
+                  <input id="form_name" name="form_name" class="form-control mb0" required="required" type="text" placeholder="Nombre">
+                  <small>Nombre</small>
+                </div>
+            </div>
+            <div class="col-md-12">
+                <div class="form-group mb5 form_input_responsive">
+                  <input id="form_email" name="form_email" class="form-control mb0 required email" required="required" type="email" placeholder="Email">
+                  <small>Email</small>
+                </div>
+            </div>
+            <div class="col-md-12">
+                <div class="form-group mb5 form_input_responsive">
+                  <input id="form_phone" name="form_phone" class="form-control mb0" type="phone" placeholder="Teléfono">
+                </div>
+            </div>
+            <div class="hidden">
+              <div class="form-group mb5 form_input_responsive">
+                <input id="form_pin" name="form_pin" class="form-control mb0" type="number" placeholder="PIN">
+              </div>
+            </div>
+            <div class="col-md-12">
+                <div class="form-group mb5 form_input_responsive">
+                  <input id="form_cellphone" name="form_cellphone" class="form-control mb0 required" required="required" type="text" placeholder="Celular">
+                  <small>Celular</small>
+                </div>
+            </div>
+            
+            <div class="col-md-12 mb20">
+              <div class="form-group mb5">
+                <select id="form_operation" class="selectpicker form-control mb0" title="Operación">                  
+                  
+                    <option value="Alquiler" value-id="2">
+                      Alquiler
+                    </option>
+                  
+                </select>
+              </div>
+            </div>
+            
+            <div class="col-sm-12">
+              <div class="form-group mb5">
+                  <textarea id="form_message" name="form_message" class="form-control required" rows="4"  required="required" 
+                     
+                      placeholder="Mensaje" 
+                    ></textarea>
+              </div>
+            </div>
+            <div class="col-sm-12 mb0 d-flex-end">
+              <button type="button" class="btn btn-lg detalleColor contact-form-btn" onclick="trySendForm(event, 'contact', '')" >Enviar</button>
+            </div>
+          </div>
+        </form>
+      </div>      
+    </div>
+  </div>
+</div>
+
+<script nonce="fbJtaFrYh48Woy4PWN7-yQ">
+  $(document).ready(function(){
+    
+      //Retrieve operations searched by, to use in contact form
+      const ops_str = sessionStorage.getItem('operations_searched_by');
+      const parsedObjectOperations = JSON.parse(ops_str);
+      if(parsedObjectOperations != null ){
+        if(parsedObjectOperations.length == 1){
+          $(`#contact_form #form_operation`).val( $(`#contact_form #form_operation option[value-id=${parsedObjectOperations[0]}]`).val()).change()
+        }
+      }
+      $('#contact_form').selectpicker();
+    
+  })
+
+
+  function getCookie(name) {
+    var cookieValue = null;
+    if (document.cookie && document.cookie != '') {
+        var cookies = document.cookie.split(';');
+        for (var i = 0; i < cookies.length; i++) {
+            var cookie = jQuery.trim(cookies[i]);
+            if (cookie.substring(0, name.length + 1) == (name + '=')) {
+                cookieValue = decodeURIComponent(cookie.substring(name.length + 1));
+                break;
+            }
+        }
+    }
+    return cookieValue;
+  }
+
+  function csrfSafeMethod(method) {
+      return (/^(GET|HEAD|OPTIONS|TRACE)$/.test(method));
+  }
+
+  $.ajaxSetup({
+      beforeSend: function(xhr, settings) {
+          if (!csrfSafeMethod(settings.type) && !this.crossDomain) {
+              xhr.setRequestHeader("X-CSRFToken", 'I52yE8HXduxL48rrUYas9TqNpeuUUx17v3cGK9DyvCc3yNMxTQhYNY5ogyhLDzTd');
+          }
+      }
+  });
+
+  
+  
+  let sending = false;
+  
+  
+  function trySendForm(event, form_name, origin){
+    const contact_form = document.querySelector(`#${form_name}_form`)
+    if (sending || contact_form.checkValidity() === false) {
+      event.preventDefault();
+      event.stopPropagation();
+    }else{
+      sending = true;
+      $(`#${form_name}_form .contact-form-btn`).html("Enviando...")
+      $(`#${form_name}_form .contact-form-btn`).attr('disabled', 'true')
+
+      let motivo = "Tasación";
+      if (form_name == "contact"){
+        motivo = "Contacto"
+      }
+      
+          let  data = {
+              "name": $(`#${form_name}_form #form_name`).val(),
+              "phone": $(`#${form_name}_form #form_phone`).val(),
+              "cellphone": $(`#${form_name}_form #form_cellphone`).val(),
+              "email": $(`#${form_name}_form #form_email`).val(),
+              "text": $(`#${form_name}_form #form_message`).val(),
+              "pin": $(`#${form_name}_form #form_pin`).val(),
+          };
+          
+          
+              data["property_id"] = '6383591'
+              data["operation"] = $(`#${form_name}_form #form_operation`).val()
+          
+      
+      var jqxhr = $.ajax( '/webcontact/', {'type':"POST", 'data': data} )
+        .always(function(){
+            document.querySelector(`#${form_name}_container .form_grid h4`).style.visibility = 'hidden'
+            document.querySelector(`#${form_name}_container .form_grid form`).style.visibility = 'hidden'
+            if(origin == "home"){
+              document.querySelector(`#${form_name}_container .home-switch-btns`).style.visibility = 'hidden'
+            }
+            // Reset button state after AJAX completes
+            $(`#${form_name}_form .contact-form-btn`).html("Enviar")
+            $(`#${form_name}_form .contact-form-btn`).removeAttr('disabled')
+            sending = false;
+        })
+        .done(function(result) {
+          if (result == "Error"){            
+            document.querySelector(`#${form_name}_container .form_fail_cont`).classList.add('d-flex')
+          }else{
+            document.querySelector(`#${form_name}_container .form_success_cont`).classList.add('d-flex')
+          }
+        })
+        .fail(function() {
+          document.querySelector(`#${form_name}_container .form_fail_cont`).classList.add('d-flex')
+        })
+    }
+    contact_form.classList.add('was_validated');
+  }
+
+  function showFormAgain(form_name, origin){
+    cleanForm(form_name);
+    showForm(form_name, origin)
+  }
+
+  function cleanForm(form_name){
+    document.querySelector(`#${form_name}_form`).classList.remove('was_validated');
+    document.querySelectorAll(`#${form_name}_form input`).forEach(el => {
+      el.value = '';
+    })
+    document.querySelector(`#${form_name}_form textarea`).value = '';
+  }
+
+  function showForm(form_name, origin){
+    document.querySelector(`#${form_name}_container .form_fail_cont`).classList.remove('d-flex')
+    document.querySelector(`#${form_name}_container .form_success_cont`).classList.remove('d-flex')
+    document.querySelector(`#${form_name}_container .form_grid h4`).style.visibility = 'visible'
+    document.querySelector(`#${form_name}_container .form_grid form`).style.visibility = 'visible'
+    if(origin == "home"){
+      document.querySelector(`#${form_name}_container .home-switch-btns`).style.visibility = 'visible'
+    }
+  }
+
+  function showContactForm(){
+    document.querySelector('#appraisal_container').style.display = "none"
+  }
+  function showQuotationForm(){
+    document.querySelector('#appraisal_container').style.display = "inherit"
+  }
+
+  
+
+</script>
+										
+
+
+
+<style nonce="fbJtaFrYh48Woy4PWN7-yQ">
+    .book-visit-btn {
+        display: inline-block;
+        background-color: #DF1517;
+        color: white !important;
+        padding: 10px 16px;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: 700;
+        font-size: 14px;
+        margin: 15px 0;
+        transition: background-color 0.3s ease;
+        text-align: center;
+        width: 100%;
+        box-sizing: border-box;
+    }
+    
+    .book-visit-btn:hover {
+        background-color: #e53e3e;
+        color: white !important;
+        text-decoration: none;
+    }
+    
+    .book-visit-btn i {
+        margin-right: 8px;
+        font-size: 20px;
+    }
+</style>
+
+
+
+									</div>
+								</div>
+							</div>
+						</div>
+					
+					
+					<h4 class="branch_producer_mobile_title">Contacto</h4>  		
+					<div class="sidebar_listing_list pb0">						
+							<div class="sl_creator branch_producer_info">
+								
+								
+								
+									<div class="branch-details media pb20 pt25">
+										<img class="mr-3 round-pic" alt="sucursal.png"
+													src="https://static.tokkobroker.com/branch_logos/25891/logo%20color%20srl.png">
+										<div class="media-body">
+												<h5 class="mt-0 mb5">
+													
+															ALICANDRO SRL
+													
+												</h5>
+												
+													<a href="mailto:info@alicandro.com.ar">info@alicandro.com.ar</a>
+												
+												
+													<a href="tel:+543424607004"
+														>
+														Tel: +543424607004
+														
+													</a>
+												
+												
+													<a class="mb0"
+													href="https://api.whatsapp.com/send?phone=+5493425559064&text=Me%20gustar%C3%ADa%20contactar" target="_blank"
+														>																										
+														Whatsapp: 
+														+5493425559064
+													</a>
+												
+										</div>
+									</div>
+								
+								
+							</div>													
+					</div>			
+							
+				</div>
+				
+			</div>
+			<div class="row">
+				
+						<div class="col-12 col-lg-8 similar-properties mt50 noprint" id="similar-props-section">
+							
+							<div class="col-lg-12">
+								<div class="main-title mb25" style="display:flex; justify-content: space-between;">
+									<h4 style="font-weight: bold; display: inline;">Propiedades similares</h4>
+									<a href='/Search?operation=2&locations=45679&ptypes=2' style="font-size: 14px; font-weight: bold; align-self: center;">Ver todo <span class="flaticon-next"></span></a>
+								</div>
+							</div>
+							<div id="loading" style="margin:0;"><img src="https://static.tokkobroker.com/tfw/img/bx_loader.ee978a81e0c9.gif" width="50"></div>
+
+						</div>
+				
+			</div>
+		</div>
+		
+
+
+
+
+<style nonce="fbJtaFrYh48Woy4PWN7-yQ" type="text/css">
+    #modal-overlay{
+        position: fixed;
+        z-index: 9998;
+        top: 0;
+        right:0;
+        bottom:0;
+        left: 0;
+        background-color: rgba(0, 0, 0, 0.4);
+        display: flex;
+    }
+
+    #modal, #modal-success{
+        z-index: 9999 !important;
+        width:600px;
+        height:400px;
+        background-color:white;
+        border-radius:16px;
+        padding: 30px;
+        margin:auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #modal-success { justify-content: center;}
+
+    .feedback-icon {
+        height: 80px !important;
+        padding:4px;
+    }
+
+    .feedback-like-sentece {
+        font-style: normal;
+        font-weight: bold;
+        font-size: 20px;
+        line-height: 27px;
+        color: #1A4958;
+    }
+
+    .feedback-like-caption {
+        font-style: normal;
+        font-weight: bold;
+        font-size: 10px;
+        line-height: 12px;
+        align-items: center;
+        text-align: center;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+        color: #386DF4;
+        margin-top: 10px;
+    }
+
+    textarea{
+        padding-left: 30px;
+        padding-top: 20px;
+        font-size: 20px;
+        font-style: normal;
+        font-weight: normal;
+        font-size: 14px;
+        line-height: 19px;
+        color: #1A4958;
+    }
+
+    textarea::placeholder {
+        font-style: normal;
+        font-weight: normal;
+        font-size: 14px;
+        line-height: 19px;
+        color: #82919A;
+      }
+
+    #feedback_comment{
+        background-color: #F4F6F8;
+        width: 100%;
+        height: 120px;
+        border-radius:16px;
+        border: none;
+        resize: none;
+        margin-top: 30px;
+        padding:20px;
+        font-size:14px !important;
+    }
+    .send-button{
+        color: white;
+        background-color: #DF1E02;
+        padding: 11px 24px;
+        border-radius:10px;
+        font-size: 14px;
+        font-weight:bold;
+    }    
+    
+    .cancel-button{
+        color: #DF1E02;
+        padding: 11px 24px;
+        border-radius:10px;
+        font-size: 14px;
+        font-weight:bold;
+    }
+
+    .success-text{
+        font-size: 20px;
+        font-weight: bold;
+        color: #068B5B;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+    .feedback-success{ width: 70px; margin-bottom: 20px;}
+
+    .review-buttons{
+        display: flex;
+        align-self: end;
+        margin-top: 20px;
+    }
+
+    /* @media (max-width: 850px) {
+
+        #modal-overlay{
+            background-color: transparent;
+        }
+        
+        #modal, #modal-success{
+            z-index: 9999 !important;
+            width:100%;
+            height:auto;
+            background-color:white;
+            border-radius: 70px 70px 0 0;
+            padding: 30px;
+            margin:auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: absolute;
+            bottom: 0;
+            justify-content: space-between;
+            box-shadow: 12px 0px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        #st-2 {
+            z-index: 8000 !important;
+        }
+
+        #modal-success { justify-content: center;}
+
+        .review-buttons{
+            display: flex;
+            flex-direction: column-reverse;
+            margin-top: 20px;
+            align-self: center;
+            width:100%;
+        }
+
+        .cancel-button, .send-button{
+            width: 100%;
+            line-height: 20px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        #feedback_comment{
+            min-height: 110px;
+        }
+
+        .feedback-icon {
+            height: 100px !important;
+            padding:4px;
+            margin-top: 20px;
+        }
+
+        .review-button{
+            padding: 10px 10px !important;
+            font-size: 12px !important;
+        }
+        .feedback-icon-selected{
+            padding: 0 !important;
+        }
+    } */
+    #modal, 
+    #modal-success {
+        margin: auto 20px;
+    }
+    @media (min-width: 576px) {
+        #modal, 
+        #modal-success {
+            margin: auto auto;
+        }
+    }
+</style>
+
+<div id="modal-overlay" style="display: none">
+    <div id="modal">
+        <img class="feedback-icon" alt="Me gusta" />
+        <div class="feedback-like-sentece"></div>
+        <textarea type="text" id="feedback_comment" name="name"></textarea>
+        <div class="feedback-like-caption"> Tu feedback sólo será visible por el agente que te envió la propiedad</div>
+        <div class="review-buttons">
+            <div style="cursor: pointer;" onclick="$('#modal-overlay').hide();" class="cancel-button">Cancelar</div>
+            <div style="cursor: pointer;" onclick="" class="send-button">Calificar</div>
+        </div>
+    </div>
+    <div id="modal-success" style="display: none">
+        <img class="feedback-success" />
+        <div class="success-text"></div>
+    </div>
+</div>
+
+<script nonce="fbJtaFrYh48Woy4PWN7-yQ">
+
+    let feedback;
+
+    function show_feedback_modal(like) {
+	    $('#modal-overlay').show();
+        $('#modal').show();
+        if (like) {
+            feedback = "like"
+            $(".feedback-icon").attr("src","https://static.tokkobroker.com/tfw/img/iconFeedback.177ddae3a89b.svg");
+	        $('.feedback-like-sentece').html("Me gusta esta propiedad");
+            $("#feedback_comment").attr("placeholder","Podes dejar un comentario");
+        } else {
+            feedback = "dislike"
+            $(".feedback-icon").attr("src","https://static.tokkobroker.com/tfw/img/iconFeedbackNo.f8821c8cb0f1.svg");
+	        $('.feedback-like-sentece').html("No me gusta esta propiedad");
+            $("#feedback_comment").attr("placeholder","Podes dejar un comentario");
+        }
+    }
+
+
+    
+    $(".send-button").click(function(){
+        let comment = $("#feedback_comment").val();
+        var clientStorage = window.localStorage;
+        let client_id = clientStorage.getItem('clientID')
+        let agent_id = clientStorage.getItem('agentID')
+        if (!agent_id) {
+            agent_id = '47250'
+        }
+
+        $.ajax({
+            url: "https://tokkobroker.com/property/feedback_ficha_info_from_contact?feedback="+feedback+"&comment="+comment+"&ficha_hash=&client_id="+client_id+"&agent_id="+agent_id+"&prop_id=6383591",
+            type: "GET",
+            crossDomain: true,
+            success: function (result) {
+                $(".feedback-success").attr("src","https://static.tokkobroker.com/tfw/img/exito.da5eddd14b02.svg");
+	            $('.success-text').html("¡Tu calificación ha sido enviada!");
+                $('#modal').hide();
+                $('#modal-success').show();
+                setTimeout(function(){
+                $('#modal-overlay').hide();
+                $('#modal-success').hide();
+                if (feedback == "like") {
+                    show_like_feedback();
+                } else {
+                    show_dislike_feedback();
+                }
+                $("#feedback_comment").val("");
+                }, 2000)
+            },
+            error: function (xhr, status) {
+                $("#feedback_comment").val("");
+                $('#modal-overlay').hide();
+                $('#modal').hide();
+            }
+        });
+    })
+</script>
+	</section>
+
+
+<script nonce="fbJtaFrYh48Woy4PWN7-yQ" type="text/javascript" src="https://maps.googleapis.com/maps/api/js?v=3.exp&key="></script>
+<script nonce="fbJtaFrYh48Woy4PWN7-yQ" type="text/javascript" src="https://static.tokkobroker.com/tfw/js/jquery-ui.min.a6055e336b9a.js"></script>
+<script nonce="fbJtaFrYh48Woy4PWN7-yQ" type="text/javascript" src="https://static.tokkobroker.com/tfw/js/owl.carousel.min.f416f9031fef.js"></script>
+
+
+<script nonce="fbJtaFrYh48Woy4PWN7-yQ">
+
+$(document).ready(function(){
+	const images = document.querySelectorAll('.pswp-elem img')
+	let loaded = 0;
+
+	if (images.length === 0) {
+		allImagesLoaded();
+	}
+
+	images.forEach(img => {
+		if (img.complete) {
+			checkLoaded();
+		} else {
+			img.addEventListener('load', checkLoaded);
+			img.addEventListener('error', checkLoaded);
+		}
+	});
+
+	function checkLoaded() {
+		loaded++;
+		if (loaded === images.length) {
+			allImagesLoaded();
+		}
+	}
+
+	function allImagesLoaded() {
+		$('.dev-photo-carousel .owl-carousel').owlCarousel({
+			loop: false,
+			margin:10,
+			dots: true,
+			nav:false,
+			singleItem: true,
+			autoplay: false,
+			smartSpeed: 1300,
+			stagePadding: 0,
+			responsive: {
+				0: {
+					items: 1,
+					center: false
+				},
+				426:{
+					items: 2,
+					center: false
+				},
+				768: {
+					items: 0
+				},
+			}
+		})
+
+	// assign correct width and height to each photo (necessary for PhotoSwipe)
+	let photoswipe_elems = document.querySelectorAll('.pswp-elem')
+	photoswipe_assign_dimensions(photoswipe_elems)
+
+	let m_lightbox = new PhotoSwipeLightbox({
+		gallery: '.m-pswp-gallery',
+		children: '.m-pswp-gallery .pswp-elem',
+		imageClickAction: 'next',
+		tapAction: 'next',
+		pswpModule: PhotoSwipe 
+	});
+	m_lightbox.init();
+	
+	let lightbox = new PhotoSwipeLightbox({
+		gallery: '.pswp-gallery',
+		children: '.pswp-gallery .pswp-elem',
+		imageClickAction: 'next',
+		tapAction: 'next',
+		pswpModule: PhotoSwipe 
+	});
+	lightbox.init();
+	}
+
+	if(!($("#feedback_buttons:visible").length > 0 || $("#feedback_liked:visible").length > 0 || $("#feedback_disliked:visible").length > 0)){
+		$("#contact_container").show();
+	}
+
+	function pausePropVideos(iframeVideo){
+		if (iframeVideo.src.startsWith("https://www.youtube.com")) {
+			iframeVideo.contentWindow.postMessage(
+				'{"event":"command","func":"pauseVideo","args":""}',
+				"*"
+			);
+		}else if (iframeVideo.src.includes("vimeo")) {
+			iframeVideo.contentWindow.postMessage('{"method":"pause"}', "*");
+		}else{
+			let ifr_src = iframeVideo.src;
+			iframeVideo.src = ifr_src;
+		}
+	}
+
+	if($('.video_cont').length){
+		$('.video_cont .thumb.owl-carousel').owlCarousel({
+			loop: true,
+			items: 1,
+			margin:0,
+			dots:false,
+			center:  true,
+			nav:true,
+			rtl:false,
+      autoplayHoverPause:false,
+      autoplay: false,
+      singleItem: true,
+      smartSpeed: 1200,
+      navText: [
+        '<i class="flaticon-left-arrow"></i>',
+        '<i class="flaticon-right-arrow"></i>'
+      ],
+		});
+
+		$(".video_cont .owl-prev").on("click", function() {
+				let iframeVideo = document.querySelector('.video_cont .owl-item.active + .owl-item iframe');
+				pausePropVideos(iframeVideo)
+				return false;
+		});
+		$(".video_cont .owl-next").on("click", function() {
+				let iframeVideo = document.querySelector('.video_cont .owl-item:has(+ .owl-item.active) iframe');
+				pausePropVideos(iframeVideo)
+				return false;
+		});
+	}
+	if($('.video360_cont').length){
+		$('.video360_cont .thumb.owl-carousel').owlCarousel({
+			loop: true,
+			items: 1,
+			margin:0,
+			dots:false,
+			center:  true,
+			nav:true,
+			rtl:false,
+      autoplayHoverPause:false,
+      autoplay: false,
+      singleItem: true,
+      smartSpeed: 1200,
+      navText: [
+        '<i class="flaticon-left-arrow"></i>',
+        '<i class="flaticon-right-arrow"></i>'
+      ],
+		})
+	}
+	
+		var jqxhr = $.ajax('/p/similar?operation=2&locations=45679&ptypes=2&p=2&limit=5&prop_id=6383591')
+						.done(function(result){
+								if(result.indexOf("--NoMoreProperties--") != -1){
+										$("#similar-props-section").hide();
+								}else{
+										$("#similar-props-section #loading").hide();
+										$("#similar-props-section").append(result);
+										$("#similar-props-section").show();
+								}
+						});
+	
+})
+
+function star_click(evt, prop_id){
+	let starred_div = document.getElementById('prop-starred')
+	let unstarred_div = document.getElementById('prop-unstarred')
+	if(unstarred_div.style.display == "none"){
+		starred_div.style.display = "none"
+		unstarred_div.style.display = "flex"
+		star_remove_prop(prop_id)
+	}else{
+		unstarred_div.style.display = "none"
+		starred_div.style.display = "flex"
+		star_prop(prop_id)
+	}
+}
+
+function slideToTempRentTable(){
+	document.getElementById('temp_rent_table').scrollIntoView({
+			behavior: 'smooth'
+	});
+}
+
+
+ //  ------- MAPS  --------- // 
+
+	var mapsi = 0;
+	var markers = {};
+	var open_window = null;
+	var current_id = null;
+	var map = null;
+
+	var pinShadow = new google.maps.MarkerImage("https://chart.apis.google.com/chart?chst=d_map_pin_shadow",
+					new google.maps.Size(40, 37),
+					new google.maps.Point(0, 0),
+					new google.maps.Point(12, 35));
+
+	var pinImage_red = new google.maps.MarkerImage("https://chart.apis.google.com/chart?chst=d_map_pin_letter_withshadow&chld=A|FF0000|FFFFFF",
+					new google.maps.Size(34, 34),
+					new google.maps.Point(0,0),
+					new google.maps.Point(10, 34));
+
+	
+
+
+
+	function add_new_marker(id, lat,lng){
+			var latLng = new google.maps.LatLng(lat, lng);
+			marker = new google.maps.Marker({
+									position: latLng,
+									animation: google.maps.Animation.DROP,
+									shadow: pinShadow,
+									map: map,
+									draggable: false,
+									visible: true
+							})
+	}
+
+
+	function call_infoclick(id){
+					google.maps.event.trigger( markers[id].marker, 'click' );
+	}
+
+//  ------- END MAPS  --------- // 
+
+</script>
+
+
+
+
+  
+    
+
+
+
+
+<section class="footer_one" style="background-color: #24324a; color: #B2C0D9;">
+  <div class="container">
+    <div class="row">
+
+      <div class="col-sm-6 col-md-6 col-lg-3 col-xl-3 pr0">
+        <div class="footer_about_widget">
+          <div class="footer-logo-cont"><img src="https://static.tokkobroker.com/tfw_images/5912_ALICANDRO%20SRL/PNG%20blanco.png"></div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-md-6 col-lg-3 col-xl-3">
+        <div class="footer_contact_widget">
+          
+            <h4>Acerca de nosotros</h4>
+            <p>
+              <p>CORREDORES INMOBILIARIOS :</p><p><span style="font-family: Arimo, sans-serif; font-size: 18px;">ALICANDRO Patricia&nbsp; Matricula: 157</span></p><p><span style="font-family: Arimo, sans-serif; font-size: 18px;">BORGIA Martin Matricula : 377</span></p><p><span style="font-family: Arimo, sans-serif; font-size: 18px;"><br></span></p><p><span style="font-family: Arimo, sans-serif; font-size: 18px;"><br></span></p>            
+            </p>
+          
+          
+        </div>
+      </div>
+      <div class="col-sm-6 col-md-6 col-lg-3 col-xl-3">
+        <div class="footer_contact_widget">
+          
+          <h4>Contacto</h4>
+          <ul class="list-unstyled">
+             
+              <li>
+                <a href="mailto:info@alicandro.com.ar" rel="nofollow">
+                  info@alicandro.com.ar
+                </a>
+              </li>
+            
+            
+                <li><p>Av. GENERAL PAZ 5825 - SANTA FE</p></li>
+            
+             
+            <li><a href="tel:(0342) 4607004">
+              (0342) 4607004
+            </a></li>
+            
+            
+              <li><a href="https://api.whatsapp.com/send?phone=5493425559064&text=Me%20gustar%C3%ADa%20contactar" target="_blank">
+                +5493425559064
+              </a></li>
+          
+          </ul>  
+                
+          
+        </div>
+        
+      </div>
+      <div class="col-sm-6 col-md-6 col-lg-3 col-xl-3">
+        <div class="footer_social_widget">
+          
+            <h4>Seguinos</h4>
+            <ul class="mb30">
+              
+                <li class="list-inline-item">
+                  <a href="https://www.facebook.com/alicandroinmobiliara" target="_blank" style="color: #B2C0D9;">
+                    <i class="fa fa-facebook"></i>
+                  </a>
+                </li>
+              
+              
+              
+                <li class="list-inline-item">
+                  <a href="inmobiliaria.alicandrosrl" target="_blank" style="color: #B2C0D9;">
+                    <i class="fa fa-instagram"></i>
+                  </a>
+                </li>
+              
+              
+
+              
+
+              
+
+              
+
+            </ul>
+          
+          
+          
+            <h4>Asociados con</h4>
+            <div class="footer_asociated">                 
+                
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                    
+                  
+                
+                  
+                    
+                  
+                
+                  
+                    
+                  
+                
+                  
+                    
+                  
+                    
+                  
+                
+                  
+                    
+                  
+                
+                  
+                    
+                  
+                    
+                  
+                
+            </div>
+                  
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Disclaimer -->
+<section class="footer_disclaimer_area pt0 pb40" style="background-color: #24324a; color: #B2C0D9;">
+  <div class="container">
+    <div class="row footer_disclaimer pl15 pr15">
+      <p>Todas las medidas enunciadas son meramente orientativas, las medidas exactas serán las que se expresen en el respectivo título de propiedad de cada inmueble. Todas las fotos, imagenes y videos son meramente ilustrativos y no contractuales. Los precios enunciados son meramente orientativos y no contractuales.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Copyright info -->
+<section class="footer_copyright pt40 pb40" style="background-color: #24324a; color: #B2C0D9;">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-6 col-xl-6 pl0">     
+        <div class="copyright-widget" style="display: inline-block;">
+          <p>© 2026 ALICANDRO SRL.</p>
+        </div>
+        
+      </div>
+      <div class="col-lg-6 col-xl-6">
+        <div class="copyright-widget text-right">
+          <a href="https://www.tokkobroker.com/crm-sistema-inmobiliario?n=ALICANDRO SRL" target="_blank" alt="Software Inmobiliario Tokko Broker">Software inmobiliario - Tokko Broker</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+  
+
+
+
+<!-- close wrapper -->
+</div>
+
+
+
+
+<script nonce="fbJtaFrYh48Woy4PWN7-yQ" defer type="text/javascript" src="https://static.tokkobroker.com/tfw/js/ace-responsive-menu.0fbd082bfabe.js"></script>
+
+</body>
+</html>

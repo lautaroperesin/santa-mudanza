@@ -1,0 +1,1039 @@
+[
+ {
+  "nombre": "12 de Octubre",
+  "alias": [
+   "12 de octubre"
+  ],
+  "lat": -31.648877,
+  "lng": -60.734404
+ },
+ {
+  "nombre": "20 de Junio",
+  "alias": [
+   "20 de junio"
+  ],
+  "lat": -31.581402,
+  "lng": -60.745796
+ },
+ {
+  "nombre": "21 de Octubre",
+  "alias": [
+   "21 de octubre"
+  ],
+  "lat": -31.587113,
+  "lng": -60.718848
+ },
+ {
+  "nombre": "Adelina Centro",
+  "alias": [
+   "adelina centro"
+  ],
+  "lat": -31.686578,
+  "lng": -60.766931
+ },
+ {
+  "nombre": "Adelina Oeste",
+  "alias": [
+   "adelina oeste"
+  ],
+  "lat": -31.68916,
+  "lng": -60.786772
+ },
+ {
+  "nombre": "Aires del Llano",
+  "alias": [
+   "aires del llano"
+  ],
+  "lat": -31.631332,
+  "lng": -60.788405
+ },
+ {
+  "nombre": "Alberdi",
+  "alias": [
+   "alberdi"
+  ],
+  "lat": -31.610122,
+  "lng": -60.682825
+ },
+ {
+  "nombre": "Alto Verde",
+  "alias": [
+   "alto verde"
+  ],
+  "lat": -31.666097,
+  "lng": -60.698129
+ },
+ {
+  "nombre": "Altos de La Ribera",
+  "alias": [
+   "altos de la ribera"
+  ],
+  "lat": -31.632446,
+  "lng": -60.754016
+ },
+ {
+  "nombre": "Altos de Nogueras",
+  "alias": [
+   "altos de nogueras"
+  ],
+  "lat": -31.568201,
+  "lng": -60.711383
+ },
+ {
+  "nombre": "Altos del Valle",
+  "alias": [
+   "altos del valle"
+  ],
+  "lat": -31.575761,
+  "lng": -60.684606
+ },
+ {
+  "nombre": "Arenales",
+  "alias": [
+   "arenales"
+  ],
+  "lat": -31.657538,
+  "lng": -60.732922
+ },
+ {
+  "nombre": "Asentamiento La Vieja Tablada",
+  "alias": [
+   "asentamiento la vieja tablada"
+  ],
+  "lat": -31.55943,
+  "lng": -60.763591
+ },
+ {
+  "nombre": "BARRIO YACIRETA",
+  "alias": [
+   "barrio yacireta",
+   "yacireta"
+  ],
+  "lat": -31.616895,
+  "lng": -60.612929
+ },
+ {
+  "nombre": "Barranquitas",
+  "alias": [
+   "barranquitas"
+  ],
+  "lat": -31.626826,
+  "lng": -60.710732
+ },
+ {
+  "nombre": "Barranquitas Oeste",
+  "alias": [
+   "barranquitas oeste"
+  ],
+  "lat": -31.623477,
+  "lng": -60.720113
+ },
+ {
+  "nombre": "Barranquitas Sur",
+  "alias": [
+   "barranquitas sur"
+  ],
+  "lat": -31.627997,
+  "lng": -60.721354
+ },
+ {
+  "nombre": "Barrio Chaparral",
+  "alias": [
+   "barrio chaparral",
+   "chaparral"
+  ],
+  "lat": -31.656614,
+  "lng": -60.766703
+ },
+ {
+  "nombre": "Barrio El Chaparral",
+  "alias": [
+   "barrio el chaparral",
+   "el chaparral"
+  ],
+  "lat": -31.658872,
+  "lng": -60.766316
+ },
+ {
+  "nombre": "Barrio Sarmiento",
+  "alias": [
+   "barrio sarmiento",
+   "sarmiento"
+  ],
+  "lat": -31.657095,
+  "lng": -60.772033
+ },
+ {
+  "nombre": "Barrio Villa Setubal",
+  "alias": [
+   "barrio villa setubal",
+   "villa setubal"
+  ],
+  "lat": -31.613917,
+  "lng": -60.675542
+ },
+ {
+  "nombre": "Barrrio San Martín",
+  "alias": [
+   "barrrio san martin"
+  ],
+  "lat": -31.663928,
+  "lng": -60.768097
+ },
+ {
+  "nombre": "Bernardino Rivadavia",
+  "alias": [
+   "bernardino rivadavia"
+  ],
+  "lat": -31.574275,
+  "lng": -60.721391
+ },
+ {
+  "nombre": "Bosque de Santomás",
+  "alias": [
+   "bosque de santomas"
+  ],
+  "lat": -31.641693,
+  "lng": -60.770701
+ },
+ {
+  "nombre": "Cabaña Leiva",
+  "alias": [
+   "cabana leiva"
+  ],
+  "lat": -31.565564,
+  "lng": -60.722641
+ },
+ {
+  "nombre": "Candioti Norte",
+  "alias": [
+   "candioti norte"
+  ],
+  "lat": -31.632813,
+  "lng": -60.691575
+ },
+ {
+  "nombre": "Candioti Sud",
+  "alias": [
+   "candioti sud"
+  ],
+  "lat": -31.641786,
+  "lng": -60.693849
+ },
+ {
+  "nombre": "Ceferino Namuncurá",
+  "alias": [
+   "ceferino namuncura"
+  ],
+  "lat": -31.570635,
+  "lng": -60.738155
+ },
+ {
+  "nombre": "Centenario",
+  "alias": [
+   "centenario"
+  ],
+  "lat": -31.665189,
+  "lng": -60.721876
+ },
+ {
+  "nombre": "Central Guadalupe",
+  "alias": [
+   "central guadalupe"
+  ],
+  "lat": -31.602016,
+  "lng": -60.673309
+ },
+ {
+  "nombre": "Centro",
+  "alias": [
+   "centro"
+  ],
+  "lat": -31.650116,
+  "lng": -60.711013
+ },
+ {
+  "nombre": "Chalet",
+  "alias": [
+   "chalet"
+  ],
+  "lat": -31.66084,
+  "lng": -60.729352
+ },
+ {
+  "nombre": "Cielo de Santomás",
+  "alias": [
+   "cielo de santomas"
+  ],
+  "lat": -31.638944,
+  "lng": -60.778137
+ },
+ {
+  "nombre": "Ciudadela Norte",
+  "alias": [
+   "ciudadela norte"
+  ],
+  "lat": -31.606936,
+  "lng": -60.715925
+ },
+ {
+  "nombre": "Colastiné",
+  "alias": [
+   "colastine"
+  ],
+  "lat": -31.616667,
+  "lng": -60.6
+ },
+ {
+  "nombre": "Colastiné Norte",
+  "alias": [
+   "colastine norte"
+  ],
+  "lat": -31.623042,
+  "lng": -60.604996
+ },
+ {
+  "nombre": "Colastiné Sur",
+  "alias": [
+   "colastine sur"
+  ],
+  "lat": -31.663023,
+  "lng": -60.604241
+ },
+ {
+  "nombre": "Condominios Colibrí",
+  "alias": [
+   "condominios colibri"
+  ],
+  "lat": -31.641295,
+  "lng": -60.776432
+ },
+ {
+  "nombre": "Coronel Dorrego",
+  "alias": [
+   "coronel dorrego"
+  ],
+  "lat": -31.5957,
+  "lng": -60.679067
+ },
+ {
+  "nombre": "Costa Azul",
+  "alias": [
+   "costa azul"
+  ],
+  "lat": -31.647617,
+  "lng": -60.759643
+ },
+ {
+  "nombre": "Del Tránsito",
+  "alias": [
+   "del transito"
+  ],
+  "lat": -31.589844,
+  "lng": -60.727114
+ },
+ {
+  "nombre": "Domingo Faustino Sarmiento",
+  "alias": [
+   "domingo faustino sarmiento"
+  ],
+  "lat": -31.598578,
+  "lng": -60.727766
+ },
+ {
+  "nombre": "Dos Lagunas",
+  "alias": [
+   "dos lagunas"
+  ],
+  "lat": -31.634842,
+  "lng": -60.775795
+ },
+ {
+  "nombre": "El Amanecer",
+  "alias": [
+   "el amanecer"
+  ],
+  "lat": -31.633196,
+  "lng": -60.783191
+ },
+ {
+  "nombre": "El Paso",
+  "alias": [
+   "el paso"
+  ],
+  "lat": -31.636246,
+  "lng": -60.765188
+ },
+ {
+  "nombre": "El Pinar",
+  "alias": [
+   "el pinar"
+  ],
+  "lat": -31.62066,
+  "lng": -60.763727
+ },
+ {
+  "nombre": "El Pozo",
+  "alias": [
+   "el pozo"
+  ],
+  "lat": -31.636602,
+  "lng": -60.658908
+ },
+ {
+  "nombre": "Estanislao López",
+  "alias": [
+   "estanislao lopez"
+  ],
+  "lat": -31.579705,
+  "lng": -60.73213
+ },
+ {
+  "nombre": "Ex-Plaza España",
+  "alias": [
+   "ex-plaza espana"
+  ],
+  "lat": -31.6408,
+  "lng": -60.705778
+ },
+ {
+  "nombre": "Facundo Quiroga",
+  "alias": [
+   "facundo quiroga"
+  ],
+  "lat": -31.593532,
+  "lng": -60.695381
+ },
+ {
+  "nombre": "Fomento 9 de Julio",
+  "alias": [
+   "fomento 9 de julio"
+  ],
+  "lat": -31.624624,
+  "lng": -60.702201
+ },
+ {
+  "nombre": "General Alvear",
+  "alias": [
+   "general alvear"
+  ],
+  "lat": -31.627319,
+  "lng": -60.693367
+ },
+ {
+  "nombre": "General Belgrano",
+  "alias": [
+   "general belgrano"
+  ],
+  "lat": -31.603232,
+  "lng": -60.69818
+ },
+ {
+  "nombre": "General Mosconi",
+  "alias": [
+   "general mosconi"
+  ],
+  "lat": -31.648715,
+  "lng": -60.730729
+ },
+ {
+  "nombre": "Guadalupe Este",
+  "alias": [
+   "guadalupe este"
+  ],
+  "lat": -31.610003,
+  "lng": -60.672083
+ },
+ {
+  "nombre": "Guadalupe Noreste",
+  "alias": [
+   "guadalupe noreste"
+  ],
+  "lat": -31.603354,
+  "lng": -60.667103
+ },
+ {
+  "nombre": "Guadalupe Oeste",
+  "alias": [
+   "guadalupe oeste"
+  ],
+  "lat": -31.600925,
+  "lng": -60.685205
+ },
+ {
+  "nombre": "Housing Zorzales",
+  "alias": [
+   "housing zorzales"
+  ],
+  "lat": -31.640729,
+  "lng": -60.779312
+ },
+ {
+  "nombre": "Jardín Mayoraz",
+  "alias": [
+   "jardin mayoraz"
+  ],
+  "lat": -31.610616,
+  "lng": -60.697347
+ },
+ {
+  "nombre": "Jesuitas",
+  "alias": [
+   "jesuitas"
+  ],
+  "lat": -31.572248,
+  "lng": -60.751863
+ },
+ {
+  "nombre": "José Manuel Estrada",
+  "alias": [
+   "jose manuel estrada"
+  ],
+  "lat": -31.638179,
+  "lng": -60.730079
+ },
+ {
+  "nombre": "Juana Azurduy",
+  "alias": [
+   "juana azurduy"
+  ],
+  "lat": -31.584791,
+  "lng": -60.735052
+ },
+ {
+  "nombre": "Juventud del Norte",
+  "alias": [
+   "juventud del norte"
+  ],
+  "lat": -31.588443,
+  "lng": -60.733581
+ },
+ {
+  "nombre": "La Boca",
+  "alias": [
+   "la boca"
+  ],
+  "lat": -31.691747,
+  "lng": -60.679733
+ },
+ {
+  "nombre": "La Costa",
+  "alias": [
+   "la costa"
+  ],
+  "lat": -31.697756,
+  "lng": -60.759488
+ },
+ {
+  "nombre": "La Esmeralda",
+  "alias": [
+   "la esmeralda"
+  ],
+  "lat": -31.586624,
+  "lng": -60.68504
+ },
+ {
+  "nombre": "La Guardia",
+  "alias": [
+   "la guardia"
+  ],
+  "lat": -31.641578,
+  "lng": -60.622685
+ },
+ {
+  "nombre": "La Isla",
+  "alias": [
+   "la isla"
+  ],
+  "lat": -31.627746,
+  "lng": -60.789381
+ },
+ {
+  "nombre": "La Mansa",
+  "alias": [
+   "la mansa"
+  ],
+  "lat": -31.622231,
+  "lng": -60.788015
+ },
+ {
+  "nombre": "La Reserva",
+  "alias": [
+   "la reserva"
+  ],
+  "lat": -31.629753,
+  "lng": -60.77843
+ },
+ {
+  "nombre": "La Serena",
+  "alias": [
+   "la serena"
+  ],
+  "lat": -31.627194,
+  "lng": -60.793952
+ },
+ {
+  "nombre": "La Tatenguita",
+  "alias": [
+   "la tatenguita"
+  ],
+  "lat": -31.627919,
+  "lng": -60.760947
+ },
+ {
+  "nombre": "Lago de Santomás",
+  "alias": [
+   "lago de santomas"
+  ],
+  "lat": -31.64244,
+  "lng": -60.763866
+ },
+ {
+  "nombre": "Lagunas El Carmen",
+  "alias": [
+   "lagunas el carmen"
+  ],
+  "lat": -31.636799,
+  "lng": -60.78488
+ },
+ {
+  "nombre": "Las Almenas",
+  "alias": [
+   "las almenas"
+  ],
+  "lat": -31.624112,
+  "lng": -60.767555
+ },
+ {
+  "nombre": "Las Brisas",
+  "alias": [
+   "las brisas"
+  ],
+  "lat": -31.633141,
+  "lng": -60.789885
+ },
+ {
+  "nombre": "Las Delicias",
+  "alias": [
+   "las delicias"
+  ],
+  "lat": -31.583799,
+  "lng": -60.695719
+ },
+ {
+  "nombre": "Las Flores II",
+  "alias": [
+   "las flores ii"
+  ],
+  "lat": -31.592674,
+  "lng": -60.715181
+ },
+ {
+  "nombre": "Las Lomitas",
+  "alias": [
+   "las lomitas"
+  ],
+  "lat": -31.597041,
+  "lng": -60.737678
+ },
+ {
+  "nombre": "Las Vegas",
+  "alias": [
+   "las vegas"
+  ],
+  "lat": -31.676109,
+  "lng": -60.793279
+ },
+ {
+  "nombre": "Liceo Zona Norte",
+  "alias": [
+   "liceo zona norte"
+  ],
+  "lat": -31.581491,
+  "lng": -60.71953
+ },
+ {
+  "nombre": "Los Boulevares",
+  "alias": [
+   "los boulevares"
+  ],
+  "lat": -31.628847,
+  "lng": -60.78436
+ },
+ {
+  "nombre": "Los Molinos Country Club",
+  "alias": [
+   "los molinos country club"
+  ],
+  "lat": -31.550373,
+  "lng": -60.758305
+ },
+ {
+  "nombre": "Mariano Comas",
+  "alias": [
+   "mariano comas"
+  ],
+  "lat": -31.632393,
+  "lng": -60.709015
+ },
+ {
+  "nombre": "Monseñor Zazpe",
+  "alias": [
+   "monsenor zazpe"
+  ],
+  "lat": -31.683853,
+  "lng": -60.767258
+ },
+ {
+  "nombre": "Norte Unido",
+  "alias": [
+   "norte unido"
+  ],
+  "lat": -31.562501,
+  "lng": -60.738729
+ },
+ {
+  "nombre": "Nueva Pompeya",
+  "alias": [
+   "nueva pompeya"
+  ],
+  "lat": -31.59022,
+  "lng": -60.704414
+ },
+ {
+  "nombre": "Nueva Santa Fe",
+  "alias": [
+   "nueva santa fe"
+  ],
+  "lat": -31.571721,
+  "lng": -60.693828
+ },
+ {
+  "nombre": "Parque Juan de Garay",
+  "alias": [
+   "parque juan de garay"
+  ],
+  "lat": -31.636456,
+  "lng": -60.719897
+ },
+ {
+  "nombre": "Pedro Candioti Sud",
+  "alias": [
+   "pedro candioti sud"
+  ],
+  "lat": -31.657696,
+  "lng": -60.716183
+ },
+ {
+  "nombre": "Peñaloza Norte",
+  "alias": [
+   "penaloza norte"
+  ],
+  "lat": -31.575036,
+  "lng": -60.71066
+ },
+ {
+  "nombre": "Piquete y Las Flores",
+  "alias": [
+   "piquete y las flores"
+  ],
+  "lat": -31.601858,
+  "lng": -60.717348
+ },
+ {
+  "nombre": "Pro-Mejoras Barrio Barranquitas",
+  "alias": [
+   "pro-mejoras barrio barranquitas"
+  ],
+  "lat": -31.619683,
+  "lng": -60.720741
+ },
+ {
+  "nombre": "Progreso Pompeya Oeste",
+  "alias": [
+   "progreso pompeya oeste"
+  ],
+  "lat": -31.590273,
+  "lng": -60.709574
+ },
+ {
+  "nombre": "René Favaloro",
+  "alias": [
+   "rene favaloro"
+  ],
+  "lat": -31.566848,
+  "lng": -60.702474
+ },
+ {
+  "nombre": "República Los Hornos",
+  "alias": [
+   "republica los hornos"
+  ],
+  "lat": -31.612295,
+  "lng": -60.705808
+ },
+ {
+  "nombre": "República del Oeste",
+  "alias": [
+   "republica del oeste"
+  ],
+  "lat": -31.645528,
+  "lng": -60.717964
+ },
+ {
+  "nombre": "Roma",
+  "alias": [
+   "roma"
+  ],
+  "lat": -31.642912,
+  "lng": -60.725542
+ },
+ {
+  "nombre": "Roque Sáenz Peña",
+  "alias": [
+   "roque saenz pena"
+  ],
+  "lat": -31.650326,
+  "lng": -60.726173
+ },
+ {
+  "nombre": "San Agustín",
+  "alias": [
+   "san agustin"
+  ],
+  "lat": -31.56659,
+  "lng": -60.752087
+ },
+ {
+  "nombre": "San Gerónimo",
+  "alias": [
+   "san geronimo"
+  ],
+  "lat": -31.664835,
+  "lng": -60.727516
+ },
+ {
+  "nombre": "San Ignacio de Loyola Norte",
+  "alias": [
+   "san ignacio de loyola norte"
+  ],
+  "lat": -31.570834,
+  "lng": -60.745881
+ },
+ {
+  "nombre": "San Ignacio de Loyola Sur",
+  "alias": [
+   "san ignacio de loyola sur"
+  ],
+  "lat": -31.577627,
+  "lng": -60.741831
+ },
+ {
+  "nombre": "San José",
+  "alias": [
+   "san jose"
+  ],
+  "lat": -31.598228,
+  "lng": -60.708008
+ },
+ {
+  "nombre": "San Martín",
+  "alias": [
+   "san martin"
+  ],
+  "lat": -31.597908,
+  "lng": -60.717975
+ },
+ {
+  "nombre": "San Pantaleón",
+  "alias": [
+   "san pantaleon"
+  ],
+  "lat": -31.603936,
+  "lng": -60.730635
+ },
+ {
+  "nombre": "San Roque",
+  "alias": [
+   "san roque"
+  ],
+  "lat": -31.624199,
+  "lng": -60.684591
+ },
+ {
+  "nombre": "Santa Marta",
+  "alias": [
+   "santa marta"
+  ],
+  "lat": -31.573441,
+  "lng": -60.731277
+ },
+ {
+  "nombre": "Santa Rosa de Lima",
+  "alias": [
+   "santa rosa de lima"
+  ],
+  "lat": -31.642277,
+  "lng": -60.732733
+ },
+ {
+  "nombre": "Santo Domingo",
+  "alias": [
+   "santo domingo"
+  ],
+  "lat": -31.589858,
+  "lng": -60.740322
+ },
+ {
+  "nombre": "Santomás Pueblo Verde",
+  "alias": [
+   "santomas pueblo verde"
+  ],
+  "lat": -31.640759,
+  "lng": -60.774157
+ },
+ {
+  "nombre": "Sargento Cabral",
+  "alias": [
+   "sargento cabral"
+  ],
+  "lat": -31.6822,
+  "lng": -60.760325
+ },
+ {
+  "nombre": "Scarafía",
+  "alias": [
+   "scarafia"
+  ],
+  "lat": -31.593342,
+  "lng": -60.731293
+ },
+ {
+  "nombre": "Schneider",
+  "alias": [
+   "schneider"
+  ],
+  "lat": -31.615051,
+  "lng": -60.715301
+ },
+ {
+  "nombre": "Siete Jefes",
+  "alias": [
+   "siete jefes"
+  ],
+  "lat": -31.632228,
+  "lng": -60.680835
+ },
+ {
+  "nombre": "Solares de Paucke",
+  "alias": [
+   "solares de paucke"
+  ],
+  "lat": -31.621695,
+  "lng": -60.743543
+ },
+ {
+  "nombre": "Solidaridad y Progreso San Lorenzo",
+  "alias": [
+   "solidaridad y progreso san lorenzo"
+  ],
+  "lat": -31.655695,
+  "lng": -60.729642
+ },
+ {
+  "nombre": "Solis",
+  "alias": [
+   "solis"
+  ],
+  "lat": -31.664395,
+  "lng": -60.772422
+ },
+ {
+  "nombre": "Transporte",
+  "alias": [
+   "transporte"
+  ],
+  "lat": -31.598302,
+  "lng": -60.696191
+ },
+ {
+  "nombre": "Unión y Trabajo",
+  "alias": [
+   "union y trabajo"
+  ],
+  "lat": -31.611474,
+  "lng": -60.690803
+ },
+ {
+  "nombre": "Unión, Progreso y Libertad de Barranquitas",
+  "alias": [
+   "union, progreso y libertad de barranquitas"
+  ],
+  "lat": -31.625105,
+  "lng": -60.715951
+ },
+ {
+  "nombre": "Varadero Sarsotti",
+  "alias": [
+   "varadero sarsotti"
+  ],
+  "lat": -31.667398,
+  "lng": -60.734746
+ },
+ {
+  "nombre": "Villa Industrial",
+  "alias": [
+   "villa industrial"
+  ],
+  "lat": -31.704086,
+  "lng": -60.798016
+ },
+ {
+  "nombre": "Villa Las Flores",
+  "alias": [
+   "villa las flores"
+  ],
+  "lat": -31.592242,
+  "lng": -60.721326
+ },
+ {
+  "nombre": "Villa Luján",
+  "alias": [
+   "villa lujan"
+  ],
+  "lat": -31.680857,
+  "lng": -60.774503
+ },
+ {
+  "nombre": "Villa Setúbal",
+  "alias": [
+   "villa setubal"
+  ],
+  "lat": -31.616615,
+  "lng": -60.676131
+ },
+ {
+  "nombre": "Villa del Parque",
+  "alias": [
+   "villa del parque"
+  ],
+  "lat": -31.631436,
+  "lng": -60.722018
+ },
+ {
+  "nombre": "Vuelta del Paraguayo",
+  "alias": [
+   "vuelta del paraguayo"
+  ],
+  "lat": -31.643833,
+  "lng": -60.674493
+ },
+ {
+  "nombre": "Yapeyú Oeste",
+  "alias": [
+   "yapeyu oeste"
+  ],
+  "lat": -31.565757,
+  "lng": -60.746842
+ }
+]

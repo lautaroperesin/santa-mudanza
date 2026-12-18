@@ -1,133 +1,172 @@
-from src.scrapers.orcu import OrcuScraper
-from src.scrapers.salas import SalasScraper
-from src.scrapers.benuzzi import BenuzziScraper
-from src.scrapers.remax import RemaxScraper
-from src.scrapers.guastavino import GuastavinoScraper
-from src.scrapers.bottai import BottaiScraper
-from src.scrapers.taverna import TavernaScraper
-from src.scrapers.menzella import MenzellaScraper
-from src.scrapers.migone import MigoneScraper
-from src.scrapers.argenprop import ArgenpropScraper
-from src.scrapers.christen import ChristenScraper
-from src.scrapers.esquivel import EsquivelScraper
-from src.scrapers.samar import SamarScraper
-from src.scrapers.gimenez import GimenezScraper
-from src.scrapers.sauce import SauceScraper
-from src.scrapers.penalva import PenalvaScraper
-from src.scrapers.royo import RoyoScraper
-from src.scrapers.alicandro import AlicandroScraper
-from src.scrapers.raffin import RaffinScraper
-from src.scrapers.weidmann import WeidmannScraper
-from src.scrapers.adminymandatos import AdminymandatosScraper
-from src.scrapers.lenarduzzi import LenarduzziScraper
-from src.scrapers.uretacortes import UretacortesScraper
-from src.scrapers.apl import AplScraper
-from src.scrapers.sarricchio import SarricchioScraper
-from src.scrapers.santafe_propiedades import SantaFePropiedadesScraper
-from src.scrapers.concepto import ConceptoScraper
-from src.scrapers.cofasa import CofasaScraper
-from src.scrapers.pino_maglione import PinoMaglioneScraper
-from src.gestor_datos import GestorDatos
-from src.notificador import Notificador
+"""Corrida completa: scrapea, completa fichas, notifica lo nuevo, ubica y exporta el mapa.
 
-# URLs
-URL_ORCU = "https://www.orcuinmobiliaria.com.ar/resultados"
-URL_SALAS = "https://www.salasinmobiliaria.com.ar/listado.php?id_operacion=3&id_zona=36&id_tipo=5&dormitorios=2&codigo=&rango=0%3B770000"
-URL_BENUZZI = "https://benuzzi.com/search-properties/?status%5B%5D=alquiler&type%5B%5D=departamento&bedrooms=2"
-URL_REMAX = "https://www.remax.com.ar/listings/rent?page=0&pageSize=24&sort=-createdAt&in:operationId=2&eq:entrepreneurship=false&in:typeId=1,2,3,4,5,6,7,8&pricein=2:0:750000&eq:bedrooms=2&locations=in:::458@%3Cb%3ESanta%3C%2Fb%3E%20%3Cb%3EFe%3C%2Fb%3E%20Capital::::&landingPath=&filterCount=4&viewMode=listViewMode"
-URL_GUASTAVINO = "https://guastavinoeimbert.com.ar/properties-search/?location%5B%5D=santa-fe&type%5B%5D=departamentos&status=alquiler&bedrooms=2"
-URL_BOTTAI = "https://www.bottai.com.ar/inmuebles_list_Alquiler_Departamentos_2-dormitorios_seleccione_0_0"
-URL_TAVERNA = "https://tavernainmobiliaria.com.ar/search-results/?status%5B%5D=alquiler&type%5B%5D=departamento&bedrooms=2&country%5B%5D=con-cochera"
-URL_MENZELLA = "https://www.menzellainmobiliaria.com.ar/?u=208&pag=propiedades&op=2&idtipo2=777&idciudad=2013&idbarrio=0&dorm=0&banios=0&moneda=1&desde=&hasta=&searcher_code="
-URL_MIGONE = "https://www.migoneinmobiliaria.com.ar/propiedades?p=0&b=All&ope=A&tipo=D&a1=2&cod="
-URL_ARGENPROP = "https://www.argenprop.com/departamentos/alquiler/santa-fe-la-capital/2-dormitorios/pesos-hasta-750000?&solo-ver-pesos"
-URL_CHRISTEN = "https://www.christen.com.ar/Buscar?operation=2&ptypes=2&tags=3&suites=2&o=2,2&1=1"
-URL_SAUCE = "https://www.sauce.com.ar/properties/?filter-contract=RENT&filter-property-type=24&filter-location=&filter-rooms=2"
-URL_URBANO = "https://urbano-inmobiliaria.com/web/alquileres.php"
-URL_GIMENEZ = "https://www.gimenezinmobiliaria.com.ar/listing?state=21&city=12432&purpose=rent&type=Departamento&beds=2&q=&user_id=508&shortBy=null&min_price=&max_price="
-URL_ESQUIVEL = "https://www.esquivelinmobiliaria.com.ar/resultados.php?bus=av&op=A&tipo=1&zona=&dor=2"
-URL_SAMAR = "https://www.samarpropiedades.com.ar/alquileres/"
-URL_PENALVA = "https://penalvainmobiliaria.com.ar/resultados/?property-id&location=santa-fe&status=alquiler&type=departamentos&bedrooms=2"
-URL_ROYO = "https://www.royoinmobiliaria.com.ar/Buscar?operation=2&ptypes=2&suites=2&o=2,2&1=1"
-URL_LENARDUZZI = "https://lenarduzzi.com.ar/half-map/?location=santa-fe&type=departamento&status=alquiler&bedrooms=2"
-URL_RAFFIN = "https://www.raffininmobiliaria.com.ar/listing?state=21&city=12432&purpose=rent&type=&beds=2&q=&user_id=1137&shortBy=null&min_price=&max_price="
-URL_APL = "https://www.aplinmobiliaria.com/propiedades?operacion=58f554bf615347788ff291d2&franquicia=&ciudad%5B%5D=58bac0b35a9f803452303225&tipo_propiedad%5B%5D=58f5563d988e744fda7edae3&dormitorios=2&moneda=%24&min=&max="
-URL_CONCEPTO = "https://www.conceptonegociosinmobiliarios.com.ar/Buscar-Departamento-en-Alquiler?suites=2"
-URL_SARRICCHIO = "https://sarricchio.com/index.php?operation_type=2&id_tipo_propiedad=1&numero_ambientes_propiedad=2&id_localidad=&Itemid=101&option=com_siiweb&view=properties&mod_inteliarsii_search=1"
-URL_WEIDMANN = "https://inmobiliariaweidmann.com.ar/listing?state=21&city=12432&purpose=rent&type=Departamento&beds=2&q=&user_id=416&shortBy=null&min_price=&max_price="
-URL_ALICANDRO = "https://www.alicandro.com.ar/Buscar?operation=2&ptypes=2&suites=2&o=2,2&1=1"
-URL_URETACORTES = "https://uretacortes.com.ar/?s=&tipo=departamento&operacion=alquiler&location=santa-fe&moneda=pesos&price_low=&price_high="
-URL_SANTAFE_PROPIEDADES = "https://www.santafe-propiedades.com.ar/resultados.php?descripcion=&tipoPropiedad=2&barrio=0&tipo=A"
-URL_ADMINYMANDATOS = "https://administracionesymandatos.com.ar/listing?state=21&city=12432&purpose=rent&type=Departamento&beds=2&q=&user_id=1566&shortBy=null&min_price=&max_price="
-URL_COFASA = "https://www.cofasainmobiliaria.com.ar/Buscar-Departamento-en-Alquiler-en-Santa-Fe-45679?suites=2"
-URL_PINOMAGLIONE = "https://www.pinomaglione.com.ar/Buscar-Departamento-en-Alquiler-en-Santa-Fe-170"
+    python main.py             # corrida normal (la que hace el workflow cada hora)
+    python main.py --inicial   # registra todo sin notificar (primera carga o tras ampliar portales)
+    python main.py --sin-telegram
+"""
+import argparse
+import json
+import os
+import sys
+import time
+from datetime import datetime, timezone
+
+import config
+from src.deduplicador import agrupar
+from src.geocodificador import Geocodificador
+from src.gestor_datos import GestorDatos
+from src.normalizador import barrio_por_coordenadas, centroide_barrio, normalizar
+from src.notificador import Notificador
+from src.portales import construir_scrapers
+from src.salud import Salud
+from src.scrapers.base_scraper import BaseScraper
+
+if hasattr(sys.stdout, 'reconfigure'):
+    sys.stdout.reconfigure(encoding='utf-8')
+
+
+def cumple_filtro_telegram(prop, filtro=config.FILTRO_TELEGRAM) -> bool:
+    """Un dato faltante no descarta el aviso (mejor un mensaje de más que perder uno)."""
+    p = normalizar(prop)
+    if p.get('tipo') is not None and p['tipo'] not in filtro['tipos']:
+        return False
+    if p.get('dormitorios') is not None and p['dormitorios'] not in filtro['dormitorios']:
+        return False
+    if p.get('precio_num') is not None:
+        if p['moneda'] == 'USD':
+            return filtro['incluir_usd']
+        if p['precio_num'] > filtro['precio_max_ars']:
+            return False
+    return True
+
+
+def enriquecer(scraper, props, gestor, presupuesto):
+    """Visita la ficha de los avisos que todavía no la tienen, hasta agotar el presupuesto."""
+    if type(scraper).enriquecer is BaseScraper.enriquecer:
+        return [dict(p, enriquecido=True) for p in props]  # este portal no tiene nada que completar
+    salida = []
+    for p in props:
+        if presupuesto[0] > 0 and gestor.necesita_ficha(p['id']):
+            presupuesto[0] -= 1
+            try:
+                p = dict(scraper.enriquecer(dict(p)), enriquecido=True)
+            except Exception as e:  # una ficha rota no debe frenar la corrida
+                print(f"Error leyendo ficha {p['id']}: {e}")
+            time.sleep(config.PAUSA_FICHAS_SEG)
+        salida.append(p)
+    return salida
+
+
+def geocodificar_pendientes(gestor):
+    geo = Geocodificador()
+    hechas = 0
+    for reg in gestor.activos():
+        if reg.get('lat') is not None and reg.get('lng') is not None:
+            reg['precision'] = reg.get('precision') or 'exacta'
+        elif hechas < config.MAX_GEOCODIFICACIONES_POR_CORRIDA and reg.get('precision') != 'sin_ubicacion':
+            hechas += 1
+            ubicacion = geo.ubicar(reg.get('direccion'))  # solo calle y número: el barrio va por la tabla
+            if ubicacion:
+                reg['lat'], reg['lng'], reg['precision'] = ubicacion
+            elif reg.get('barrio') and centroide_barrio(reg['barrio']):
+                reg['lat'], reg['lng'] = centroide_barrio(reg['barrio'])
+                reg['precision'] = 'barrio'
+            else:
+                reg['precision'] = 'sin_ubicacion'
+        if reg.get('lat') is not None and not reg.get('barrio'):
+            reg['barrio'] = barrio_por_coordenadas(reg['lat'], reg['lng'])
+    geo.guardar()
+    print(f"Geocodificadas {hechas} direcciones.")
+
+
+def exportar_mapa(gestor, salud, carpeta='docs'):
+    ubicados = [dict(r) for r in gestor.activos()
+                if r.get('precision') in ('exacta', 'barrio') and r.get('tipo') in ('departamento', 'casa')]
+    # el más antiguo primero, para que el grupo conserve la fecha de la primera publicación
+    ubicados.sort(key=lambda r: r.get('primera_vez', ''))
+    salida = [{
+        'id': g['id'],  # el del aviso más antiguo del grupo: estable entre corridas
+        'titulo': g.get('titulo'), 'precio': g.get('precio'),
+        'precio_num': g.get('precio_num'), 'moneda': g.get('moneda'),
+        'tipo': g.get('tipo'), 'dormitorios': g.get('dormitorios'), 'barrio': g.get('barrio'),
+        'direccion': g.get('direccion'), 'primera_vez': g.get('primera_vez'),
+        'lat': round(g['lat'], 6), 'lng': round(g['lng'], 6), 'precision': g['precision'],
+        'enlaces': g['enlaces'],
+    } for g in agrupar(ubicados)]
+    ahora = datetime.now(timezone.utc).isoformat(timespec='seconds')
+    os.makedirs(carpeta, exist_ok=True)
+    with open(os.path.join(carpeta, 'propiedades.json'), 'w', encoding='utf-8') as f:
+        json.dump({'actualizado': ahora, 'propiedades': salida}, f, ensure_ascii=False, separators=(',', ':'))
+    with open(os.path.join(carpeta, 'estado.json'), 'w', encoding='utf-8') as f:
+        json.dump({'actualizado': ahora, 'avisos_activos': len(gestor.activos()), 'pines': len(salida),
+                   'portales': salud.resumen_publico()}, f, ensure_ascii=False, indent=1)
+    print(f"Mapa exportado: {len(salida)} pines ({len(gestor.activos())} avisos activos).")
 
 
 def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument('--inicial', action='store_true', help='registrar todo sin notificar')
+    ap.add_argument('--sin-telegram', action='store_true', help='no enviar mensajes (pruebas)')
+    args = ap.parse_args()
+
     print("Iniciando búsqueda...")
-    
-    # 1. Instanciamos el gestor (cargará el JSON automáticamente) y el notificador
     gestor = GestorDatos()
+    salud = Salud()
     notificador = Notificador()
-    
-    scrapers = [
-        OrcuScraper(URL_ORCU),
-        SalasScraper(URL_SALAS),
-        BenuzziScraper(URL_BENUZZI),
-        RemaxScraper(URL_REMAX),
-        GuastavinoScraper(URL_GUASTAVINO),
-        BottaiScraper(URL_BOTTAI),
-        TavernaScraper(URL_TAVERNA),
-        MenzellaScraper(URL_MENZELLA),
-        MigoneScraper(URL_MIGONE),
-        ArgenpropScraper(URL_ARGENPROP),
-        ChristenScraper(URL_CHRISTEN),
-        EsquivelScraper(URL_ESQUIVEL),
-        SamarScraper(URL_SAMAR),
-        GimenezScraper(URL_GIMENEZ),
-        SauceScraper(URL_SAUCE),
-        PenalvaScraper(URL_PENALVA),
-        RoyoScraper(URL_ROYO),
-        LenarduzziScraper(URL_LENARDUZZI),
-        RaffinScraper(URL_RAFFIN),
-        AplScraper(URL_APL),
-        ConceptoScraper(URL_CONCEPTO),
-        SarricchioScraper(URL_SARRICCHIO),
-        WeidmannScraper(URL_WEIDMANN),
-        AlicandroScraper(URL_ALICANDRO),
-        UretacortesScraper(URL_URETACORTES),
-        SantaFePropiedadesScraper(URL_SANTAFE_PROPIEDADES),
-        AdminymandatosScraper(URL_ADMINYMANDATOS),
-        CofasaScraper(URL_COFASA),
-        PinoMaglioneScraper(URL_PINOMAGLIONE)
-    ]
+    silencioso = args.inicial or gestor.base_nueva
+    if gestor.base_nueva and not args.inicial:
+        print("Base nueva: esta corrida registra los avisos sin notificar.")
 
-    nuevos_hallazgos = []
+    presupuesto_fichas = [config.MAX_FICHAS_POR_CORRIDA]
+    nuevos, ids_por_scraper = [], {}
 
-    # 2. Scrapeamos y filtramos en el momento
-    for scraper in scrapers:
-        propiedades = scraper.scrapear()
-        
-        for prop in propiedades:
-            if gestor.es_nuevo(prop['id']):
-                nuevos_hallazgos.append(prop)
-                gestor.registrar_id(prop['id'])
+    for scraper in construir_scrapers():
+        try:
+            props = scraper.scrapear()
+        except Exception as e:  # los scrapers capturan sus errores, pero por las dudas
+            print(f"Error inesperado en {scraper.nombre}: {e}")
+            props = []
+        props = enriquecer(scraper, props, gestor, presupuesto_fichas)
+        salud.registrar(scraper.nombre, props[0]['portal'] if props else scraper.nombre, props)
+        ids_por_scraper[scraper.nombre] = {p['id'] for p in props}
+        for p in props:
+            if gestor.es_nuevo(p['id']):
+                nuevos.append(p)
+            gestor.registrar(p)
+        if not props:
+            print(f"AVISO: {scraper.nombre} no devolvió resultados (¿portal caído o selectores rotos?)")
 
-    # 3. Procesamos los resultados nuevos
-    if nuevos_hallazgos:
-        print(f"¡Encontrados {len(nuevos_hallazgos)} departamentos nuevos!")
-        # notificador.enviar_mensaje(f"¡Encontrados {len(nuevos_hallazgos)} departamentos nuevos!")
-        
-        for depto in nuevos_hallazgos:
-            # Enviar a Telegram
-            notificador.formatear_y_enviar(depto)
-            print(f" > Notificación enviada: {depto['titulo']}")
-        
-        # 4. Guardamos los cambios en el archivo JSON
-        gestor.guardar_cambios()
-        print("Base de datos actualizada.")
+    gestor.dar_de_baja({k: v for k, v in ids_por_scraper.items() if v})
+    purgados = gestor.purgar_inactivos()
+    print(f"{len(nuevos)} avisos nuevos; {len(gestor.activos())} activos; {purgados} inactivos purgados; "
+          f"{config.MAX_FICHAS_POR_CORRIDA - presupuesto_fichas[0]} fichas visitadas.")
+
+    # Telegram personal: solo lo nuevo que cumple el filtro
+    a_notificar = [p for p in nuevos if cumple_filtro_telegram(p)]
+    if silencioso or args.sin_telegram:
+        print(f"Sin notificar {len(a_notificar)} avisos que cumplen el filtro.")
+    elif len(a_notificar) > config.MAX_NOTIFICACIONES_POR_CORRIDA:
+        notificador.enviar_mensaje(
+            f"Hay {len(a_notificar)} avisos nuevos que cumplen tu filtro (demasiados para mandar uno por uno; "
+            f"puede ser un cambio en algún portal). Revisalos en el mapa.")
     else:
-        print("No se encontraron propiedades nuevas.")
+        for p in a_notificar:
+            notificador.formatear_y_enviar(normalizar(p))
+            print(f" > Notificación enviada: {p['titulo']}")
+
+    # Alerta de scrapers rotos
+    rotos = salud.rotos_recien(config.CORRIDAS_SIN_AVISOS_PARA_ALERTA)
+    if rotos and not args.sin_telegram:
+        nombres = ', '.join(e.get('portal', n) for n, e in rotos)
+        notificador.enviar_mensaje(f"⚠️ Sin avisos en las últimas {config.CORRIDAS_SIN_AVISOS_PARA_ALERTA} "
+                                   f"corridas: {nombres}. Revisar con herramientas/diagnostico.py")
+
+    geocodificar_pendientes(gestor)
+    gestor.guardar_cambios()
+    salud.guardar()
+    exportar_mapa(gestor, salud)
+    print("Base de datos actualizada.")
+
 
 if __name__ == "__main__":
     main()

@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="es"><!-- InstanceBegin template="/Templates/plantilla.dwt.php" codeOutsideHTMLIsLocked="false" --><head>
+<!-- Global site tag (gtag.js) - Google Analytics -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=UA-135426296-1"></script>
+	<script>
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+
+	  gtag('config', 'UA-135426296-1');
+	</script>
+	
+            <!-- InstanceBeginEditable name="Consultas" -->
+
+        
+    
+    <!-- InstanceEndEditable -->
+    <meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name=“description” content=“Esquivel inmobiliaria centra su actividad en el rubro inmobiliario, especialmente en la intermediación en la Compra-Venta de inmuebles, en la administración de Alquileres y en Tasaciones.”> 
+    
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js "></script>
+    <!--    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>-->
+    <!-- Bootstrap -->
+
+    <link rel="stylesheet" href="fonts/fontawesome/css/all.css">
+    <link href="css/bootstrap.css" rel="stylesheet" type="text/css">
+	<link href="css/estilos.css?v=8" rel="stylesheet" type="text/css">
+    <link rel="shortcut icon" href="images/logo_esquivel.ico">
+	<!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+	<!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+	<!--[if lt IE 9]>
+		  <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+		  <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+		<![endif]-->
+	<!-- InstanceBeginEditable name="head" -->
+	<title>Esquivel Inmobiliaria</title>
+		<!-- InstanceEndEditable -->
+</head>
+
+<body>
+    
+        <div class="container-fluid encabezado">
+        <nav class="navbar navbar-expand-md navbar-light bg-faded">
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#nav-content" aria-controls="nav-content" aria-expanded="false" aria-label="Navegacion">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Brand -->
+            <a class="navbar-brand" href="index.php">
+                <img src="images/logo_circulo.png" class="logo-circulo" width="62" height="62" alt=""/>
+                <img src="images/logo.png" class="logo-texto" width="197" height="46" alt="Esquivel Inmobiliaria"/>
+            </a>
+            <!-- Links -->
+            <div class="collapse navbar-collapse justify-content-end" id="nav-content">
+                <ul class="navbar-nav align-items-md-center">
+					<li class="nav-item "><a class="nav-link" href="index.php">Inicio</a>
+					</li>
+					<li class="nav-item "><a class="nav-link" href="resultados.php?op=V">Ventas</a>
+					</li>
+					<li class="nav-item "><a class="nav-link" href="resultados.php?op=A">Alquileres</a>
+					</li>
+					<li class="nav-item "><a class="nav-link" href="contacto.php">Contacto</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link nav-whatsapp" href="https://wa.me/5493426145398" target="_blank" rel="noopener" title="Escribinos por WhatsApp">
+							<span class="fab fa-whatsapp"></span><span class="nav-whatsapp-nro">342 6-145-398</span>
+						</a>
+					</li>
+                </ul>
+            </div>
+        </nav>
+    </div>
+	<!-- Fin Menu -->
+	        <div class="buscador-hero ">
+            <div class="buscador-caja">
+                <form action="resultados.php" method="get" target="_self" class="form-row align-items-end">
+                  <input type="hidden" name="bus" value="av">
+
+                  <div class="col-12 col-md-6 col-lg mb-2 mb-lg-0">
+                    <label for="bus-op">Operacion</label>
+                    <select required class="custom-select" id="bus-op" name="op">
+                      <option value='' >Operacion...</option>
+                      <option value="V" >Venta</option>
+                      <option value="A" selected>Alquiler</option>
+                    </select>
+                  </div>
+
+                  <div class="col-12 col-md-6 col-lg mb-2 mb-lg-0">
+                    <label for="bus-tipo">Tipo de propiedad</label>
+                    <select class="custom-select" id="bus-tipo" name="tipo">
+                      <option value='' >Todas...</option>
+                                                <option value = "11" >Campos</option>
+                                                <option value = "2"  selected>Casa</option>
+                                                <option value = "12" >Cochera</option>
+                                                <option value = "1" >Departamento</option>
+                                                <option value = "9" >Galpon</option>
+                                                <option value = "3" >Local</option>
+                                                <option value = "5" >Oficina</option>
+                                                <option value = "4" >Terreno</option>
+                                            </select>
+                  </div>
+
+                  <div class="col-12 col-md-6 col-lg mb-2 mb-lg-0">
+                    <label for="bus-zona">Zona o barrio</label>
+                    <select class="custom-select" id="bus-zona" name="zona">
+                      <option value='' selected>Todas...</option>
+                                                <option value = "17714" >2 Lagunas</option>
+                                                <option value = "17673" >7 Jefes</option>
+                                                <option value = "17665" >Aires del Llano</option>
+                                                <option value = "13780" >Arroyo Leyes</option>
+                                                <option value = "17643" >Barranquitas</option>
+                                                <option value = "17685" >Candioti</option>
+                                                <option value = "17636" >Centro Santa fe</option>
+                                                <option value = "17669" >Colastiné norte</option>
+                                                <option value = "17690" >Constituyentes</option>
+                                                <option value = "17658" >El Paso</option>
+                                                <option value = "17707" >El tránsito</option>
+                                                <option value = "17646" >Escalante</option>
+                                                <option value = "17635" >Guadalupe sur Santa Fe</option>
+                                                <option value = "17713" >La Reserva</option>
+                                                <option value = "17644" >María Selva</option>
+                                                <option value = "17653" >Mariano Comas</option>
+                                                <option value = "17642" >Mayoraz</option>
+                                                <option value = "17637" >Norte </option>
+                                                <option value = "17710" >Puerto de Santa Fe</option>
+                                                <option value = "17683" >Recreo</option>
+                                                <option value = "14298" >Recreo sur</option>
+                                                <option value = "14358" >Rincón Pueblo</option>
+                                                <option value = "17677" >Santo Tomé</option>
+                                                <option value = "17639" >Villa Hipódromo</option>
+                                            </select>
+                  </div>
+
+                  <div class="col-12 col-md-6 col-lg mb-2 mb-lg-0">
+                    <label for="bus-dor">Dormitorios</label>
+                    <select class="custom-select" id="bus-dor" name="dor">
+                      <option value='' selected>Todos...</option>
+                      <option value="1" >01</option>
+                      <option value="2" >02</option>
+                      <option value="3" >03</option>
+                      <option value="4" >04</option>
+                      <option value="5" >05</option>
+                      <option value="6" >Mas de 6</option>
+                    </select>
+                  </div>
+
+                  <div class="col-12 col-lg-auto">
+                    <button type="submit" class="btn btn-buscar btn-block"><span class="fas fa-search"></span>&nbsp;Buscar</button>
+                  </div>
+                </form>
+            </div>
+        </div>
+	<!-- Fin Buscador -->
+	<div class="container-fluid slider">
+
+		<!-- InstanceBeginEditable name="Slider" -->
+		<!-- InstanceEndEditable -->
+
+	</div>
+	<div class="cuerpo">
+
+		<!-- InstanceBeginEditable name="Contenido" -->
+        <div class="container">
+            <div class="row">
+                <div class="col-12 py-3"> 
+                    <H2>
+                    Se encontraron 5 resultados                    </H2>    
+                </div>
+            </div>
+            
+                        <div class="row mb-3">
+                <div class="col-12 category_list">
+                    <div class="recuadro-mail shadow-sm">
+                        <div class="recuadro-nombre">
+                            <span>Filtrar resultados</span>
+                        </div> 
+                        <div class="col text-center">
+                           
+                                <button type="button" class="btn btn-light category_item my-1" category="all">Todo</button>
+                                                                <button type="button" class="btn btn-light category_item my-1" category="Casa">Casa</button>
+                                                             
+                        </div>
+                    </div>                    
+			    </div>
+            </div>    
+                        <div class="row products-list">
+
+                  
+ 
+    
+                <div class="col-md-6 col-lg-4 col-xl-3 product-item " category="Casa">
+                    <div class="propiedad shadow-sm ">
+                        <div class="col text-center">
+                            <a href="propiedad.php?id=132">
+                                <img class="img-fluid" title="Cod. prop: 132" src='cache/2e91fb48b29600494a71691046a5ae96_w640_h450_cp_ma.jpg' /> </a> 
+                            <div class="propiedad-fondo-opaco">Venta/Alq.</div>
+                        </div>    
+                        <div class="text-center pt-2">
+                            <hr style="color: #38776F; background: #38776F;">
+                            <div class="propiedad-tipo">
+                                <span>Casa</span>
+                            </div>    
+                            <div class="propiedad-detalle">
+                                <p><span class="fas fa-map-marker-alt"></span>&nbsp;&nbsp;7 Jefes                                <br>Iturraspe 784</p>
+                                <span class="boton"><a href="propiedad.php?id=132">Mas detalles</a></span>
+                            </div>
+
+                        </div>
+                    </div>
+                </div> 
+    
+                  
+ 
+    
+                <div class="col-md-6 col-lg-4 col-xl-3 product-item " category="Casa">
+                    <div class="propiedad shadow-sm ">
+                        <div class="col text-center">
+                            <a href="propiedad.php?id=199">
+                                <img class="img-fluid" title="Cod. prop: 199" src='cache/294b777bad0fbfe42e898c6a35ab69f7_w640_h450_cp_ma.jpg' /> </a> 
+                            <div class="propiedad-fondo-opaco">Alquiler</div>
+                        </div>    
+                        <div class="text-center pt-2">
+                            <hr style="color: #38776F; background: #38776F;">
+                            <div class="propiedad-tipo">
+                                <span>Casa</span>
+                            </div>    
+                            <div class="propiedad-detalle">
+                                <p><span class="fas fa-map-marker-alt"></span>&nbsp;&nbsp;Villa Hipódromo                                <br>Blas Parera 5882</p>
+                                <span class="boton"><a href="propiedad.php?id=199">Mas detalles</a></span>
+                            </div>
+
+                        </div>
+                    </div>
+                </div> 
+    
+                  
+ 
+    
+                <div class="col-md-6 col-lg-4 col-xl-3 product-item " category="Casa">
+                    <div class="propiedad shadow-sm ">
+                        <div class="col text-center">
+                            <a href="propiedad.php?id=409">
+                                <img class="img-fluid" title="Cod. prop: 409" src='cache/838c2fb60fbcf168fede4f56037eea22_w640_h450_cp_ma.jpg' /> </a> 
+                            <div class="propiedad-fondo-opaco">Alquiler</div>
+                        </div>    
+                        <div class="text-center pt-2">
+                            <hr style="color: #38776F; background: #38776F;">
+                            <div class="propiedad-tipo">
+                                <span>Casa</span>
+                            </div>    
+                            <div class="propiedad-detalle">
+                                <p><span class="fas fa-map-marker-alt"></span>&nbsp;&nbsp;Norte                                 <br>Los Nogales 3450</p>
+                                <span class="boton"><a href="propiedad.php?id=409">Mas detalles</a></span>
+                            </div>
+
+                        </div>
+                    </div>
+                </div> 
+    
+                  
+ 
+    
+                <div class="col-md-6 col-lg-4 col-xl-3 product-item " category="Casa">
+                    <div class="propiedad shadow-sm ">
+                        <div class="col text-center">
+                            <a href="propiedad.php?id=832">
+                                <img class="img-fluid" title="Cod. prop: 832" src='cache/09ee1a31eec0dc47598333d594ad7fff_w640_h450_cp_ma.jpg' /> </a> 
+                            <div class="propiedad-fondo-opaco">Alquiler</div>
+                        </div>    
+                        <div class="text-center pt-2">
+                            <hr style="color: #38776F; background: #38776F;">
+                            <div class="propiedad-tipo">
+                                <span>Casa</span>
+                            </div>    
+                            <div class="propiedad-detalle">
+                                <p><span class="fas fa-map-marker-alt"></span>&nbsp;&nbsp;Mayoraz                                <br>Ricardo Aldao  2815</p>
+                                <span class="boton"><a href="propiedad.php?id=832">Mas detalles</a></span>
+                            </div>
+
+                        </div>
+                    </div>
+                </div> 
+    
+                  
+ 
+    
+                <div class="col-md-6 col-lg-4 col-xl-3 product-item " category="Casa">
+                    <div class="propiedad shadow-sm ">
+                        <div class="col text-center">
+                            <a href="propiedad.php?id=1040">
+                                <img class="img-fluid" title="Cod. prop: 1040" src='cache/6c8d22f8856912efbc2ee9d0c0f8b303_w640_h450_cp_ma.jpg' /> </a> 
+                            <div class="propiedad-fondo-opaco">Alquiler</div>
+                        </div>    
+                        <div class="text-center pt-2">
+                            <hr style="color: #38776F; background: #38776F;">
+                            <div class="propiedad-tipo">
+                                <span>Casa</span>
+                            </div>    
+                            <div class="propiedad-detalle">
+                                <p><span class="fas fa-map-marker-alt"></span>&nbsp;&nbsp;2 Lagunas                                <br>2 Lagunas </p>
+                                <span class="boton"><a href="propiedad.php?id=1040">Mas detalles</a></span>
+                            </div>
+
+                        </div>
+                    </div>
+                </div> 
+    
+                    
+            </div> 
+        </div>
+
+		<!-- InstanceEndEditable -->
+
+	</div>
+	<!-- Fin Cuerpo -->
+
+    <!-- Boton Arriba -->
+    <a href="#" id="js_up" class="boton-subir">
+      <!-- link del icono http://fontawesome.io/icon/rocket/ -->
+      <i class="fas fa-angle-double-up" aria-hidden="true"></i>
+    </a>
+	<div class="container-fluid pie">
+    	<div class="row align-items-center text-center">
+	        <div class="col d-none d-sm-none d-md-block"> <img src="images/logo_invertido.png" width="300" height="95" alt=""/></div>
+			<div class="col"> 
+                <ul class="list-unstyled">
+                <li><span class="fas fa-phone"></span>&nbsp;&nbsp;0342 4-556-276 / 4-554-095</li>
+                <li><span class="fab fa-whatsapp"></span>&nbsp;&nbsp;342 6-145-398 / 342 5-294-445/46</li>
+                <li><span class="fas fa-map-marker-alt"></span>&nbsp;&nbsp;San Martin 3251, Santa Fe</li>    
+                <li><span class="fas fa-envelope"></span>&nbsp;&nbsp;administracion@esquivelinmobiliaria.com.ar</li> 
+				<li><span class="fas fa-envelope"></span>&nbsp;&nbsp;ventas@esquivelinmobiliaria.com.ar</li>	
+                <li><span class="fab fa-facebook"></span>&nbsp;&nbsp;Esquivel Inmobiliaria</li>
+                <li><span class="fab fa-instagram"></span>&nbsp;&nbsp;Esquivel Inmobiliaria</li>
+                    
+                </ul>
+
+            </div>
+      
+		</div>
+	</div>
+	<!-- Fin Pie -->
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js" integrity="sha384-ZMP7rVo3mIykV+2+9J3UJ46jBk0WLaUAdn689aCwoqbBJiSnjAK/l8WvCWPIPm49" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js" integrity="sha384-ChfqqxuZUCnJSK3+MXmPNIyE6ZbWh2IMqE241rYiqJxyMiZ6OW/JmZQ5stwEULTy" crossorigin="anonymous"></script>
+    <script src="js/scripts.js"></script>
+    <!-- ReCAPTCHA V3-->
+        <script src="https://www.google.com/recaptcha/api.js?render=6Ldw93kUAAAAAHuXeoP8DqXVXaXkJowExqVsCmjd"></script>
+    <script src="reCAPTCHA_V3/recaptcha.js"></script>    
+    <!-- ReCAPTCHA V3-->
+
+    <!-- InstanceBeginEditable name="sripts" -->
+	
+	<!-- InstanceEndEditable -->
+    </body>
+<!-- InstanceEnd --></html>

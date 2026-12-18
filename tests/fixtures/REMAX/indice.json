@@ -1,0 +1,23 @@
+{
+ "GET https://www.remax.com.ar/listings/rent?page=0&pageSize=24&sort=-createdAt&in:operationId=2&eq:entrepreneurship=false&in:typeId=1,2,3,4,5,6,7,8&locations=in:::458@%3Cb%3ESanta%3C%2Fb%3E%20%3Cb%3EFe%3C%2Fb%3E%20Capital::::&landingPath=&filterCount=2&viewMode=listViewMode": {
+  "archivo": "4d4c9fedd1c9fd03.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=utf-8"
+  }
+ },
+ "GET https://www.remax.com.ar/listings/rent?page=1&pageSize=24&sort=-createdAt&in:operationId=2&eq:entrepreneurship=false&in:typeId=1,2,3,4,5,6,7,8&locations=in:::458@%3Cb%3ESanta%3C%2Fb%3E%20%3Cb%3EFe%3C%2Fb%3E%20Capital::::&landingPath=&filterCount=2&viewMode=listViewMode": {
+  "archivo": "f7007fed88f47250.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=utf-8"
+  }
+ },
+ "GET https://www.remax.com.ar/listings/rent?page=2&pageSize=24&sort=-createdAt&in:operationId=2&eq:entrepreneurship=false&in:typeId=1,2,3,4,5,6,7,8&locations=in:::458@%3Cb%3ESanta%3C%2Fb%3E%20%3Cb%3EFe%3C%2Fb%3E%20Capital::::&landingPath=&filterCount=2&viewMode=listViewMode": {
+  "archivo": "374d76be98cf298a.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=utf-8"
+  }
+ }
+}

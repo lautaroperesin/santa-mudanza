@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alquileres en Santa Fe – mapa</title>
+<meta name="description" content="Departamentos y casas en alquiler en la ciudad de Santa Fe, de varias inmobiliarias, en un solo mapa.">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css"
+      integrity="sha384-pmjIAcz2bAn0xukfxADbZIb3t8oRT9Sv0rvO+BR5Csr6Dhqq+nZs59P0pPKQJkEV" crossorigin="">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css"
+      integrity="sha384-wgw+aLYNQ7dlhK47ZPK7FRACiq7ROZwgFNg0m04avm4CaXS+Z9Y7nMu8yNjBKYC+" crossorigin="">
+<style>
+  :root { --fondo:#f6f7f9; --borde:#d9dde3; --texto:#1f2937; --suave:#6b7280; --acento:#1d4ed8; --aprox:#b45309; }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; font: 14px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--texto); }
+  body { display: grid; grid-template-rows: auto 1fr; }
+  header { display: flex; align-items: center; gap: 12px; padding: 8px 14px; background: #111827; color: #fff; }
+  header h1 { font-size: 16px; margin: 0; }
+  header .derecha { margin-left: auto; display: flex; gap: 12px; align-items: center; font-size: 13px; }
+  header a { color: #cbd5e1; }
+  #app { display: grid; grid-template-columns: 270px 1fr 340px; min-height: 0; }
+  #filtros, #lista { overflow-y: auto; background: var(--fondo); border-right: 1px solid var(--borde); }
+  #lista { border-right: 0; border-left: 1px solid var(--borde); display: flex; flex-direction: column; }
+  #mapa { min-height: 0; }
+  fieldset { border: 0; border-bottom: 1px solid var(--borde); margin: 0; padding: 10px 14px; }
+  legend { font-weight: 600; padding: 0; margin-bottom: 6px; float: left; width: 100%; }
+  fieldset > *:not(legend) { clear: both; }
+  label { display: flex; gap: 6px; align-items: center; margin: 3px 0; }
+  .fila { display: flex; gap: 6px; }
+  .fila input[type=number] { width: 100%; padding: 5px; border: 1px solid var(--borde); border-radius: 4px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 5px; }
+  .chips button { border: 1px solid var(--borde); background: #fff; border-radius: 14px; padding: 3px 10px; cursor: pointer; }
+  .chips button[aria-pressed=true] { background: var(--acento); border-color: var(--acento); color: #fff; }
+  .opciones { max-height: 170px; overflow-y: auto; background: #fff; border: 1px solid var(--borde); border-radius: 4px; padding: 4px 6px; }
+  .opciones .n { color: var(--suave); margin-left: auto; font-size: 12px; }
+  .buscador { width: 100%; padding: 5px; margin-bottom: 4px; border: 1px solid var(--borde); border-radius: 4px; }
+  select { width: 100%; padding: 5px; }
+  #limpiar { margin: 10px 14px; padding: 6px; width: calc(100% - 28px); cursor: pointer; }
+  .cabecera-lista { display: flex; gap: 8px; align-items: center; padding: 10px 14px; border-bottom: 1px solid var(--borde); position: sticky; top: 0; background: var(--fondo); }
+  .cabecera-lista select { width: auto; margin-left: auto; }
+  #resultados { list-style: none; margin: 0; padding: 0; }
+  #resultados li { padding: 9px 14px; border-bottom: 1px solid var(--borde); cursor: pointer; background: #fff; }
+  #resultados li:hover, #resultados li:focus { background: #eef2ff; outline: none; }
+  .precio { font-weight: 700; }
+  .meta { color: var(--suave); font-size: 12px; }
+  .aprox { color: var(--aprox); font-size: 12px; }
+  .mas { padding: 10px 14px; color: var(--suave); }
+  .popup a { display: block; margin-top: 3px; }
+  .popup .meta { margin-top: 2px; }
+  #btnFiltros, #btnLista { display: none; }
+  /* Móvil: mapa a pantalla completa, filtros como panel desplegable y lista como hoja inferior */
+  @media (max-width: 860px) {
+    #app { grid-template-columns: 1fr; position: relative; overflow: hidden; }
+    #filtros { position: absolute; z-index: 1001; inset: 0 25% 0 0; display: none; box-shadow: 2px 0 12px rgba(0,0,0,.25); }
+    #filtros.abierto { display: block; }
+    #lista { position: absolute; z-index: 1000; left: 0; right: 0; bottom: 0; height: 55%; transform: translateY(calc(100% - 52px));
+             transition: transform .2s; border-top: 1px solid var(--borde); border-left: 0; box-shadow: 0 -2px 12px rgba(0,0,0,.2); }
+    #lista.abierta { transform: none; }
+    #btnFiltros, #btnLista { display: inline-block; }
+    header .derecha .ocultar-movil { display: none; }
+  }
+  button.boton-header { background: #374151; color: #fff; border: 0; border-radius: 4px; padding: 5px 10px; cursor: pointer; }
+</style>
+</head>
+<body>
+<header>
+  <button id="btnFiltros" class="boton-header" aria-controls="filtros" aria-expanded="false">Filtros</button>
+  <h1>Alquileres en Santa Fe</h1>
+  <div class="derecha">
+    <span id="actualizado" class="ocultar-movil"></span>
+    <a href="acerca.html">Acerca de</a>
+  </div>
+</header>
+<div id="app">
+  <aside id="filtros" aria-label="Filtros">
+    <fieldset><legend>Tipo</legend>
+      <label><input type="checkbox" name="tipo" value="departamento" checked> Departamento</label>
+      <label><input type="checkbox" name="tipo" value="casa" checked> Casa</label>
+    </fieldset>
+    <fieldset><legend>Precio mensual (ARS)</legend>
+      <div class="fila">
+        <input id="pmin" type="number" min="0" step="50000" placeholder="Mínimo" aria-label="Precio mínimo">
+        <input id="pmax" type="number" min="0" step="50000" placeholder="Máximo" aria-label="Precio máximo">
+      </div>
+      <label><input type="checkbox" id="usd"> Incluir avisos en dólares</label>
+    </fieldset>
+    <fieldset><legend>Dormitorios</legend>
+      <div class="chips" id="dormitorios">
+        <button type="button" data-v="0" aria-pressed="false">Mono</button>
+        <button type="button" data-v="1" aria-pressed="false">1</button>
+        <button type="button" data-v="2" aria-pressed="false">2</button>
+        <button type="button" data-v="3" aria-pressed="false">3</button>
+        <button type="button" data-v="4" aria-pressed="false">4+</button>
+      </div>
+    </fieldset>
+    <fieldset><legend>Barrio</legend>
+      <input class="buscador" data-para="barrios" type="search" placeholder="Buscar barrio" aria-label="Buscar barrio">
+      <div class="opciones" id="barrios"></div>
+    </fieldset>
+    <fieldset><legend>Inmobiliaria</legend>
+      <input class="buscador" data-para="inmobiliarias" type="search" placeholder="Buscar inmobiliaria" aria-label="Buscar inmobiliaria">
+      <div class="opciones" id="inmobiliarias"></div>
+    </fieldset>
+    <fieldset><legend>Publicado</legend>
+      <select id="dias" aria-label="Antigüedad del aviso">
+        <option value="">Cuando sea</option>
+        <option value="1">Últimas 24 horas</option>
+        <option value="7">Última semana</option>
+        <option value="30">Último mes</option>
+      </select>
+    </fieldset>
+    <fieldset><legend>Más opciones</legend>
+      <label><input type="checkbox" id="aprox" checked> Incluir ubicación aproximada (por barrio)</label>
+      <label><input type="checkbox" id="sindato" checked> Incluir avisos sin precio o sin dormitorios</label>
+    </fieldset>
+    <button id="limpiar" type="button">Limpiar filtros</button>
+  </aside>
+
+  <div id="mapa" role="region" aria-label="Mapa de avisos"></div>
+
+  <aside id="lista" aria-label="Resultados">
+    <div class="cabecera-lista">
+      <button id="btnLista" class="boton-header" aria-controls="lista" aria-expanded="false">Lista</button>
+      <strong id="contador">Cargando…</strong>
+      <select id="orden" aria-label="Ordenar">
+        <option value="reciente">Más recientes</option>
+        <option value="precio">Menor precio</option>
+        <option value="-precio">Mayor precio</option>
+      </select>
+    </div>
+    <ul id="resultados"></ul>
+  </aside>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"
+        integrity="sha384-eXVCORTRlv4FUUgS/xmOyr66XBVraen8ATNLMESp92FKXLAMiKkerixTiBvXriZr" crossorigin=""></script>
+<script>
+'use strict';
+const $ = s => document.querySelector(s);
+const MAX_LISTA = 300;          // la lista muestra como mucho esto; el mapa muestra todo
+const nf = new Intl.NumberFormat('es-AR');
+
+const mapa = L.map('mapa', { preferCanvas: true }).setView([-31.6333, -60.7], 13);
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+}).addTo(mapa);
+const capa = L.markerClusterGroup({ maxClusterRadius: 45, spiderfyOnMaxZoom: true, showCoverageOnHover: false });
+mapa.addLayer(capa);
+
+let todas = [];
+let visibles = [];
+
+// ------------------------------------------------------------------ utilidades
+function el(tag, props = {}, ...hijos) {
+  const e = document.createElement(tag);
+  Object.assign(e, props);
+  for (const h of hijos) if (h != null) e.append(h);
+  return e;
+}
+const enlaceSeguro = url => /^https?:\/\//i.test(url || '');   // nunca javascript: ni otros esquemas
+const dormTexto = d => d == null ? null : d === 0 ? 'Monoambiente' : `${d} dorm.`;
+function hace(iso) {
+  if (!iso) return '';
+  const dias = Math.floor((Date.now() - new Date(iso)) / 864e5);
+  return dias <= 0 ? 'hoy' : dias === 1 ? 'ayer' : `hace ${dias} días`;
+}
+const portales = p => p.enlaces.map(e => e.portal);
+
+// ------------------------------------------------------------------ estado de filtros <-> URL
+function leerFiltros() {
+  return {
+    tipos: [...document.querySelectorAll('input[name=tipo]:checked')].map(i => i.value),
+    pmin: parseInt($('#pmin').value, 10) || null,
+    pmax: parseInt($('#pmax').value, 10) || null,
+    usd: $('#usd').checked,
+    dorm: [...document.querySelectorAll('#dormitorios [aria-pressed=true]')].map(b => +b.dataset.v),
+    barrios: [...document.querySelectorAll('#barrios input:checked')].map(i => i.value),
+    inmobiliarias: [...document.querySelectorAll('#inmobiliarias input:checked')].map(i => i.value),
+    dias: parseInt($('#dias').value, 10) || null,
+    aprox: $('#aprox').checked,
+    sindato: $('#sindato').checked,
+  };
+}
+
+function guardarEnURL(f) {
+  const q = new URLSearchParams();
+  if (f.tipos.length !== 2) q.set('tipo', f.tipos.join(','));
+  if (f.pmin) q.set('pmin', f.pmin);
+  if (f.pmax) q.set('pmax', f.pmax);
+  if (f.usd) q.set('usd', '1');
+  if (f.dorm.length) q.set('dorm', f.dorm.join(','));
+  if (f.barrios.length) q.set('barrio', f.barrios.join('|'));
+  if (f.inmobiliarias.length) q.set('inmo', f.inmobiliarias.join('|'));
+  if (f.dias) q.set('dias', f.dias);
+  if (!f.aprox) q.set('aprox', '0');
+  if (!f.sindato) q.set('sindato', '0');
+  if ($('#orden').value !== 'reciente') q.set('orden', $('#orden').value);
+  const s = q.toString();
+  history.replaceState(null, '', s ? `?${s}` : location.pathname);
+}
+
+function aplicarURL() {
+  const q = new URLSearchParams(location.search);
+  if (q.has('tipo')) {
+    const t = q.get('tipo').split(',');
+    document.querySelectorAll('input[name=tipo]').forEach(i => i.checked = t.includes(i.value));
+  }
+  $('#pmin').value = q.get('pmin') || '';
+  $('#pmax').value = q.get('pmax') || '';
+  $('#usd').checked = q.get('usd') === '1';
+  const d = (q.get('dorm') || '').split(',').filter(Boolean);
+  document.querySelectorAll('#dormitorios button').forEach(b => b.setAttribute('aria-pressed', d.includes(b.dataset.v)));
+  const marcar = (id, valores) => document.querySelectorAll(`#${id} input`).forEach(i => i.checked = valores.includes(i.value));
+  marcar('barrios', (q.get('barrio') || '').split('|'));
+  marcar('inmobiliarias', (q.get('inmo') || '').split('|'));
+  $('#dias').value = q.get('dias') || '';
+  $('#aprox').checked = q.get('aprox') !== '0';
+  $('#sindato').checked = q.get('sindato') !== '0';
+  $('#orden').value = q.get('orden') || 'reciente';
+}
+
+// ------------------------------------------------------------------ filtrado
+function cumple(p, f) {
+  if (!f.tipos.includes(p.tipo)) return false;
+  if (p.precision === 'barrio' && !f.aprox) return false;
+  if (p.moneda === 'USD') {
+    if (!f.usd) return false;
+  } else if (p.precio_num == null) {
+    if ((f.pmin || f.pmax) && !f.sindato) return false;
+  } else {
+    if (f.pmin && p.precio_num < f.pmin) return false;
+    if (f.pmax && p.precio_num > f.pmax) return false;
+  }
+  if (f.dorm.length) {
+    if (p.dormitorios == null) { if (!f.sindato) return false; }
+    else if (!f.dorm.includes(Math.min(p.dormitorios, 4))) return false;
+  }
+  if (f.barrios.length && !f.barrios.includes(p.barrio || 'Sin barrio')) return false;
+  if (f.inmobiliarias.length && !portales(p).some(x => f.inmobiliarias.includes(x))) return false;
+  if (f.dias && (!p.primera_vez || Date.now() - new Date(p.primera_vez) > f.dias * 864e5)) return false;
+  return true;
+}
+
+function ordenar(lista) {
+  const o = $('#orden').value;
+  const precio = p => p.moneda === 'ARS' && p.precio_num != null ? p.precio_num : Infinity;
+  if (o === 'precio') return lista.sort((a, b) => precio(a) - precio(b));
+  if (o === '-precio') return lista.sort((a, b) => (precio(b) === Infinity ? -1 : precio(b)) - (precio(a) === Infinity ? -1 : precio(a)));
+  return lista.sort((a, b) => (b.primera_vez || '').localeCompare(a.primera_vez || ''));
+}
+
+// ------------------------------------------------------------------ dibujo
+function popup(p) {
+  const div = el('div', { className: 'popup' },
+    el('strong', { textContent: p.precio || 'Consultar' }),
+    el('div', { textContent: p.titulo || 'Aviso' }),
+    el('div', { className: 'meta', textContent: [p.tipo && p.tipo[0].toUpperCase() + p.tipo.slice(1), dormTexto(p.dormitorios), p.barrio].filter(Boolean).join(' · ') }),
+    p.direccion && p.direccion !== p.titulo ? el('div', { className: 'meta', textContent: p.direccion }) : null,
+    el('div', { className: 'meta', textContent: 'Publicado ' + hace(p.primera_vez) }),
+    p.precision === 'barrio' ? el('div', { className: 'aprox', textContent: 'Ubicación aproximada (centro del barrio)' }) : null);
+  for (const e of p.enlaces) {
+    if (!enlaceSeguro(e.link)) continue;
+    div.append(el('a', { href: e.link, target: '_blank', rel: 'noopener noreferrer', textContent: `Ver en ${e.portal}` }));
+  }
+  return div;
+}
+
+function crearMarcador(p) {
+  const exacta = p.precision === 'exacta';
+  const m = L.circleMarker([p.lat, p.lng], {
+    radius: 8, weight: 2,
+    color: exacta ? '#1d4ed8' : '#b45309', fillColor: exacta ? '#3b82f6' : '#f59e0b', fillOpacity: exacta ? .85 : .45,
+  });
+  m.bindPopup(() => popup(p));
+  return m;
+}
+
+function itemLista(p) {
+  const li = el('li', { tabIndex: 0 },
+    el('div', {}, el('span', { className: 'precio', textContent: p.precio || 'Consultar' }),
+      p.precision === 'barrio' ? el('span', { className: 'aprox', textContent: ' · aprox.' }) : null),
+    el('div', { textContent: p.titulo || '' }),
+    el('div', { className: 'meta', textContent: [dormTexto(p.dormitorios), p.barrio, portales(p).join(', '), hace(p.primera_vez)].filter(Boolean).join(' · ') }));
+  const abrir = () => {
+    capa.zoomToShowLayer(p._marcador, () => p._marcador.openPopup());
+    if (matchMedia('(max-width: 860px)').matches) alternarLista(false);
+  };
+  li.addEventListener('click', abrir);
+  li.addEventListener('keydown', e => { if (e.key === 'Enter') abrir(); });
+  return li;
+}
+
+function dibujar() {
+  const f = leerFiltros();
+  guardarEnURL(f);
+  visibles = ordenar(todas.filter(p => cumple(p, f)));
+  capa.clearLayers();
+  capa.addLayers(visibles.map(p => p._marcador));
+  const ul = $('#resultados');
+  ul.replaceChildren(...visibles.slice(0, MAX_LISTA).map(itemLista));
+  if (visibles.length > MAX_LISTA) ul.append(el('li', { className: 'mas', textContent: `y ${visibles.length - MAX_LISTA} más en el mapa. Ajustá los filtros para ver menos.` }));
+  $('#contador').textContent = `${visibles.length} aviso${visibles.length === 1 ? '' : 's'}`;
+  $('#btnLista').textContent = `Lista (${visibles.length})`;
+}
+
+function llenarOpciones(id, conteo) {
+  const cont = $(`#${id}`);
+  const entradas = Object.entries(conteo).sort((a, b) => a[0].localeCompare(b[0], 'es'));
+  cont.replaceChildren(...entradas.map(([nombre, n]) =>
+    el('label', {}, el('input', { type: 'checkbox', value: nombre }), nombre, el('span', { className: 'n', textContent: n }))));
+}
+
+function contar(clave) {
+  const c = {};
+  for (const p of todas) for (const v of [].concat(clave(p))) c[v] = (c[v] || 0) + 1;
+  return c;
+}
+
+// ------------------------------------------------------------------ interacción
+function alternarLista(abrir) {
+  const l = $('#lista');
+  const abierta = abrir ?? !l.classList.contains('abierta');
+  l.classList.toggle('abierta', abierta);
+  $('#btnLista').setAttribute('aria-expanded', abierta);
+}
+$('#btnLista').addEventListener('click', () => alternarLista());
+$('#btnFiltros').addEventListener('click', () => {
+  const abierto = $('#filtros').classList.toggle('abierto');
+  $('#btnFiltros').setAttribute('aria-expanded', abierto);
+});
+$('#dormitorios').addEventListener('click', e => {
+  const b = e.target.closest('button');
+  if (!b) return;
+  b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') !== 'true');
+  dibujar();
+});
+document.querySelectorAll('.buscador').forEach(inp => inp.addEventListener('input', () => {
+  const t = inp.value.toLowerCase();
+  document.querySelectorAll(`#${inp.dataset.para} label`).forEach(l => l.hidden = !l.textContent.toLowerCase().includes(t));
+}));
+$('#filtros').addEventListener('change', e => { if (!e.target.classList.contains('buscador')) dibujar(); });
+$('#pmin').addEventListener('input', dibujar);
+$('#pmax').addEventListener('input', dibujar);
+$('#orden').addEventListener('change', dibujar);
+$('#limpiar').addEventListener('click', () => { history.replaceState(null, '', location.pathname); aplicarURL(); dibujar(); });
+
+// ------------------------------------------------------------------ carga
+fetch('propiedades.json', { cache: 'no-cache' })
+  .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then(d => {
+    todas = d.propiedades.filter(p => Number.isFinite(p.lat) && Number.isFinite(p.lng) && Array.isArray(p.enlaces));
+    for (const p of todas) p._marcador = crearMarcador(p);
+    llenarOpciones('barrios', contar(p => p.barrio || 'Sin barrio'));
+    llenarOpciones('inmobiliarias', contar(portales));
+    $('#actualizado').textContent = 'Actualizado ' + new Date(d.actualizado).toLocaleString('es-AR', { dateStyle: 'short', timeStyle: 'short' });
+    aplicarURL();
+    dibujar();
+  })
+  .catch(() => { $('#contador').textContent = 'No se pudieron cargar los avisos.'; });
+</script>
+</body>
+</html>

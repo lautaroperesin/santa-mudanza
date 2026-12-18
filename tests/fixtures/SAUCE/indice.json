@@ -1,0 +1,9 @@
+{
+ "GET https://www.sauce.com.ar/properties/?filter-contract=RENT&filter-property-type=24&filter-location=": {
+  "archivo": "e60997efa2e92208.txt",
+  "status": 404,
+  "headers": {
+   "Content-Type": "text/html; charset=UTF-8"
+  }
+ }
+}

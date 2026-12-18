@@ -1,0 +1,23 @@
+{
+ "GET https://www.alicandro.com.ar/Buscar?operation=2&o=2,2&1=1": {
+  "archivo": "5efd6c0fc409abd6.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=utf-8"
+  }
+ },
+ "GET https://www.alicandro.com.ar/Buscar?operation=2&o=2,2&1=1&p=2": {
+  "archivo": "0a9700ed4fe60198.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=utf-8"
+  }
+ },
+ "GET https://www.alicandro.com.ar/p/6383591-Departamento-en-Alquiler-en-Santa-Fe-PEDRO-VITTORI-al-4300-3RO-PISO-AL-FRENTE": {
+  "archivo": "b2683bf9d0dae006.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=utf-8"
+  }
+ }
+}

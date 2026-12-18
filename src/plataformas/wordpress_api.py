@@ -1,0 +1,166 @@
+"""Portales en WordPress con temas inmobiliarios (RealHomes, Houzez) vía API REST.
+
+La API /wp-json/wp/v2/properties devuelve datos estructurados (dormitorios,
+precio, coordenadas), mucho más estables que los selectores CSS del listado.
+"""
+import html
+import re
+
+import requests
+
+from src.scrapers.base_scraper import BaseScraper
+
+HEADERS = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
+                         '(KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'}
+
+TEMAS = {
+    'realhomes': {
+        'tax_estado': 'estatus-propiedad', 'tax_tipo': 'tipos-propiedad', 'tax_ciudad': 'ciudades-propiedad',
+        'precio': 'REAL_HOMES_property_price', 'dormitorios': 'REAL_HOMES_property_bedrooms',
+        'direccion': 'REAL_HOMES_property_address',
+    },
+    'houzez': {
+        'tax_estado': 'property_status', 'tax_tipo': 'property_type', 'tax_ciudad': 'property_city',
+        'tax_barrio': 'property_area',
+        'precio': 'fave_property_price', 'dormitorios': 'fave_property_bedrooms',
+        'direccion': 'fave_property_map_address', 'lat': 'houzez_geolocation_lat', 'lng': 'houzez_geolocation_long',
+    },
+}
+
+
+def _primero(v):
+    """Houzez guarda los meta como listas de un elemento."""
+    if isinstance(v, list):
+        return v[0] if v else None
+    return v
+
+
+def tipo_desde_slug(slug: str):
+    if re.search(r'depart|monoambiente|loft', slug):
+        return 'departamento'
+    if re.search(r'casa|duplex|chalet|ph\b', slug):
+        return 'casa'
+    return None  # cocheras, locales, terrenos, etc.: fuera del alcance
+
+
+class WordPressApiScraper(BaseScraper):
+    """
+    url_base: raíz del sitio, p. ej. "https://benuzzi.com".
+    prefijo/portal: prefijo de ID y nombre visible (mantener los históricos).
+    id_desde: 'wp' (ID del post) o 'cod_slug' ("...-cod-7358/" -> 7358).
+    direccion_desde: 'meta' o 'titulo' (cuando el campo de dirección es genérico).
+    ciudades: slugs de la taxonomía de ciudad a incluir (None = todas).
+    excluir_ciudades: slugs a descartar (sitios que mezclan barrios y otras localidades).
+    """
+
+    def __init__(self, url_base, prefijo, portal, tema='realhomes', id_desde='wp',
+                 direccion_desde='meta', ciudades=None, excluir_ciudades=(), max_paginas=10):
+        super().__init__(url_base.rstrip('/'))
+        self.prefijo, self.portal, self.tema = prefijo, portal, TEMAS[tema]
+        self.id_desde, self.direccion_desde = id_desde, direccion_desde
+        self.ciudades, self.excluir_ciudades = ciudades, set(excluir_ciudades)
+        self.max_paginas = max_paginas
+
+    def _get(self, ruta, **params):
+        return requests.get(f"{self.url_base}/wp-json/wp/v2/{ruta}", params=params,
+                            headers=HEADERS, timeout=20)
+
+    def _terminos(self, taxonomia):
+        r = self._get(taxonomia, per_page=100)
+        r.raise_for_status()
+        return {t['id']: t['slug'] for t in r.json()}
+
+    def scrapear(self):
+        print(f"Buscando en {self.portal} (API WordPress {self.url_base})...")
+        try:
+            return self._scrapear()
+        except Exception as e:
+            print(f"Error scrapeando {self.portal}: {e}")
+            return []
+
+    def _scrapear(self):
+        t = self.tema
+        estados = self._terminos(t['tax_estado'])
+        tipos = self._terminos(t['tax_tipo'])
+        ciudades = self._terminos(t['tax_ciudad'])
+        barrios = self._terminos(t['tax_barrio']) if t.get('tax_barrio') else {}
+
+        id_alquiler = [i for i, s in estados.items() if 'alquiler' in s]
+        ids_tipo = [i for i, s in tipos.items() if tipo_desde_slug(s)]
+        if not id_alquiler:
+            print(f"Error en {self.portal}: no hay estado 'alquiler' en la API")
+            return []
+
+        params = {t['tax_estado']: ','.join(map(str, id_alquiler)),
+                  t['tax_tipo']: ','.join(map(str, ids_tipo)), 'per_page': 100}
+        if self.ciudades:
+            params[t['tax_ciudad']] = ','.join(str(i) for i, s in ciudades.items() if s in self.ciudades)
+
+        resultados = []
+        for pagina in range(1, self.max_paginas + 1):
+            r = self._get('properties', page=pagina, **params)
+            if r.status_code == 400:  # página fuera de rango
+                break
+            r.raise_for_status()
+            items = r.json()
+            for item in items:
+                prop = self._convertir(item, tipos, ciudades, barrios)
+                if prop:
+                    resultados.append(prop)
+            if pagina >= int(r.headers.get('X-WP-TotalPages', 1) or 1) or not items:
+                break
+        return resultados
+
+    def _convertir(self, item, tipos, ciudades, barrios):
+        t, meta = self.tema, item.get('property_meta', {})
+        slugs_ciudad = {ciudades.get(i) for i in item.get(t['tax_ciudad'], [])}
+        if slugs_ciudad & self.excluir_ciudades:
+            return None
+
+        titulo = html.unescape(item['title']['rendered']).strip()
+        link = item['link']
+
+        if self.id_desde == 'cod_slug':
+            m = re.search(r'cod-?(\d+)/?$', link) or re.search(r'cod-?(\d+)', link)
+            id_prop = m.group(1) if m else str(item['id'])
+        else:
+            id_prop = str(item['id'])
+
+        tipo = next((tipo_desde_slug(tipos[i]) for i in item.get(t['tax_tipo'], [])
+                     if i in tipos and tipo_desde_slug(tipos[i])), None)
+
+        precio_val = _primero(meta.get(t['precio']))
+        precio = f"$ {int(float(precio_val)):,}".replace(',', '.') if precio_val not in (None, '', '0') else 'Consultar'
+
+        dormitorios = _primero(meta.get(t['dormitorios']))
+        try:
+            dormitorios = int(float(dormitorios)) if dormitorios not in (None, '') else None
+        except ValueError:
+            dormitorios = None
+
+        if 'lat' in t:
+            lat, lng = _primero(meta.get(t['lat'])), _primero(meta.get(t['lng']))
+        else:
+            loc = meta.get('REAL_HOMES_property_location') or {}
+            lat, lng = (loc.get('latitude'), loc.get('longitude')) if isinstance(loc, dict) else (None, None)
+
+        direccion = titulo if self.direccion_desde == 'titulo' else _primero(meta.get(t['direccion'])) or titulo
+        direccion = re.sub(r'\s*[–-]\s*cod\.?:?\s*\d+.*$', '', direccion, flags=re.I)
+
+        barrio = next((barrios[i] for i in item.get(t.get('tax_barrio', ''), []) if i in barrios), None)
+        if not barrio and self.excluir_ciudades:  # en estos sitios la "ciudad" es en realidad el barrio
+            barrio = next((s for s in slugs_ciudad if s), None)
+
+        return {
+            'id': f"{self.prefijo}_{id_prop}",
+            'titulo': titulo,
+            'precio': precio,
+            'descripcion': direccion,
+            'direccion': direccion,
+            'barrio': barrio.replace('-', ' ') if barrio else None,
+            'tipo': tipo,
+            'dormitorios': dormitorios,
+            'lat': lat, 'lng': lng,
+            'link': link,
+            'portal': self.portal,
+        }

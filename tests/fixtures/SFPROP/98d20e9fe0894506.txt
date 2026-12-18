@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Alquileres en Santa Fe Capital | Santa Fe Propiedades</title>
+  <meta name="description" content="Departamentos, casas y locales en alquiler en Santa Fe Capital. Mirá fotos, precios y requisitos y consultá directo por WhatsApp.">
+        <link rel="canonical" href="https://santafepropiedades.com.ar/alquileres">  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Santa Fe Propiedades">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:url" content="https://santafepropiedades.com.ar/alquileres">
+  <meta property="og:title" content="Alquileres en Santa Fe Capital | Santa Fe Propiedades">
+  <meta property="og:description" content="Departamentos, casas y locales en alquiler en Santa Fe Capital. Mirá fotos, precios y requisitos y consultá directo por WhatsApp.">
+  <meta property="og:image" content="https://santafepropiedades.com.ar/assets/img/og-santafe.jpg">
+  <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">  <meta property="og:image:alt" content="Alquileres en Santa Fe Capital | Santa Fe Propiedades">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Alquileres en Santa Fe Capital | Santa Fe Propiedades">
+  <meta name="twitter:description" content="Departamentos, casas y locales en alquiler en Santa Fe Capital. Mirá fotos, precios y requisitos y consultá directo por WhatsApp.">
+  <meta name="twitter:image" content="https://santafepropiedades.com.ar/assets/img/og-santafe.jpg">
+  <meta name="theme-color" content="#1c2331">
+  <link rel="icon" href="/assets/img/icono-sf.svg?v=1795716522" type="image/svg+xml" sizes="any">
+  <link rel="icon" href="/assets/img/favicon-32.png?v=1795716522" type="image/png" sizes="32x32">
+  <link rel="icon" href="/assets/img/favicon-48.png?v=1795716522" type="image/png" sizes="48x48">
+  <link rel="shortcut icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png?v=1795716522">
+  <link rel="manifest" href="/manifest.webmanifest">  <link rel="preload" href="/assets/fuentes/open-sauce-sans-400.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="/assets/css/app.css?v=1795716522">
+  <link rel="stylesheet" href="/assets/css/cargadores.css?v=1795716522">
+  <script src="/assets/js/transicion.js?v=1795716522"></script>
+    <script nonce="ke-tZpjacd277HewmBHdjeV8">(function(){var h=document.documentElement;h.classList.add('js');try{if(localStorage.getItem('sf-tema')==='oscuro'){h.setAttribute('data-tema','oscuro');}}catch(e){}try{var s=sessionStorage;if(!s.getItem('sf-intro')){s.setItem('sf-intro','1');h.classList.add('sf-con-intro');}else if(s.getItem('sf-pt')){h.classList.add('sf-llegando');}s.removeItem('sf-pt');}catch(e){}})();</script>
+          <script src="/assets/js/mapa.js?v=1795716522" defer></script>
+      </head>
+<body class="con-barra">
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+  <defs>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-cerrar" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-10.5a6.5 6.5 0 0 1 13 0C18.5 15.4 12 21 12 21z"/><circle cx="12" cy="10.5" r="2.3"/></symbol>
+    <symbol id="i-cama" viewBox="0 0 24 24"><path d="M3 19v-6.5A2.5 2.5 0 0 1 5.5 10h13a2.5 2.5 0 0 1 2.5 2.5V19M3 15.5h18M6.5 10V7.5c0-.6.4-1 1-1h3c.6 0 1 .4 1 1V10"/></symbol>
+    <symbol id="i-ducha" viewBox="0 0 24 24"><path d="M3.5 12h17v1.5a5.5 5.5 0 0 1-5.5 5.5H9a5.5 5.5 0 0 1-5.5-5.5V12zM6.5 12V6.5a2 2 0 0 1 3.8-.9M7.5 19l-1 2M16.5 19l1 2"/></symbol>
+    <symbol id="i-regla" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="1.5"/><path d="M3.5 8.5h3M3.5 13.5h3M8.5 3.5v3M13.5 3.5v3"/></symbol>
+    <symbol id="i-auto" viewBox="0 0 24 24"><path d="M4 16.5V13l1.8-4.6A2 2 0 0 1 7.7 7h8.6a2 2 0 0 1 1.9 1.4L20 13v3.5M4 13h16M4 16.5h16v2.5h-2.5v-2.5M6.5 16.5V19H4v-2.5"/><circle cx="7.5" cy="13.9" r=".4"/><circle cx="16.5" cy="13.9" r=".4"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M20.5 11.6a8.6 8.6 0 0 1-12.8 7.5L3.5 20.5l1.4-4.1a8.6 8.6 0 1 1 15.6-4.8z"/><path d="M9.2 8.3c-.3 0-.8.1-1 .6-.3.7-.2 1.8.9 3.3 1.3 1.8 2.9 2.7 4.2 2.9.8.1 1.4-.3 1.6-.9l.1-.5-1.9-.9-.8.8a4.2 4.2 0 0 1-2.1-2.1l.8-.8-.9-1.9-.9-.5z"/></symbol>
+    <symbol id="i-telefono" viewBox="0 0 24 24"><path d="M6.3 3.5h2.9l1.6 4.3-2.1 1.3a11.3 11.3 0 0 0 6.2 6.2l1.3-2.1 4.3 1.6v2.9a2 2 0 0 1-2.2 2A16.8 16.8 0 0 1 4.3 5.7a2 2 0 0 1 2-2.2z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="1.5"/><path d="M4 7l8 6 8-6"/></symbol>
+    <symbol id="i-reloj" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6"/></symbol>
+    <symbol id="i-flecha" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-anterior" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+    <symbol id="i-siguiente" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></symbol>
+    <symbol id="i-lupa" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L20 20"/></symbol>
+    <symbol id="i-tasacion" viewBox="0 0 24 24"><path d="M4 20.5h16M5.5 20.5v-9M18.5 20.5v-9M9.5 20.5v-6h5v6M3 11.5L12 4l9 7.5"/></symbol>
+    <symbol id="i-llave" viewBox="0 0 24 24"><circle cx="8" cy="15.5" r="4.5"/><path d="M11.2 12.3L20 3.5M16.5 7l2.5 2.5M14 9.5l2 2"/></symbol>
+    <symbol id="i-casa" viewBox="0 0 24 24"><path d="M4 10.5L12 4l8 6.5V20a.5.5 0 0 1-.5.5h-15A.5.5 0 0 1 4 20v-9.5zM9.5 20.5v-6h5v6"/></symbol>
+    <symbol id="i-megafono" viewBox="0 0 24 24"><path d="M3.5 10v4h3l8 4.5v-13l-8 4.5h-3zM6.5 14l1.2 5h2.5l-1-4.2M18 9.5a3.5 3.5 0 0 1 0 5"/></symbol>
+    <symbol id="i-birrete" viewBox="0 0 24 24"><path d="M2.5 9.5L12 5l9.5 4.5L12 14 2.5 9.5zM6.5 11.5v4.2c0 1.3 2.5 2.8 5.5 2.8s5.5-1.5 5.5-2.8v-4.2M20.5 10v5"/></symbol>
+    <symbol id="i-bus" viewBox="0 0 24 24"><rect x="5" y="3.5" width="14" height="14.5" rx="2.5"/><path d="M5 12h14M8 21v-3M16 21v-3M8.5 6.5h7"/><circle cx="8.5" cy="15" r=".6"/><circle cx="15.5" cy="15" r=".6"/></symbol>
+    <symbol id="i-ancla" viewBox="0 0 24 24"><circle cx="12" cy="5.5" r="2"/><path d="M12 7.5V20.5M8 11h8M4.5 13.5a7.5 7.5 0 0 0 15 0"/></symbol>
+    <symbol id="i-ola" viewBox="0 0 24 24"><path d="M3 9c2 0 2-1.5 4.5-1.5S9.5 9 12 9s2-1.5 4.5-1.5S19 9 21 9M3 14c2 0 2-1.5 4.5-1.5S9.5 14 12 14s2-1.5 4.5-1.5S19 14 21 14M3 19c2 0 2-1.5 4.5-1.5S9.5 19 12 19s2-1.5 4.5-1.5S19 19 21 19"/></symbol>
+    <symbol id="i-filtros" viewBox="0 0 24 24"><path d="M4 6.5h16M7 12h10M10 17.5h4"/></symbol>
+    <symbol id="i-dolar" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M14.7 9.3c-.4-.9-1.4-1.5-2.7-1.5-1.5 0-2.7.8-2.7 2s1.1 1.7 2.7 2.1 2.8.9 2.8 2.2-1.2 2-2.8 2c-1.4 0-2.5-.6-2.9-1.6M12 6.3v1.5M12 16.1v1.6"/></symbol>
+    <symbol id="i-escudo" viewBox="0 0 24 24"><path d="M12 3.5l7 2.5v5.5c0 4.4-3 7.9-7 9-4-1.1-7-4.6-7-9V6l7-2.5z"/><path d="M8.8 12l2.2 2.2 4.2-4.4"/></symbol>
+    <symbol id="i-luna" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></symbol>
+    <symbol id="i-sol" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4"/></symbol>
+    <symbol id="i-estrella" viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></symbol>
+    <symbol id="i-obra" viewBox="0 0 24 24"><path d="M4 16.5a8 8 0 0 1 16 0M3 16.5h18v2.5H3zM10 8.7V6h4v2.7M12 6v4.5"/></symbol>
+    <symbol id="i-arbol" viewBox="0 0 24 24"><path d="M12 21v-6.5M12 14.5c-3.6 0-6.2-2.3-6.2-5.2 0-1.2.5-2.3 1.4-3.2C7 3.6 8.8 2.5 12 2.5s5 1.1 4.8 3.6c.9.9 1.4 2 1.4 3.2 0 2.9-2.6 5.2-6.2 5.2z"/></symbol>
+    <symbol id="i-bolsa" viewBox="0 0 24 24"><path d="M5.5 8h13l1 12.5h-15L5.5 8zM9 8V6.5a3 3 0 0 1 6 0V8"/></symbol>
+    <symbol id="i-camino" viewBox="0 0 24 24"><circle cx="5" cy="19" r="1.7"/><circle cx="19" cy="5" r="1.7"/><path d="M6.7 19H15a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h8.3"/></symbol>
+    <symbol id="i-compartir" viewBox="0 0 24 24"><path d="M12 15V3.5M7.5 8 12 3.5 16.5 8M5 12.5V19a1.5 1.5 0 0 0 1.5 1.5h11A1.5 1.5 0 0 0 19 19v-6.5"/></symbol>
+    <symbol id="i-ampliar" viewBox="0 0 24 24"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"/></symbol>
+  </defs>
+</svg>
+<div class="sf-intro is-build" role="status" aria-live="polite">
+  <div class="sf-intro__inner">
+    <div class="sf-mark" style="--sq-w: 40px; --sq-h: 40px; --gap: 9px" aria-hidden="true">
+      <span class="sf-sq sf-sq--blue" style="grid-column: 1; grid-row: 3; --i: 0"></span>
+      <span class="sf-sq sf-sq--blue" style="grid-column: 2; grid-row: 3; --i: 1"></span>
+      <span class="sf-sq sf-sq--blue" style="grid-column: 3; grid-row: 3; --i: 2"></span>
+      <span class="sf-sq sf-sq--cyan" style="grid-column: 1; grid-row: 2; --i: 3"></span>
+      <span class="sf-sq sf-sq--cyan" style="grid-column: 2; grid-row: 2; --i: 4"></span>
+      <span class="sf-sq sf-sq--cyan" style="grid-column: 3; grid-row: 2; --i: 5"></span>
+      <span class="sf-sq sf-sq--red" style="grid-column: 1; grid-row: 1; --i: 6"></span>
+      <span class="sf-sq sf-sq--red" style="grid-column: 2; grid-row: 1; --i: 7"></span>
+  </div>
+  </div>
+  <span class="sf-visually-hidden">Cargando…</span>
+</div>
+<div class="sf-pt is-idle" aria-hidden="true">
+  <div class="sf-pt__panel sf-pt__panel--blue" style="--d: 0"></div>
+  <div class="sf-pt__panel sf-pt__panel--cyan" style="--d: 1"></div>
+  <div class="sf-pt__panel sf-pt__panel--white" style="--d: 2">
+    <div class="sf-mark" style="--sq-w: 28px; --sq-h: 28px; --gap: 7px" aria-hidden="true">
+      <span class="sf-sq sf-sq--blue" style="grid-column: 1; grid-row: 3; --i: 0"></span>
+      <span class="sf-sq sf-sq--blue" style="grid-column: 2; grid-row: 3; --i: 1"></span>
+      <span class="sf-sq sf-sq--blue" style="grid-column: 3; grid-row: 3; --i: 2"></span>
+      <span class="sf-sq sf-sq--cyan" style="grid-column: 1; grid-row: 2; --i: 3"></span>
+      <span class="sf-sq sf-sq--cyan" style="grid-column: 2; grid-row: 2; --i: 4"></span>
+      <span class="sf-sq sf-sq--cyan" style="grid-column: 3; grid-row: 2; --i: 5"></span>
+      <span class="sf-sq sf-sq--red" style="grid-column: 1; grid-row: 1; --i: 6"></span>
+      <span class="sf-sq sf-sq--red" style="grid-column: 2; grid-row: 1; --i: 7"></span>
+  </div>
+  </div>
+</div>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<header class="cabecera">
+  <div class="contenedor cabecera__fila">
+    <button class="cabecera__menu" type="button" aria-controls="navegacion" aria-expanded="false" aria-label="Abrir menú">
+      <svg class="icono" aria-hidden="true"><use href="#i-menu"></use></svg>    </button>
+        <a class="logo" href="/" aria-label="Santa Fe Propiedades, inicio"><img src="/assets/img/logo-negro.webp?v=1795716522" alt="Santa Fe Propiedades" class="logo__imagen-real tema-solo-claro" width="136" height="32" decoding="async">
+<img src="/assets/img/logo-blanco.webp?v=1795716522" alt="Santa Fe Propiedades" class="logo__imagen-real tema-solo-oscuro" width="136" height="32" decoding="async">
+</a>
+        <span class="cabecera__matriculas-fila"><span class="cabecera__matriculas-titulo">Matrículas</span><span>CCI 0731 | CCI 0099</span></span>            <nav class="navegacion" id="navegacion" aria-label="Principal">
+      <a class="navegacion__inicio" href="/" aria-label="Inicio"><svg class="icono" aria-hidden="true"><use href="#i-casa"></use></svg><span>Inicio</span></a>
+      <a class="navegacion__operacion navegacion__operacion--alquiler" href="/alquileres" aria-current="page">Alquileres</a>
+      <a class="navegacion__operacion navegacion__operacion--venta" href="/ventas">Ventas</a>
+      <div class="navegacion__desplegable">
+        <button class="navegacion__mas" type="button" aria-controls="menu-mas" aria-expanded="false" aria-label="Más secciones" title="Más secciones"><svg class="icono" aria-hidden="true"><use href="#i-menu"></use></svg></button>
+        <div class="navegacion__extras" id="menu-mas">
+                      <a href="/servicios">Servicios</a>
+                      <a href="/nosotros">Nosotros</a>
+                      <a class="navegacion__dorado" href="/inversiones">Inversiones en el Caribe</a>
+                      <a href="/alquila-con-nosotros">Alquilá con nosotros</a>
+                      <a href="/vende-con-nosotros">Vendé o tasá tu propiedad</a>
+                              <button class="tema-boton" type="button" aria-pressed="false" aria-label="Activar modo oscuro" title="Modo oscuro" data-tema-boton><svg class="icono tema-luna" aria-hidden="true"><use href="#i-luna"></use></svg><svg class="icono tema-sol" aria-hidden="true"><use href="#i-sol"></use></svg><span>Modo oscuro</span></button>
+        </div>
+      </div>
+      <a class="navegacion__contacto" href="/contacto">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+<section class="encabezado-pagina encabezado-pagina--alquiler">
+  <div class="contenedor">
+        <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://santafepropiedades.com.ar/"},{"@type":"ListItem","position":2,"name":"Alquileres"}]}</script>    <nav class="encabezado-pagina__migas" aria-label="Migas de pan">
+      <ol>
+        <li><a href="/">Inicio</a></li>
+                              <li><span aria-current="page">Alquileres</span></li>
+                        </ol>
+    </nav>
+        <div class="encabezado-pagina__fila">
+      <h1>Propiedades en alquiler</h1>
+      <p>Departamentos, casas y locales en alquiler en Santa Fe Capital. Mirá fotos, precios y requisitos y consultá directo por WhatsApp.</p>    </div>
+  </div>
+</section>
+
+<section class="seccion seccion--compacta">
+  <div class="contenedor">
+    <nav class="pestanias" aria-label="Operación">
+              <a href="/propiedades"  >Todas</a>
+              <a href="/alquileres" aria-current="page" >Alquileres</a>
+              <a href="/ventas"  data-tono="venta">Ventas</a>
+          </nav>
+
+    <form class="busqueda" action="/alquileres" method="get" role="search">
+            <div class="busqueda__barra">
+        <input class="busqueda__texto" type="search" name="q" value="" placeholder="Barrio o calle" aria-label="Búsqueda">
+        <button class="buscador__ir" type="submit" aria-label="Buscar"><svg class="icono" aria-hidden="true"><use href="#i-lupa"></use></svg></button>
+      </div>
+      <details class="busqueda__filtros" open>
+        <summary><svg class="icono" aria-hidden="true"><use href="#i-filtros"></use></svg>Filtros</summary>
+        <div class="filtros" data-envio-automatico>
+          <label class="campo">
+            <span class="campo__etiqueta">Tipo</span>
+            <select name="tipo">
+              <option value="">Todos</option>
+                              <option value="departamento" selected>Departamento</option>
+                              <option value="casa" >Casa</option>
+                              <option value="casa-quinta" >Casa quinta</option>
+                              <option value="lote-terreno" >Lote / terreno</option>
+                              <option value="salon-local" >Salón / local</option>
+                              <option value="galpon" >Galpón</option>
+                          </select>
+          </label>
+          <label class="campo">
+            <span class="campo__etiqueta">Zona</span>
+            <select name="zona">
+              <option value="">Todas</option>
+                              <option value="alberdi" >Alberdi</option>
+                              <option value="candioti-norte" >Candioti Norte</option>
+                              <option value="centro" >Centro</option>
+                              <option value="centro-sur" >Centro Sur</option>
+                              <option value="colastine" >Colastiné</option>
+                              <option value="constituyentes" >Constituyentes</option>
+                              <option value="las-flores-i" >Las Flores I</option>
+                              <option value="recreo" >Recreo</option>
+                              <option value="roma" >Roma</option>
+                              <option value="sauce-viejo" >Sauce Viejo</option>
+                              <option value="sur" >Sur</option>
+                          </select>
+          </label>
+          <label class="campo">
+            <span class="campo__etiqueta">Dormitorios</span>
+            <select name="dormitorios">
+              <option value="">Indistinto</option>
+                              <option value="1" >1 o más</option>
+                              <option value="2" >2 o más</option>
+                              <option value="3" >3 o más</option>
+                          </select>
+          </label>
+        </div>
+      </details>
+    </form>
+
+                <details class="mapa-plegable" id="mapa-catalogo">
+        <summary>
+          <svg class="icono" aria-hidden="true"><use href="#i-pin"></use></svg>          <span class="mapa-plegable__texto">Mapa de propiedades y lugares clave</span>
+          <span class="mapa-plegable__accion"></span>
+        </summary>
+        <div class="mapa">
+    <div class="mapa__marco">
+    <div class="mapa__lienzo" id="mapa" role="region" aria-label="Mapa de propiedades y puntos de referencia"></div>
+        <button class="mapa__ampliar" type="button" aria-expanded="false" aria-label="Ver el mapa en pantalla completa" data-mapa-ampliar>
+      <span class="mapa__ampliar-abrir"><svg class="icono" aria-hidden="true"><use href="#i-ampliar"></use></svg>Pantalla completa</span>
+      <span class="mapa__ampliar-cerrar"><svg class="icono" aria-hidden="true"><use href="#i-cerrar"></use></svg>Cerrar</span>
+    </button>
+    <details class="mapa__referencias">
+      <summary><svg class="icono" aria-hidden="true"><use href="#i-pin"></use></svg>Referencias</summary>
+      <ul class="mapa__leyenda">
+        <li><span class="mapa__punto mapa__punto--alquiler">$</span>Alquiler</li>
+        <li><span class="mapa__punto mapa__punto--venta">$</span>Venta</li>
+                  <li><span class="mapa__lugar poi--facultad"><svg class="icono" aria-hidden="true"><use href="#i-birrete"></use></svg></span>Facultades</li>
+                  <li><span class="mapa__lugar poi--transporte"><svg class="icono" aria-hidden="true"><use href="#i-bus"></use></svg></span>Terminal</li>
+                  <li><span class="mapa__lugar poi--puerto"><svg class="icono" aria-hidden="true"><use href="#i-ancla"></use></svg></span>Puerto</li>
+                  <li><span class="mapa__lugar poi--costanera"><svg class="icono" aria-hidden="true"><use href="#i-ola"></use></svg></span>Costanera</li>
+                  <li><span class="mapa__lugar poi--parque"><svg class="icono" aria-hidden="true"><use href="#i-arbol"></use></svg></span>Parques</li>
+                  <li><span class="mapa__lugar poi--paseo"><svg class="icono" aria-hidden="true"><use href="#i-camino"></use></svg></span>Paseos</li>
+                  <li><span class="mapa__lugar poi--peatonal"><svg class="icono" aria-hidden="true"><use href="#i-camino"></use></svg></span>Peatonal</li>
+                  <li><span class="mapa__lugar poi--bulevar"><svg class="icono" aria-hidden="true"><use href="#i-camino"></use></svg></span>Bulevares</li>
+                  <li><span class="mapa__lugar poi--compras"><svg class="icono" aria-hidden="true"><use href="#i-bolsa"></use></svg></span>Shopping</li>
+              </ul>
+    </details>
+  </div>
+</div>
+<script type="application/json" id="datos-mapa">{"propiedades":[{"codigo":271,"titulo":"Dpto 1 dorm zona UTN","url":"\/propiedad\/dpto-1-dorm-zona-utn","precio":"$ 580.000\/mes","conPrecio":true,"etiqueta":"$580 mil","operacion":"alquiler","operacionTexto":"Alquiler","reservado":false,"ubicacion":"DORREGO 5715","rasgos":[["cama","1 dorm."],["ducha","1 baño"]],"lat":-31.618893,"lng":-60.681079,"foto":"\/uploads\/propiedades\/271\/271-6ee6ee144e-chica.webp","fotos":["\/uploads\/propiedades\/271\/271-6ee6ee144e-chica.webp","\/uploads\/propiedades\/271\/271-bcc4b56e36-chica.webp"]},{"codigo":274,"titulo":"MONOAMBIENTE AMPLIO","url":"\/propiedad\/monoambiente-amplio","precio":"$ 450.000\/mes","conPrecio":true,"etiqueta":"$450 mil","operacion":"alquiler","operacionTexto":"Alquiler","reservado":false,"ubicacion":"ARISTOBULO DEL VALLE 4372","rasgos":[["ducha","1 baño"],["regla","35 m²"]],"lat":-31.627771,"lng":-60.700474,"foto":"\/uploads\/propiedades\/274\/274-fb7acd8808-chica.webp","fotos":["\/uploads\/propiedades\/274\/274-fb7acd8808-chica.webp","\/uploads\/propiedades\/274\/274-3530bf1534-chica.webp"]},{"codigo":180,"titulo":"Monoambiente pleno centro","url":"\/propiedad\/monoambiente-pleno-centro","precio":"$ 400.000\/mes","conPrecio":true,"etiqueta":"$400 mil","operacion":"alquiler","operacionTexto":"Alquiler","reservado":false,"ubicacion":"Centro · 4 de enero 2300","rasgos":[],"lat":-31.646845,"lng":-60.711943,"foto":"\/uploads\/propiedades\/180\/180-a761ce2083-chica.webp","fotos":["\/uploads\/propiedades\/180\/180-a761ce2083-chica.webp","\/uploads\/propiedades\/180\/180-56c5d0323e-chica.webp"]},{"codigo":257,"titulo":"ESPECTACULAR DEPARTAMENTO 1 DORMITORIO","url":"\/propiedad\/espectacular-departamento-1-dormitorio","precio":"$ 650.000\/mes","conPrecio":true,"etiqueta":"$650 mil","operacion":"alquiler","operacionTexto":"Alquiler","reservado":false,"ubicacion":"Centro Sur · Crespo 3200","rasgos":[["cama","1 dorm."],["ducha","1 baño"],["regla","52 m²"]],"lat":-31.639635,"lng":-60.713239,"foto":"\/uploads\/propiedades\/257\/257-d0e7e757c3-chica.webp","fotos":["\/uploads\/propiedades\/257\/257-d0e7e757c3-chica.webp","\/uploads\/propiedades\/257\/257-0d5e83acbd-chica.webp"]},{"codigo":273,"titulo":"DUPLEX 2 DORMITORIOS Y COCHERA","url":"\/propiedad\/duplex-2-dormitorios-y-cochera","precio":"$ 950.000\/mes","conPrecio":true,"etiqueta":"$950 mil","operacion":"alquiler","operacionTexto":"Alquiler","reservado":false,"ubicacion":"Centro Sur · ALVEAR 2794","rasgos":[["cama","2 dorm."],["ducha","2 baños"],["auto","Cochera"]],"lat":-31.644843,"lng":-60.698821,"foto":"\/uploads\/propiedades\/273\/273-2a086e7786-chica.webp","fotos":["\/uploads\/propiedades\/273\/273-2a086e7786-chica.webp","\/uploads\/propiedades\/273\/273-487447bce5-chica.webp"]}],"puntos":[{"nombre":"Ciudad Universitaria UNL (El Pozo)","categoria":"facultad","lat":-31.640329,"lng":-60.672549},{"nombre":"Facultad de Ciencias Económicas (UNL)","categoria":"facultad","lat":-31.654838,"lng":-60.70871},{"nombre":"Facultad de Ciencias Jurídicas y Sociales (UNL)","categoria":"facultad","lat":-31.634174,"lng":-60.704826},{"nombre":"Facultad de Ingeniería Química (UNL)","categoria":"facultad","lat":-31.637327,"lng":-60.707198},{"nombre":"Facultad de Ingeniería y Ciencias Hídricas (FICH - UNL)","categoria":"facultad","lat":-31.639731,"lng":-60.671361},{"nombre":"Rectorado UNL (Bv. Pellegrini 2750)","categoria":"facultad","lat":-31.634664,"lng":-60.705144},{"nombre":"Universidad Católica de Santa Fe","categoria":"facultad","lat":-31.606677,"lng":-60.671807},{"nombre":"UTN Facultad Regional Santa Fe","categoria":"facultad","lat":-31.616756,"lng":-60.675237},{"nombre":"Terminal de Ómnibus","categoria":"transporte","lat":-31.643246,"lng":-60.700304},{"nombre":"Puerto de Santa Fe","categoria":"puerto","lat":-31.65229,"lng":-60.698363},{"nombre":"Costanera Este","categoria":"costanera","lat":-31.637129,"lng":-60.676793},{"nombre":"Costanera Oeste (El Faro)","categoria":"costanera","lat":-31.629651,"lng":-60.677721},{"nombre":"Puente Colgante","categoria":"costanera","lat":-31.640074,"lng":-60.681234},{"nombre":"Parque del Sur","categoria":"parque","lat":-31.662407,"lng":-60.71139},{"nombre":"Parque Federal","categoria":"parque","lat":-31.622132,"lng":-60.695467},{"nombre":"Parque Garay","categoria":"parque","lat":-31.635541,"lng":-60.720351},{"nombre":"Shopping La Ribera (Dique 1)","categoria":"compras","lat":-31.650205,"lng":-60.701507},{"nombre":"Peatonal San Martín","categoria":"peatonal","lat":-31.645994,"lng":-60.706402},{"nombre":"Bulevar Gálvez","categoria":"bulevar","lat":-31.637321,"lng":-60.6955}]}</script>
+      </details>
+    
+    
+    <p class="resultados">5 propiedades</p>
+
+          <h2 class="solo-lectores">Propiedades encontradas</h2>
+      <div class="grilla">
+                  <article class="tarjeta">
+  <a class="tarjeta__enlace" href="/propiedad/dpto-1-dorm-zona-utn">
+    <div class="tarjeta__foto">
+              <img src="/uploads/propiedades/271/271-6ee6ee144e-chica.webp" alt="Departamento en alquiler: Dpto 1 dorm zona UTN" loading="lazy" decoding="async" width="480" height="360">
+            <span class="etiqueta etiqueta--alquiler">Alquiler</span>
+          </div>
+    <div class="tarjeta__cuerpo">
+      <p class="tarjeta__precio">$ 580.000/mes</p>
+      <h3 class="tarjeta__titulo">Dpto 1 dorm zona UTN</h3>
+      <p class="tarjeta__ubicacion"><svg class="icono" aria-hidden="true"><use href="#i-pin"></use></svg><span>DORREGO 5715</span></p>
+              <ul class="rasgos">
+                      <li><svg class="icono" aria-hidden="true"><use href="#i-cama"></use></svg>1 dorm.</li>
+                      <li><svg class="icono" aria-hidden="true"><use href="#i-ducha"></use></svg>1 baño</li>
+                  </ul>
+          </div>
+  </a>
+</article>
+                  <article class="tarjeta">
+  <a class="tarjeta__enlace" href="/propiedad/monoambiente-amplio">
+    <div class="tarjeta__foto">
+              <img src="/uploads/propiedades/274/274-fb7acd8808-chica.webp" alt="Departamento en alquiler: MONOAMBIENTE AMPLIO" loading="lazy" decoding="async" width="480" height="360">
+            <span class="etiqueta etiqueta--alquiler">Alquiler</span>
+          </div>
+    <div class="tarjeta__cuerpo">
+      <p class="tarjeta__precio">$ 450.000/mes</p>
+      <h3 class="tarjeta__titulo">MONOAMBIENTE AMPLIO</h3>
+      <p class="tarjeta__ubicacion"><svg class="icono" aria-hidden="true"><use href="#i-pin"></use></svg><span>ARISTOBULO DEL VALLE 4372</span></p>
+              <ul class="rasgos">
+                      <li><svg class="icono" aria-hidden="true"><use href="#i-ducha"></use></svg>1 baño</li>
+                      <li><svg class="icono" aria-hidden="true"><use href="#i-regla"></use></svg>35 m²</li>
+                  </ul>
+          </div>
+  </a>
+</article>
+                  <article class="tarjeta">
+  <a class="tarjeta__enlace" href="/propiedad/duplex-2-dormitorios-y-cochera">
+    <div class="tarjeta__foto">
+              <img src="/uploads/propiedades/273/273-2a086e7786-chica.webp" alt="Departamento en alquiler, Centro Sur: DUPLEX 2 DORMITORIOS Y COCHERA" loading="lazy" decoding="async" width="480" height="360">
+            <span class="etiqueta etiqueta--alquiler">Alquiler</span>
+          </div>
+    <div class="tarjeta__cuerpo">
+      <p class="tarjeta__precio">$ 950.000/mes</p>
+      <h3 class="tarjeta__titulo">DUPLEX 2 DORMITORIOS Y COCHERA</h3>
+      <p class="tarjeta__ubicacion"><svg class="icono" aria-hidden="true"><use href="#i-pin"></use></svg><span>Centro Sur · ALVEAR 2794</span></p>
+              <ul class="rasgos">
+                      <li><svg class="icono" aria-hidden="true"><use href="#i-cama"></use></svg>2 dorm.</li>
+                      <li><svg class="icono" aria-hidden="true"><use href="#i-ducha"></use></svg>2 baños</li>
+                      <li><svg class="icono" aria-hidden="true"><use href="#i-auto"></use></svg>Cochera</li>
+                  </ul>
+          </div>
+  </a>
+</article>
+                  <article class="tarjeta">
+  <a class="tarjeta__enlace" href="/propiedad/espectacular-departamento-1-dormitorio">
+    <div class="tarjeta__foto">
+              <img src="/uploads/propiedades/257/257-d0e7e757c3-chica.webp" alt="Departamento en alquiler, Centro Sur: ESPECTACULAR DEPARTAMENTO 1 DORMITORIO" loading="lazy" decoding="async" width="480" height="360">
+            <span class="etiqueta etiqueta--alquiler">Alquiler</span>
+          </div>
+    <div class="tarjeta__cuerpo">
+      <p class="tarjeta__precio">$ 650.000/mes</p>
+      <h3 class="tarjeta__titulo">ESPECTACULAR DEPARTAMENTO 1 DORMITORIO</h3>
+      <p class="tarjeta__ubicacion"><svg class="icono" aria-hidden="true"><use href="#i-pin"></use></svg><span>Centro Sur · Crespo 3200</span></p>
+              <ul class="rasgos">
+                      <li><svg class="icono" aria-hidden="true"><use href="#i-cama"></use></svg>1 dorm.</li>
+                      <li><svg class="icono" aria-hidden="true"><use href="#i-ducha"></use></svg>1 baño</li>
+                      <li><svg class="icono" aria-hidden="true"><use href="#i-regla"></use></svg>52 m²</li>
+                  </ul>
+          </div>
+  </a>
+</article>
+                  <article class="tarjeta">
+  <a class="tarjeta__enlace" href="/propiedad/monoambiente-pleno-centro">
+    <div class="tarjeta__foto">
+              <img src="/uploads/propiedades/180/180-a761ce2083-chica.webp" alt="Departamento en alquiler, Centro: Monoambiente pleno centro" loading="lazy" decoding="async" width="480" height="360">
+            <span class="etiqueta etiqueta--alquiler">Alquiler</span>
+          </div>
+    <div class="tarjeta__cuerpo">
+      <p class="tarjeta__precio">$ 400.000/mes</p>
+      <h3 class="tarjeta__titulo">Monoambiente pleno centro</h3>
+      <p class="tarjeta__ubicacion"><svg class="icono" aria-hidden="true"><use href="#i-pin"></use></svg><span>Centro · 4 de enero 2300</span></p>
+          </div>
+  </a>
+</article>
+              </div>
+    
+    
+
+    <aside class="rescate">
+      <h2>¿No encontraste lo que buscabas? Hablanos</h2>
+      <p>Contanos qué necesitás: muchas propiedades entran antes de publicarse.</p>
+      <a class="boton boton--whatsapp" href="https://wa.me/5493424219298?text=Hola%2C%20estoy%20buscando%20una%20propiedad%20y%20no%20encontr%C3%A9%20lo%20que%20necesito%20en%20la%20web."
+         target="_blank" rel="noopener" data-evento="consulta_whatsapp" data-origen="rescate"><svg class="icono" aria-hidden="true"><use href="#i-whatsapp"></use></svg>WhatsApp</a>
+    </aside>
+  </div>
+</section>
+
+<section class="seccion seccion--compacta busquedas" aria-labelledby="busquedas-titulo">
+  <div class="contenedor">
+    <h2 class="seccion__titulo" id="busquedas-titulo">Buscá por tipo y zona en Santa Fe Capital</h2>
+        <div class="busquedas__grupos">
+                        <div class="busquedas__grupo">
+            <h3><a href="/alquileres">Alquileres</a></h3>
+                          <ul class="busquedas__lista" aria-label="Alquileres por tipo">
+                                  <li><a href="/alquileres/departamento">Departamentos</a></li>
+                                  <li><a href="/alquileres/casa">Casas</a></li>
+                                  <li><a href="/alquileres/salon-local">Salones y locales</a></li>
+                                  <li><a href="/alquileres/galpon">Galpones</a></li>
+                              </ul>
+                                      <ul class="busquedas__lista" aria-label="Alquileres por zona">
+                                  <li><a href="/alquileres/zona/alberdi">Alberdi</a></li>
+                                  <li><a href="/alquileres/zona/centro">Centro</a></li>
+                                  <li><a href="/alquileres/zona/centro-sur">Centro Sur</a></li>
+                                  <li><a href="/alquileres/zona/sauce-viejo">Sauce Viejo</a></li>
+                              </ul>
+                      </div>
+                                <div class="busquedas__grupo">
+            <h3><a href="/ventas">Ventas</a></h3>
+                          <ul class="busquedas__lista" aria-label="Ventas por tipo">
+                                  <li><a href="/ventas/departamento">Departamentos</a></li>
+                                  <li><a href="/ventas/casa">Casas</a></li>
+                                  <li><a href="/ventas/casa-quinta">Casas quinta</a></li>
+                                  <li><a href="/ventas/lote-terreno">Lotes y terrenos</a></li>
+                                  <li><a href="/ventas/salon-local">Salones y locales</a></li>
+                                  <li><a href="/ventas/galpon">Galpones</a></li>
+                              </ul>
+                                      <ul class="busquedas__lista" aria-label="Ventas por zona">
+                                  <li><a href="/ventas/zona/candioti-norte">Candioti Norte</a></li>
+                                  <li><a href="/ventas/zona/centro">Centro</a></li>
+                                  <li><a href="/ventas/zona/centro-sur">Centro Sur</a></li>
+                                  <li><a href="/ventas/zona/colastine">Colastiné</a></li>
+                                  <li><a href="/ventas/zona/constituyentes">Constituyentes</a></li>
+                                  <li><a href="/ventas/zona/las-flores-i">Las Flores I</a></li>
+                                  <li><a href="/ventas/zona/recreo">Recreo</a></li>
+                                  <li><a href="/ventas/zona/roma">Roma</a></li>
+                                  <li><a href="/ventas/zona/sauce-viejo">Sauce Viejo</a></li>
+                                  <li><a href="/ventas/zona/sur">Sur</a></li>
+                              </ul>
+                      </div>
+                  </div>
+  </div>
+</section>
+
+<div class="franjas franjas--dos">
+  <section class="franja franja--alquiler">
+    <div class="contenedor franja__contenido">
+      <div>
+        <h2 class="franja__titulo">Alquilá con nosotros</h2>
+        <p>La publicamos en la web y en Instagram, buscamos inquilinos y administramos el alquiler para que cobres tranquilo.</p>
+      </div>
+      <a class="boton boton--claro" href="/alquila-con-nosotros">Quiero alquilar mi propiedad <svg class="icono" aria-hidden="true"><use href="#i-flecha"></use></svg></a>
+    </div>
+  </section>
+  <section class="franja franja--venta">
+    <div class="contenedor franja__contenido">
+      <div>
+        <h2 class="franja__titulo">Vendé con nosotros</h2>
+        <p>Tasación profesional, difusión en la web y en Instagram, y asesoramiento en cada paso de la operación, hasta la firma.</p>
+      </div>
+      <a class="boton boton--claro" href="/vende-con-nosotros">Pedí tu tasación <svg class="icono" aria-hidden="true"><use href="#i-flecha"></use></svg></a>
+    </div>
+  </section>
+</div>
+</main>
+
+<footer class="pie">
+  <div class="contenedor pie__fila">
+    <a class="logo logo--claro" href="/" aria-label="Santa Fe Propiedades, inicio"><img src="/assets/img/logo-blanco.webp?v=1795716522" alt="Santa Fe Propiedades" class="logo__imagen-real" width="136" height="32" decoding="async">
+</a>
+    <nav class="pie__enlaces" aria-label="Pie de página">
+      <a href="/inversiones">Inversiones en el Caribe</a>      <a href="/servicios">Tasaciones y servicios</a>      <a href="/alquila-con-nosotros">Alquilá o vendé con nosotros</a>      <a href="/preguntas-frecuentes">Preguntas frecuentes</a>    </nav>
+  </div>
+  <div class="contenedor">
+    <ul class="pie__datos" aria-label="Contacto">
+      <li><svg class="icono" aria-hidden="true"><use href="#i-pin"></use></svg>4 de Enero 2328</li>
+      <li><svg class="icono" aria-hidden="true"><use href="#i-whatsapp"></use></svg><a href="https://wa.me/5493424219298?text=Hola%2C%20les%20escribo%20desde%20la%20web%20de%20Santa%20Fe%20Propiedades." target="_blank" rel="noopener" data-evento="consulta_whatsapp" data-origen="pie">3424219298</a></li>
+              <li><svg class="icono" aria-hidden="true"><use href="#i-telefono"></use></svg><a href="tel:+543424559864" data-evento="click_telefono">3424559864</a></li>
+            <li><svg class="icono" aria-hidden="true"><use href="#i-mail"></use></svg><a href="mailto:ventas@santafepropiedades.com.ar">ventas@santafepropiedades.com.ar</a></li>
+      <li><svg class="icono" aria-hidden="true"><use href="#i-instagram"></use></svg><a href="https://www.instagram.com/santafepropiedadesinmobiliaria/" target="_blank" rel="noopener">@santafepropiedadesinmobiliaria</a></li>
+      <li><svg class="icono" aria-hidden="true"><use href="#i-reloj"></use></svg>Lunes a viernes de 8 a 12 y de 16 a 19 hs</li>
+    </ul>
+  </div>
+          <div class="contenedor pie__instalar" id="instalar">
+      <button class="boton boton--chico boton--claro" type="button" data-instalar="web" hidden><svg class="icono" aria-hidden="true"><use href="#i-casa"></use></svg>Instalar la web en tu celular o PC</button>
+    </div>
+    <div class="contenedor pie__legal">
+    <span>© 2026 Santa Fe Propiedades · Inmobiliaria en Santa Fe Capital desde 2007</span>
+    <a class="pie__tars" href="https://tarsestudio.com/" target="_blank" rel="noopener" aria-label="Web desarrollada por TARS">
+      <span>Web desarrollada por</span>
+      <img src="/assets/img/tars-logo-blanco.webp" alt="TARS" width="100" height="34" loading="lazy" decoding="async">
+    </a>
+    <span><a href="/terminos-y-condiciones">Términos y condiciones</a> · <a href="/politica-de-privacidad">Privacidad</a></span>
+  </div>
+</footer>
+
+<button class="subir" type="button" data-subir aria-label="Volver arriba"><svg class="icono" aria-hidden="true"><use href="#i-flecha"></use></svg></button>
+
+    <nav class="barra-inferior" aria-label="Navegación del celular">
+    <a class="barra-inferior__item" href="/"><svg class="icono" aria-hidden="true"><use href="#i-casa"></use></svg><span>Inicio</span></a>    <a class="barra-inferior__item barra-inferior__item--activo" href="/alquileres" aria-current="page"><span class="barra-inferior__pastilla" aria-hidden="true"></span><svg class="icono" aria-hidden="true"><use href="#i-llave"></use></svg><span>Alquileres</span></a>    <a class="barra-inferior__item" href="/ventas"><svg class="icono" aria-hidden="true"><use href="#i-tasacion"></use></svg><span>Ventas</span></a>    <a class="barra-inferior__item" href="/propiedades#buscar" data-barra-buscar><svg class="icono" aria-hidden="true"><use href="#i-lupa"></use></svg><span>Buscar</span></a>    <button class="barra-inferior__item" type="button" aria-expanded="false" aria-controls="hoja-mas" data-barra-mas><svg class="icono" aria-hidden="true"><use href="#i-menu"></use></svg><span>Más</span></button>
+  </nav>
+
+  <div class="hoja__fondo" data-hoja-fondo hidden></div>
+  <div class="hoja" id="hoja-mas" role="dialog" aria-label="Más opciones" hidden>
+    <div class="hoja__asa" aria-hidden="true"></div>
+    <h2 class="hoja__titulo">Más opciones</h2>
+            <ul class="hoja__lista">
+              <li><a class="hoja__fila hoja__fila--cian" href="/servicios"><span class="hoja__icono"><svg class="icono" aria-hidden="true"><use href="#i-regla"></use></svg></span><span>Servicios</span></a></li>        <li><a class="hoja__fila hoja__fila--azul" href="/nosotros"><span class="hoja__icono"><svg class="icono" aria-hidden="true"><use href="#i-escudo"></use></svg></span><span>Nosotros</span></a></li>            <li><a class="hoja__fila hoja__fila--dorado" href="/inversiones"><span class="hoja__icono"><svg class="icono" aria-hidden="true"><use href="#i-dolar"></use></svg></span><span>Inversiones en el Caribe</span></a></li>              <li><a class="hoja__fila hoja__fila--azul" href="/alquila-con-nosotros"><span class="hoja__icono"><svg class="icono" aria-hidden="true"><use href="#i-llave"></use></svg></span><span>Alquilá con nosotros</span></a></li>        <li><a class="hoja__fila hoja__fila--rojo" href="/vende-con-nosotros"><span class="hoja__icono"><svg class="icono" aria-hidden="true"><use href="#i-tasacion"></use></svg></span><span>Vendé o tasá tu propiedad</span></a></li>            <li><a class="hoja__fila hoja__fila--contacto" href="/contacto"><span class="hoja__icono"><svg class="icono" aria-hidden="true"><use href="#i-telefono"></use></svg></span><span>Contacto</span></a></li>      <li><button class="tema-boton hoja__fila hoja__fila--neutro" type="button" aria-pressed="false" aria-label="Activar modo oscuro" data-tema-boton><svg class="icono tema-luna" aria-hidden="true"><use href="#i-luna"></use></svg><svg class="icono tema-sol" aria-hidden="true"><use href="#i-sol"></use></svg><span>Modo oscuro</span></button></li>
+    </ul>
+  </div>
+
+    <div class="hoja hoja--buscar" id="hoja-buscar" role="dialog" aria-label="Buscar propiedades" hidden>
+    <form class="hoja__busqueda" action="/propiedades" method="get" role="search">
+      <label class="solo-lectores" for="hoja-buscar-q">Barrio, calle o código</label>
+      <input id="hoja-buscar-q" type="search" name="q" placeholder="Barrio, calle o código" autocomplete="off" enterkeyhint="search" maxlength="60">
+      <button class="boton boton--primario" type="submit">Buscar</button>
+    </form>
+  </div>
+
+      <a class="whatsapp-flotante" href="https://wa.me/5493424219298?text=Hola%2C%20les%20escribo%20desde%20la%20web%20de%20Santa%20Fe%20Propiedades." target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"
+     data-evento="consulta_whatsapp" data-origen="flotante"><svg class="icono" aria-hidden="true"><use href="#i-whatsapp"></use></svg></a>
+  
+<script src="/assets/js/cargadores.js?v=1795716522" defer></script>
+<script src="/assets/js/app.js?v=1795716522" defer></script>
+<script src="/assets/js/instalar.js?v=1795716522" defer></script></body>
+</html>

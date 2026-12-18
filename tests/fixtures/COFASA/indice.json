@@ -1,0 +1,30 @@
+{
+ "GET https://www.cofasainmobiliaria.com.ar/Buscar?operation=2&o=2,2&1=1": {
+  "archivo": "d58e5e335741b41f.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=utf-8"
+  }
+ },
+ "GET https://www.cofasainmobiliaria.com.ar/Buscar?operation=2&o=2,2&1=1&p=2": {
+  "archivo": "f3e8dd0f79be0854.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=utf-8"
+  }
+ },
+ "GET https://www.cofasainmobiliaria.com.ar/Buscar?operation=2&o=2,2&1=1&p=3": {
+  "archivo": "21f408e51580940e.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=utf-8"
+  }
+ },
+ "GET https://www.cofasainmobiliaria.com.ar/p/14565529-Departamento-en-Alquiler-en-Santa-Fe-Rivadavia-2465-Piso-4-Departamento-E": {
+  "archivo": "e5fad8ac0df95606.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=utf-8"
+  }
+ }
+}

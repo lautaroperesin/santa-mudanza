@@ -1,0 +1,9 @@
+{
+ "GET https://penalvainmobiliaria.com.ar/mapa": {
+  "archivo": "df0b885d5fb9b2e7.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=utf-8"
+  }
+ }
+}

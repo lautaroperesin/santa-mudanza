@@ -1,0 +1,47 @@
+{
+ "GET https://tavernainmobiliaria.com.ar/wp-json/wp/v2/property_status ?{\"per_page\": 100}": {
+  "archivo": "796067e26499b101.txt",
+  "status": 200,
+  "headers": {
+   "X-WP-Total": "2",
+   "X-WP-TotalPages": "1",
+   "Content-Type": "application/json; charset=UTF-8"
+  }
+ },
+ "GET https://tavernainmobiliaria.com.ar/wp-json/wp/v2/property_type ?{\"per_page\": 100}": {
+  "archivo": "ffa0d1f518884482.txt",
+  "status": 200,
+  "headers": {
+   "X-WP-Total": "9",
+   "X-WP-TotalPages": "1",
+   "Content-Type": "application/json; charset=UTF-8"
+  }
+ },
+ "GET https://tavernainmobiliaria.com.ar/wp-json/wp/v2/property_city ?{\"per_page\": 100}": {
+  "archivo": "24d0a172e516ca5a.txt",
+  "status": 200,
+  "headers": {
+   "X-WP-Total": "3",
+   "X-WP-TotalPages": "1",
+   "Content-Type": "application/json; charset=UTF-8"
+  }
+ },
+ "GET https://tavernainmobiliaria.com.ar/wp-json/wp/v2/property_area ?{\"per_page\": 100}": {
+  "archivo": "335762f6cb306a94.txt",
+  "status": 200,
+  "headers": {
+   "X-WP-Total": "6",
+   "X-WP-TotalPages": "1",
+   "Content-Type": "application/json; charset=UTF-8"
+  }
+ },
+ "GET https://tavernainmobiliaria.com.ar/wp-json/wp/v2/properties ?{\"page\": 1, \"per_page\": 100, \"property_city\": \"38\", \"property_status\": \"29\", \"property_type\": \"26,72,74,60\"}": {
+  "archivo": "b6f5498cff016963.txt",
+  "status": 200,
+  "headers": {
+   "X-WP-Total": "1",
+   "X-WP-TotalPages": "1",
+   "Content-Type": "application/json; charset=UTF-8"
+  }
+ }
+}

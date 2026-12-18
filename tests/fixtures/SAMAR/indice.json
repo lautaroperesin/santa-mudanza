@@ -1,0 +1,30 @@
+{
+ "GET https://www.samarpropiedades.com.ar/categoria-inmueble/departamentos/?operacion=alquiler": {
+  "archivo": "df9e9963ddd0c86b.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=utf-8"
+  }
+ },
+ "GET https://www.samarpropiedades.com.ar/categoria-inmueble/departamentos/?operacion=alquiler&pagina=2": {
+  "archivo": "118eddcab7535bca.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=utf-8"
+  }
+ },
+ "GET https://www.samarpropiedades.com.ar/categoria-inmueble/departamentos/?operacion=alquiler&pagina=3": {
+  "archivo": "b3a04ac71f6ee8f9.txt",
+  "status": 404,
+  "headers": {
+   "Content-Type": "text/html; charset=utf-8"
+  }
+ },
+ "GET https://www.samarpropiedades.com.ar/inmueble/santiago-del-estero-2911-piso-5-departamento-b/": {
+  "archivo": "742da29dd3ede5a6.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=utf-8"
+  }
+ }
+}

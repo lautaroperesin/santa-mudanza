@@ -1,0 +1,3112 @@
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es-ar">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0"/> <!--320-->
+<meta content="all" name="robots" />
+<meta content="global" name="distribution" />
+<meta content="7 days" name="Revisit" />
+<meta name="AUTHOR" content="Tokko Broker">
+<script nonce="UryH4qakgydb-JsDdKRvEA" type="text/javascript" src="https://static.tokkobroker.com/tfw/js/utils.eb8929bff3ac.js"></script>
+<script nonce="UryH4qakgydb-JsDdKRvEA">
+
+var is_home = false
+var is_listado = false
+
+</script>
+
+
+
+
+
+<!-- Google tag (gtag.js) -->
+<script nonce="UryH4qakgydb-JsDdKRvEA" async src="https://www.googletagmanager.com/gtag/js?id=G-17PZHDHJZ9"></script>
+<script nonce="UryH4qakgydb-JsDdKRvEA">
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  
+</script>
+
+
+
+
+
+<meta property="og:locale" content="es_ar" />
+
+
+  <meta property="og:title" content="Royo Inmobiliaria – Venta y Alquiler de Propiedades - Inmobiliaria"/>
+  <meta property="og:image" content="https://static.tokkobroker.com/tfw_images/3587_Royo%20Inmobiliaria/Royo_logo_anaranjado.png">
+  
+    <meta property="og:description" content="Royo Inmobiliaria – Venta y Alquiler de Propiedades - Inmobiliaria"/>
+  
+
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="Royo Inmobiliaria – Venta y Alquiler de Propiedades - Inmobiliaria"/>
+  
+    <meta name="twitter:description" content="Royo Inmobiliaria – Venta y Alquiler de Propiedades - Inmobiliaria"/>
+  
+
+  <meta name="twitter:image" content="https://static.tokkobroker.com/tfw_images/3587_Royo%20Inmobiliaria/Royo_logo_anaranjado.png"/>
+
+
+
+  <meta name="title" content="Propiedades en alquiler en Royo Inmobiliaria" />
+  <meta name="description" content="En Royo Inmobiliaria podemos ofrecerte Propiedades en alquiler. Encuentre la propiedad más adecuada para usted y consúltenos." />
+
+
+<meta name="keywords" content="Casas en ventas, alquileres, inmuebles, desarrollos inmobiliairios, ventas departamentos" />
+
+
+
+<link href="https://fonts.googleapis.com/css?family=Montserrat:400,700|PT+Sans" rel="stylesheet">
+
+<title>Royo Inmobiliaria - Resultados de búsqueda </title>
+<link href="https://static.tokkobroker.com/tfw/css/normalize.7caceed67722.css" rel="stylesheet" />
+
+<link href="https://static.tokkobroker.com/tfw/css/estilo.bb94cb6be3a2.css" rel="stylesheet" />
+<link href="https://static.tokkobroker.com/tfw/css/animate.404020c62cd1.css" rel="stylesheet" />
+<link href="https://static.tokkobroker.com/tfw/css/print.1a52917c062b.css" rel="stylesheet" />
+
+
+
+
+
+
+
+
+<link rel="icon" type="image/png" href="/favicon.ico"/>
+<link rel="stylesheet" href="https://static.tokkobroker.com/tfw/css/font-awesome.min.bf0c425cdb73.css">
+<link rel="stylesheet" href="https://static.tokkobroker.com/tfw/css/tokko-icons.982773fa9f2d.css">
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,wght@0,200;0,300;0,400;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link href='https://fonts.googleapis.com/css?family=Yanone+Kaffeesatz:400,300' rel='stylesheet' type='text/css'>
+<link href='https://fonts.googleapis.com/css?family=Open+Sans:400,300,700' rel='stylesheet' type='text/css'>
+<link href="https://static.tokkobroker.com/tfw/css/jquery.bxslider.dd2e67415640.css" rel="stylesheet" />
+<link href="https://static.tokkobroker.com/tfw/css/jquery-ui-1.11.14.201a8b5fc41b.css" />
+<script nonce="UryH4qakgydb-JsDdKRvEA" src="https://static.tokkobroker.com/tfw/js/jquery-1.10.1.min.4b5f62f5d972.js"></script>
+<script nonce="UryH4qakgydb-JsDdKRvEA" src="https://static.tokkobroker.com/tfw/js/jquery-ui-1.11.14.42fbc7043183.js"></script>
+<script nonce="UryH4qakgydb-JsDdKRvEA" type="text/javascript" src="https://static.tokkobroker.com/tfw/js/jquery.sticky.112dbba9abde.js"></script>
+<script nonce="UryH4qakgydb-JsDdKRvEA" type="text/javascript">var switchTo5x=true;</script>
+
+
+<script nonce="UryH4qakgydb-JsDdKRvEA" type="text/javascript" src="https://static.tokkobroker.com/tfw/js/jquery.youtubebackground.80e8f9c0ae6c.js"></script>
+
+<script src="https://ss.sharethis.com/loader.js"></script>
+<script src="https://ws.sharethis.com/button/buttons.js"></script>
+
+<script nonce="UryH4qakgydb-JsDdKRvEA">
+  function fh_star_unstar_prop(evt, prop_id ){
+    evt.preventDefault();
+    star_unstar_prop(prop_id);
+  }
+
+  function star_unstar_prop(id){
+    if ($('.star-'+id).is(":visible")){
+        star_remove_prop(id)
+    }else{
+        star_prop(id)
+    }
+  }
+
+  function star_prop(id){
+    /**
+     * Marca una propiedad como Favorita.
+     * Agrega 1 al contador de Propiedades Favoritas de la página.
+     * En los templates viejos, muestra el contador, si no era visible.
+     * En los templates nuevos, cambia el valor también para el contador del menu mobile.
+    */
+    $('.star-'+id).show();
+    var jqxhr = $.ajax('/add_star/'+id)
+    .done(function(result){
+        let old_value = parseInt($('#favcounter').html())
+        let new_value = old_value + 1
+        $('#favcounter').html(new_value)
+
+        //si hay menu mobile (nuevos templates)
+        if($('#m-favcounter').length > 0){
+            $('#m-favcounter').html(`(${new_value})`)
+        }else{
+            $('#fav-btn').show();
+        }
+    })
+}
+
+function star_remove_prop(id){
+    /**
+     * Desmarca una propiedad como Favorita.
+     * Resta 1 al contador de Propiedades Favoritas de la página.
+     * En los templates viejos, oculta el contador, si se llegó a 0 favoritas.
+     * En los templates nuevos, cambia el valor también para el contador del menu mobile.
+    */
+    $('.star-'+id).hide();
+    var jqxhr = $.ajax('/remove_star/'+id)
+    .done(function(result){
+        let old_value = parseInt($('#favcounter').html())
+        let new_value = old_value - 1
+        $('#favcounter').html(new_value)
+        if($('#m-favcounter').length > 0){
+            if(new_value == 0){
+                $('#m-favcounter').html('')
+            }else{
+                $('#m-favcounter').html(`(${new_value})`)
+            }
+        }else{
+            if (new_value < 1){ $('#fav-btn').hide();}
+        }
+        if($('#favprop_'+id).length > 0)
+          $('#favprop_'+id).remove()
+        if(new_value == 0){
+          $('#no-favourites-message').show();
+        }
+    })
+}
+
+</script>
+
+</head>
+
+<style nonce="UryH4qakgydb-JsDdKRvEA">
+  :root {
+  --color-background-b: #00463a;
+  --color-opposite-b: #FFFFFF;
+}
+.bgcolorB {background-color: var(--color-background-b) !important; }
+.colorOppositeB{color: var(--color-opposite-b) !important;}
+.bgcolorA {background-color: #ffffff !important; }
+.bgcolorC {background-color: #c0c0c0 !important; border-color: #323232 !important; }
+.bgcolorCwithText {background-color: #c0c0c0 !important; color: #000000!important;}
+.textColorC{color: #c0c0c0!important;}
+.textColorCopositte{color: #000000!important;}
+.detalleColor { background-color: #323232 !important ; color: #FFFFFF !important ;}
+.colorDetalleAfter::after { color: #323232 !important ; }
+.detalleColorText { color: #323232 !important ; }
+#buscador02 .selectbox .selected {
+  background-color: #323232 !important ;
+  color: #FFFFFF !important ;
+}
+.detallefocus option:selected,
+.detallefocus option:active,
+.detallefocus option:focus,
+.detallefocus option:checked  {
+  background-color: #323232 !important ;
+  color: #FFFFFF !important ;
+}
+
+.multiple_selected {
+   background-color: #323232 !important ;
+   color: #FFFFFF !important ;
+}
+.btn.stroke-btn{
+  color:  #c0c0c0 !important;
+  border: 2px solid #c0c0c0 !important;
+}
+
+.btn.stroke-opposite-btn{
+  color:  #000000 !important;
+  border: 2px solid #000000 !important;
+}
+
+.detalleColor a { color: #FFFFFF !important; }
+.detalleColorC { color: #323232 !important; }
+
+
+button, input[type="button"] {
+  background-color: #323232 !important;
+  color: #FFFFFF !important ;
+}
+
+#map-canvas button, #map-canvas input[type="button"] { background-color: inherit !important ; color: inherit !important; }
+.home_adv_srch_opt .nav-pills li.nav-item a.nav-link.active:before{
+  background-color: #c0c0c0;
+}
+</style>
+<body class="
+  
+    bgcolorA
+    
+      header-mobile
+     
+    
+      header-whatsapp
+    
+  
+  show-wa-widget
+  ">
+  
+
+
+
+
+    
+
+
+<div id="fullscreenimg-logo">
+    <a href="/"><img src="https://static.tokkobroker.com/tfw_images/3587_Royo%20Inmobiliaria/Royo_logo_anaranjado.png" /></a>
+</div>
+<nav class="nav" role="navigation" id="fullscreenimg-menu">
+        
+        <div class="mobile-menu-box"><i class="fa fa-bars" aria-hidden="true"></i></div>
+        <ul style="display:none">
+            
+                <li style="display: inline-block;"><a href="/Propiedades">Propiedades</a></li>
+            
+                <li style="display: inline-block;"><a href="/Emprendimientos">Emprendimientos</a></li>
+            
+                <li style="display: inline-block;"><a href="/Alquiler">Alquiler</a></li>
+            
+                <li style="display: inline-block;"><a href="/Venta">Venta</a></li>
+            
+                <li style="display: inline-block;"><a href="/s/La-Empresa">La Empresa</a></li>
+            
+                <li style="display: inline-block;"><a href="/Tasacion">Tasación</a></li>
+            
+                <li style="display: inline-block;"><a href="/Contacto">Contacto</a></li>
+            
+            
+                <li class="fullscreenimg-menu-contact" style="margin-top:10px;">
+                    <a href="https://api.whatsapp.com/send?phone=5493424086090&text=Me%20gustar%C3%ADa%20contactar" target="_blank">
+                        +5493424086090
+                    </a>
+                </li>
+            
+            
+                <li class="fullscreenimg-menu-contact"><a href="mailto:consultas@royoinmobiliaria.com.ar">consultas@royoinmobiliaria.com.ar</a></li>
+            
+            
+                <li class="fullscreenimg-menu-contact"><a>3 de febrero 3143 - Ciudad Santa Fe</a></li>
+            
+        </ul>
+</nav>
+
+<style nonce="UryH4qakgydb-JsDdKRvEA">
+/* Hamburger menu: long text (e.g. address) wraps on mobile and tablet - autocomplete_with_image template */
+@media (max-width: 991px) {
+  #fullscreenimg-menu ul {
+    padding: 110px 24px 24px 24px !important;
+    box-sizing: border-box;
+  }
+  #fullscreenimg-menu ul li.fullscreenimg-menu-contact {
+    display: block !important;
+    width: 100%;
+    max-width: 100%;
+    padding: 0 8px;
+    box-sizing: border-box;
+  }
+  #fullscreenimg-menu ul li.fullscreenimg-menu-contact a {
+    font-size: 16px;
+    line-height: 26px;
+    letter-spacing: 0;
+    white-space: normal;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    display: block;
+    max-width: 100%;
+  }
+}
+</style>
+
+<script nonce="UryH4qakgydb-JsDdKRvEA">
+  tog = false;
+  jQuery(".mobile-menu-box").click(function() {
+          if (tog == false) {
+                  jQuery(".nav ul").fadeIn();
+                  jQuery(".nav ul li").slideDown();
+                  tog=true;
+          }else{
+                  jQuery(".nav ul").fadeOut();
+                  jQuery(".nav ul li").slideUp();
+                  tog=false;
+          }
+  });
+  jQuery(".nav ul").click(function() {
+                  jQuery(".nav ul").fadeOut();
+                  tog=false;
+  });
+  jQuery(".nav ul li a").click(function() {
+                  jQuery(".nav ul").fadeOut();
+                  tog=false;
+  });
+</script>
+
+
+
+
+
+
+
+<script nonce="UryH4qakgydb-JsDdKRvEA">
+const TFW_SEARCH_PATH = "/Buscar";
+const TFW_CREDIT_ELIGIBLE_NOT_SPECIFIED = 0;
+const TFW_SEARCH_PARAM_ORDER = [
+  'q', 'currency', 'min-price', 'max-price',
+  'min-roofed', 'max-roofed', 'min-surface', 'max-surface',
+  'min-total_surface', 'max-total_surface',
+  'min-front_measure', 'max-front_measure',
+  'min-depth_measure', 'max-depth_measure',
+  'min-age', 'max-age', 'age', 'rooms', 'suites',
+  'credit_eligible', 'is_exclusive', 'reference_code',
+  'tags', 'operation', 'ptypes', 'locations', 'location_type',
+  'o', 'limit', 'p'
+];
+
+// Commas are legal in a query string and separate every id list of the
+// contract, so they are kept readable instead of percent-encoded.
+function tfwRenderQuery(params) {
+  return params.toString().replace(/%2C/g, ',');
+}
+
+function tfwBuildSearchUrl(basePath, values) {
+  const params = new URLSearchParams();
+
+  TFW_SEARCH_PARAM_ORDER.forEach(function(key) {
+    let value = values[key];
+    if (value === null || value === undefined || value === '') {
+      return;
+    }
+    if (key === 'is_exclusive' || key === 'reference_code') {
+      if (!value) {
+        return;
+      }
+      value = 'true';
+    } else if (Array.isArray(value)) {
+      if (value.length === 0) {
+        return;
+      }
+      value = value.join(',');
+    }
+    params.set(key, String(value));
+  });
+
+  const query = tfwRenderQuery(params);
+  return query ? basePath + '?' + query : basePath;
+}
+
+function tfwListingUrl(searchQuery, values) {
+  const params = new URLSearchParams(searchQuery);
+  Object.keys(values).forEach(function(key) {
+    params.set(key, String(values[key]));
+  });
+  return '?' + tfwRenderQuery(params);
+}
+
+function tfwSelectedOptionIds($root, containerSelector) {
+  const ids = [];
+  $root.find(containerSelector + ' .filter-selected-option').each(function() {
+    ids.push($(this).data().id);
+  });
+  return ids;
+}
+
+function tfwCollectPremiumSearchParams(rootSelector, options) {
+  options = options || {};
+  const prefix = options.idPrefix || '';
+  const $root = $(rootSelector);
+  const params = {};
+
+  function byId(name) {
+    return '#' + prefix + name;
+  }
+
+  const operations = tfwSelectedOptionIds($root, byId('operation-type-cont'));
+  if (operations.length > 0) {
+    params.operation = operations;
+  }
+
+  const ptypes = tfwSelectedOptionIds($root, byId('property-type-cont'));
+  if (ptypes.length > 0) {
+    params.ptypes = ptypes;
+  }
+
+  const locations = [];
+  $root.find('.treeselect-input__tags-element').each(function() {
+    locations.push($(this).attr('tag-id').replace(/,$/, ''));
+  });
+  if (locations.length > 0) {
+    params.locations = locations;
+  }
+
+  const tags = [];
+  let hasExclusive = false;
+  $root.find(byId('features-cont') + ' .filter-selected-option').each(function() {
+    const featureId = $(this).data().id;
+    if (featureId == 'exclusive') {
+      hasExclusive = true;
+    } else {
+      tags.push(featureId);
+    }
+  });
+  if (tags.length > 0) {
+    params.tags = tags;
+  }
+  if (hasExclusive) {
+    params.is_exclusive = true;
+  }
+
+  function selectedValue(containerName) {
+    return $root.find(byId(containerName) + ' select').val();
+  }
+
+  const rooms = selectedValue('rooms-q-cont');
+  if (rooms != null) {
+    params.rooms = rooms;
+  }
+  const age = selectedValue('age-cont');
+  if (age != null) {
+    params.age = age;
+  }
+  const suites = selectedValue('suites-q-cont');
+  if (suites != null) {
+    params.suites = suites;
+  }
+
+  const creditEligible = selectedValue('credit-eligible-cont');
+  if (creditEligible != null) {
+    const creditValue = Array.isArray(creditEligible) ? creditEligible[0] : creditEligible;
+    if (String(creditValue) != String(TFW_CREDIT_ELIGIBLE_NOT_SPECIFIED)) {
+      params.credit_eligible = creditEligible;
+    }
+  }
+
+  function setRange(containerName, minKey, maxKey) {
+    const selected = selectedValue(containerName);
+    if (selected == null) {
+      return;
+    }
+    const bounds = (Array.isArray(selected) ? selected[0] : selected).split(':');
+    if (bounds[0]) {
+      params[minKey] = bounds[0];
+    }
+    if (bounds[1]) {
+      params[maxKey] = bounds[1];
+    }
+  }
+
+  setRange('roofed-surf-cont', 'min-roofed', 'max-roofed');
+  setRange('surface-cont', 'min-surface', 'max-surface');
+  setRange('total-surf-cont', 'min-total_surface', 'max-total_surface');
+  setRange('front-m-cont', 'min-front_measure', 'max-front_measure');
+  setRange('depth-m-cont', 'min-depth_measure', 'max-depth_measure');
+
+  if ($('#prices-filter').length > 0) {
+    const priceFrom = $root.find(byId('input_price_from')).val();
+    const priceTo = $root.find(byId('input_price_to')).val();
+    const currencyName = prefix ? 'm_radio_price_currency' : 'radio_price_currency';
+    const currencyVal = $root.find('input[name=' + currencyName + ']:checked').val();
+    if (!(priceFrom == '' && priceTo == '') && currencyVal != undefined) {
+      if (priceFrom) {
+        params['min-price'] = priceFrom;
+      }
+      if (priceTo) {
+        params['max-price'] = priceTo;
+      }
+      if (currencyVal != undefined && (priceFrom || priceTo)) {
+        params.currency = currencyVal;
+      }
+    }
+  }
+
+  const $refcode = $(byId('refcode_li'));
+  if ($refcode.length > 0) {
+    params.reference_code = true;
+    params.q = $refcode.find('.refcode_q')[0].innerText;
+  }
+
+  return params;
+}
+
+function tfwNavigateToSearch(params) {
+  must_get_next_page = false;
+  $('#propiedades').remove();
+  $('.pagination').css('float', 'right');
+  $('.pagination').css('width', '79%');
+  window.location = tfwBuildSearchUrl(TFW_SEARCH_PATH, params);
+  window.scrollTo({
+    top: 0,
+    behavior: 'smooth',
+  });
+}
+</script>
+
+
+<div id="propertylist_wrapper" class="content_wrapper">
+
+    <div id="propertylist_content">
+    
+    
+    
+    
+    
+        
+            
+
+
+
+
+
+<section id="resultados_wrapper" class="listado content_wrapper">
+<script nonce="UryH4qakgydb-JsDdKRvEA" type="text/javascript" src="https://maps.googleapis.com/maps/api/js?key=AIzaSyAWZ3UYUr26_yciw4Wx6ho3zxuqM7OCbEs"></script>
+<script nonce="UryH4qakgydb-JsDdKRvEA">
+var markers = {};
+var open_window = null;
+var current_id = null;
+var map = null;
+var bounds = new google.maps.LatLngBounds();
+is_home = false
+is_listado = true
+
+var pinShadow = new google.maps.MarkerImage("https://chart.apis.google.com/chart?chst=d_map_pin_shadow",
+        new google.maps.Size(40, 37),
+        new google.maps.Point(0, 0),
+        new google.maps.Point(12, 35));
+
+var pinImage_red = new google.maps.MarkerImage("https://static.tokkobroker.com/tfw/img/marker.3f8a5ce13ebb.png",
+        new google.maps.Size(34, 34),
+        new google.maps.Point(0,0),
+        new google.maps.Point(10, 34));
+
+
+function vermapa() {
+        is_map = true;
+	$(".resultados-vista-box div").removeClass("selected");
+	$("#resultados-vista-mapa").addClass("selected");
+        $('#resultados-vista-grilla').removeClass("selected");
+	$('#map-canvas-sticky-wrapper').css('display', 'inline-block');
+  $("#map-canvas").show()
+        $(".resultados-list").hide();
+        if (map == null){
+            var mapOptions = {
+              center: new google.maps.LatLng(-34.59, -58.44),
+              zoom: 12,
+	    	  scrollwheel: false,
+	    	  styles: [{"stylers":[{"saturation":-100},{"gamma":1}]},{"elementType":"labels.text.stroke","stylers":[{"visibility":"off"}]},{"featureType":"poi.business","elementType":"labels.text","stylers":[{"visibility":"off"}]},{"featureType":"poi.business","elementType":"labels.icon","stylers":[{"visibility":"off"}]},{"featureType":"poi.place_of_worship","elementType":"labels.text","stylers":[{"visibility":"off"}]},{"featureType":"poi.place_of_worship","elementType":"labels.icon","stylers":[{"visibility":"off"}]},{"featureType":"road","elementType":"geometry","stylers":[{"visibility":"simplified"}]},{"featureType":"water","stylers":[{"visibility":"on"},{"saturation":50},{"gamma":0},{"hue":"#50a5d1"}]},{"featureType":"administrative.neighborhood","elementType":"labels.text.fill","stylers":[{"color":"#333333"}]},{"featureType":"road.local","elementType":"labels.text","stylers":[{"weight":0.5},{"color":"#333333"}]},{"featureType":"transit.station","elementType":"labels.icon","stylers":[{"gamma":1},{"saturation":50}]}]
+            };
+            map = new google.maps.Map(document.getElementById("map-canvas"), mapOptions);
+            load_markers();
+            map.fitBounds(bounds);
+        }
+}
+
+function add_new_marker(id, lat,lng){
+    var latLng = new google.maps.LatLng(lat, lng);
+    marker = new google.maps.Marker({
+                position: latLng,
+                animation: google.maps.Animation.DROP,
+                shadow: pinShadow,
+                icon: pinImage_red,
+                map: map,
+                draggable: false,
+                visible: true
+            })
+     bounds.extend(marker.position);
+
+     markers[id] = {'marker': marker, 'info': null};
+
+     google.maps.event.addListener(markers[id].marker, 'click', function() {
+
+        if (open_window) { open_window.close();}
+        if (!markers[id].info) {
+                    infoWindow = new google.maps.InfoWindow({
+                        content:"<div id='prop_tooltip_"+id+"' ><span>Cargando...</span></div>",
+                        maxWidth:400
+                    });
+
+            var jqxhr = $.ajax('/infowindow_full/'+id)
+                .done(function(result) {
+                    $("#prop_tooltip_"+id).html(result);
+                    markers[id]['info'] = new google.maps.InfoWindow({
+                            content:"<div id='prop_tooltip_"+id+"'>"+result+"</div>"
+                            });
+                    });
+            markers[id]['info'] = infoWindow;
+        }
+        markers[id].info.open(map,markers[id].marker);
+        open_window = markers[id].info;
+     });
+}
+
+function call_infoclick(id){
+   	google.maps.event.trigger( markers[id].marker, 'click' );
+}
+
+
+
+function load_markers(){
+
+  
+add_new_marker('2157270', -31.6540596, -60.7182744);
+  
+
+  
+add_new_marker('2158872', -31.653059857, -60.7112381689);
+  
+
+  
+add_new_marker('2196111', -31.6609808, -60.7230986);
+  
+
+  
+add_new_marker('2473670', -31.6436434338, -60.7084486716);
+  
+
+  
+add_new_marker('2745308', -31.651679, -60.7094);
+  
+
+  
+add_new_marker('3323003', -31.6401039565, -60.6906594501);
+  
+
+  
+add_new_marker('3497378', -31.6525140847, -60.7109410795);
+  
+
+  
+add_new_marker('3529504', -31.652713, -60.7099074);
+  
+
+  
+add_new_marker('3715615', -31.6541613, -60.7204982);
+  
+
+  
+add_new_marker('4522149', -31.6244101978, -60.6994666772);
+  
+
+  
+add_new_marker('4828025', -32.93604, -60.6561764);
+  
+
+  
+add_new_marker('4954211', -31.6342085552, -60.7021359574);
+  
+
+  
+add_new_marker('4954304', -31.6357985, -60.7025619);
+  
+
+  
+add_new_marker('5620636', -31.5826364017, -60.5545915484);
+  
+
+  
+add_new_marker('5630896', -31.6472888, -60.7122283);
+  
+
+  
+add_new_marker('5689187', -31.5257210014, -60.7235960007);
+  
+
+  
+add_new_marker('5812699', -31.653411, -60.7209502);
+  
+
+  
+add_new_marker('5967518', -31.6735206, -60.7573408);
+  
+
+  
+add_new_marker('6311410', -31.6561904, -60.7138126);
+  
+
+  
+add_new_marker('6324484', -31.6409121, -60.6913663);
+  
+
+  
+add_new_marker('6425991', -31.6304292708, -60.7017274789);
+  
+
+  
+add_new_marker('6969319', -31.6516655, -60.7093585);
+  
+
+  
+add_new_marker('7178554', -31.6395325174, -60.6915302355);
+  
+
+  
+add_new_marker('7220736', -31.5802234786, -60.5579496741);
+  
+
+  
+add_new_marker('7487665', -31.6402874, -60.7059376);
+  
+
+  
+add_new_marker('7676503', -31.6414473, -60.7092116);
+  
+
+  
+add_new_marker('11466380', -31.644984, -60.7251562);
+  
+
+  
+add_new_marker('12422348', -31.6110092, -60.6976854);
+  
+
+  
+add_new_marker('13194242', -31.64696929999999, -60.7168333);
+  
+
+  
+add_new_marker('13220271', -31.6476381, -60.71488220000001);
+  
+
+  
+add_new_marker('14570569', -31.6540596, -60.7182744);
+  
+
+  
+add_new_marker('14798108', -31.6404204, -60.68942620000001);
+  
+
+}
+
+
+
+function vergrilla() {
+	is_map = false;
+	$("#resultados-vista-mapa").removeClass("selected");
+	$("#resultados-vista-grilla").addClass("selected");
+	$(".resultados-list").show();
+	$("#map-canvas-sticky-wrapper").hide();
+}
+
+</script>
+
+
+<section id="prop-box">
+	<div id="prop-list">
+    	<div class="resultadosB-titulo" style="color: #000000 !important;">
+	        <div id="resultadosB-subtitulo">32 Resultados de búsqueda</div>
+			    <h1 class="resultadosB-destacados-titulo">PROPIEDADES EN ALQUILER</h1>
+		  </div>
+
+      <div id="resultadosB-head" style="color: #000000 !important;">
+          <div id="resultadosB-ruta"><a href="/" style="color: #000000 !important;">Inicio</a> &gt; <a href="/Alquiler" style="color: #000000 !important;">Alquiler</a> &gt;  Resultados</div>
+          
+
+              
+                  <div id="resultadosB-visualiza" > |&nbsp;&nbsp;&nbsp;&nbsp; Ver como <div class="resultadosB-visualiza-btn selected" id="resultados-vista-grilla"><i onClick="vergrilla()" class="fa fa-th"></i></div> <div class="resultadosB-visualiza-btn" id="resultados-vista-mapa"><i onClick="vermapa()" class="fa fa-map-marker"></i></div></div>
+              
+
+          
+
+          <div id="resultadosB-ordenar">
+              Ordenar por 
+              <select id="order_by_select_tag" onchange="window.location=tfwListingUrl('operation\u003D2', {o: $(this).val()})">
+                  <option value="1,1" >Precio más bajo</option>
+                  <option value="1,2" >Precio más alto</option>
+                  <option value="3,1" >Ambientes Ascendente</option>
+                  <option value="3,2" >Ambientes Descendente</option>
+                  <option value="4,1" >Zona</option>
+                  <option value="2,2" selected>Última actualización</option>
+                  <option value="5,2" >Destacadas primero</option>
+              </select>
+          </div>
+      </div>
+
+
+<div id="filtro" class="col-sm-3">
+  <button id="openFiltersBtn" class="detalleColor">
+    <div>
+      <i class="icon-filtros"></i>
+      <span>Filtrar</span>
+      <span>(1)</span>
+    </div>    
+  </button>
+	<div id="contFiltro" class="hide-for-mobile mobile-width-collapsed bgcolorA">
+    <div class="filters-cont-title-close">
+      <div>
+        <i class="icon-filtros" style="color: #000000;"></i>
+        <span style="color: #000000;">Filtrar</span>
+        <span id="selectedFiltersCount" data-val="1" style="color: #000000;">(1)</span>
+      </div>  
+      <i class="icon-cerrar" onclick="check_if_reload()" style="color: #000000;"></i>
+    </div>
+    <div class="filtros-activos bgcolorC" style="color: #000000 !important;">
+        Filtros Activos
+    </div>
+		<div class="filtros-activos-box bgcolorC">
+        <ul id="filtros-activos-ul">
+            
+                <li onClick="removeMe('operation_type-2')" class="detalleColor filtroActivo operation_type" id="operation_type-2" data-val="2">Alquiler <i class="fa fa-times-circle"></i></li>
+            
+        </ul>
+		</div>
+<script nonce="UryH4qakgydb-JsDdKRvEA">
+
+let mobile_filter = screen.width <= 959;
+let startFiltersSet = new Set();
+let map_display = "";
+let filterCounterElem = document.querySelector('#selectedFiltersCount')
+let filterCounterVal = Number(filterCounterElem.dataset.val);
+
+function changeFilterCount(val){  
+  filterCounterVal += val;
+  filterCounterElem.innerText = `(${filterCounterVal})`
+}  
+
+function removeMe(id){
+    $('#'+id).remove();
+    if ( !mobile_filter ){
+      reload_search();
+    }else{
+      changeFilterCount(-1);
+    }
+}
+
+
+
+function add_pt_filter(id, name){
+    let elem_id = "property_type-"+id;
+    let already_present = $(".property_type.filtroActivo").length > 0
+    $(".property_type.filtroActivo").remove();
+
+    $('#filtros-activos-ul').append('<li class="detalleColor filtroActivo property_type" id="'+elem_id+'" data-val="'+id+'" onClick="removeMe(`'+elem_id+'`)">'+name+' <i class="fa fa-times-circle"></i></li>');
+    if ( !mobile_filter ){
+      reload_search();
+    }else{
+      if ( !already_present ) changeFilterCount(1)
+    }
+}
+
+function appendLocationActiveFilter(id, name){
+  //prevent append twice
+  let elem_id = "location-"+id;
+  if(document.getElementById(elem_id) == null){
+    $('#filtros-activos-ul').append('<li class="detalleColor filtroActivo location" id="'+elem_id+'" data-val="'+id+'" onClick="removeMe(`'+elem_id+'`)">'+name+' <i class="fa fa-times-circle"></i></li>');
+  
+    if ( !mobile_filter ){
+      reload_search();
+    }else{
+      changeFilterCount(1)
+    }
+  }
+}
+
+function add_location_filter(id, name, parent_id, is_state_child=false){
+  if(is_state_child && !mobile_filter && document.getElementById("location-"+id) != null){
+    document.querySelectorAll(`.filtroActivo.location:not(#location-${id})`).forEach(el => {
+      removeMe(el.id)      
+    })
+    reload_search();
+  }else{
+    if(parent_id == null){
+      //try to remove parent
+      const parent_response = $.getJSON(`https://www.tokkobroker.com/api/v1/location/${id}/?format=json`,
+        function (data) {
+          if(data.parent_division != null){
+            let new_parent_id = data.parent_division.split('/').slice(-2, -1)[0]
+            if(document.getElementById(`location-${new_parent_id}`) != null){
+                removeMe("location-"+new_parent_id)
+            }
+          }
+          appendLocationActiveFilter(id, name)
+       });
+    }else{
+      if(document.getElementById(`location-${parent_id}`) != null){
+        removeMe("location-"+parent_id)
+      }
+      appendLocationActiveFilter(id, name)
+    }
+  }
+}
+
+function toggle_location(loc_id){
+  $(`.${loc_id}-child`).toggle();
+  $(`#${loc_id}-state .fa-angle-down`).toggle();
+  $(`#${loc_id}-state .fa-angle-up`).toggle();
+}
+
+function add_tag_filter(id, name){
+    let elem_id = "tag-"+id;
+    $('#filtros-activos-ul').append('<li class="detalleColor filtroActivo tag" id="'+elem_id+'" data-val="'+id+'" onClick="removeMe(`'+elem_id+'`)">'+name+' <i class="fa fa-times-circle"></i></li>');
+    if ( !mobile_filter ){
+      reload_search();
+    }else{
+      changeFilterCount(1)
+    }
+}
+
+function add_exclusive_filter(){
+    let elem_id = "exclusive-1";
+    let already_present = $(".exclusive.filtroActivo").length > 0
+    $(".exclusive.filtroActivo").remove();
+    $('#filtros-activos-ul').append('<li class="detalleColor filtroActivo exclusive" id="'+elem_id+'" data-val="true" onClick="removeMe(`'+elem_id+'`)">Exclusividad <i class="fa fa-times-circle"></i></li>');
+    if ( !mobile_filter ){
+      reload_search();
+    }else{
+      if ( !already_present ) changeFilterCount(1)
+    }
+}
+
+
+function add_roofed_surface_filter(id, name){
+    let _id = id.replace(':','t')
+    let already_present = $(".roofed_surface.filtroActivo").length > 0
+    $(".roofed_surface.filtroActivo").remove();
+
+    let elem_id = "roofed_surface-"+_id;
+    $('#filtros-activos-ul').append('<li class="detalleColor filtroActivo roofed_surface" id="'+elem_id+'" data-val="'+id+'" onClick="removeMe(`'+elem_id+'`)">'+name+' <i class="fa fa-times-circle"></i></li>');
+    if ( !mobile_filter ){
+      reload_search();
+    }else{
+      if ( !already_present ) changeFilterCount(1)
+    }
+}
+function add_front_measure_filter(id, name){
+    let _id = id.replace(':','t')
+    let already_present = $(".front_measure.filtroActivo").length > 0
+    $(".front_measure.filtroActivo").remove();
+
+    let elem_id = "front_measure-"+_id;
+    $('#filtros-activos-ul').append('<li class="detalleColor filtroActivo front_measure" id="'+elem_id+'" data-val="'+id+'" onClick="removeMe(`'+elem_id+'`)">'+name+' <i class="fa fa-times-circle"></i></li>');
+    if ( !mobile_filter ){
+      reload_search();
+    }else{
+      if ( !already_present ) changeFilterCount(1)
+    }
+}
+function add_depth_measure_filter(id, name){
+    let _id = id.replace(':','t')
+    let already_present = $(".depth_measure.filtroActivo").length > 0
+    $(".depth_measure.filtroActivo").remove();
+
+    let elem_id = "depth_measure-"+_id;
+    $('#filtros-activos-ul').append('<li class="detalleColor filtroActivo depth_measure" id="'+elem_id+'" data-val="'+id+'" onClick="removeMe(`'+elem_id+'`)">'+name+' <i class="fa fa-times-circle"></i></li>');
+    if ( !mobile_filter ){
+      reload_search();
+    }else{
+      if ( !already_present ) changeFilterCount(1)
+    }
+}
+
+function add_surface_filter(id, name){
+    let _id = id.replace(':','t')
+    let already_present = $(".surface.filtroActivo").length > 0
+    $(".surface.filtroActivo").remove();
+
+    let elem_id = "surface-"+_id;
+    $('#filtros-activos-ul').append('<li class="detalleColor filtroActivo surface" id="'+elem_id+'" data-val="'+id+'" onClick="removeMe(`'+elem_id+'`)">'+name+' <i class="fa fa-times-circle"></i></li>');
+    if ( !mobile_filter ){
+      reload_search();
+    }else{
+      if ( !already_present ) changeFilterCount(1)
+    }
+}
+
+function add_total_surface_filter(id, name){
+    let _id = id.replace(':','t')
+    let already_present = $(".total_surface.filtroActivo").length > 0
+    $(".total_surface.filtroActivo").remove();
+
+    let elem_id = "total_surface-"+_id;
+    $('#filtros-activos-ul').append('<li class="detalleColor filtroActivo total_surface" id="'+elem_id+'" data-val="'+id+'" onClick="removeMe(`'+elem_id+'`)">'+name+' <i class="fa fa-times-circle"></i></li>');
+    if ( !mobile_filter ){
+      reload_search();
+    }else{
+      if ( !already_present ) changeFilterCount(1)
+    }
+}
+
+function leave_only_location(id, name){
+    let already_present = $(".location.filtroActivo").length > 0
+    $(".location.filtroActivo").remove();
+
+    let elem_id = "location-"+id;
+    $('#filtros-activos-ul').append('<li class="detalleColor filtroActivo location" id="'+elem_id+'" data-val="'+id+'" onClick="removeMe(`'+elem_id+'`)">'+name+' <i class="fa fa-times-circle"></i></li>');
+    if ( !mobile_filter ){
+      reload_search();
+    }else{
+      if ( !already_present ) changeFilterCount(1)
+    }
+}
+
+$(document).on("click", ".js-leave-only-location", function(event) {
+    event.preventDefault();
+    leave_only_location(
+        $(this).data("location-id"),
+        $(this).data("location-name")
+    );
+});
+
+function add_room_filter(id){
+    let elem_id = "room-"+id;
+    let already_present = $(".room.filtroActivo").length > 0
+    $(".room.filtroActivo").remove();
+    
+    $('#filtros-activos-ul').append('<li class="detalleColor filtroActivo room" id="'+elem_id+'" data-val="'+id+'" onClick="removeMe(`'+elem_id+'`)">'+ id +' Ambientes<i class="fa fa-times-circle"></i></li>');
+    if ( !mobile_filter ){
+      reload_search();
+    }else{
+      if ( !already_present ) changeFilterCount(1)
+    }
+}
+
+function add_suite_filter(id){
+    let elem_id = "suite-"+id;
+    let already_present = $(".suite.filtroActivo").length > 0
+    $(".suite.filtroActivo").remove();
+    $('#filtros-activos-ul').append('<li class="detalleColor filtroActivo suite" id="'+elem_id+'" data-val="'+id+'" onClick="removeMe(`'+elem_id+'`)">'+ id +' Dormitorios<i class="fa fa-times-circle"></i></li>');
+    if ( !mobile_filter ){
+      reload_search();
+    }else{
+      if ( !already_present ) changeFilterCount(1)
+    }
+}
+
+function add_age_filter(id, name){
+    let elem_id = "age-"+id;
+    let already_present = $(".age.filtroActivo").length > 0
+    $(".age.filtroActivo").remove();
+    $('#filtros-activos-ul').append('<li class="detalleColor filtroActivo age" id="'+elem_id+'" data-val="'+id+'" onClick="removeMe(`'+elem_id+'`)">'+name+' <i class="fa fa-times-circle"></i></li>');
+    if ( !mobile_filter ){
+      reload_search();
+    }else{
+      if ( !already_present ) changeFilterCount(1)
+    }
+}
+
+function add_credit_eligible_filter(id, name){
+    let elem_id = "credit_eligible-"+id;
+    let already_present = $(".credit_eligible.filtroActivo").length > 0
+    $(".credit_eligible.filtroActivo").remove();
+    $('#filtros-activos-ul').append('<li class="detalleColor filtroActivo credit_eligible" id="'+elem_id+'" data-val="'+id+'" onClick="removeMe(`'+elem_id+'`)">'+name+' <i class="fa fa-times-circle"></i></li>');
+    if ( !mobile_filter ){
+      reload_search();
+    }else{
+      if ( !already_present ) changeFilterCount(1)
+    }
+}
+
+function add_price_filter(){
+
+  selected_currency = $("#price-filter-currencies input[name='currency']:checked").val()
+
+  var currencies_dict = {
+    "USD":"USD",
+    "ARS":"$",
+    "PYG":"Gs.",
+    "UYU":"$",
+    "CLP":"$",
+    "MXN":"MXN",
+    "PEN":"S/",
+    "BRL":"R$",
+  }
+
+  function get_currency_format(currencies_dict, selected_currency) {
+    if (currencies_dict.hasOwnProperty(selected_currency))
+      return currencies_dict[selected_currency];
+    // Without this a code missing from the dict (e.g. ECS) returned undefined
+    // and the chip read "From undefined1.000".
+    return selected_currency || "";
+  }
+
+  var formatted_currency = get_currency_format(currencies_dict, selected_currency)
+
+  function get_safe_value(val){
+    var value = val
+    var safe_value = value.replace(/\D/g, '')
+
+    return safe_value
+  }
+
+  min_val = $("#filter-min-price").val()
+  max_val = $("#filter-max-price").val()
+
+  safe_min_val = get_safe_value(min_val)
+  safe_max_val = get_safe_value(max_val)
+
+  var formatted_min_val = parseInt(safe_min_val).toLocaleString("es-AR")
+  var formatted_max_val = parseInt(safe_max_val).toLocaleString("es-AR")
+
+  price_filter_text = ""
+
+  if(safe_min_val > 0 || safe_min_val != ""){
+    var from_str = "Desde"
+    var price_from = from_str +" "+ formatted_currency + formatted_min_val +" "
+    price_filter_text = price_from
+  }
+
+  if(safe_max_val != ""){
+    var to_str = "Hasta"
+    var price_to = to_str +" "+ formatted_currency + formatted_max_val
+    price_filter_text += price_to
+  }
+
+  if(price_filter_text != ""){
+    let elem_id = 'price-1'
+    let already_present = $("#price-1").length > 0
+    $("#price-1").remove()
+    $('#filtros-activos-ul')
+    .append(
+      '<li id="'+elem_id+'" class="detalleColor filtroActivo price" onClick="removeMe(`'+elem_id+'`)" data-val="'+selected_currency+'-'+(safe_min_val !== '' ? safe_min_val+'-' : '0-')+(safe_max_val !== '' ? safe_max_val : '0')+'">'+price_filter_text+'<i class="fa fa-times-circle"></i></li>'
+    );
+    if ( !mobile_filter ){
+      reload_search()
+    }else{
+      if ( !already_present ) changeFilterCount(1)
+    }
+  }
+}
+
+function check_if_reload(){
+  let filters_applied = Array.from(document.querySelectorAll('.filtroActivo'))
+  let new_filters_applied = filters_applied.filter(el => !startFiltersSet.has(el.id))
+
+  if (new_filters_applied.length > 0 || filters_applied.length < startFiltersSet.size) {
+    reload_search()
+  }else{
+    close_filters()
+  }
+}
+
+function reload_search(){
+    window.stop();
+    let params = {};
+
+    let operations = [];
+    $(".operation_type.filtroActivo").each(function(index){
+        operations.push($(this).data("val"))
+    })
+    if (operations.length > 0){params.operation = operations}
+
+    let ptypes = [];
+    $(".property_type.filtroActivo").each(function(index){
+        ptypes.push($(this).data("val"))
+    })
+    if (ptypes.length > 0){params.ptypes = ptypes}
+
+    let locations = [];
+    $(".location.filtroActivo").each(function(index){
+        locations.push($(this).data("val"))
+    })
+    if (locations.length > 0){params.locations = locations}
+
+    let tags = [];
+    $(".tag.filtroActivo").each(function(index){
+        tags.push($(this).data("val"))
+    })
+    if (tags.length > 0){params.tags = tags}
+
+    let exclusive = $(".exclusive.filtroActivo").data("val")
+    if (exclusive != null){
+        params.is_exclusive = true;
+    }
+
+    let rooms = $(".room.filtroActivo").data("val")
+    if (rooms > 0){
+        params.rooms = rooms;
+    }
+
+    let age = $(".age.filtroActivo").data("val")
+    if (age != null){
+        params.age = age;
+    }
+
+    let suites = $(".suite.filtroActivo").data("val")
+    if (suites > 0){
+        params.suites = suites;
+    }
+
+    let credit_eligible = $(".credit_eligible.filtroActivo").data("val")
+    if (credit_eligible != null && credit_eligible != 0){
+        params.credit_eligible = credit_eligible;
+    }
+
+    let roofed = $(".roofed_surface.filtroActivo").data("val")
+    if (roofed){
+        let _bounds = roofed.split(":")
+        if (_bounds[0]){
+             params["min-roofed"] = _bounds[0];
+        }
+        if (_bounds[1]){
+             params["max-roofed"] = _bounds[1];
+        }
+    }
+
+    let surface = $(".surface.filtroActivo").data("val")
+    if (surface){
+        let _bounds = surface.split(":")
+        if (_bounds[0]){
+             params["min-surface"] = _bounds[0];
+        }
+        if (_bounds[1]){
+             params["max-surface"] = _bounds[1];
+        }
+    }
+
+    let total_surface = $(".total_surface.filtroActivo").data("val")
+    if (total_surface){
+        let _bounds = total_surface.split(":")
+        if (_bounds[0]){
+             params["min-total_surface"] = _bounds[0];
+        }
+        if (_bounds[1]){
+             params["max-total_surface"] = _bounds[1];
+        }
+    }
+    let front_measure = $(".front_measure.filtroActivo").data("val")
+    if (front_measure){
+        let _bounds = front_measure.split(":")
+        if (_bounds[0]){
+             params["min-front_measure"] = _bounds[0];
+        }
+        if (_bounds[1]){
+             params["max-front_measure"] = _bounds[1];
+        }
+    }
+    let depth_measure = $(".depth_measure.filtroActivo").data("val")
+    if (depth_measure){
+        let _bounds = depth_measure.split(":")
+        if (_bounds[0]){
+             params["min-depth_measure"] = _bounds[0];
+        }
+        if (_bounds[1]){
+             params["max-depth_measure"] = _bounds[1];
+        }
+    }
+
+    let price = $(".price.filtroActivo").data("val")
+    if(price){
+      let _price = price.split("-")
+      let selected_currency = _price[0]
+      let url = new URL(window.location.href);
+      let min_price = url.searchParams.get("min-price") || "";
+      let max_price = url.searchParams.get("max-price") || "";
+      let min_val;
+      let max_val;
+      if(_price.length > 2 || !min_price && !max_price){
+        min_val = _price[1] !== "0" ? _price[1] : ""
+        max_val = _price[2] !== "0" ? _price[2] : ""
+      }else{
+        min_val = min_price
+        max_val = max_price
+      }
+      if(min_val){
+        params["min-price"] = min_val
+      }
+
+      if(max_val){
+        params["max-price"] = max_val
+      }
+
+      if(selected_currency && min_val || max_val){
+        params.currency = selected_currency
+      }
+    }
+
+
+    must_get_next_page = false;
+    $('#propiedades').remove();
+    $("#loading").show();
+    $('.pagination').css('float', 'right');
+    $('.pagination').css('width', '79%');
+
+    var order_by_selected = $('#order_by_select_tag').val()
+    params.o = order_by_selected
+    window.location = tfwBuildSearchUrl("/Buscar", params)
+}
+
+// $(".tipodeFiltro").click(function(){
+//   console.log(this)
+// })
+
+function close_filters(){
+    document.getElementById('footerB-box').style.display = 'block'
+    document.getElementById('propiedades').classList.remove('m-hide')
+    document.getElementById('map-canvas-sticky-wrapper').style.display = map_display   
+    document.getElementById('contFiltro').classList.remove('show-filters')
+    document.getElementById('contFiltro').classList.add('mobile-width-collapsed')
+}
+
+
+$(document).ready(function(){
+  $(".filtro-titulo").click(function() {
+    var next_item = $(this).next()
+    $(this).next().toggleClass("collapsible")
+    if ($(this).find("i").hasClass("fa-angle-down")) {
+      $(this).find("i").removeClass("fa-angle-down").addClass("fa-angle-up")
+    } else {
+      $(this).find("i").removeClass("fa-angle-up").addClass("fa-angle-down")
+    }
+    if ($(this).next().hasClass("collapsible")) {
+      $(this).next().slideToggle();
+    } else {
+      $(this).next().slideToggle();
+    }
+  })
+
+  let video_container_elem = document.getElementById('video-container')
+  let lateral_menu = document.getElementById('header_box')
+  if(video_container_elem != null && lateral_menu != null){
+    document.getElementById('contFiltro').style.top= "-100px"
+  }
+
+  document.getElementById('openFiltersBtn').addEventListener('click', function(){
+    map_display = window.getComputedStyle(document.getElementById('map-canvas-sticky-wrapper')).display;
+    document.getElementById('contFiltro').classList.remove("mobile-width-collapsed")
+    document.getElementById('contFiltro').classList.add('show-filters')
+    document.getElementById('footerB-box').style.display = 'none'
+    document.getElementById('propiedades').classList.add('m-hide')
+    document.getElementById('map-canvas-sticky-wrapper').style.display = 'none'   
+
+    startFiltersSet = new Set(Array.from(document.querySelectorAll('.filtroActivo')).map(el => el.id))
+  })
+  
+})
+</script>
+
+  <div class="tipodeFiltro" style="color: #000000 !important;">
+    <div id="results-price-filter">
+      <div class="filtro-titulo">
+              <div class="filtro-nombre" style="color: #000000 !important;">Precios</div><i class='fa fa-angle-up' aria-hidden="true"></i>
+            </div>
+              <div class="collapsible">
+                
+                <div id="price-filter-currencies">
+                  <label>
+                      <input checked type="radio" name="currency" value="USD" data-currency-text="USD">
+                        <span class="currency-radio-check-container">
+                          <span class="currency-radio-check detalleColor"></span>
+                        </span>
+                        <span class="filter-currency-text">USD</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="currency" value="ARS" data-currency-text="$">
+                        <span class="currency-radio-check-container">
+                          <span class="currency-radio-check detalleColor"></span>
+                        </span>
+                        <span class="filter-currency-text">ARS</span>
+                    </label>
+                </div>  
+                
+                <div id="min-max-price-container">
+                    <input placeholder="Desde USD" type="number" name="min-price" id="filter-min-price" min="0" value="" step="1000" onkeypress="return event.charCode >= 48 && event.charCode <= 57">
+                    <input placeholder="Hasta USD" type="number" name="max-price" id="filter-max-price" min="0" value="" step="1000" onkeypress="return event.charCode >= 48 && event.charCode <= 57">
+                </div>
+                <button class="detalleColor" id="add_price_filter" onclick="add_price_filter()">Aplicar</button>
+              </div>
+          </div>
+  </div>
+
+
+<div class="tipodeFiltro" style="color: #000000 !important;">
+  <div class="filtro-titulo">
+    <div class="filtro-nombre" style="color: #000000 !important;">Apto crédito</div><i class='fa fa-angle-down' aria-hidden="true"></i>
+  </div>
+  <ul class="collapsible" style="display:none">
+    <li onClick="add_credit_eligible_filter(0, 'No especificado');"><a href="#" style="color: #000000 !important; opacity:0.8">No especificado</a></li>
+    <li onClick="add_credit_eligible_filter(1, 'Apto crédito');"><a href="#" style="color: #000000 !important; opacity:0.8">Apto crédito</a></li>
+    <li onClick="add_credit_eligible_filter(2, 'No apto crédito');"><a href="#" style="color: #000000 !important; opacity:0.8">No apto crédito</a></li>
+  </ul>
+  </div>
+
+<!-- tipodeFiltro -->
+
+    
+		<div class="tipodeFiltro">
+    <div class="filtro-titulo" style="color: #000000 !important;">
+      <div class="filtro-nombre">Tipo de Propiedad</div><i class='fa fa-angle-up' aria-hidden="true"></i>
+      </div>
+			<ul class="collapsible" style="color: #000000 !important;">
+        
+          <li onClick="add_pt_filter(2, 'Departamento')"><a href="#" style="color: #000000 !important; opacity:0.8">Departamento (18)</a></li>
+        
+          <li onClick="add_pt_filter(7, 'Local')"><a href="#" style="color: #000000 !important; opacity:0.8">Local (5)</a></li>
+        
+          <li onClick="add_pt_filter(10, 'Cochera')"><a href="#" style="color: #000000 !important; opacity:0.8">Cochera (4)</a></li>
+        
+          <li onClick="add_pt_filter(3, 'Casa')"><a href="#" style="color: #000000 !important; opacity:0.8">Casa (4)</a></li>
+        
+          <li onClick="add_pt_filter(5, 'Oficina')"><a href="#" style="color: #000000 !important; opacity:0.8">Oficina (1)</a></li>
+        
+			</ul>
+		</div>
+    
+
+
+    
+        <div class="tipodeFiltro" id="barrios_content">
+          <div class="filtro-titulo" style="color: #000000 !important;">
+          <div class="filtro-nombre">Ubicación</div><i class='fa fa-angle-down' aria-hidden="true"></i>
+          </div>
+            <ul class="collapsible" style="display:none" id="barrio_ul">
+            </ul>
+        </div>
+    
+
+
+    
+        <div class="tipodeFiltro">
+        <div class="filtro-titulo" style="color: #000000 !important;">
+        <div class="filtro-nombre">Cantidad de Ambientes</div><i class='fa fa-angle-down' aria-hidden="true"></i>
+        </div>
+        <ul class="collapsible" style="display:none">
+        
+        
+            <li onClick="add_room_filter(1);"><a href="#" style="color: #000000 !important; opacity:0.8">1 Monoambiente (3)</a></li>
+            
+        
+        
+            <li onClick="add_room_filter(2);"><a href="#" style="color: #000000 !important; opacity:0.8">2 Ambientes (9)</a></li>
+            
+        
+        
+            <li onClick="add_room_filter(3);"><a href="#" style="color: #000000 !important; opacity:0.8">3 Ambientes (5)</a></li>
+            
+        
+        
+            <li onClick="add_room_filter(4);"><a href="#" style="color: #000000 !important; opacity:0.8">4 Ambientes (6)</a></li>
+            
+        
+        
+            <li onClick="add_room_filter(5);"><a href="#" style="color: #000000 !important; opacity:0.8">5 Ambientes (1)</a></li>
+            
+        
+        
+            <li onClick="add_room_filter(6);"><a href="#" style="color: #000000 !important; opacity:0.8">6+ Ambientes (1)</a></li>
+            
+        
+        </ul>
+        </div>
+    
+
+
+    
+      <div class="tipodeFiltro">
+        <div class="filtro-titulo" style="color: #000000 !important;">
+              <div class="filtro-nombre">Dormitorios</div><i class='fa fa-angle-down' aria-hidden="true"></i>
+        </div>
+              <ul class="collapsible" style="display:none">
+      
+          <li onClick="add_suite_filter(1);"><a href="#" style="color: #000000 !important; opacity:0.8">1 Dormitorio (11)</a></li>
+      
+          <li onClick="add_suite_filter(2);"><a href="#" style="color: #000000 !important; opacity:0.8">2 Dormitorio (10)</a></li>
+      
+          <li onClick="add_suite_filter(3);"><a href="#" style="color: #000000 !important; opacity:0.8">3 Dormitorio (1)</a></li>
+      
+              </ul>
+      </div>
+    
+
+
+    
+    <div class="tipodeFiltro">
+      <div class="filtro-titulo" style="color: #000000 !important;">
+        <div class="filtro-nombre">Antigüedad</div><i class='fa fa-angle-down' aria-hidden="true"></i>
+      </div>
+        <ul class="collapsible" style="display:none">
+            
+                
+                
+                    <li onClick="add_age_filter('0', 'A Estrenar');"><a href="#" style="color: #000000 !important; opacity:0.8">A Estrenar (12)</a></li>
+                
+                
+                
+            
+                
+                
+                
+                
+                    <li onClick="add_age_filter('5', '5 Años');"><a href="#" style="color: #000000 !important; opacity:0.8">5 Años (1)</a></li>
+                
+            
+                
+                
+                
+                
+                    <li onClick="add_age_filter('10', '10 Años');"><a href="#" style="color: #000000 !important; opacity:0.8">10 Años (3)</a></li>
+                
+            
+                
+                
+                
+                
+                    <li onClick="add_age_filter('15', '15 Años');"><a href="#" style="color: #000000 !important; opacity:0.8">15 Años (3)</a></li>
+                
+            
+                
+                
+                
+                
+                    <li onClick="add_age_filter('19', '19 Años');"><a href="#" style="color: #000000 !important; opacity:0.8">19 Años (1)</a></li>
+                
+            
+                
+                
+                
+                
+                    <li onClick="add_age_filter('20', '20 Años');"><a href="#" style="color: #000000 !important; opacity:0.8">20 Años (2)</a></li>
+                
+            
+                
+                
+                
+                
+                    <li onClick="add_age_filter('22', '22 Años');"><a href="#" style="color: #000000 !important; opacity:0.8">22 Años (1)</a></li>
+                
+            
+                
+                
+                
+                
+                    <li onClick="add_age_filter('25', '25 Años');"><a href="#" style="color: #000000 !important; opacity:0.8">25 Años (2)</a></li>
+                
+            
+                
+                
+                
+                
+                    <li onClick="add_age_filter('30', '30 Años');"><a href="#" style="color: #000000 !important; opacity:0.8">30 Años (2)</a></li>
+                
+            
+                
+                
+                
+                
+                    <li onClick="add_age_filter('40', '40 Años');"><a href="#" style="color: #000000 !important; opacity:0.8">40 Años (4)</a></li>
+                
+            
+                
+                
+                
+                
+                    <li onClick="add_age_filter('50', '50 Años');"><a href="#" style="color: #000000 !important; opacity:0.8">50 Años (1)</a></li>
+                
+            
+        </ul>
+    </div>
+    
+
+
+  
+    <div class="tipodeFiltro">
+    <div class="filtro-titulo" style="color: #000000 !important;">
+    <div class="filtro-nombre">Superficie Cubierta</div><i class='fa fa-angle-down' aria-hidden="true"></i> </div>
+    <ul class="collapsible" style="display:none">
+    
+        <li onClick="add_roofed_surface_filter(':30', 'Hasta 30m²');"><a href="#" style="color: #000000 !important; opacity:0.8">Hasta 30m² (11)</a></li>
+    
+        <li onClick="add_roofed_surface_filter('30:50', 'Desde 30m² hasta 50m²');"><a href="#" style="color: #000000 !important; opacity:0.8">Desde 30m² hasta 50m² (9)</a></li>
+    
+        <li onClick="add_roofed_surface_filter('50:70', 'Desde 50m² hasta 70m²');"><a href="#" style="color: #000000 !important; opacity:0.8">Desde 50m² hasta 70m² (6)</a></li>
+    
+        <li onClick="add_roofed_surface_filter('70:90', 'Desde 70m² hasta 90m²');"><a href="#" style="color: #000000 !important; opacity:0.8">Desde 70m² hasta 90m² (3)</a></li>
+    
+        <li onClick="add_roofed_surface_filter('120:150', 'Desde 120m² hasta 150m²');"><a href="#" style="color: #000000 !important; opacity:0.8">Desde 120m² hasta 150m² (1)</a></li>
+    
+        <li onClick="add_roofed_surface_filter('150:180', 'Desde 150m² hasta 180m²');"><a href="#" style="color: #000000 !important; opacity:0.8">Desde 150m² hasta 180m² (1)</a></li>
+    
+        <li onClick="add_roofed_surface_filter('480:700', 'Desde 480m² hasta 700m²');"><a href="#" style="color: #000000 !important; opacity:0.8">Desde 480m² hasta 700m² (1)</a></li>
+    
+    </ul>
+    </div>
+  
+
+
+  
+
+
+  
+
+
+    
+      <div class="tipodeFiltro">
+        <div class="filtro-titulo" style="color: #000000 !important;">
+              <div class="filtro-nombre">Superficies</div><i class='fa fa-angle-down' aria-hidden="true"></i>
+        </div>
+              <ul class="collapsible" style="display:none">
+      
+          <li onClick="add_surface_filter(':30', 'Hasta 30m²');"><a href="#" style="color: #000000 !important; opacity:0.8">Hasta 30m² (30)</a></li>
+      
+          <li onClick="add_surface_filter('480:700', 'Desde 480m² hasta 700m²');"><a href="#" style="color: #000000 !important; opacity:0.8">Desde 480m² hasta 700m² (2)</a></li>
+      
+      </ul>
+      </div>
+    
+
+
+    
+        <div class="tipodeFiltro">
+          <div class="filtro-titulo" style="color: #000000 !important;">
+                <div class="filtro-nombre">Superficie Total</div><i class='fa fa-angle-down' aria-hidden="true"></i>
+          </div>
+                <ul class="collapsible" style="display:none">
+        
+            <li onClick="add_total_surface_filter(':30', 'Hasta 30m²');"><a href="#" style="color: #000000 !important; opacity:0.8">Hasta 30m² (7)</a></li>
+        
+            <li onClick="add_total_surface_filter('30:50', 'Desde 30m² hasta 50m²');"><a href="#" style="color: #000000 !important; opacity:0.8">Desde 30m² hasta 50m² (11)</a></li>
+        
+            <li onClick="add_total_surface_filter('50:70', 'Desde 50m² hasta 70m²');"><a href="#" style="color: #000000 !important; opacity:0.8">Desde 50m² hasta 70m² (7)</a></li>
+        
+            <li onClick="add_total_surface_filter('70:90', 'Desde 70m² hasta 90m²');"><a href="#" style="color: #000000 !important; opacity:0.8">Desde 70m² hasta 90m² (3)</a></li>
+        
+            <li onClick="add_total_surface_filter('90:120', 'Desde 90m² hasta 120m²');"><a href="#" style="color: #000000 !important; opacity:0.8">Desde 90m² hasta 120m² (1)</a></li>
+        
+            <li onClick="add_total_surface_filter('120:150', 'Desde 120m² hasta 150m²');"><a href="#" style="color: #000000 !important; opacity:0.8">Desde 120m² hasta 150m² (1)</a></li>
+        
+            <li onClick="add_total_surface_filter('180:240', 'Desde 180m² hasta 240m²');"><a href="#" style="color: #000000 !important; opacity:0.8">Desde 180m² hasta 240m² (1)</a></li>
+        
+            <li onClick="add_total_surface_filter('480:700', 'Desde 480m² hasta 700m²');"><a href="#" style="color: #000000 !important; opacity:0.8">Desde 480m² hasta 700m² (1)</a></li>
+        
+        </ul>
+        </div>
+    
+
+
+  
+    <div class="tipodeFiltro" id="tags_content">
+      <div class="filtro-titulo" style="color: #000000 !important;">
+        <div class="filtro-nombre">Características</div><i class='fa fa-angle-down' aria-hidden="true"></i>
+      </div>
+      <ul class="collapsible" style="display:none">
+                
+                    
+                    <li onClick="add_tag_filter('1', 'Agua Corriente');"><a href="#" style="color: #000000 !important; opacity:0.8">Agua Corriente (25)</a></li>
+                    
+                
+                    
+                    <li onClick="add_tag_filter('2', 'Cloaca');"><a href="#" style="color: #000000 !important; opacity:0.8">Cloaca (23)</a></li>
+                    
+                
+                    
+                    <li onClick="add_tag_filter('3', 'Gas Natural');"><a href="#" style="color: #000000 !important; opacity:0.8">Gas Natural (17)</a></li>
+                    
+                
+                    
+                    <li onClick="add_tag_filter('4', 'Internet');"><a href="#" style="color: #000000 !important; opacity:0.8">Internet (11)</a></li>
+                    
+                
+                    
+                    <li onClick="add_tag_filter('5', 'Electricidad');"><a href="#" style="color: #000000 !important; opacity:0.8">Electricidad (24)</a></li>
+                    
+                
+                    
+                    <li onClick="add_tag_filter('6', 'Pavimento');"><a href="#" style="color: #000000 !important; opacity:0.8">Pavimento (20)</a></li>
+                    
+                
+                    
+                    <li onClick="add_tag_filter('7', 'Teléfono');"><a href="#" style="color: #000000 !important; opacity:0.8">Teléfono (4)</a></li>
+                    
+                
+                    
+                    <li onClick="add_tag_filter('8', 'Cable');"><a href="#" style="color: #000000 !important; opacity:0.8">Cable (10)</a></li>
+                    
+                
+                    
+                
+                    
+                
+                    
+                
+                    
+                
+                    
+                
+                    
+                
+                    
+                    <li onClick="add_tag_filter('28', 'Aire Acondicionado individual');"><a href="#" style="color: #000000 !important; opacity:0.8">Aire Acondicionado individual (5)</a></li>
+                    
+                
+                    
+                    <li onClick="add_tag_filter('29', 'Alarma');"><a href="#" style="color: #000000 !important; opacity:0.8">Alarma (2)</a></li>
+                    
+                
+                    
+                    <li onClick="add_tag_filter('31', 'Calefacción');"><a href="#" style="color: #000000 !important; opacity:0.8">Calefacción (1)</a></li>
+                    
+                
+                    
+                    <li onClick="add_tag_filter('35', 'Parrilla');"><a href="#" style="color: #000000 !important; opacity:0.8">Parrilla (2)</a></li>
+                    
+                
+                    
+                    <li onClick="add_tag_filter('40', 'Solarium');"><a href="#" style="color: #000000 !important; opacity:0.8">Solarium (1)</a></li>
+                    
+                
+                    
+                    <li onClick="add_tag_filter('42', 'Seguridad');"><a href="#" style="color: #000000 !important; opacity:0.8">Seguridad (1)</a></li>
+                    
+                
+                    
+                    <li onClick="add_tag_filter('51', 'Pileta');"><a href="#" style="color: #000000 !important; opacity:0.8">Pileta (2)</a></li>
+                    
+                
+                    
+                    <li onClick="add_tag_filter('86', 'Carpintería de aluminio');"><a href="#" style="color: #000000 !important; opacity:0.8">Carpintería de aluminio (4)</a></li>
+                    
+                
+                    
+                    <li onClick="add_tag_filter('203', 'Preinstalación de aire acondicionado');"><a href="#" style="color: #000000 !important; opacity:0.8">Preinstalación de aire acondicionado (4)</a></li>
+                    
+                
+                    
+                    <li onClick="add_tag_filter('1390', 'Luminoso');"><a href="#" style="color: #000000 !important; opacity:0.8">Luminoso (5)</a></li>
+                    
+                
+                    
+                    <li onClick="add_tag_filter('1443', 'Agua Potable');"><a href="#" style="color: #000000 !important; opacity:0.8">Agua Potable (8)</a></li>
+                    
+                
+                    
+                    <li onClick="add_tag_filter('1456', 'Laguna interior');"><a href="#" style="color: #000000 !important; opacity:0.8">Laguna interior (1)</a></li>
+                    
+                
+                    
+                    <li onClick="add_tag_filter('1505', 'Laundry');"><a href="#" style="color: #000000 !important; opacity:0.8">Laundry (1)</a></li>
+                    
+                
+                    
+                    <li onClick="add_tag_filter('1507', 'Wifi');"><a href="#" style="color: #000000 !important; opacity:0.8">Wifi (2)</a></li>
+                    
+                
+                    
+                    <li onClick="add_tag_filter('1513', 'Calefacción por aire');"><a href="#" style="color: #000000 !important; opacity:0.8">Calefacción por aire (2)</a></li>
+                    
+                
+                    
+                
+                    
+                    <li onClick="add_tag_filter('1530', 'Calefón');"><a href="#" style="color: #000000 !important; opacity:0.8">Calefón (1)</a></li>
+                    
+                
+                    
+                    <li onClick="add_tag_filter('1533', 'aire acondicionado central');"><a href="#" style="color: #000000 !important; opacity:0.8">aire acondicionado central (1)</a></li>
+                    
+                
+                    
+                    <li onClick="add_tag_filter('1544', 'Cochera fija');"><a href="#" style="color: #000000 !important; opacity:0.8">Cochera fija (1)</a></li>
+                    
+                
+                    
+                    <li onClick="add_tag_filter('1547', 'Ascensor');"><a href="#" style="color: #000000 !important; opacity:0.8">Ascensor (2)</a></li>
+                    
+                
+                    
+                    <li onClick="add_tag_filter('1573', 'Alumbrado público');"><a href="#" style="color: #000000 !important; opacity:0.8">Alumbrado público (5)</a></li>
+                    
+                
+                    
+                
+                    
+                    <li onClick="add_tag_filter('1633', 'TV Cable en el edificio');"><a href="#" style="color: #000000 !important; opacity:0.8">TV Cable en el edificio (1)</a></li>
+                    
+                
+                    
+                    <li onClick="add_tag_filter('1656', 'Condominio');"><a href="#" style="color: #000000 !important; opacity:0.8">Condominio (2)</a></li>
+                    
+                
+                    
+                    <li onClick="add_tag_filter('1695', 'calefacción por aire');"><a href="#" style="color: #000000 !important; opacity:0.8">calefacción por aire (2)</a></li>
+                    
+                
+                    
+                    <li onClick="add_tag_filter('1799', 'Barrio privado');"><a href="#" style="color: #000000 !important; opacity:0.8">Barrio privado (1)</a></li>
+                    
+                
+                    
+                
+                
+      </ul>
+    </div>
+  
+
+
+
+	</div>
+</div>
+
+        <div id="map-canvas" class="mapabusqueda" style="display:none;height:600px;"></div>
+        <ul id="propiedades" class="resultados-list">
+
+
+       <li prop-id="12422348">
+              <a href="/p/12422348-Casa-en-Alquiler-en-Mayoraz-Pasaje-Iturri-2708">
+                <div class="prop-img">
+                
+                <div class="detalleColor resultadosB-favoritaSi animated bounceIn star-12422348" ><i class="fa fa-star" ></i></div>
+                <div class="resultadosB-favoritaNo animated fadeInUp"><i class="fa fa-star-o"></i></div>
+                <div class="prop-data"><div>70 m²</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/suptotalconst.6dc67aaa9732.png"></div><div class="prop-data2"><div>2</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/dormitorios.37b1923375d9.png"></div>
+              	<div class="prop-img-bg animated fadeIn "><div class="ver-ficha-box animated fadeInUp">MÁS DETALLES</div></div><img class="dest-img" src="https://static.tokkobroker.com/pictures/12422348_90738774960846353046918591079878000353592462091471907137655987062240554396301.jpg" alt="Foto Casa en Alquiler en Mayoraz, Santa Fe Pasaje Iturri 2708" title="Foto Casa en Alquiler en Mayoraz, Santa Fe Pasaje Iturri 2708"/></div>
+
+                <div class="prop-desc">
+                    <div class="prop-desc-tipo-ub">Casa en Alquiler   en Mayoraz, Santa Fe</div>
+                    <div class="prop-desc-dir">Pasaje Iturri 2708</div>
+                </div>
+</a>
+				<div class="prop-valor-nro" style="cursor:pointer" onClick="star_unstar_prop(12422348)">          
+            $790.000
+          <div class='codref detalleColorText'>RHO12422348</div>
+          <div class="detalleColor resultadosB-interesa animated fadeInUp">
+            <i class="fa fa-star"></i> +/- Favorito
+          </div>
+        </div>
+            </li>
+  
+       <li prop-id="4828025">
+              <a href="/p/4828025-Cochera-en-Alquiler-en-Centro-Salta-2543---cochera-2">
+                <div class="prop-img">
+                
+                <div class="detalleColor resultadosB-favoritaSi animated bounceIn star-4828025" ><i class="fa fa-star" ></i></div>
+                <div class="resultadosB-favoritaNo animated fadeInUp"><i class="fa fa-star-o"></i></div>
+                <div class="prop-data"><div>0 m²</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/supcubierta.5c8efabba174.png"></div><div class="prop-data2"><div>$ -</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/expensas.15322d0bc5f3.png"></div>
+              	<div class="prop-img-bg animated fadeIn "><div class="ver-ficha-box animated fadeInUp">MÁS DETALLES</div></div><img class="dest-img" src="https://static.tokkobroker.com/tfw/img/sin-imagen.a699a3d29152.jpg" alt="Foto Cochera en Alquiler en Centro, Santa Fe Salta 2543 - cochera 2" title="Foto Cochera en Alquiler en Centro, Santa Fe Salta 2543 - cochera 2"/></div>
+
+                <div class="prop-desc">
+                    <div class="prop-desc-tipo-ub">Cochera en Alquiler   en Centro, Santa Fe</div>
+                    <div class="prop-desc-dir">Salta 2543 - cochera 2</div>
+                </div>
+</a>
+				<div class="prop-valor-nro" style="cursor:pointer" onClick="star_unstar_prop(4828025)">          
+            $85.000
+          <div class='codref detalleColorText'>RGA4828025</div>
+          <div class="detalleColor resultadosB-interesa animated fadeInUp">
+            <i class="fa fa-star"></i> +/- Favorito
+          </div>
+        </div>
+            </li>
+  
+       <li prop-id="14798108">
+              <a href="/p/14798108-Departamento-en-Alquiler-en-Candioti-Sur-GUEMES-3308-Piso-4-Departamento-B">
+                <div class="prop-img">
+                
+                <div class="detalleColor resultadosB-favoritaSi animated bounceIn star-14798108" ><i class="fa fa-star" ></i></div>
+                <div class="resultadosB-favoritaNo animated fadeInUp"><i class="fa fa-star-o"></i></div>
+                <div class="prop-data"><div>48 m²</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/suptotalconst.6dc67aaa9732.png"></div><div class="prop-data2"><div>2</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/ambientes.293a107dbbca.png"></div>
+              	<div class="prop-img-bg animated fadeIn "><div class="ver-ficha-box animated fadeInUp">MÁS DETALLES</div></div><img class="dest-img" src="https://static.tokkobroker.com/pictures/14798108_35668927741224373987402734361546395760879009958801564819844164241437606602665.jpg" alt="Foto Departamento en Alquiler en Candioti Sur, Santa Fe GUEMES 3308 Piso 4 Departamento B" title="Foto Departamento en Alquiler en Candioti Sur, Santa Fe GUEMES 3308 Piso 4 Departamento B"/></div>
+
+                <div class="prop-desc">
+                    <div class="prop-desc-tipo-ub">Departamento en Alquiler   en Candioti Sur, Santa Fe</div>
+                    <div class="prop-desc-dir">GUEMES 3308 Piso 4 Departamento B</div>
+                </div>
+</a>
+				<div class="prop-valor-nro" style="cursor:pointer" onClick="star_unstar_prop(14798108)">          
+            $630.000
+          <div class='codref detalleColorText'>RAP14798108</div>
+          <div class="detalleColor resultadosB-interesa animated fadeInUp">
+            <i class="fa fa-star"></i> +/- Favorito
+          </div>
+        </div>
+            </li>
+  
+       <li prop-id="5812699">
+              <a href="/p/5812699-Departamento-en-Alquiler-en-Sur-Avenida-Gobernador-Freyre--1751-3to">
+                <div class="prop-img">
+                
+                <div class="detalleColor resultadosB-favoritaSi animated bounceIn star-5812699" ><i class="fa fa-star" ></i></div>
+                <div class="resultadosB-favoritaNo animated fadeInUp"><i class="fa fa-star-o"></i></div>
+                <div class="prop-data"><div>64.90 m²</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/suptotalconst.6dc67aaa9732.png"></div><div class="prop-data2"><div>4</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/ambientes.293a107dbbca.png"></div>
+              	<div class="prop-img-bg animated fadeIn "><div class="ver-ficha-box animated fadeInUp">MÁS DETALLES</div></div><img class="dest-img" src="https://static.tokkobroker.com/pictures/5812699_79349924082776513866070515344927152055390681436293735689285766809489806631106.jpg" alt="Foto Departamento en Alquiler en Sur, Santa Fe Avenida Gobernador Freyre  1751 3to" title="Foto Departamento en Alquiler en Sur, Santa Fe Avenida Gobernador Freyre  1751 3to"/></div>
+
+                <div class="prop-desc">
+                    <div class="prop-desc-tipo-ub">Departamento en Alquiler   en Sur, Santa Fe</div>
+                    <div class="prop-desc-dir">Avenida Gobernador Freyre  1751 3to</div>
+                </div>
+</a>
+				<div class="prop-valor-nro" style="cursor:pointer" onClick="star_unstar_prop(5812699)">          
+            $720.000
+          <div class='codref detalleColorText'>RAP5812699</div>
+          <div class="detalleColor resultadosB-interesa animated fadeInUp">
+            <i class="fa fa-star"></i> +/- Favorito
+          </div>
+        </div>
+            </li>
+  
+       <li prop-id="5620636">
+              <a href="/p/5620636-Casa-en-Alquiler-en-Ubajay-Teófilo-Madrejón---Ruta-Prov.-1-km-9,5---Lote-12---Unidad-1---">
+                <div class="prop-img">
+                
+                <div class="detalleColor resultadosB-favoritaSi animated bounceIn star-5620636" ><i class="fa fa-star" ></i></div>
+                <div class="resultadosB-favoritaNo animated fadeInUp"><i class="fa fa-star-o"></i></div>
+                <div class="prop-data"><div>107 m²</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/suptotalconst.6dc67aaa9732.png"></div><div class="prop-data2"><div>2</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/dormitorios.37b1923375d9.png"></div>
+              	<div class="prop-img-bg animated fadeIn "><div class="ver-ficha-box animated fadeInUp">MÁS DETALLES</div></div><img class="dest-img" src="https://static.tokkobroker.com/pictures/5620636_20685354009055632627557602178033371293507609377901291720963754098778027134067.jpg" alt="Foto Casa en Alquiler en Ubajay, San Jose Del Rincon Teófilo Madrejón - Ruta Prov. 1 km 9,5 - Lote 12 - Unidad 1   " title="Foto Casa en Alquiler en Ubajay, San Jose Del Rincon Teófilo Madrejón - Ruta Prov. 1 km 9,5 - Lote 12 - Unidad 1   "/></div>
+
+                <div class="prop-desc">
+                    <div class="prop-desc-tipo-ub">Casa en Alquiler   en Ubajay, San Jose Del Rincon</div>
+                    <div class="prop-desc-dir">Teófilo Madrejón - Ruta Prov. 1 km 9,5 - Lote 12 - Unidad 1   </div>
+                </div>
+</a>
+				<div class="prop-valor-nro" style="cursor:pointer" onClick="star_unstar_prop(5620636)">          
+            $950.000
+          <div class='codref detalleColorText'>RHO5620636</div>
+          <div class="detalleColor resultadosB-interesa animated fadeInUp">
+            <i class="fa fa-star"></i> +/- Favorito
+          </div>
+        </div>
+            </li>
+  
+       <li prop-id="5630896">
+              <a href="/p/5630896-Departamento-en-Alquiler-en-Centro-Francia--2276---Piso-2---Dpto-4">
+                <div class="prop-img">
+                
+                <div class="detalleColor resultadosB-favoritaSi animated bounceIn star-5630896" ><i class="fa fa-star" ></i></div>
+                <div class="resultadosB-favoritaNo animated fadeInUp"><i class="fa fa-star-o"></i></div>
+                <div class="prop-data"><div>45 m²</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/suptotalconst.6dc67aaa9732.png"></div><div class="prop-data2"><div>2</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/ambientes.293a107dbbca.png"></div>
+              	<div class="prop-img-bg animated fadeIn "><div class="ver-ficha-box animated fadeInUp">MÁS DETALLES</div></div><img class="dest-img" src="https://static.tokkobroker.com/pictures/113140144436621832171003827403309108999076007718928652679861774651312776001464.jpg" alt="Foto Departamento en Alquiler en Centro, Santa Fe Francia  2276 - Piso 2 - Dpto 4" title="Foto Departamento en Alquiler en Centro, Santa Fe Francia  2276 - Piso 2 - Dpto 4"/></div>
+
+                <div class="prop-desc">
+                    <div class="prop-desc-tipo-ub">Departamento en Alquiler   en Centro, Santa Fe</div>
+                    <div class="prop-desc-dir">Francia  2276 - Piso 2 - Dpto 4</div>
+                </div>
+</a>
+				<div class="prop-valor-nro" style="cursor:pointer" onClick="star_unstar_prop(5630896)">          
+            $560.000
+          <div class='codref detalleColorText'>RAP5630896</div>
+          <div class="detalleColor resultadosB-interesa animated fadeInUp">
+            <i class="fa fa-star"></i> +/- Favorito
+          </div>
+        </div>
+            </li>
+  
+       <li prop-id="3497378">
+              <a href="/p/3497378-Departamento-en-Alquiler-en-Centro-9-de-julio-1990-Piso-2-DPTO--5">
+                <div class="prop-img">
+                
+                <div class="detalleColor resultadosB-favoritaSi animated bounceIn star-3497378" ><i class="fa fa-star" ></i></div>
+                <div class="resultadosB-favoritaNo animated fadeInUp"><i class="fa fa-star-o"></i></div>
+                <div class="prop-data"><div>55 m²</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/suptotalconst.6dc67aaa9732.png"></div><div class="prop-data2"><div>3</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/ambientes.293a107dbbca.png"></div>
+              	<div class="prop-img-bg animated fadeIn "><div class="ver-ficha-box animated fadeInUp">MÁS DETALLES</div></div><img class="dest-img" src="https://static.tokkobroker.com/pictures/43006120446845836016729858806597224107576058782277852193689084235632819702691.jpg" alt="Foto Departamento en Alquiler en Centro, Santa Fe 9 de julio 1990 Piso 2 DPTO  5" title="Foto Departamento en Alquiler en Centro, Santa Fe 9 de julio 1990 Piso 2 DPTO  5"/></div>
+
+                <div class="prop-desc">
+                    <div class="prop-desc-tipo-ub">Departamento en Alquiler   en Centro, Santa Fe</div>
+                    <div class="prop-desc-dir">9 de julio 1990 Piso 2 DPTO  5</div>
+                </div>
+</a>
+				<div class="prop-valor-nro" style="cursor:pointer" onClick="star_unstar_prop(3497378)">          
+            $650.000
+          <div class='codref detalleColorText'>RAP3497378</div>
+          <div class="detalleColor resultadosB-interesa animated fadeInUp">
+            <i class="fa fa-star"></i> +/- Favorito
+          </div>
+        </div>
+            </li>
+  
+       <li prop-id="7676503">
+              <a href="/p/7676503-Departamento-en-Alquiler-en-Centro-Hipolito-Irigoyen-2904-Piso-4">
+                <div class="prop-img">
+                
+                <div class="detalleColor resultadosB-favoritaSi animated bounceIn star-7676503" ><i class="fa fa-star" ></i></div>
+                <div class="resultadosB-favoritaNo animated fadeInUp"><i class="fa fa-star-o"></i></div>
+                <div class="prop-data"><div>65 m²</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/suptotalconst.6dc67aaa9732.png"></div><div class="prop-data2"><div>3</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/ambientes.293a107dbbca.png"></div>
+              	<div class="prop-img-bg animated fadeIn "><div class="ver-ficha-box animated fadeInUp">MÁS DETALLES</div></div><img class="dest-img" src="https://static.tokkobroker.com/pictures/7676503_74408395156978380480416204937803938247787731287089259434608396957052291460042.jpg" alt="Foto Departamento en Alquiler en Centro, Santa Fe Hipolito Irigoyen 2904 Piso 4" title="Foto Departamento en Alquiler en Centro, Santa Fe Hipolito Irigoyen 2904 Piso 4"/></div>
+
+                <div class="prop-desc">
+                    <div class="prop-desc-tipo-ub">Departamento en Alquiler   en Centro, Santa Fe</div>
+                    <div class="prop-desc-dir">Hipolito Irigoyen 2904 Piso 4</div>
+                </div>
+</a>
+				<div class="prop-valor-nro" style="cursor:pointer" onClick="star_unstar_prop(7676503)">          
+            $1.100.000
+          <div class='codref detalleColorText'>RAP7676503</div>
+          <div class="detalleColor resultadosB-interesa animated fadeInUp">
+            <i class="fa fa-star"></i> +/- Favorito
+          </div>
+        </div>
+            </li>
+  
+       <li prop-id="3529504">
+              <a href="/p/3529504-Departamento-en-Alquiler-en-Centro-San-Jerónimo-1963---Piso-7---Dpto.-C">
+                <div class="prop-img">
+                
+                <div class="detalleColor resultadosB-favoritaSi animated bounceIn star-3529504" ><i class="fa fa-star" ></i></div>
+                <div class="resultadosB-favoritaNo animated fadeInUp"><i class="fa fa-star-o"></i></div>
+                <div class="prop-data"><div>65 m²</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/suptotalconst.6dc67aaa9732.png"></div><div class="prop-data2"><div>4</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/ambientes.293a107dbbca.png"></div>
+              	<div class="prop-img-bg animated fadeIn "><div class="ver-ficha-box animated fadeInUp">MÁS DETALLES</div></div><img class="dest-img" src="https://static.tokkobroker.com/pictures/3529504_20948733298191625460826919686328894649820755488426960463422776290342182072027.jpg" alt="Foto Departamento en Alquiler en Centro, Santa Fe San Jerónimo 1963 - Piso 7 - Dpto. C" title="Foto Departamento en Alquiler en Centro, Santa Fe San Jerónimo 1963 - Piso 7 - Dpto. C"/></div>
+
+                <div class="prop-desc">
+                    <div class="prop-desc-tipo-ub">Departamento en Alquiler   en Centro, Santa Fe</div>
+                    <div class="prop-desc-dir">San Jerónimo 1963 - Piso 7 - Dpto. C</div>
+                </div>
+</a>
+				<div class="prop-valor-nro" style="cursor:pointer" onClick="star_unstar_prop(3529504)">          
+            $650.000
+          <div class='codref detalleColorText'>RAP3529504</div>
+          <div class="detalleColor resultadosB-interesa animated fadeInUp">
+            <i class="fa fa-star"></i> +/- Favorito
+          </div>
+        </div>
+            </li>
+  
+       <li prop-id="11466380">
+              <a href="/p/11466380-Departamento-en-Alquiler-en-Roma-Mendoza-3981-Piso-6-Dpto.-4">
+                <div class="prop-img">
+                
+                <div class="detalleColor resultadosB-favoritaSi animated bounceIn star-11466380" ><i class="fa fa-star" ></i></div>
+                <div class="resultadosB-favoritaNo animated fadeInUp"><i class="fa fa-star-o"></i></div>
+                <div class="prop-data"><div>64.63 m²</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/suptotalconst.6dc67aaa9732.png"></div><div class="prop-data2"><div>4</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/ambientes.293a107dbbca.png"></div>
+              	<div class="prop-img-bg animated fadeIn "><div class="ver-ficha-box animated fadeInUp">MÁS DETALLES</div></div><img class="dest-img" src="https://static.tokkobroker.com/pictures/11466380_7696417836847716905297479953230828187671618737757527228962410217054541326241.jpg" alt="Foto Departamento en Alquiler en Roma, Santa Fe Mendoza 3981 Piso 6 Dpto. 4" title="Foto Departamento en Alquiler en Roma, Santa Fe Mendoza 3981 Piso 6 Dpto. 4"/></div>
+
+                <div class="prop-desc">
+                    <div class="prop-desc-tipo-ub">Departamento en Alquiler   en Roma, Santa Fe</div>
+                    <div class="prop-desc-dir">Mendoza 3981 Piso 6 Dpto. 4</div>
+                </div>
+</a>
+				<div class="prop-valor-nro" style="cursor:pointer" onClick="star_unstar_prop(11466380)">          
+            $700.000
+          <div class='codref detalleColorText'>RAP11466380</div>
+          <div class="detalleColor resultadosB-interesa animated fadeInUp">
+            <i class="fa fa-star"></i> +/- Favorito
+          </div>
+        </div>
+            </li>
+  
+       <li prop-id="6311410">
+              <a href="/p/6311410-Departamento-en-Alquiler-en-Centro-Saavedra--2217---P.B.-----Dpto-1">
+                <div class="prop-img">
+                
+                <div class="detalleColor resultadosB-favoritaSi animated bounceIn star-6311410" ><i class="fa fa-star" ></i></div>
+                <div class="resultadosB-favoritaNo animated fadeInUp"><i class="fa fa-star-o"></i></div>
+                <div class="prop-data"><div>38 m²</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/suptotalconst.6dc67aaa9732.png"></div><div class="prop-data2"><div>2</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/ambientes.293a107dbbca.png"></div>
+              	<div class="prop-img-bg animated fadeIn "><div class="ver-ficha-box animated fadeInUp">MÁS DETALLES</div></div><img class="dest-img" src="https://static.tokkobroker.com/pictures/6311410_16686233191488675964203379601460730974590338920234436273599058424417503288023.jpg" alt="Foto Departamento en Alquiler en Centro, Santa Fe Saavedra  2217 - P.B.  -  Dpto 1" title="Foto Departamento en Alquiler en Centro, Santa Fe Saavedra  2217 - P.B.  -  Dpto 1"/></div>
+
+                <div class="prop-desc">
+                    <div class="prop-desc-tipo-ub">Departamento en Alquiler   en Centro, Santa Fe</div>
+                    <div class="prop-desc-dir">Saavedra  2217 - P.B.  -  Dpto 1</div>
+                </div>
+</a>
+				<div class="prop-valor-nro" style="cursor:pointer" onClick="star_unstar_prop(6311410)">          
+            $420.000
+          <div class='codref detalleColorText'>RAP6311410</div>
+          <div class="detalleColor resultadosB-interesa animated fadeInUp">
+            <i class="fa fa-star"></i> +/- Favorito
+          </div>
+        </div>
+            </li>
+  
+       <li prop-id="4954211">
+              <a href="/p/4954211-Local-en-Alquiler-en-Recoleta-25-de-mayo-3607--Planta-Baja">
+                <div class="prop-img">
+                
+                <div class="detalleColor resultadosB-favoritaSi animated bounceIn star-4954211" ><i class="fa fa-star" ></i></div>
+                <div class="resultadosB-favoritaNo animated fadeInUp"><i class="fa fa-star-o"></i></div>
+                <div class="prop-data"><div>73 m²</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/suptotalconst.6dc67aaa9732.png"></div><div class="prop-data2"><div>Frente</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/disposicion.08d661c89399.png"></div>
+              	<div class="prop-img-bg animated fadeIn "><div class="ver-ficha-box animated fadeInUp">MÁS DETALLES</div></div><img class="dest-img" src="https://static.tokkobroker.com/pictures/81875166805777454864686272157676656087440879341523346514087096131771824610321.jpg" alt="Foto Local en Alquiler en Recoleta, Santa Fe 25 de mayo 3607  Planta Baja" title="Foto Local en Alquiler en Recoleta, Santa Fe 25 de mayo 3607  Planta Baja"/></div>
+
+                <div class="prop-desc">
+                    <div class="prop-desc-tipo-ub">Local en Alquiler   en Recoleta, Santa Fe</div>
+                    <div class="prop-desc-dir">25 de mayo 3607  Planta Baja</div>
+                </div>
+</a>
+				<div class="prop-valor-nro" style="cursor:pointer" onClick="star_unstar_prop(4954211)">          
+            $1.500.000
+          <div class='codref detalleColorText'>RAP4954211</div>
+          <div class="detalleColor resultadosB-interesa animated fadeInUp">
+            <i class="fa fa-star"></i> +/- Favorito
+          </div>
+        </div>
+            </li>
+  
+       <li prop-id="6969319">
+              <a href="/p/6969319-Departamento-en-Alquiler-en-Centro-San-Jerónimo-2058---Piso-1---Dpto-2">
+                <div class="prop-img">
+                
+                <div class="detalleColor resultadosB-favoritaSi animated bounceIn star-6969319" ><i class="fa fa-star" ></i></div>
+                <div class="resultadosB-favoritaNo animated fadeInUp"><i class="fa fa-star-o"></i></div>
+                <div class="prop-data"><div>0 m²</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/suptotalconst.6dc67aaa9732.png"></div><div class="prop-data2"><div>2</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/ambientes.293a107dbbca.png"></div>
+              	<div class="prop-img-bg animated fadeIn "><div class="ver-ficha-box animated fadeInUp">MÁS DETALLES</div></div><img class="dest-img" src="https://static.tokkobroker.com/pictures/6969319_76794849055299662212638256925486476018782427823179839427500097223508692049072.jpg" alt="Foto Departamento en Alquiler en Centro, Santa Fe San Jerónimo 2058 - Piso 1 - Dpto 2" title="Foto Departamento en Alquiler en Centro, Santa Fe San Jerónimo 2058 - Piso 1 - Dpto 2"/></div>
+
+                <div class="prop-desc">
+                    <div class="prop-desc-tipo-ub">Departamento en Alquiler   en Centro, Santa Fe</div>
+                    <div class="prop-desc-dir">San Jerónimo 2058 - Piso 1 - Dpto 2</div>
+                </div>
+</a>
+				<div class="prop-valor-nro" style="cursor:pointer" onClick="star_unstar_prop(6969319)">          
+            $400.000
+          <div class='codref detalleColorText'>RAP6969319</div>
+          <div class="detalleColor resultadosB-interesa animated fadeInUp">
+            <i class="fa fa-star"></i> +/- Favorito
+          </div>
+        </div>
+            </li>
+  
+       <li prop-id="2745308">
+              <a href="/p/2745308-Departamento-en-Alquiler-en-Centro-San-Jerónimo-2056-Piso-1-Dpto-1-">
+                <div class="prop-img">
+                
+                <div class="detalleColor resultadosB-favoritaSi animated bounceIn star-2745308" ><i class="fa fa-star" ></i></div>
+                <div class="resultadosB-favoritaNo animated fadeInUp"><i class="fa fa-star-o"></i></div>
+                <div class="prop-data"><div>0 m²</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/suptotalconst.6dc67aaa9732.png"></div><div class="prop-data2"><div>2</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/ambientes.293a107dbbca.png"></div>
+              	<div class="prop-img-bg animated fadeIn "><div class="ver-ficha-box animated fadeInUp">MÁS DETALLES</div></div><img class="dest-img" src="https://static.tokkobroker.com/pictures/27049575230110290015895508064391995542572448789444150194048124524427759381449.jpg" alt="Foto Departamento en Alquiler en Centro, Santa Fe San Jerónimo 2056 Piso 1 Dpto 1 " title="Foto Departamento en Alquiler en Centro, Santa Fe San Jerónimo 2056 Piso 1 Dpto 1 "/></div>
+
+                <div class="prop-desc">
+                    <div class="prop-desc-tipo-ub">Departamento en Alquiler   en Centro, Santa Fe</div>
+                    <div class="prop-desc-dir">San Jerónimo 2056 Piso 1 Dpto 1 </div>
+                </div>
+</a>
+				<div class="prop-valor-nro" style="cursor:pointer" onClick="star_unstar_prop(2745308)">          
+            $400.000
+          <div class='codref detalleColorText'>RAP2745308</div>
+          <div class="detalleColor resultadosB-interesa animated fadeInUp">
+            <i class="fa fa-star"></i> +/- Favorito
+          </div>
+        </div>
+            </li>
+  
+       <li prop-id="6425991">
+              <a href="/p/6425991-Departamento-en-Alquiler-en-María-Selva-San-Martín-4159---P.B">
+                <div class="prop-img">
+                
+                <div class="detalleColor resultadosB-favoritaSi animated bounceIn star-6425991" ><i class="fa fa-star" ></i></div>
+                <div class="resultadosB-favoritaNo animated fadeInUp"><i class="fa fa-star-o"></i></div>
+                <div class="prop-data"><div>49 m²</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/suptotalconst.6dc67aaa9732.png"></div><div class="prop-data2"><div>-</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/ambientes.293a107dbbca.png"></div>
+              	<div class="prop-img-bg animated fadeIn "><div class="ver-ficha-box animated fadeInUp">MÁS DETALLES</div></div><img class="dest-img" src="https://static.tokkobroker.com/pictures/6425991_61436458239063960006803844597501089244405717571780391484267215056641486417195.jpg" alt="Foto Departamento en Alquiler en María Selva, Santa Fe San Martín 4159 - P.B" title="Foto Departamento en Alquiler en María Selva, Santa Fe San Martín 4159 - P.B"/></div>
+
+                <div class="prop-desc">
+                    <div class="prop-desc-tipo-ub">Departamento en Alquiler   en María Selva, Santa Fe</div>
+                    <div class="prop-desc-dir">San Martín 4159 - P.B</div>
+                </div>
+</a>
+				<div class="prop-valor-nro" style="cursor:pointer" onClick="star_unstar_prop(6425991)">          
+            $690.000
+          <div class='codref detalleColorText'>RAP6425991</div>
+          <div class="detalleColor resultadosB-interesa animated fadeInUp">
+            <i class="fa fa-star"></i> +/- Favorito
+          </div>
+        </div>
+            </li>
+  
+       <li prop-id="5967518">
+              <a href="/p/5967518-Casa-en-Alquiler-en-Santo-Tome-J.-MACIA-2693-">
+                <div class="prop-img">
+                
+                <div class="detalleColor resultadosB-favoritaSi animated bounceIn star-5967518" ><i class="fa fa-star" ></i></div>
+                <div class="resultadosB-favoritaNo animated fadeInUp"><i class="fa fa-star-o"></i></div>
+                <div class="prop-data"><div>120 m²</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/suptotalconst.6dc67aaa9732.png"></div><div class="prop-data2"><div>2</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/dormitorios.37b1923375d9.png"></div>
+              	<div class="prop-img-bg animated fadeIn "><div class="ver-ficha-box animated fadeInUp">MÁS DETALLES</div></div><img class="dest-img" src="https://static.tokkobroker.com/pictures/25751710449108020983175729003849889889726141737284975560061137418874729005548.jpg" alt="Foto Casa en Alquiler en Santo Tome, La Capital J. MACIA 2693 " title="Foto Casa en Alquiler en Santo Tome, La Capital J. MACIA 2693 "/></div>
+
+                <div class="prop-desc">
+                    <div class="prop-desc-tipo-ub">Casa en Alquiler   en Santo Tome, La Capital</div>
+                    <div class="prop-desc-dir">J. MACIA 2693 </div>
+                </div>
+</a>
+				<div class="prop-valor-nro" style="cursor:pointer" onClick="star_unstar_prop(5967518)">          
+            $1.200.000
+          <div class='codref detalleColorText'>RHO5967518</div>
+          <div class="detalleColor resultadosB-interesa animated fadeInUp">
+            <i class="fa fa-star"></i> +/- Favorito
+          </div>
+        </div>
+            </li>
+  
+       <li prop-id="14570569">
+              <a href="/p/14570569-Departamento-en-Alquiler-en-Sur-Saavedra-1728---Piso-1---Dpto-2-(B)">
+                <div class="prop-img">
+                
+                <div class="detalleColor resultadosB-favoritaSi animated bounceIn star-14570569" ><i class="fa fa-star" ></i></div>
+                <div class="resultadosB-favoritaNo animated fadeInUp"><i class="fa fa-star-o"></i></div>
+                <div class="prop-data"><div>40 m²</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/suptotalconst.6dc67aaa9732.png"></div><div class="prop-data2"><div>3</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/ambientes.293a107dbbca.png"></div>
+              	<div class="prop-img-bg animated fadeIn "><div class="ver-ficha-box animated fadeInUp">MÁS DETALLES</div></div><img class="dest-img" src="https://static.tokkobroker.com/pictures/14570569_59726281774164004313990871738477241881692174006088747438164387774016582206322.jpg" alt="Foto Departamento en Alquiler en Sur, Santa Fe Saavedra 1728 - Piso 1 - Dpto 2 (B)" title="Foto Departamento en Alquiler en Sur, Santa Fe Saavedra 1728 - Piso 1 - Dpto 2 (B)"/></div>
+
+                <div class="prop-desc">
+                    <div class="prop-desc-tipo-ub">Departamento en Alquiler   en Sur, Santa Fe</div>
+                    <div class="prop-desc-dir">Saavedra 1728 - Piso 1 - Dpto 2 (B)</div>
+                </div>
+</a>
+				<div class="prop-valor-nro" style="cursor:pointer" onClick="star_unstar_prop(14570569)">          
+            $580.000
+          <div class='codref detalleColorText'>RAP14570569</div>
+          <div class="detalleColor resultadosB-interesa animated fadeInUp">
+            <i class="fa fa-star"></i> +/- Favorito
+          </div>
+        </div>
+            </li>
+  
+       <li prop-id="7220736">
+              <a href="/p/7220736-Casa-en-Alquiler-en-Ubajay-Teófilo-Madrejón---Ruta-Prov.-1-km-9,5---Lote-49---U.F.-1">
+                <div class="prop-img">
+                
+                <div class="detalleColor resultadosB-favoritaSi animated bounceIn star-7220736" ><i class="fa fa-star" ></i></div>
+                <div class="resultadosB-favoritaNo animated fadeInUp"><i class="fa fa-star-o"></i></div>
+                <div class="prop-data"><div>78 m²</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/suptotalconst.6dc67aaa9732.png"></div><div class="prop-data2"><div>1</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/dormitorios.37b1923375d9.png"></div>
+              	<div class="prop-img-bg animated fadeIn "><div class="ver-ficha-box animated fadeInUp">MÁS DETALLES</div></div><img class="dest-img" src="https://static.tokkobroker.com/pictures/7220736_32293408095085490714851224627880296146802471188250528169248995969924738899492.jpg" alt="Foto Casa en Alquiler en Ubajay, San Jose Del Rincon Teófilo Madrejón - Ruta Prov. 1 km 9,5 - Lote 49 - U.F. 1" title="Foto Casa en Alquiler en Ubajay, San Jose Del Rincon Teófilo Madrejón - Ruta Prov. 1 km 9,5 - Lote 49 - U.F. 1"/></div>
+
+                <div class="prop-desc">
+                    <div class="prop-desc-tipo-ub">Casa en Alquiler   en Ubajay, San Jose Del Rincon</div>
+                    <div class="prop-desc-dir">Teófilo Madrejón - Ruta Prov. 1 km 9,5 - Lote 49 - U.F. 1</div>
+                </div>
+</a>
+				<div class="prop-valor-nro" style="cursor:pointer" onClick="star_unstar_prop(7220736)">          
+            $750.000
+          <div class='codref detalleColorText'>RPN53087 HO7220736</div>
+          <div class="detalleColor resultadosB-interesa animated fadeInUp">
+            <i class="fa fa-star"></i> +/- Favorito
+          </div>
+        </div>
+            </li>
+  
+       <li prop-id="5689187">
+              <a href="/p/5689187-Local-en-Alquiler-en-Recreo-Sur-Comercial:-Juan-De-Garay--3596--Local">
+                <div class="prop-img">
+                
+                <div class="detalleColor resultadosB-favoritaSi animated bounceIn star-5689187" ><i class="fa fa-star" ></i></div>
+                <div class="resultadosB-favoritaNo animated fadeInUp"><i class="fa fa-star-o"></i></div>
+                <div class="prop-data"><div>25 m²</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/suptotalconst.6dc67aaa9732.png"></div><div class="prop-data2"><div>Frente</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/disposicion.08d661c89399.png"></div>
+              	<div class="prop-img-bg animated fadeIn "><div class="ver-ficha-box animated fadeInUp">MÁS DETALLES</div></div><img class="dest-img" src="https://static.tokkobroker.com/pictures/22994823514557375261846608731649066311288328364219999048412814963449834618663.jpg" alt="Foto Local en Alquiler en Recreo Sur, Recreo Comercial: Juan De Garay  3596  Local" title="Foto Local en Alquiler en Recreo Sur, Recreo Comercial: Juan De Garay  3596  Local"/></div>
+
+                <div class="prop-desc">
+                    <div class="prop-desc-tipo-ub">Local en Alquiler   en Recreo Sur, Recreo</div>
+                    <div class="prop-desc-dir">Comercial: Juan De Garay  3596  Local</div>
+                </div>
+</a>
+				<div class="prop-valor-nro" style="cursor:pointer" onClick="star_unstar_prop(5689187)">          
+            $250.000
+          <div class='codref detalleColorText'>RLO5689187</div>
+          <div class="detalleColor resultadosB-interesa animated fadeInUp">
+            <i class="fa fa-star"></i> +/- Favorito
+          </div>
+        </div>
+            </li>
+  
+       <li prop-id="2157270">
+              <a href="/p/2157270-Departamento-en-Alquiler-en-Sur-Saavedra-1728---Piso-1---Dpto-">
+                <div class="prop-img">
+                
+                <div class="detalleColor resultadosB-favoritaSi animated bounceIn star-2157270" ><i class="fa fa-star" ></i></div>
+                <div class="resultadosB-favoritaNo animated fadeInUp"><i class="fa fa-star-o"></i></div>
+                <div class="prop-data"><div>40 m²</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/suptotalconst.6dc67aaa9732.png"></div><div class="prop-data2"><div>3</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/ambientes.293a107dbbca.png"></div>
+              	<div class="prop-img-bg animated fadeIn "><div class="ver-ficha-box animated fadeInUp">MÁS DETALLES</div></div><img class="dest-img" src="https://static.tokkobroker.com/pictures/58221924014989116156632456339853955942676704277813431333544029910556334942123.jpg" alt="Foto Departamento en Alquiler en Sur, Santa Fe Saavedra 1728 - Piso 1 - Dpto " title="Foto Departamento en Alquiler en Sur, Santa Fe Saavedra 1728 - Piso 1 - Dpto "/></div>
+
+                <div class="prop-desc">
+                    <div class="prop-desc-tipo-ub">Departamento en Alquiler   en Sur, Santa Fe</div>
+                    <div class="prop-desc-dir">Saavedra 1728 - Piso 1 - Dpto </div>
+                </div>
+</a>
+				<div class="prop-valor-nro" style="cursor:pointer" onClick="star_unstar_prop(2157270)">          
+            $580.000
+          <div class='codref detalleColorText'>RAP2157270</div>
+          <div class="detalleColor resultadosB-interesa animated fadeInUp">
+            <i class="fa fa-star"></i> +/- Favorito
+          </div>
+        </div>
+            </li>
+  
+        </ul>
+            <div class="pagination">
+                <div id="loading" class="loader" style="display:none"></div>
+            </div>
+            
+
+    </div>
+
+<script nonce="UryH4qakgydb-JsDdKRvEA">
+
+	$(".resultados-list li").hover( $(".resultadosB-interesa").slideUp() );
+
+	$(".resultadosB-combinar").click(function() {
+		$("#resultadosB-combinar").show();
+	});
+	$(".resultadosB-combinar-close").click(function() {
+		$("#resultadosB-combinar").fadeOut();
+	});
+
+	$(document).ready(function(){
+		var propheight = 375 / 500 * $("#prop-list ul.resultados-list li").width();
+		$('.prop-img').height( propheight );
+
+
+		var bottomSpace = $("#contacto-forms").height() + $("#footerB-box").height() + 70;
+		var newH = (600/800) * $(".resultados-list li").width();
+		$(".prop-img").height( newH );
+
+	    $("#map-canvas").sticky({topSpacing:0, bottomSpacing: bottomSpace, });
+
+      load_summary_locations()
+	});
+
+	$(window).resize(function(){
+
+		var imgheight = 510 / 1349 * ($(window).width() * 0.85 );
+		if ( imgheight < 450 ) {
+			imgheight= 450;
+		}
+		$("#banner-box").height( imgheight );
+		$('.banner-img').height( imgheight );
+		$('.banner-img-vert img').height(imgheight);
+		$('.banner-img-hor').height(imgheight);
+		$('.banner-img-hor1').height(imgheight/2);
+		$('.banner-img-hor2').height(imgheight/2);
+
+
+		var propheight = 375 / 500 * $("#prop-list ul.resultados-list li").width();
+		$('.prop-img').height( propheight );
+	});
+
+function load_summary_locations(location_filter){
+  
+    var locations_response = [{"count": 4, "location_id": 80769, "location_name": "Candioti Sur", "parent_id": 45679, "parent_name": "Santa Fe", "state_id": 170, "state_name": "Santa Fe"}, {"count": 13, "location_id": 80770, "location_name": "Centro", "parent_id": 45679, "parent_name": "Santa Fe", "state_id": 170, "state_name": "Santa Fe"}, {"count": 1, "location_id": 82333, "location_name": "Fomento 9 de Julio", "parent_id": 45679, "parent_name": "Santa Fe", "state_id": 170, "state_name": "Santa Fe"}, {"count": 1, "location_id": 240765, "location_name": "Mar\u00eda Selva", "parent_id": 45679, "parent_name": "Santa Fe", "state_id": 170, "state_name": "Santa Fe"}, {"count": 1, "location_id": 82337, "location_name": "Mayoraz", "parent_id": 45679, "parent_name": "Santa Fe", "state_id": 170, "state_name": "Santa Fe"}, {"count": 2, "location_id": 82338, "location_name": "Recoleta", "parent_id": 45679, "parent_name": "Santa Fe", "state_id": 170, "state_name": "Santa Fe"}, {"count": 1, "location_id": 45340, "location_name": "Recreo Sur", "parent_id": 45667, "parent_name": "Recreo", "state_id": 170, "state_name": "Santa Fe"}, {"count": 1, "location_id": 82340, "location_name": "Roma", "parent_id": 45679, "parent_name": "Santa Fe", "state_id": 170, "state_name": "Santa Fe"}, {"count": 1, "location_id": 45679, "location_name": "Santa Fe", "parent_id": 45625, "parent_name": "La Capital", "state_id": 170, "state_name": "Santa Fe"}, {"count": 1, "location_id": 45680, "location_name": "Santo Tome", "parent_id": 45625, "parent_name": "La Capital", "state_id": 170, "state_name": "Santa Fe"}, {"count": 4, "location_id": 80783, "location_name": "Sur", "parent_id": 45679, "parent_name": "Santa Fe", "state_id": 170, "state_name": "Santa Fe"}, {"count": 2, "location_id": 80784, "location_name": "Ubajay", "parent_id": 45675, "parent_name": "San Jose Del Rincon", "state_id": 170, "state_name": "Santa Fe"}]
+  
+
+  if(locations_response != undefined && locations_response.length > 0){
+    var sortedTree = createTree(locations_response);
+
+    
+      var active_filter = undefined
+    
+
+    if(active_filter == undefined){
+      var locations = Object.values(sortedTree)
+      render_summary_locations(locations)
+    }
+
+  }else{
+    return false
+  }
+}
+
+function render_summary_locations(locations){
+
+    var locationsByName = locations.sort(function (a, b) {
+      if (a.name > b.name) {
+        return 1;
+      }
+      if (a.name < b.name) {
+        return -1;
+      }
+    return 0;
+    });
+
+
+    locationsByName.forEach(function(location){
+      var item;
+
+      if(!location.hasOwnProperty('children')){
+      item = `
+        <li onClick='add_location_filter(${location.location_id}, "${location.name}" , ${location.parent_id});'>
+          <a href='#' style='color: #000000 !important; opacity:0.8'>
+            ${location.name} (${location.count})
+          </a>
+        </li>`
+
+      }else{
+        
+      item = `
+        <li id="${location.location_id}-state" class="state_node" onClick='toggle_location(${location.location_id});'>
+          <a class="state_node_name" style='color: #000000 !important; opacity:0.8'>
+            ${location.name} (${location.count})
+          </a>
+          <i class='fa fa-angle-down' aria-hidden="true"></i>
+          <i class='fa fa-angle-up' aria-hidden="true"></i>
+        </li>`
+
+        let child_nodes = location["children"]
+        for(let node_key in child_nodes){
+          let child_node_dict = child_nodes[node_key]
+          let child_elem = `
+            <li class="state_child_node ${location.location_id}-child" onClick='add_location_filter(${child_node_dict.location_id}, "${child_node_dict.name}" , ${child_node_dict.parent_id}, true);'>
+              <a href='#' style='color: #000000 !important; opacity:0.8'>
+                ${child_node_dict.name} (${child_node_dict.count})
+              </a>
+            </li>`
+            item += child_elem
+        }
+      }
+
+      $('#barrio_ul').append(item)
+    })
+}
+
+
+var filterByParent = function(tree, filter){
+    var filtered = tree.getNodeById(filter)
+    return filtered.getResults();
+}
+
+var Node = function (prop) {
+
+  this.prop = prop;
+  this.parent = null;
+  this.children = {};
+
+  this.getId = function () {
+    return this.prop.location_id;
+  }
+
+  this.getParentId = function () {
+    return this.prop.parent_id;
+  }
+
+  this.addChild = function (node) {
+    node.parent = this;
+    this.children[node.getId()] = node;
+  }
+
+  this.getChildrenAsArray = function () {
+    return Object.values(this.children);
+  }
+
+  this.changeParent = function (parent) {
+    this.parent.removeChild(this);
+    parent.addChild(this);
+  }
+
+  this.removeChild = function (node) {
+    delete this.children[node.getId()];
+  }
+
+  this.getNodeById = function (id) {
+    if (this.children[id]) {
+      return this.children[id];
+    }
+
+    var childrenArray = this.getChildrenAsArray();
+    for (var i = 0; i < childrenArray.length; i++) {
+      var node = childrenArray[i].getNodeById(id);
+      if (node) {
+        return node;
+      }
+    }
+  }
+
+
+  this.getAllChildNodes = function (parentId) {
+    return this.getChildrenAsArray().filter(function (node) {
+      return node.getParentId() === parentId;
+    });
+  }
+
+  this.getCount = function () {
+    return this.prop.count;
+  }
+
+  this.getTotalCount = function () {
+
+    var sum = 0;
+
+    Object.values(this.children).forEach(function (node) {
+      sum += node.getTotalCount();
+
+    });
+
+    var count = this.getCount();
+
+    return count + sum;
+  }
+
+  this.getResults = function () {
+    return this.getChildrenAsArray().reduce(function (result, node) {
+      result[node.prop.location_name] = {
+        name: node.prop.location_name,
+        count: node.getTotalCount(),
+        location_id: node.prop.location_id,
+        parent_id: node.prop.parent_id
+      };
+
+      if(node.prop.location_id < 10000){ //= state node        
+        result[node.prop.location_name]["children"] = []
+        for(let child_node_id in node.children){
+          let child_node = node.children[child_node_id]
+          result[node.prop.location_name]["children"][child_node.prop.location_name] = {
+              name: child_node.prop.location_name,
+              count: child_node.getTotalCount(),
+              location_id: child_node.prop.location_id,
+              parent_id: child_node.prop.parent_id
+            }
+        }
+      }
+      return result;
+    }, {});
+  }
+}
+
+
+var createTree = function (props) {
+
+  var tree = new Node();
+
+  props.forEach(function (p) {
+    var actualNode = new Node(p);
+    var parentNode = tree.getNodeById(actualNode.getParentId());
+
+    if (parentNode) {
+      parentNode.addChild(actualNode);
+    } else {
+      tree.addChild(actualNode);
+    }
+
+    var childs = tree.getAllChildNodes(actualNode.getId());
+    childs.forEach(function (c) {
+      c.changeParent(actualNode);
+    });
+  });
+  
+  no_parent_in_list(tree);
+  
+    var locations_filter = undefined
+  
+
+  if(locations_filter != undefined && locations_filter.length > 0){
+
+    locations_filter.forEach(function(filter){
+      if(filter > 10000){ //es una division o un state ?
+        var filter_active = filterByParent(tree, filter)
+        render_summary_locations(Object.values(filter_active))
+      }
+    })
+
+    function render_parents_no_filters(parent){
+      var excluded_parents = []
+      excluded_parents.push(parent)
+      render_summary_locations(excluded_parents)
+    }
+
+    var parents_as_array = Object.values(tree.getResults())
+
+    parents_as_array.forEach(function(parent){
+      if ( locations_filter.includes(parent.location_id) ){
+        return false
+      }else{
+        render_parents_no_filters(parent)
+      }
+    })
+  }
+
+  return tree.getResults();
+};
+
+
+function no_parent_in_list(tree) {
+  var all_parentds_id = tree.getChildrenAsArray()
+    .filter(function (node) {return node.prop.parent_id})
+    .map(function (node) {return node.prop.parent_id});
+
+  getDuplicatedValues(all_parentds_id).forEach(function (parentId) {
+    var nodes = tree.getAllChildNodes(parentId);
+
+    var locationName = nodes[0].prop.parent_name;
+    var parentProp = {
+      count: 0,
+      parent_name: null,
+      parent_id: null,
+      location_id: parentId,
+      location_name: locationName,
+    };
+
+    var parentNode = new Node(parentProp);
+
+    tree.addChild(parentNode);
+    nodes.forEach(function (node) {
+      node.changeParent(parentNode);
+    });
+  });
+}
+
+function getDuplicatedValues(array) {
+  var counts = {};
+
+  array.forEach(function (parentId) {
+    if (counts[parentId]) {
+      counts[parentId] = counts[parentId] + 1;
+    } else {
+      counts[parentId] = 1
+    }
+  });
+
+  return Object.keys(counts)
+    .filter(function (parentId) {
+      return counts[parentId] > 1;
+    })
+    .map(function (parentId) {
+      return parseInt(parentId);
+    });
+}
+
+$("#price-filter-currencies label input[name='currency']").click(function(){
+  var val = $("#price-filter-currencies label input[name='currency']:checked").data('currency-text')
+  $("#filter-min-price").attr('placeholder', "Desde" + " " + val)
+  $("#filter-max-price").attr('placeholder', "Hasta" + " " + val)
+})
+
+</script>
+</section>
+
+
+</div> <!-- wrapper -->
+
+        
+    
+
+    </div>
+
+</div>
+
+<script nonce="UryH4qakgydb-JsDdKRvEA">
+//Save operations searched by, to use in property_detail contact form
+let operations_searched_by = [2];
+let original_price_from = ""
+let original_price_to = "";
+
+let jsonObject = JSON.stringify(operations_searched_by);
+sessionStorage.setItem('operations_searched_by', jsonObject);
+
+jsonObject = JSON.stringify(original_price_from)
+sessionStorage.setItem('filter_price_from', jsonObject);
+jsonObject = JSON.stringify(original_price_to)
+sessionStorage.setItem('filter_price_to', jsonObject);
+
+let loaded_props_ids 
+
+
+must_get_next_page = true;
+loaded_props_ids = new Set(JSON.parse("[12422348, 4828025, 14798108, 5812699, 5620636, 5630896, 3497378, 7676503, 3529504, 11466380, 6311410, 4954211, 6969319, 2745308, 6425991, 5967518, 14570569, 7220736, 5689187, 2157270]"))
+
+
+is_loading = false;
+var current_page = 2;
+
+function get_next_page(){
+    if (must_get_next_page && !is_loading){
+        $("#loading").show();
+        is_loading = true;
+
+        var jqxhr = $.ajax(tfwListingUrl('operation\u003D2', {o: '2,2', p: current_page}))
+        .done(function(result){
+            if(result.indexOf("--NoMoreProperties--") != -1){
+                $("#loading").hide();
+                must_get_next_page = false;
+            }else{
+                if (must_get_next_page){
+                    $("#propiedades").append(result);
+                    $("#loading").hide();
+                    current_page = current_page+1;
+                    var newH = (600/800) * $(".resultados-list li").width();
+                    $(".prop-img").height( newH );
+                }
+            }
+            is_loading = false;
+        })
+    }
+}
+
+$(window).scroll(function(){
+       if($(this).scrollTop()+$(this).height()+800 >= $(document).height() && must_get_next_page && is_loading == false){
+           get_next_page();
+       }
+   });
+get_next_page();
+</script>
+
+
+
+
+  
+    
+
+
+
+
+
+
+    <div style="display:block" onclick="window.location='/Favoritos'" id="fav-btn" class="animated bounceIn detalleColor" rel="nofollow"><i class="fa fa-star"></i><span id="favcounter">0</span></div>
+
+
+<footer id="footerB-box" class="noprint">
+        <div id="footerB">
+            <div class="footerB-col logo">
+                <div class="footerB-logo"><img src="https://static.tokkobroker.com/tfw_images/3587_Royo%20Inmobiliaria/Royo_logo_anaranjado.png" width="200"></div>
+                
+                    <br>Encontranos en
+                    <div class="footerB-tel"><a href="tel:(342) 5 819426"><img src="https://static.tokkobroker.com/tfw/img/phone.604342640ae9.png">(342) 5 819426</a></div>
+                
+                
+                    <div class="footerB-address">3 de febrero 3143 - Ciudad Santa Fe</div>
+                
+            </div>
+
+        <div class="footerB-col footerB-col-txt">
+          <div class="footerB-txt">
+            
+            <p><img src="https://static.tokkobroker.com/company_files/Royo%20Inmobiliaria_8328/LOGO%20CCI%203.png?737466" style="width: 196.814px; height: 193px;"><span style="font-family: Lato, sans-serif; font-size: 14px; font-style: normal;"><br></span></p><p><span style="font-family: Lato, sans-serif; font-size: 14px; font-style: normal;"><br></span></p><p><span style="font-family: Lato, sans-serif; font-size: 14px; font-style: normal;">Matrículas 282 - 283 - 284 - 285</span></p>
+            
+            
+           </div>
+        </div>
+
+        <div class="footerB-col footerB-col-redes">
+        
+            <b>Seguinos en</b><br>
+            <div class="footerB-redes">
+                
+                <a href="https://www.facebook.com/Royo-inmobiliaria-103037201268788/" target="_blank"><img src="https://static.tokkobroker.com/tfw/img/r-facebook.956838008eb8.svg" width="40" height="40"></a>
+                
+                
+                
+                <a href="https://instagram.com/royoinmobiliariasf?igshid=1q03rnyurr8rc" target="_blank"><img src="https://static.tokkobroker.com/tfw/img/r-instagram.a5a5678e02c4.svg" width="40" height="40"></a>
+                
+                
+                
+                
+                
+            </div>
+        
+                                
+            <b>Asociados con</b><br>                
+            <div class="asociaciones">                
+                
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                            <img src="https://static.tokkobroker.com/web-multimedia/19877927579981691665109190693148745632635987292697062714255288523074203234186/cic.jpg" alt="CICC">
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                
+                    
+                        
+                    
+                
+                    
+                        
+                    
+                
+                    
+                        
+                    
+                        
+                    
+                
+                    
+                        
+                    
+                
+                    
+                        
+                    
+                        
+                    
+                
+            </div>              
+        
+        </div>
+        <div class="footerB-col qr footerB-col-nav">            
+            
+                <b>¿Qué estás buscando?</b><br><br>
+                    
+
+
+  
+      · <a href="/Terrenos">Terrenos</a></br>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+      · <a href="/Departamentos">Departamentos</a></br>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+  
+  
+      · <a href="/Casas">Casas</a></br>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+      · <a href="/locales">Locales</a></br>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+      · <a href="/Cocheras">Cocheras</a></br>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+            
+                <br>
+            
+            
+                <a href="https://qr.afip.gob.ar/?qr=xBszDtqXweFfkzy-JOM-lQ,," target="_F960AFIPInfo"><img src="https://www.afip.gob.ar/images/f960/DATAWEB.jpg" border="0" height="80" width="58" rel="nofollow"></a>
+            
+        </div>
+
+        <div class="footerB-full aclaracion">
+            Todas las medidas enunciadas son meramente orientativas, las medidas exactas serán las que se expresen en el respectivo título de propiedad de cada inmueble. Todas las fotos, imagenes y videos son meramente ilustrativos y no contractuales. Los precios enunciados son meramente orientativos y no contractuales.
+        </div>
+        <div class="footerB-full bottom">
+            <div class="footerB-copyright" style="display: inline-block;">© 2026 Royo Inmobiliaria.</div>
+            
+            <div class="footerB-powered"><a href="https://www.tokkobroker.com/crm-sistema-inmobiliario?n=Royo Inmobiliaria" target="_blank" alt="Software Inmobiliario Tokko Broker">Software inmobiliario - Tokko Broker</a></div>
+        </div>
+    </div>
+</footer>
+<script nonce="UryH4qakgydb-JsDdKRvEA">
+
+    $('#openmenu').click( function() { $('#menu').slideToggle() })
+    $('#mobile-menu-mini').click( function() { $('#menu').slideToggle() })
+
+</script>
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+</body>
+</html>

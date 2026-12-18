@@ -1,82 +1,56 @@
-import requests
+"""Sarricchio (Joomla + componente siiweb). Búsqueda por tipo en la localidad Santa Fe."""
+import re
+from urllib.parse import parse_qs, urljoin, urlparse
+
 from bs4 import BeautifulSoup
+
+from src.plataformas.comun import entero, recorrer_paginas
 from .base_scraper import BaseScraper
 
+URL = "https://sarricchio.com/index.php"
+LOCALIDAD_SANTA_FE = '18308'
+TIPOS = {'1': 'departamento', '15': 'departamento', '2': 'casa'}  # depto, depto dúplex, casa
+
+
 class SarricchioScraper(BaseScraper):
+    def __init__(self, url_base=URL):
+        super().__init__(url_base)
+
     def scrapear(self):
         print(f"Buscando en Sarricchio ({self.url_base})...")
-        resultados_normalizados = []
-        
-        try:
-            headers = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'}
-            
-            response = requests.get(self.url_base, headers=headers)
-            
-            if response.status_code != 200:
-                print(f"Error {response.status_code} al conectar con Sarricchio")
-                return []
+        return recorrer_paginas(
+            'Sarricchio',
+            lambda tipo, pag: ('GET', f"{self.url_base}?operation_type=2&id_tipo_propiedad={tipo}"
+                                      f"&numero_ambientes_propiedad=&id_localidad={LOCALIDAD_SANTA_FE}&Itemid=101"
+                                      f"&option=com_siiweb&view=properties&mod_inteliarsii_search=1"
+                                      f"&limitstart={(pag - 1) * 20}", None),
+            self._parsear, tipos=list(TIPOS), max_paginas=10)
 
-            soup = BeautifulSoup(response.text, 'html.parser')
-            
-            # Select using reported classes
-            cards = soup.select('.property_container')
-            # If empty, try fallback to generic items
-            if not cards:
-                 cards = soup.select('.property_item')
-
-            for card in cards:
-                try:
-                    # Title
-                    title_tag = card.select_one('.property_title_link')
-                    if not title_tag:
-                         title_tag = card.select_one('a.title')
-                    if not title_tag:
-                         continue
-
-                    titulo = title_tag.text.strip()
-                    
-                    # Link
-                    link = title_tag['href']
-                    if not link.startswith('http'):
-                         link = f"https://sarricchio.com{link}"
-
-                    # Price
-                    price_tag = card.select_one('.price_container')
-                    if not price_tag:
-                         price_tag = card.select_one('.price')
-                    precio = price_tag.text.strip() if price_tag else "Consultar"
-
-                    # ID
-                    # URL: index.php?option=com_siiweb&view=property&id=880&Itemid=101
-                    # Extract 'id' param
-                    try:
-                        from urllib.parse import urlparse, parse_qs
-                        parsed = urlparse(link)
-                        id_publicacion = parse_qs(parsed.query).get('id', [None])[0]
-                        if not id_publicacion:
-                             id_publicacion = link[-10:]
-                    except:
-                        id_publicacion = link[-10:]
-
-                    # Description
-                    # Sometimes location is in .location
-                    loc_tag = card.select_one('.location')
-                    descripcion = loc_tag.text.strip() if loc_tag else titulo
-
-                    resultados_normalizados.append({
-                        'id': f"SARRICCHIO_{id_publicacion}",
-                        'titulo': titulo,
-                        'precio': precio,
-                        'descripcion': descripcion,
-                        'link': link,
-                        'portal': 'Sarricchio Inmobiliaria'
-                    })
-
-                except Exception as e:
-                    print(f"Error parseando tarjeta Sarricchio: {e}")
-                    continue
-
-        except Exception as e:
-            print(f"Error scrapeando Sarricchio: {e}")
-
-        return resultados_normalizados
+    def _parsear(self, html, id_tipo):
+        avisos = []
+        soup = BeautifulSoup(html, 'html.parser')
+        for card in soup.select('.property_container') or soup.select('.property_item'):
+            a = card.select_one('.property_title_link, a.title')
+            if not a:
+                continue
+            link = urljoin(self.url_base, a['href'])
+            id_prop = parse_qs(urlparse(link).query).get('id', [None])[0]
+            if not id_prop:
+                continue
+            titulo = a.get_text(' ', strip=True)  # "DEPARTAMENTO EN SAN MARTIN 1900 PISO 8 DPTO. 2, SANTA FE, SANTA FE"
+            texto = ' '.join(card.stripped_strings)
+            precio_tag = card.select_one('.price_container, .price')
+            precio = precio_tag.get_text(' ', strip=True) if precio_tag else 'Consultar'
+            direccion = re.sub(r'^.*?\bEN\s+', '', titulo.split(',')[0], flags=re.I)
+            avisos.append({
+                'id': f"SARRICCHIO_{id_prop}",
+                'titulo': titulo,
+                'precio': precio if re.search(r'\d', precio) else 'Consultar',
+                'descripcion': titulo,
+                'direccion': direccion,
+                'tipo': TIPOS[id_tipo],
+                'dormitorios': entero(r'(\d+)\s*dormitorio', texto),
+                'link': link,
+                'portal': 'Sarricchio Inmobiliaria',
+            })
+        return avisos

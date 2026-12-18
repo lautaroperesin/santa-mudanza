@@ -1,0 +1,23 @@
+{
+ "GET https://sarricchio.com/index.php?operation_type=2&id_tipo_propiedad=1&numero_ambientes_propiedad=&id_localidad=18308&Itemid=101&option=com_siiweb&view=properties&mod_inteliarsii_search=1&limitstart=0": {
+  "archivo": "2f66c9cb2fdae0f6.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=utf-8"
+  }
+ },
+ "GET https://sarricchio.com/index.php?operation_type=2&id_tipo_propiedad=1&numero_ambientes_propiedad=&id_localidad=18308&Itemid=101&option=com_siiweb&view=properties&mod_inteliarsii_search=1&limitstart=20": {
+  "archivo": "86e03b0960b8f72f.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=utf-8"
+  }
+ },
+ "GET https://sarricchio.com/index.php?operation_type=2&id_tipo_propiedad=15&numero_ambientes_propiedad=&id_localidad=18308&Itemid=101&option=com_siiweb&view=properties&mod_inteliarsii_search=1&limitstart=0": {
+  "archivo": "293d1ba3746c05e3.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=utf-8"
+  }
+ }
+}

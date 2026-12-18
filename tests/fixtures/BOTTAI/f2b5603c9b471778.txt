@@ -1,0 +1,1099 @@
+
+
+<!DOCTYPE html>
+<html lang="es" class="wide wow-animation">
+  <head>
+    <meta charset="utf-8">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+    <meta name="google-site-verification" content="0yBDnjfoYJPcTceuLB0_fkmv7f2E7lgMhuEEd0I53d0" />
+
+    
+<!-- SEO: Title -->
+<title>Propiedades en Alquiler - Casas en Santa Fe | Bottai Inmobiliaria</title>
+
+<!-- SEO: Meta Description -->
+<meta name="description" content="Encontrá las mejores propiedades en alquiler en Santa Fe y Rosario. Departamentos, casas, terrenos y más.">
+
+<!-- SEO: Canonical URL -->
+<link rel="canonical" href="https://bottai.com.ar/inmuebles_list_Alquiler_Casas_seleccione_seleccione_0_0">
+
+<!-- SEO: Robots -->
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+
+<!-- SEO: Open Graph Tags -->
+<meta property="og:site_name" content="Bottai Inmobiliaria">
+<meta property="og:locale" content="es_AR">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Propiedades en Alquiler - Casas en Santa Fe | Bottai Inmobiliaria">
+<meta property="og:description" content="Encontrá las mejores propiedades en alquiler en Santa Fe y Rosario. Departamentos, casas, terrenos y más.">
+<meta property="og:url" content="https://bottai.com.ar/inmuebles_list_Alquiler_Casas_seleccione_seleccione_0_0">
+<meta property="og:image" content="https://bottai.com.ar/img/og-default.jpg">
+
+<!-- SEO: Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Propiedades en Alquiler - Casas en Santa Fe | Bottai Inmobiliaria">
+<meta name="twitter:description" content="Encontrá las mejores propiedades en alquiler en Santa Fe y Rosario. Departamentos, casas, terrenos y más.">
+<meta name="twitter:image" content="https://bottai.com.ar/img/og-default.jpg">
+
+<!-- SEO: JSON-LD Structured Data -->
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": [
+                "Organization",
+                "RealEstateAgent"
+            ],
+            "@id": "https://bottai.com.ar/#organization",
+            "name": "Bottai Inmobiliaria",
+            "url": "https://bottai.com.ar",
+            "logo": {
+                "@type": "ImageObject",
+                "url": "https://bottai.com.ar/img/logo-bottai.png"
+            },
+            "telephone": [
+                "(0342) 4594008",
+                "(0341) 4405602"
+            ],
+            "email": "ventas@bottai.com.ar",
+            "foundingDate": "1985",
+            "description": "Inmobiliaria con más de 40 años de trayectoria en Santa Fe y Rosario. Venta, alquiler y administración de propiedades.",
+            "address": [
+                {
+                    "@type": "PostalAddress",
+                    "streetAddress": "San Martín 1697",
+                    "addressLocality": "Santa Fe",
+                    "addressRegion": "Santa Fe",
+                    "postalCode": "3000",
+                    "addressCountry": "AR"
+                },
+                {
+                    "@type": "PostalAddress",
+                    "streetAddress": "Montevideo 1889",
+                    "addressLocality": "Rosario",
+                    "addressRegion": "Santa Fe",
+                    "postalCode": "2000",
+                    "addressCountry": "AR"
+                }
+            ],
+            "sameAs": [
+                "https://www.facebook.com/BottaiInmobiliaria/",
+                "https://www.instagram.com/bottaiinmobiliaria/"
+            ],
+            "openingHoursSpecification": {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": [
+                    "Monday",
+                    "Tuesday",
+                    "Wednesday",
+                    "Thursday",
+                    "Friday"
+                ],
+                "opens": "08:00",
+                "closes": "17:00"
+            }
+        }
+    ]
+}
+</script>
+
+    <link rel="icon" href="img/favicon.ico" type="image/x-icon">
+    <!-- Stylesheets-->
+    <link rel="stylesheet" type="text/css" href="//fonts.googleapis.com/css?family=Ubuntu:400,300,300italic,700%7CMontserrat:400,700">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/estilos.css">
+    <!--[if lt IE 10]>
+    <div style="background: #212121; padding: 10px 0; box-shadow: 3px 3px 5px 0 rgba(0,0,0,.3); clear: both; text-align:center; position: relative; z-index:1;"><a href="http://windows.microsoft.com/en-US/internet-explorer/"><img src="images/ie8-panel/warning_bar_0000_us.jpg" border="0" height="42" width="820" alt="You are using an outdated browser. For a faster, safer browsing experience, upgrade for free today."></a></div>
+    <script src="js/html5shiv.min.js"></script>
+    <![endif]-->
+    <script language="javascript" src="https://code.jquery.com/jquery-3.3.1.min.js"></script>
+    
+<!-- google analytics -->
+<script type="text/javascript">
+
+  var _gaq = _gaq || [];
+  _gaq.push(['_setAccount', 'UA-22257244-1']);
+  _gaq.push(['_trackPageview']);
+
+  (function() {
+    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  })();
+
+</script>
+<!-- fin google analytics -->
+
+<!-- Facebook Pixel Code -->
+<script>
+	!function(f,b,e,v,n,t,s)
+	{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+		n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+		if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+		n.queue=[];t=b.createElement(e);t.async=!0;
+		t.src=v;s=b.getElementsByTagName(e)[0];
+		s.parentNode.insertBefore(t,s)}(window,document,'script',
+		'https://connect.facebook.net/en_US/fbevents.js');
+	fbq('init', '1717598164950685'); 
+	fbq('track', 'PageView');
+</script>
+<noscript>
+	<img height="1" width="1"	src="https://www.facebook.com/tr?id=1717598164950685&ev=PageView&noscript=1"/>
+</noscript>
+
+<!-- End Facebook Pixel Code -->  </head>
+    <body >
+    <!-- Page-->
+    <div class="page">
+      <!-- Page Header-->
+      <header class="page-head">
+        <!-- RD Navbar-->
+                <div class="rd-navbar-wrap header_corporate">
+          <nav class="rd-navbar" data-layout="" data-sm-layout="rd-navbar-fullwidth" data-md-layout="rd-navbar-fullwidth" data-lg-layout="rd-navbar-fullwidth" data-device-layout="" data-sm-device-layout="" data-md-device-layout="" data-lg-device-layout="rd-navbar-fullwidth">
+
+          <!--<nav class="rd-navbar" data-layout="rd-navbar-fixed" data-sm-layout="rd-navbar-fullwidth" data-md-layout="rd-navbar-fullwidth" data-lg-layout="rd-navbar-fullwidth" data-device-layout="rd-navbar-fixed" data-sm-device-layout="rd-navbar-fixed" data-md-device-layout="rd-navbar-fixed" data-lg-device-layout="rd-navbar-fullwidth" data-stick-up-offset="100px">
+            RD Navbar Panel-->
+
+            <div class="rd-navbar-top-panel">
+              <div class="rd-navbar-top-panel-wrap">
+                <div class="contact-info">
+                  <a>San Mart&iacute;n 1697 (Santa Fe)&nbsp;&nbsp;
+                  <span class="material-icons-local_phone"></span> (0342) 4594008 </a>
+                  <a class="bordes">Montevideo 1889 (Rosario)&nbsp;&nbsp;
+                  <span class="material-icons-local_phone"></span> (0341) 4405602 </a>
+                  <a><span class="material-icons-watch"></span> Lunes a Viernes de 8 a 17hs</a>
+                  <a class="borde" target="_blank" href="https://api.whatsapp.com/send?phone=543425086149&text=Consulta%3A%20"><img style=" width:32px" src="img/icon_whatsapp.png" /> +54 342 5086149</a></a>
+                </div>
+                <!--
+                <ul class="list-inline">
+                  <li><a href="#" class="fa-facebook"></a></li>
+                  <li><a href="#" class="fa-twitter"></a></li>
+                  <li><a href="#" class="fa-pinterest-p"></a></li>
+                  <li><a href="#" class="fa-vimeo"></a></li>
+                  <li><a href="#" class="fa-google"></a></li>
+                  <li><a href="#" class="fa-rss"></a></li>
+                </ul>
+                -->
+                <div class="btn-group"><a href="submit-property.html" class="btn btn-sm btn-primary">Submit Property</a></div>
+              </div>
+              
+            </div>
+
+            
+            <div class="rd-navbar-inner inner-wrap">
+              <div class="rd-navbar-panel">
+                <!-- RD Navbar Toggle-->
+                <button data-rd-navbar-toggle=".rd-navbar-nav-wrap" class="rd-navbar-toggle"><span></span></button>
+                <!-- RD Navbar Brand-->
+                <div class="rd-navbar-brand"><a href="inicio" class="brand-name"></a></div>
+              </div>
+
+              <div class="form_areacliente">
+						<form name="form_area" method="post" action="areacliente">
+							<input name="action" value="user_login" type="hidden" />
+ 							               <div class="form-group">
+                  <input type="text" class="form-control" id="usuario" name="usuario" placeholder="Usuario">
+                  <input type="password" class="form-control" id="contrasenia" name="contrasenia" placeholder="Contrase&ntilde;a">
+								<a href="javascript:;" class="btn btn-sm btn-primary boton" onclick="javascript:document.form_area.submit()">ingreso &aacute;rea clientes</a>
+								<a href="area_cliente.php?sec=sol" class="link">Solicitar contrase&ntilde;a</a>
+                <!--
+                <a href="javascript:;" class="btn btn-sm btn-primary boton" onclick="javascript:alert('\n\nIMPORTANTE\n\u00AF\u00AF\u00AF\u00AF\u00AF\u00AF\u00AF\u00AF\u00AF\u00AF\u00AF\u00AF\u00AF\u00AF\nEl \u00C1rea de Cliente est\u00E1 en mantenimiento y se encuentra momentaneamente desabilitada.\nDisculpas por las molestias.\n\n')">ingreso &aacute;rea clientes</a>
+								-->
+                </div>
+							                
+						</form>
+              </div>
+
+
+
+             <div class="rd-navbar-nav-wrap">
+                <!-- RD Navbar Nav-->
+                <ul class="rd-navbar-nav">
+                  <li class="menu active"><a href="inicio">INICIO</a></li>
+                  <li><a href="empresa">EMPRESA</a></li>
+                  <li><a href="fideicomisos-al-costo">FIDEICOMISOS AL COSTO</a>
+									<!--
+                    <ul class="rd-navbar-dropdown">
+                      <li><a href="fideicomisos-al-costo_sembrando-I">SEMBRANDO I</a></li>
+                      <li><a href="fideicomisos-al-costo_sembrando-II">SEMBRANDO II</a></li>
+                      <li><a href="fideicomisos-al-costo_sembrando-III">SEMBRANDO III</a></li>
+                      <li><a href="fideicomisos-al-costo_sembrando-IV">SEMBRANDO IV</a></li>
+                      <li><a href="fideicomisos-al-costo_sembrando-V">SEMBRANDO V</a></li>
+                      <li><a href="fideicomisos-al-costo_litoral-I">LITORAL - PARANA</a></li>
+                      <li><a href="fideicomisos-al-costo_sembrando-VI">SEMBRANDO VI</a></li>
+                      <li><a href="fideicomisos-al-costo_sembrando-VII">SEMBRANDO VII</a></li>
+                      <li><a href="fideicomisos-al-costo_sembrando-VIII">SEMBRANDO VIII</a></li>
+                      <li><a href="fideicomisos-al-costo_sembrando-IX">SEMBRANDO IX</a></li>
+                    </ul>-->
+                  </li>
+                  <li><a href="rosario">SUCURSAL ROSARIO</a></li>
+                  <li><a href="garantia">GARANT&Iacute;A</a></li>
+                  <li><a href="contacto">CONTACTO</a></li>
+                  <li class="hidden-md hidden-lg"><a href="areacliente">&Aacute;REA CLIENTES</a></li>
+                  <!--
+                  <li class="link-group"><a href="callto:#"><span class="icon icon-xxs-mod-1 material-icons-local_phone"></span> 1-800-1234-567</a><a href="mailto:#"><span class="icon icon-xxs-mod-1 material-icons-drafts"></span> info@demolink.org</a><a href="register.html"><span class="icon icon-xxs-mod-1 fa-user"></span> Login/Registration</a><a href="submit-property.html" class="btn btn-sm btn-primary">Submit Property</a></li>
+                -->
+                </ul>
+              </div>
+              <div class="wraper"></div>
+							
+							              <section class="section-sm section-sm-mod-1 ">
+                <div class="container position-margin-top undefined">
+                                         <div class="search-form-wrap bg-white container-shadow">
+              <!--
+              <h3 id="titulo">Encontr&aacute; tu pr&oacute;ximo hogar</h3>
+              -->
+              <form action="" name="search_form" class="form-variant-1" method="get">
+
+                <input type="hidden" name="action" value="inmuebles">
+                <input type="hidden" id="seccion" name="seccion" value="inmuebles"> 
+                              <input type="hidden" id="id_seccion" name="id_seccion" value="0">
+
+                <!--
+                <div class="form-group">
+                  <label for="keyword">Keyword</label>
+                  <input id="keyword" type="text" name="keyword" placeholder="Any">
+                </div>
+                -->
+                <div class="search-main-fields">
+                <div class="form-group search-main-field">
+                  <label for="tipo_operacion"><strong>Tipo de operaci&oacute;n</strong></label>
+                  <select id="tipo_operacion" name="tipo_operacion" class="rd-mailform-select">
+                    <option value="seleccione">seleccione</option>
+                    <option  value="Venta">Venta</option>
+                    <option  selected="selected" value="Alquiler" >Alquiler</option>
+                    
+                  </select>
+                </div>
+                <div class="form-group search-main-field">
+                  <label for="tipo_inmueble"><strong>Tipo de inmueble</strong></label>
+                  <select id="tipo_inmueble" name="tipo_inmueble" class="rd-mailform-select">
+                    <option value="seleccione">seleccione</option>
+                                          <option  selected="selected"  value="Casas">Casas</option>
+                                            <option   value="Departamentos">Departamentos</option>
+                                            <option   value="Internos">Internos</option>
+                                            <option   value="Locales">Locales</option>
+                                            <option   value="Oficinas">Oficinas</option>
+                                            <option   value="Terrenos">Terrenos</option>
+                                            <option   value="Quintas">Quintas</option>
+                                            <option   value="Galpones">Galpones</option>
+                                            <option   value="Campos">Campos</option>
+                                            <option   value="Cocheras">Cocheras</option>
+                                      </select>
+                </div>
+                <div class="form-group search-main-field search-main-field-rooms">
+                  <label for="cant_hab"><strong>Habitaciones</strong> <i>(solo Casas y Deptos)</i></label>
+                  <select id="cant_hab" name="cant_hab" class="rd-mailform-select">
+                    <option value="seleccione">seleccione</option>
+                                          <option  value="Monoambiente">Monoambiente</option>
+                                            <option  value="1 dormitorio">1 dormitorio</option>
+                                            <option  value="2 dormitorios">2 dormitorios</option>
+                                            <option  value="3 dormitorios">3 dormitorios</option>
+                                            <option  value="4 o mas dormitorios">4 o mas dormitorios</option>
+                                        </select>
+                </div>
+                 <button id="btn_buscar" type="submit" class="btn btn-md btn-primary search-submit">BUSCAR</button>
+                </div>
+                <div class="features search-features">
+                  <div class="search-advanced-actions">
+                    <span class="advanced-search-trigger active"><span></span>B&uacute;squeda avanzada</span>
+                  </div>
+                  <div id="busqueda-avanzada" class="advanced-fields">
+                    <div class="form-group advanced-field">
+                      <label for="cochera"><strong>Cochera</strong></label>
+                      <input type="checkbox" id="cochera" name="cochera" value="1" >
+                    </div>
+                    <div class="form-group advanced-field">
+                      <label for="sum"><strong>SUM</strong></label>
+                      <input type="checkbox" id="sum" name="sum" value="1" >
+                    </div>
+                    <div class="form-group advanced-field">
+                      <label for="pileta"><strong>Pileta</strong></label>
+                      <input type="checkbox" id="pileta" name="pileta" value="1" >
+                    </div>
+                    <div class="form-group advanced-field">
+                      <label for="radiadores"><strong>Calefacci&oacute;n por radiadores</strong></label>
+                      <input type="checkbox" id="radiadores" name="radiadores" value="1" >
+                    </div>
+                    <div class="form-group advanced-field advanced-keyword-field">
+                      <label for="palabra"><strong>B&uacute;squeda por palabra</strong></label>
+                      <input type="text" id="palabra" name="palabra" placeholder="Buscar en inmueble y descripci&oacute;n" value="">
+                    </div>
+                  </div>
+                </div>
+              </form>
+            </div>
+						<script>
+              $(document).ready(function(){
+               $('form[name="search_form"]').on('submit', function(e) {
+                e.preventDefault(); // evita envío por defecto
+
+                const tipoOperacion = $('#tipo_operacion').val().replace(/\s+/g, '-');
+                const tipoInmueble = $('#tipo_inmueble').val().replace(/\s+/g, '-');
+                const cantHab = $('#cant_hab').val().replace(/\s+/g, '-');
+                const cochera = $('#cochera').is(':checked') ? '1' : '0';
+                const sum = $('#sum').is(':checked') ? '1' : '0';
+                const pileta = $('#pileta').is(':checked') ? '1' : '0';
+                const radiadores = $('#radiadores').is(':checked') ? '1' : '0';
+                const palabra = $('#palabra').val().trim();
+
+
+                // Verificar si al menos uno está seleccionado
+                if (tipoOperacion === 'seleccione' && tipoInmueble === 'seleccione' && cantHab === 'seleccione' && cochera === '0' && sum === '0' && pileta === '0' && radiadores === '0' && palabra === '') {
+                  alert('Debe seleccionar al menos un criterio de búsqueda.');
+                  return;
+                }
+
+                
+                let actionUrl = 'inmuebles_list_' + tipoOperacion + '_' + tipoInmueble + '_' + cantHab + '_seleccione_0_0';
+                const advancedParams = new URLSearchParams();
+                if (cochera === '1') advancedParams.set('cochera', '1');
+                if (sum === '1') advancedParams.set('sum', '1');
+                if (pileta === '1') advancedParams.set('pileta', '1');
+                if (radiadores === '1') advancedParams.set('radiadores', '1');
+                if (palabra !== '') advancedParams.set('palabra', palabra);
+                advancedParams.set('registro_busqueda', Date.now().toString(36) + Math.random().toString(36).slice(2));
+                if (advancedParams.toString() !== '') actionUrl += '?' + advancedParams.toString();
+                window.location.href = actionUrl;
+              });
+                
+              })
+            </script>
+                </div>
+              </section>
+							
+            </div>
+          </nav>
+        </div>
+     </header>
+   
+      
+<!-- Leaflet CSS y JS -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+<!-- Leaflet MarkerCluster CSS y JS -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster/dist/MarkerCluster.css" />
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster/dist/MarkerCluster.Default.css" />
+<script src="https://unpkg.com/leaflet.markercluster/dist/leaflet.markercluster.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+
+<main class="page-content text-left">
+    <section class="section-xs">
+        <div class="container">
+            <h2>Resultado de la búsqueda (14)</h2>
+            <hr>
+
+            <!-- Contenedor del mapa -->
+            <style>
+            #mapa-inmuebles {
+                width: 100%;
+                height: 500px;
+                margin-bottom: 30px;
+            }
+
+            @media (max-width: 768px) {
+                #mapa-inmuebles {
+                height: 300px;
+                }
+            }
+            </style>
+
+            <div id="mapa-inmuebles"></div>
+
+
+            <div class="wraper"></div>
+        </div>
+    </section>
+
+    <section class="section-sm">
+        <div class="container">
+            <div class="row">
+                <div class="col-xs-12 col-lg-8">
+                    
+
+
+                    <div class="row">
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6205" class="img-link">
+                                        <img src="thumbs/220261217091222_4.jpg" alt="RUPERTO PEREZ 1900 INTERNO" width="270" />
+                                        <span class="thumbnail-price">
+                                            $1.150.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6205">RUPERTO PEREZ 1900 INTERNO - Santa Fe</a></h4>
+                                    <p>Duplex Interno de 2 dormitorios con patio y cochera: Living-comedor, cocina, 2 dormitorios con placard, patio y cochera.</p>
+                                                                            <small><strong>Impuestos</strong>: $90.000 aprox</small><br>                                        <small><strong>Expensas</strong>: $107.000 aprox</small><br>                                                                        									<div style="margin: 20px 0;">
+										<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+											<span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> Cochera</span>										</div>
+									</div>
+								                                        
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6202" class="img-link">
+                                        <img src="thumbs/220261214160852_49228d0f-fc64-449e-acfa-773ffaf7c640 (1).jfif" alt="Avellaneda y Sargento Cabral" width="270" />
+                                        <span class="thumbnail-price">
+                                            $1.700.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6202">Avellaneda y Sargento Cabral - Santa Fe</a></h4>
+                                    <p>Candioti Sur: Casa en 2 plantas de 3 dormitorios, amplio estar-comedor, cocina-comedor, ba&ntilde;o, pieza y ba&ntilde;o de servicio, lavadero, cochera cubierta, balc&oacute;n y patio con asador.-</p>
+                                                                            <small><strong>Impuestos</strong>: $50.000 aprox. + Aguas</small><br>                                                                                                                                                    
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6200" class="img-link">
+                                        <img src="thumbs/220261214145443_1.jpg" alt="QUINTANA 1500" width="270" />
+                                        <span class="thumbnail-price">
+                                            $650.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6200">QUINTANA 1500 - Santa Fe</a></h4>
+                                    <p>Casa de 2 dormitorios con Patio: galeria techada en el ingreso, ba&ntilde;o, cocina, comedor-diario, 2 dormitorios, lavadero y patio.-</p>
+                                                                                                                                                                                                                                
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6197" class="img-link">
+                                        <img src="thumbs/220261210093304_5 (30).png" alt="FRANCIA 2500" width="270" />
+                                        <span class="thumbnail-price">
+                                            $700.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6197">FRANCIA 2500 - Santa Fe</a></h4>
+                                    <p>Departamento Interno semi-amoblado de 2 dormitorios con patio y terraza: Cocina- comedor, ba&ntilde;o, 2 dormitorios, patio, lavadero y terraza.</p>
+                                                                                                                                                                                                                                
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6188" class="img-link">
+                                        <img src="thumbs/220261202135404_1.jpg" alt="4 DE ENERO 4069" width="270" />
+                                        <span class="thumbnail-price">
+                                            $1.100.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6188">4 DE ENERO 4069 - Santa Fe</a></h4>
+                                    <p>Casa de 2 dormitorios, Living- comedor, ba&ntilde;o, cocina, patio y garage.</p>
+                                                                            <small><strong>Impuestos</strong>: $45.000 aprox</small><br>                                                                                                                									<div style="margin: 20px 0;">
+										<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+											<span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> Cochera</span>										</div>
+									</div>
+								                                        
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6176" class="img-link">
+                                        <img src="thumbs/220261119092759_2.jpg" alt="SAAVEDRA 3202" width="270" />
+                                        <span class="thumbnail-price">
+                                            $700.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6176">SAAVEDRA 3202 - Santa Fe</a></h4>
+                                    <p>Zona constituyentes: casa de 2 dormitorios, living-comedor, cocina, ba&ntilde;o, lavadero y patio.</p>
+                                                                            <small><strong>Impuestos</strong>: $60.000 + API</small><br>                                                                                                                                                    
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6163" class="img-link">
+                                        <img src="thumbs/220261113092057_20261112_140518.jpg" alt="Bv. Gálvez 1680" width="270" />
+                                        <span class="thumbnail-price">
+                                            $1.500.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6163">Bv. Gálvez 1680 - Santa Fe</a></h4>
+                                    <p>Boulevard exclusivo: frente a plaza Pueyrred&oacute;n: Casa en planta alta de 2 dormitorios con placares, estar-comedor, cocina-comedor, ba&ntilde;o, patio, ba&ntilde;o de servicio, balc&oacute;n al frente, terraza con asador y sal&oacute;n de usos m&uacute;ltiples.</p>
+                                                                            <small><strong>Impuestos</strong>: $120.000 aprox.-</small><br>                                                                                                                                                    
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6145" class="img-link">
+                                        <img src="thumbs/220261105100825_1.jpg" alt="COUNTRY ALTOS DE LA RIBERA" width="270" />
+                                        <span class="thumbnail-price">
+                                            $2.200.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6145">COUNTRY ALTOS DE LA RIBERA - Santa Fe</a></h4>
+                                    <p>Excelente casa en Country Altos de la Ribera: 3 dormitorios, 2 ba&ntilde;os, gran living, comedor, cocina con pieza de almacenado, lavadero, gran parque con fogon y cochera amplia. Tiene 180m2 cubiertos en un lote de 20 x 50 mts</p>
+                                                                                                                    <small><strong>Expensas</strong>: $450.000 aprox</small><br>                                                                        									<div style="margin: 20px 0;">
+										<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+											<span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> Cochera</span>										</div>
+									</div>
+								                                        
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6134" class="img-link">
+                                        <img src="thumbs/220261030104939_1 (35).png" alt="FRANCIA 3400" width="270" />
+                                        <span class="thumbnail-price">
+                                            $1.000.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6134">FRANCIA 3400 - Santa Fe</a></h4>
+                                    <p>Excelente casa de 2 dormitorios, escritorio o pieza de servicio, living-comedor,  cocina-comedor, 2 ba&ntilde;os, patio chico, lavadero.</p>
+                                                                            <small><strong>Impuestos</strong>: $150.000 aprox</small><br>                                                                                                                                                    
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6036" class="img-link">
+                                        <img src="thumbs/220260901162033_1.jpg" alt="VERA 3500" width="270" />
+                                        <span class="thumbnail-price">
+                                            $520.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6036">VERA 3500 - Santa Fe</a></h4>
+                                    <p>&nbsp;Barrio Roma - a 1 cuadra de Av. Freyre: 1 dormitorio con placard, cocina-comedor y ba&ntilde;o.</p>
+                                                                            <small><strong>Impuestos</strong>: $35000 aprox</small><br>                                                                                                                                                    
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_5981" class="img-link">
+                                        <img src="thumbs/220260720124506_20260717_124730.jpg" alt="Saavedra 2345" width="270" />
+                                        <span class="thumbnail-price">
+                                            $700.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_5981">Saavedra 2345 - Santa Fe</a></h4>
+                                    <p>Casa en planta alta de 2 dormitorios, estar-comedor, cocina, ba&ntilde;o y balc&oacute;n al frente.-</p>
+                                                                            <small><strong>Impuestos</strong>: $65000 aprox</small><br>                                        <small><strong>Expensas</strong>: No tiene</small><br>                                                                                                            
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_5931" class="img-link">
+                                        <img src="thumbs/220260702073739_IMG_20260701_171414208_HDR.jpg" alt="1° DE MAYO Y URUGUAY" width="270" />
+                                        <span class="thumbnail-price">
+                                            $850.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_5931">1° DE MAYO Y URUGUAY - Santa Fe</a></h4>
+                                    <p>Casa en esquina refaccionada para oficinas en zona Tribunales, Legislatura y Casa de Gobierno. Recepci&oacute;n, 4 oficinas (1 con entrada independiente), cocina, ba&ntilde;o y patio.&nbsp;
+Superficie del terreno: 97 m2
+Superficie cubierta: 90 m2
+&nbsp;</p>
+                                                                                                                                                                                                                                
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_5670" class="img-link">
+                                        <img src="thumbs/220251110151403_1.jpeg" alt="RUTA 1 KM 7,5- LOMAS DE SAN JOSE" width="270" />
+                                        <span class="thumbnail-price">
+                                            $700.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_5670">RUTA 1 KM 7,5- LOMAS DE SAN JOSE - Santa Fe</a></h4>
+                                    <p>Lomas de San Jos&eacute;, Ruta 1 Km 7,5. Moderna casa a 300 metros de la ruta..  Cocina comedor integrado, 2 dormitorios y ba&ntilde;o. Cochera techada y gran  galer&iacute;a. Apta para colocar pileta, existe perforacion y el patio es de 824 mts2. Constru&iacute;da integramente sobre platea.&nbsp;</p>
+                                                                            <small><strong>Impuestos</strong>: $40000 aprox ( tasa y api) Agua por consumo</small><br>                                                                                                                                                    
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_4697" class="img-link">
+                                        <img src="thumbs/220260901151404_frente lisandro.jpg" alt="Lisandro de la Torre 3100" width="270" />
+                                        <span class="thumbnail-price">
+                                            $1.700.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_4697">Lisandro de la Torre 3100 - Santa Fe</a></h4>
+                                    <p>&nbsp;Centro: 2 dormitorios, amplia cocina comedor, ba&ntilde;o, lavadero, jard&iacute;n parquizado, quincho con asador y ba&ntilde;o, garage.</p>
+                                                                            <small><strong>Impuestos</strong>: $100.000 aprox + API</small><br>                                                                                                                                                    
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Paginación -->
+                        <div class="col-xs-12 text-center text-sm-left">
+                            <ul class="pagination" style="display: none;">
+                                                                    <li class="active">
+                                        <a href="inmuebles_list_Alquiler_Casas_seleccione_0_seleccione_0">
+                                            1                                        </a>
+                                    </li>
+                                                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-xs-12 col-lg-4 offset-4">
+                    <div class="wraper"></div>
+                    
+                    <div class="sidebar-module d-flex align-items-center flex-wrap text-center" style="gap:8px;">
+                        <h4 class="mb-0 me-2" style="display:none;">Ordenar por:</h4>
+
+                        <div class="btn-group flex-nowrap" role="group" aria-label="Ordenar por" style="gap:6px; overflow-x:auto;">
+                            <button type="button" class="btn btn-outline-primary btn-sm ordenar active" data-order="inmueble_asc" title="Ordenar A-Z">
+                            <i class="bi bi-sort-alpha-down"></i> A-Z
+                            </button>
+                            <button type="button" class="btn btn-outline-primary btn-sm ordenar" data-order="inmueble_desc" title="Ordenar Z-A">
+                            <i class="bi bi-sort-alpha-up"></i> Z-A
+                            </button>
+                        </div>
+                        <br>
+                        <div class="btn-group flex-nowrap" role="group" aria-label="Ordenar por" style="gap:6px; overflow-x:auto;">
+                            <button type="button" class="btn btn-outline-primary btn-sm ordenar" data-order="precio_asc" title="Precio menor a mayor">
+                            <i class="bi bi-sort-numeric-down"></i> Precio <i class="bi bi-caret-up-fill"></i>
+                            </button>
+                            <button type="button" class="btn btn-outline-primary btn-sm ordenar" data-order="precio_desc" title="Precio mayor a menor">
+                            <i class="bi bi-sort-numeric-up"></i> Precio <i class="bi bi-caret-down-fill"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                                    <div class="row flow-offset-6 sidebar text-sm-center text-md-left">
+                  <div class="col-xs-12 col-sm-4 col-md-12">
+                    <dl class="contact-info">
+                      <dt><span class="h4">Tel&eacute;fono</span></dt>
+                      <dd><a href="callto:#">0342 4594008 - Santa Fe</a><br><a href="callto:#">0341 4405602 - Rosario</a></dd>
+                    </dl>
+                  </div>
+									
+                  <div class="col-xs-12 col-sm-4 col-md-12">
+                  <dl class="contact-info">
+                      <dt><span class="h4">WhatsApp</span></dt>
+                      <dd><a target="_blank" href="https://api.whatsapp.com/send?phone=543425086149&text=Consulta%3A%20"><img style=" width:40px" src="img/icon_whatsapp.png" /> +54 342 5086149 <small>(Alquileres)</small></a></dd>
+                      <dd><a target="_blank" href="https://api.whatsapp.com/send?phone=543426144789&text=Consulta%3A%20"><img style=" width:40px" src="img/icon_whatsapp.png" /> +54 342 6144789 <small>(Ventas)</small></a></a></dd>
+                    </dl>
+                  </div>
+                  
+                  <div class="col-xs-12 col-sm-4 col-md-12">
+                  <dl class="contact-info">
+                      <a href="#modal-vender-propiedad" data-toggle="modal" data-target="#modal-vender-propiedad"><img src="img/img_vender_propiedad.jpg" alt="¿Desea vender su propiedad?"></a>
+                    </dl>
+                  </div>
+
+                  <div class="modal fade" id="modal-vender-propiedad" tabindex="-1" role="dialog" aria-labelledby="modal-vender-propiedad-titulo" aria-hidden="true">
+                    <div class="modal-dialog" role="document">
+                      <div class="modal-content">
+                        <div class="modal-header">
+                          <button type="button" class="close" data-dismiss="modal" aria-label="Cerrar"><span aria-hidden="true">&times;</span></button>
+                          <h4 class="modal-title" id="modal-vender-propiedad-titulo">&iquest;DESEA VENDER SU PROPIEDAD?</h4>
+                        </div>
+                        <div class="modal-body">
+                          <p>Toda exitosa operaci&oacute;n inmobiliaria comienza con una tasaci&oacute;n seria y responsable de la propiedad, es decir, encontrar el valor real y actual que tiene en el mercado. De ah&iacute; es que le ofrecemos que nuestro equipo visite su inmueble para darle un asesoramiento integral; &iquest;qu&eacute; queremos decir con esto? Darle al cliente una opini&oacute;n profesional honesta sobre sus posibilidades y conveniencias o no, de realizar la transacci&oacute;n inmobiliaria.</p>
+                          <p>Si en su caso usted desea vender su propiedad para comprar otra, nosotros le posibilitamos hacer simult&aacute;neamente las dos operaciones y as&iacute; realizar una transacci&oacute;n segura, es decir, cuando le conseguimos un comprador para su inmueble inmediatamente buscamos la propiedad que usted necesita y una vez encontrada reci&eacute;n ah&iacute; organizamos las dos operaciones, para que tanto la venta de su propiedad como la compra de la nueva se realicen simult&aacute;neamente para su total seguridad.</p>
+                          <p>En conclusi&oacute;n, con nuestro equipo de experimentados vendedores y profesionales ponemos a su disposici&oacute;n nuestras herramientas en funci&oacute;n de que usted tenga la mejor experiencia inmobiliaria para poder recomendarnos y obviamente volver a trabajar con nosotros a lo largo de su vida.</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+									
+                  <div class="col-xs-12 col-sm-4 col-md-12">
+                    <dl class="contact-info">
+                      <dt><span class="h4">E-mail</span></dt>
+                      <dd>
+                        <a class="text-primary">alquileres@bottai.com.ar</a><br>
+                        <a class="text-primary">ventas@bottai.com.ar</a>
+                        <a class="text-primary">reparaciones@bottai.com.ar</a>
+                        <a class="text-primary">renovaciones@bottai.com.ar</a>
+                      </dd>
+                    </dl>
+                  </div>
+                  <div class="col-xs-12 col-sm-6 col-md-12">
+                    <address class="address"><span class="h4">Direcciones</span>
+                      <p><a class="link" target="_blank" href="https://www.google.com/maps/place/Bottai+Inmobiliaria/@-31.6523635,-60.7118513,16z/data=!4m19!1m13!4m12!1m4!2m2!1d-60.7098284!2d-31.6466387!4e1!1m6!1m2!1s0x95b5a9a7e0fe4f49:0xf9dac44ff4eecc25!2sbottai+google+maps!2m2!1d-60.709493!2d-31.655879!3m4!1s0x95b5a9a7e0fe4f49:0xf9dac44ff4eecc25!8m2!3d-31.655879!4d-60.709493">San Mart&iacute;n 1697, Santa Fe</a><br>
+                      <a target="_blank" class="link" href="https://www.google.com/maps/place/Montevideo+1889,+S2000BSK+Rosario,+Santa+Fe/@-32.9542234,-60.6514164,20z/data=!4m5!3m4!1s0x95b7ab12d9d49f09:0x5e4224da4e8adfe9!8m2!3d-32.9542783!4d-60.6515454">Montevideo 1889, Rosario</a></p>
+                    </address>
+                  </div>
+                  <div class="col-xs-12 col-sm-6 col-md-12">
+                    <h4>Horarios de atenci&oacute;n</h4>
+                    <p>
+                      <strong>Lunes a Viernes</strong><br>8:00 a 17:00hs<br>
+                    </p>
+                  </div>
+                  <div class="col-xs-12 col-sm-4 col-md-12">
+                    <h4>Seguinos</h4>
+                    <ul class="list-inline">
+                      <li><a title="Facebook" href="https://www.facebook.com/BottaiInmobiliaria/" target="_blank" class="fa-facebook"></a></li>
+                      <li><a title="Instagram" href="https://www.instagram.com/bottaiinmobiliaria/" target="_blank" class="fa-instagram"></a></li>
+              				<li><a title="WhatsApp" href="https://api.whatsapp.com/send?phone=543424594008&text=Consulta%3A%20" target="_blank" class="fa-phone"></a></li>
+                      <!--
+                      <li><a href="#" class="fa-twitter"></a></li>
+                      <li><a href="#" class="fa-pinterest-p"></a></li>
+                      <li><a href="#" class="fa-vimeo"></a></li>
+                      <li><a href="#" class="fa-google"></a></li>
+                      <li><a href="#" class="fa-rss"></a></li>
+                      -->
+                    </ul>
+                  </div>
+                  <div class="col-xs-12 col-sm-4 col-md-12">
+                      <img src="img/logos_cisfe_fira.png">
+                  </div>
+
+                </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<script>
+// Datos PHP
+var inmuebles = [{"id":"6205","lat":-31.64343525161844,"lng":-60.698111165537775,"titulo":"RUPERTO PEREZ 1900 INTERNO","descripcion":"Duplex Interno de 2 dormitorios con patio y cochera: Living-comedor, cocina, 2 dormitorios con placard, patio y cochera.","imagen":"thumbs\/220261217091222_4.jpg","precio":"$1.150.000"},{"id":"6202","lat":-31.64253100357251,"lng":-60.689164932766275,"titulo":"Avellaneda y Sargento Cabral","descripcion":"Candioti Sur: Casa en 2 plantas de 3 dormitorios, amplio estar-comedor, cocina-comedor, ba&ntilde;o, pieza y ba&ntilde;o de servicio, lavadero, cochera cubierta, balc&oacute;n y patio con asador.-","imagen":"thumbs\/220261214160852_49228d0f-fc64-449e-acfa-773ffaf7c640 (1).jfif","precio":"$1.700.000"},{"id":"6200","lat":-31.6252992,"lng":-60.6872785,"titulo":"QUINTANA 1500","descripcion":"Casa de 2 dormitorios con Patio: galeria techada en el ingreso, ba&ntilde;o, cocina, comedor-diario, 2 dormitorios, lavadero y patio.-","imagen":"thumbs\/220261214145443_1.jpg","precio":"$650.000"},{"id":"6197","lat":-31.644467362378,"lng":-60.714139958975,"titulo":"FRANCIA 2500","descripcion":"Departamento Interno semi-amoblado de 2 dormitorios con patio y terraza: Cocina- comedor, ba&ntilde;o, 2 dormitorios, patio, lavadero y terraza.","imagen":"thumbs\/220261210093304_5 (30).png","precio":"$700.000"},{"id":"6188","lat":-31.6292047,"lng":-60.7071275,"titulo":"4 DE ENERO 4069","descripcion":"Casa de 2 dormitorios, Living- comedor, ba&ntilde;o, cocina, patio y garage.","imagen":"thumbs\/220261202135404_1.jpg","precio":"$1.100.000"},{"id":"6176","lat":-31.6368452,"lng":-60.7132504,"titulo":"SAAVEDRA 3202","descripcion":"Zona constituyentes: casa de 2 dormitorios, living-comedor, cocina, ba&ntilde;o, lavadero y patio.","imagen":"thumbs\/220261119092759_2.jpg","precio":"$700.000"},{"id":"6163","lat":-31.6369101,"lng":-60.6963234,"titulo":"Bv. G\u00e1lvez 1680","descripcion":"Boulevard exclusivo: frente a plaza Pueyrred&oacute;n: Casa en planta alta de 2 dormitorios con placares, estar-comedor, cocina-comedor, ba&ntilde;o, patio, ba&ntilde;o de servicio, balc&oacute;n al frente, terraza con asador y sal&oacute;n de usos m&uacute;ltiples.","imagen":"thumbs\/220261113092057_20261112_140518.jpg","precio":"$1.500.000"},{"id":"6145","lat":-31.63270244752444,"lng":-60.75391986397678,"titulo":"COUNTRY ALTOS DE LA RIBERA","descripcion":"Excelente casa en Country Altos de la Ribera: 3 dormitorios, 2 ba&ntilde;os, gran living, comedor, cocina con pieza de almacenado, lavadero, gran parque con fogon y cochera amplia. Tiene 180m2 cubiertos en un lote de 20 x 50 mts","imagen":"thumbs\/220261105100825_1.jpg","precio":"$2.200.000"},{"id":"6134","lat":-31.6351697,"lng":-60.7115725,"titulo":"FRANCIA 3400","descripcion":"Excelente casa de 2 dormitorios, escritorio o pieza de servicio, living-comedor,  cocina-comedor, 2 ba&ntilde;os, patio chico, lavadero.","imagen":"thumbs\/220261030104939_1 (35).png","precio":"$1.000.000"},{"id":"6036","lat":-31.641227,"lng":-60.7169379,"titulo":"VERA 3500","descripcion":"&nbsp;Barrio Roma - a 1 cuadra de Av. Freyre: 1 dormitorio con placard, cocina-comedor y ba&ntilde;o.","imagen":"thumbs\/220260901162033_1.jpg","precio":"$520.000"},{"id":"5981","lat":-31.6462761,"lng":-60.7160803,"titulo":"Saavedra 2345","descripcion":"Casa en planta alta de 2 dormitorios, estar-comedor, cocina, ba&ntilde;o y balc&oacute;n al frente.-","imagen":"thumbs\/220260720124506_20260717_124730.jpg","precio":"$700.000"},{"id":"5931","lat":-31.660614293400357,"lng":-60.71474574071308,"titulo":"1\u00b0 DE MAYO Y URUGUAY","descripcion":"Casa en esquina refaccionada para oficinas en zona Tribunales, Legislatura y Casa de Gobierno. Recepci&oacute;n, 4 oficinas (1 con entrada independiente), cocina, ba&ntilde;o y patio.&nbsp;\r\nSuperficie del terreno: 97 m2\r\nSuperficie cubierta: 90 m2\r\n&nbsp;","imagen":"thumbs\/220260702073739_IMG_20260701_171414208_HDR.jpg","precio":"$850.000"},{"id":"4697","lat":-31.65031272921641,"lng":-60.71379655592763,"titulo":"Lisandro de la Torre 3100","descripcion":"&nbsp;Centro: 2 dormitorios, amplia cocina comedor, ba&ntilde;o, lavadero, jard&iacute;n parquizado, quincho con asador y ba&ntilde;o, garage.","imagen":"thumbs\/220260901151404_frente lisandro.jpg","precio":"$1.700.000"}];
+
+// Crear mapa centrado
+var map = L.map('mapa-inmuebles', {
+    scrollWheelZoom: false
+}).setView([-34.61, -58.38], 12);
+
+// Movimiento con CTRL (scroll con rueda)
+map.on('mousemove', function (e) {
+    if (e.originalEvent.ctrlKey) {
+        map.scrollWheelZoom.enable();
+    } else {
+        map.scrollWheelZoom.disable();
+    }
+});
+
+// Capa base
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: '&copy; OpenStreetMap contributors'
+}).addTo(map);
+
+// --- Ícono rojo ---
+var redIcon = L.icon({
+    iconUrl: 'https://raw.githubusercontent.com/pointhi/leaflet-color-markers/master/img/marker-icon-red.png',
+    shadowUrl: 'https://unpkg.com/leaflet@1.9.4/dist/images/marker-shadow.png',
+    iconSize: [25, 41],
+    iconAnchor: [12, 41],
+    popupAnchor: [1, -34],
+    shadowSize: [41, 41]
+});
+
+
+
+
+// Función para recortar texto
+function truncateText(text, maxLength) {
+    return text.length > maxLength ? text.substr(0, maxLength) + "..." : text;
+}
+
+// Crear marcadores
+var allMarkers = {};
+
+inmuebles.forEach(function (inm) {
+    if (!inm.lat || !inm.lng) return;
+
+    var marker = L.marker([inm.lat, inm.lng], { icon: redIcon });
+
+    // Popup con precio incluido
+    var popupContent = `
+        <div style="width:250px; flex-direction:column; font-family:Arial,sans-serif;">
+            
+            <img src="${inm.imagen}" style="margin:0 0 5px 0;width:100%; height:auto; border-radius:5px; margin-bottom:5px;">
+            <h4 style="margin:5px 0 5px 0; font-size:16px;">${inm.titulo}</h4>
+
+
+            <p style="font-size:13px; margin:0 0 5px 0;">${truncateText(inm.descripcion, 100)}</p>
+            <p style="font-size:14px; font-weight:bold; margin:0 0 5px 0;">Precio: ${inm.precio}</p>
+            <a href="inmueble_${inm.id}" style="font-size:13px; color:#950101;">Ver detalle</a>
+        </div>
+    `;
+
+
+    marker.bindPopup(popupContent);
+    marker.addTo(map);
+    allMarkers[inm.id] = marker;
+});
+
+// Ajustar vista a los marcadores
+var group = L.featureGroup(Object.values(allMarkers));
+if (Object.keys(allMarkers).length > 0) {
+    map.fitBounds(group.getBounds().pad(0.2));
+}
+
+// Ícono en la lista para centrar en el mapa
+document.querySelectorAll('.media.thumbnail').forEach(function (item) {
+    const idMatch = item.innerHTML.match(/inmueble_(\d+)/);
+    if (!idMatch) return;
+
+    const id = idMatch[1];
+    const dest = inmuebles.find(x => x.id == id);
+
+    if (dest && dest.lat && dest.lng) {
+        const link = document.createElement('a');
+        link.href = 'javascript:void(0)';
+        link.innerHTML = '📍';
+        link.title = 'Ver en mapa';
+        link.style.marginLeft = '8px';
+        link.style.fontSize = '18px';
+        link.onclick = function () {
+            // Subir hasta el mapa
+            document.getElementById('mapa-inmuebles').scrollIntoView({ behavior: 'smooth', block: 'start' });
+            // Centrar mapa y abrir popup
+            map.setView([dest.lat, dest.lng], 17);
+            allMarkers[id].openPopup();
+        };
+        const h4 = item.querySelector('h4');
+        if (h4) h4.appendChild(link);
+    }
+});
+</script>
+
+
+<script>
+// === FUNCIÓN PRINCIPAL PARA VER MÁS ===
+function aplicarVerMas(contenedor, visiblesInicial = 100, paso = 3) {
+  const items = Array.from(contenedor.querySelectorAll('.col-xs-12.col-sm-12'))
+    .filter(div => div.querySelector('.media.thumbnail'));
+
+  let visibles = visiblesInicial;
+
+  // Mostrar los primeros "visibles" items
+  items.forEach((item, i) => {
+    item.style.display = i < visibles ? '' : 'none';
+  });
+
+  // Eliminar botones previos de "ver más"
+  contenedor.querySelectorAll('.btn-ver-mas').forEach(b => b.remove());
+
+  // Crear botón si hay más elementos
+  if (items.length > visibles) {
+    const verMasBtn = document.createElement('button');
+    verMasBtn.textContent = 'Ver más';
+    verMasBtn.className = 'btn btn-primary btn-md btn-ver-mas';
+    verMasBtn.style.display = 'block';
+    verMasBtn.style.margin = '20px auto';
+    contenedor.appendChild(verMasBtn);
+
+    verMasBtn.addEventListener('click', () => {
+      visibles += paso;
+      items.forEach((item, i) => {
+        item.style.display = i < visibles ? '' : 'none';
+      });
+      if (visibles >= items.length) verMasBtn.remove();
+    });
+  }
+}
+
+// === ORDENAR RESULTADOS ===
+document.addEventListener('DOMContentLoaded', () => {
+  const contenedor = document.querySelector('.col-xs-12.col-lg-8 .row');
+  if (contenedor) aplicarVerMas(contenedor, 100, 3); // 🔹 ahora muestra 100 por defecto
+
+  const botones = document.querySelectorAll('.ordenar');
+  botones.forEach(btn => {
+    btn.addEventListener('click', () => {
+      // Cambiar estilos de botones
+      botones.forEach(b => {
+        b.classList.remove('btn-primary', 'active');
+        b.classList.add('btn-outline-primary');
+      });
+      btn.classList.remove('btn-outline-primary');
+      btn.classList.add('btn-primary', 'active');
+
+      // Ordenar elementos
+      const order = btn.dataset.order;
+      const items = Array.from(contenedor.querySelectorAll('.col-xs-12.col-sm-12'))
+        .filter(div => div.querySelector('.media.thumbnail'))
+        .map(div => ({
+          element: div,
+          titulo: div.querySelector('h4 a')?.textContent.trim().toLowerCase() || '',
+          precio: parseInt(div.querySelector('.thumbnail-price')?.textContent.replace(/[^\d]/g,'') || '0')
+        }));
+
+      if (order.includes('inmueble')) {
+        items.sort((a, b) => a.titulo.localeCompare(b.titulo) * (order.endsWith('desc') ? -1 : 1));
+      } else if (order.includes('precio')) {
+        items.sort((a, b) => (a.precio - b.precio) * (order.endsWith('desc') ? -1 : 1));
+      }
+
+      items.forEach(it => contenedor.appendChild(it.element));
+      aplicarVerMas(contenedor, 10, 3);
+    });
+  });
+
+  // 🔹 Ya no aplicamos el orden A-Z automáticamente
+  // (se respeta el orden SQL que viene del backend)
+});
+</script>
+
+<!-- Contenedor del botón flotante -->
+    <a href="https://wa.me/5493426140014?text=¡Hola! Quiero más información." target="_blank" class="whatsapp-float">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp Asistente">
+    </a>
+
+    <!-- Incluir jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+        $(document).ready(function() {
+    // Número de teléfono y mensaje predeterminado
+    var phoneNumber = "5493426140014"; // Reemplaza con tu número
+    var defaultMessage = "Hola, necesito ayuda"; // Mensaje predeterminado
+    
+    // Animación al pasar el mouse
+    $('#whatsappAssistant').hover(
+        function() {
+            $(this).find('.whatsapp-tooltip').css('opacity', '1');
+        },
+        function() {
+            $(this).find('.whatsapp-tooltip').css('opacity', '0');
+        }
+    );
+    
+    // Al hacer clic, redirige a WhatsApp
+    $('#whatsappAssistant').click(function() {
+        var url = "https://wa.me/" + phoneNumber + "?text=" + encodeURIComponent(defaultMessage);
+        window.open(url, '_blank');
+    });
+    
+    // Animación de aparición al cargar la página
+    $('#whatsappAssistant').css('transform', 'scale(0)');
+    setTimeout(function() {
+        $('#whatsappAssistant').css('transform', 'scale(1)');
+    }, 1000);
+    
+    // Control del scroll mejorado para evitar conflicto
+    var lastScrollTop = 0;
+    var isScrollingDown = false;
+    var scrollTimeout;
+    
+    $(window).scroll(function() {
+        var st = $(this).scrollTop();
+        
+        clearTimeout(scrollTimeout);
+        
+        // Determinar dirección del scroll
+        if (st > lastScrollTop && st > 100){
+            isScrollingDown = true;
+        } else if (st < lastScrollTop) {
+            isScrollingDown = false;
+        }
+        lastScrollTop = st;
+        
+        // Comportamiento diferente según dirección
+        if (isScrollingDown) {
+            $('#whatsappAssistant').css({
+                'transform': 'translateY(80px) scale(1)',
+                'transition': 'transform 0.3s ease-out'
+            });
+        } else {
+            $('#whatsappAssistant').css({
+                'transform': 'translateY(0) scale(1)',
+                'transition': 'transform 0.3s ease-out'
+            });
+        }
+        
+        // Si está en el top, asegurar que se muestre
+        if ($(window).scrollTop() === 0) {
+            $('#whatsappAssistant').css({
+                'transform': 'translateY(0) scale(1)',
+                'transition': 'transform 0.3s ease-out'
+            });
+        }
+        
+        // Pequeño retraso para evitar parpadeo
+        scrollTimeout = setTimeout(function() {
+            $('#whatsappAssistant').css('transition', 'transform 0.3s ease-out');
+        }, 100);
+    });
+});
+    </script>
+
+      <!-- Page Footer-->
+      <footer class="page-foot text-center text-md-left bg-red">
+        <div class="container-fluid">
+          <div class="footer-wrap">
+            <div class="rd-navbar-brand"><a href="index.php" class="brand-name"><br><span></span></a></div>
+            <ul class="list-inline">
+              <li><a title="Facebook" href="https://www.facebook.com/BottaiInmobiliaria/" target="_blank" class="fa-facebook"></a></li>
+              <li><a title="Instagram" href="https://www.instagram.com/bottaiinmobiliaria/" target="_blank" class="fa-instagram"></a></li>
+              <li><a title="WhatsApp" target="_blank" href="https://api.whatsapp.com/send?phone=543425086149&text=Consulta%3A%20"><img style=" width:30px" src="img/icon_whatsapp.png" /></a></li>
+              <li><a href="http://qr.afip.gob.ar/?qr=89YgNZpQgHw2KnirWnx-xw,," target="_F960AFIPInfo"><img src="https://www.afip.gob.ar/images/f960/DATAWEB.jpg" style="width: 50px; margin: 120px 0 0 16px;" border="0"></a></li>
+               <!--
+              <li><a title="WhatsApp" class="fa-phone link" target="_blank" href="https://api.whatsapp.com/send?phone=543424594008&text=Consulta%3A%20"></a></li>
+              <li><a href="#" class="fa-twitter"></a></li>
+              <li><a href="#" class="fa-pinterest-p"></a></li>
+              <li><a href="#" class="fa-vimeo"></a></li>
+              <li><a href="#" class="fa-google"></a></li>
+              <li><a href="#" class="fa-rss"></a></li>-->
+            </ul>
+              <div class="copyright">
+                <div class="contact-info">
+                  <p><a class="link" target="_blank" href="https://www.google.com/maps/place/Bottai+Inmobiliaria/@-31.6523635,-60.7118513,16z/data=!4m19!1m13!4m12!1m4!2m2!1d-60.7098284!2d-31.6466387!4e1!1m6!1m2!1s0x95b5a9a7e0fe4f49:0xf9dac44ff4eecc25!2sbottai+google+maps!2m2!1d-60.709493!2d-31.655879!3m4!1s0x95b5a9a7e0fe4f49:0xf9dac44ff4eecc25!8m2!3d-31.655879!4d-60.709493">San Mart&iacute;n 1697 (Santa Fe)</a>&nbsp;&nbsp;
+                  <span class="material-icons-local_phone"></span>(0342) 4594008<br>
+                  <a target="_blank" class="link" href="https://www.google.com/maps/place/Montevideo+1889,+S2000BSK+Rosario,+Santa+Fe/@-32.9542234,-60.6514164,20z/data=!4m5!3m4!1s0x95b7ab12d9d49f09:0x5e4224da4e8adfe9!8m2!3d-32.9542783!4d-60.6515454">Montevideo 1889 (Rosario)</a>&nbsp;&nbsp;
+                  <span class="material-icons-local_phone"></span> (0341) 4405602 <br>
+
+                  Lunes a Viernes de 8 a 17hs<!--<br>S&aacute;bados 8:30 a 12hs--></p>
+              <p>&#169;<span id="copyright-year"></span> Todos los derechos reservados</p> <!--<a href="terms.html">Terms of Use and Privacy Policy</a>-->
+              <p>
+                <img src="img/logos_cisfe_fira.png" width="355" height="88" style="width: 355px; height: 88px;" border="0">
+                <!--
+                -->
+              </p>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+
+
+    <!-- Java script-->
+    <script src="js/core.min.js"></script>
+    <script src="js/script.js"></script>
+    
+    
+
+
+
+        
+
+  </body>
+</html>

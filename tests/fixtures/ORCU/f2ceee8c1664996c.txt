@@ -1,0 +1,1774 @@
+<div style="border:1px solid #990000;padding-left:20px;margin:0 0 10px 0;">
+
+<h4>A PHP Error was encountered</h4>
+
+<p>Severity: Notice</p>
+<p>Message:  Undefined index: cochera</p>
+<p>Filename: controllers/resultados.php</p>
+<p>Line Number: 79</p>
+
+</div>
+<!doctype html>
+<html lang="en">
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://www.orcuinmobiliaria.com.ar/css_front/bootstrap.css">
+
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.5.0/css/all.css"
+          integrity="sha384-B4dIYHKNBt8Bc12p+WXckhzcICo0wtJAoU8YZTY5qE0Id1GSseTk6S+L3BlXeVIU" crossorigin="anonymous">
+
+
+    <!-- Estilos Personalizados -->
+    <link rel="stylesheet" href="https://www.orcuinmobiliaria.com.ar/css_front/estilos.css">
+
+    <!-- The fav icon -->
+    <link rel="shortcut icon" href="https://www.orcuinmobiliaria.com.ar/img/favicon.png">
+
+    <title>Orcu Inmobiliaria</title>
+</head>
+<body>
+
+<!-- inicio menu -->
+<section id="menu_principal" class="bg-light sticky-top content-fluid">
+
+  <nav class="navbar navbar-expand-lg  navbar-light container">
+    <a class="navbar-brand" href="https://www.orcuinmobiliaria.com.ar/">
+      <img src="https://www.orcuinmobiliaria.com.ar/img/orcu_logo.jpg" alt="">
+    </a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarText">
+      <ul class="navbar-nav ml-auto" style="text-transform: uppercase;">
+        <li class="nav-item">
+          <a class="nav-link boton_activo" href="https://www.orcuinmobiliaria.com.ar/">Inicio</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link " href="https://www.orcuinmobiliaria.com.ar/empresa">Empresa</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link " href="https://www.orcuinmobiliaria.com.ar/emprendimientos">Emprendimientos</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link " href="https://www.orcuinmobiliaria.com.ar/sucursal">Sucursal</a>
+        </li>
+        <!-- <li class="nav-item">
+          <a class="nav-link" href="#">Novedades</a>
+        </li> -->
+        <li class="nav-item">
+          <a class="nav-link " href="https://www.orcuinmobiliaria.com.ar/como_alquilar">Como Alquilar?</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link " href="https://www.orcuinmobiliaria.com.ar/favoritos">Favoritos</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link " href="#contacto">Contacto</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link " href="https://www.orcuinmobiliaria.com.ar/clientes">Acceso a Clientes</a>
+        </li>
+      </ul>          
+    </div>
+  </nav>
+</section>
+<!-- fin menu -->
+<!-- buscador -->
+<section id="buscador" class="container_fluid fondo_buscador">  <div class="container img_buscador h-100 py-5 buscador_completo">
+  <div class="row">
+    <div class="col-md-12 col-sm-12">
+       <label for="formGroupExampleInput">Buscar por Código de Inmueble:</label>
+      <input type="checkbox" name="inmueble_si" class="check_inmueble inmueble_si">
+    </div>
+  </div>
+  <form action="https://www.orcuinmobiliaria.com.ar/resultados" method="POST">
+
+    <div class="row">
+      <div class="col-md-2 col-sm-6">
+        <div class="form-group">
+          <label for="formGroupExampleInput">Tipo Operación</label>
+          <select class="form-control" name="operacion">
+                        <option value="A">Alquiler</option>
+                        <option value="V">Venta</option>
+            <option value="A">Alquiler</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="col-md-3 col-sm-6">
+        <div class="form-group">
+          <label for="formGroupExampleInput">Tipo Propiedad</label>
+          <select class="form-control selectpickerTipo" multiple name="tipos[]">
+            <option value=""></option>
+                            <option value="1">    CASAS</option>
+                              <option value="6">  CASA QUINTAS</option>
+                              <option value="2">  DEPARTAMENTOS</option>
+                              <option value="3"> LOCALES</option>
+                              <option value="8">COCHERAS</option>
+                              <option value="5">GALPONES</option>
+                              <option value="12">LOTEOS</option>
+                              <option value="9">OFICINAS</option>
+                              <option value="66">OTROS</option>
+                              <option value="4">TERRENOS/LOTES</option>
+                        </select>
+        </div>
+      </div>
+
+      <div class="col-md-2 col-sm-6">
+        <div class="form-group">
+          <label for="formGroupExampleInput">Dormitorios</label>
+          <select class="form-control selectpickerDormitorio" multiple name="dormitorios[]">
+            <option value=""></option>
+            <option value="0">Monoambiente</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">+ de 3</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="col-md-3 col-sm-6">
+        <div class="form-group">
+          <label for="formGroupExampleInput">Zonas</label>
+          <select class="form-control  selectpickerZonas" multiple name="zonas[]">
+            <option value=""></option>
+                            <option value="ANGEL GALLARDO">ANGEL GALLARDO</option>
+                              <option value="ARROYO LEYES">ARROYO LEYES</option>
+                              <option value="BARRANQUITAS">BARRANQUITAS</option>
+                              <option value="BELGRANO">BELGRANO</option>
+                              <option value="BO. CHALET">BO. CHALET</option>
+                              <option value="CABAÑA LEIVA">CABAÑA LEIVA</option>
+                              <option value="CAMPO CRESPO">CAMPO CRESPO</option>
+                              <option value="CANDIOTI NORTE">CANDIOTI NORTE</option>
+                              <option value="CANDIOTI SUR">CANDIOTI SUR</option>
+                              <option value="CAYASTA">CAYASTA</option>
+                              <option value="CENTENARIO">CENTENARIO</option>
+                              <option value="CENTRO">CENTRO</option>
+                              <option value="CIUDADELA">CIUDADELA</option>
+                              <option value="COLASTINE">COLASTINE</option>
+                              <option value="CONSTITUYENTE">CONSTITUYENTE</option>
+                              <option value="CORONDA">CORONDA</option>
+                              <option value="COSTANERA  VIEJA">COSTANERA  VIEJA</option>
+                              <option value="COUNTRY- SANTO TOME">COUNTRY- SANTO TOME</option>
+                              <option value="DON BOSCO">DON BOSCO</option>
+                              <option value="EL POZO">EL POZO</option>
+                              <option value="ESCALANTE">ESCALANTE</option>
+                              <option value="FOMENTO NUEVE DE JULIO">FOMENTO NUEVE DE JULIO</option>
+                              <option value="GUADALUPE NORTE">GUADALUPE NORTE</option>
+                              <option value="GUADALUPE OESTE">GUADALUPE OESTE</option>
+                              <option value="GUADALUPE SUR">GUADALUPE SUR</option>
+                              <option value="HIPODROMO">HIPODROMO</option>
+                              <option value="LA GUARDIA">LA GUARDIA</option>
+                              <option value="LAGUNA PAIVA">LAGUNA PAIVA</option>
+                              <option value="LAS FLORES">LAS FLORES</option>
+                              <option value="LOS HORNOS">LOS HORNOS</option>
+                              <option value="MARIA SELVA">MARIA SELVA</option>
+                              <option value="MARIANO COMAS">MARIANO COMAS</option>
+                              <option value="MAYORAZ">MAYORAZ</option>
+                              <option value="MONTE VERA">MONTE VERA</option>
+                              <option value="NELSON">NELSON</option>
+                              <option value="OTRAS">OTRAS</option>
+                              <option value="OTRAS LOCALIDADES">OTRAS LOCALIDADES</option>
+                              <option value="PUERTO SANTA FE">PUERTO SANTA FE</option>
+                              <option value="RECREO">RECREO</option>
+                              <option value="RINCON">RINCON</option>
+                              <option value="ROMA">ROMA</option>
+                              <option value="SAN MARTIN">SAN MARTIN</option>
+                              <option value="SANTA ROSA DE CALCHINES">SANTA ROSA DE CALCHINES</option>
+                              <option value="SANTA ROSA DE LIMA">SANTA ROSA DE LIMA</option>
+                              <option value="SANTO TOME">SANTO TOME</option>
+                              <option value="SARGENTO CABRAL">SARGENTO CABRAL</option>
+                              <option value="SAUCE VIEJO">SAUCE VIEJO</option>
+                              <option value="VILLA DEL LAGO-CARLOS PAZ">VILLA DEL LAGO-CARLOS PAZ</option>
+                              <option value="VILLA DORA">VILLA DORA</option>
+                              <option value="ZONA NORTE">ZONA NORTE</option>
+                              <option value="ZONA SUR">ZONA SUR</option>
+                        </select>
+        </div>
+      </div>            
+
+      <div class="col-md-2 col-sm-6">
+        <div class="form-group">
+          <label for="formGroupExampleInput">Cochera</label>
+          <select class="form-control" name="cochera">
+            <option value=""></option>
+            <option value="1">Si</option>
+            <option value="0">No</option>
+          </select>
+        </div>
+      </div>
+
+      
+      
+      <div class="col-md-4 col-sm-6 mx-auto">
+        <div class="form-group row">
+          <label for="formGroupExampleInput">&nbsp;</label>
+          <div class="offset-sm-2 col-sm-10">
+            <button type="submit" class="btn btn-secondary">Buscar</button>
+          </div>
+        </div>
+      </div>      
+    </div>
+  </form>
+</div>
+
+<div class="container img_buscador h-100 py-5 buscador_inmueble ocultar">
+  <div class="row">
+    <div class="col-md-12 col-sm-12">
+       <label for="formGroupExampleInput">Volver a la Búsqueda General:</label>
+      <input type="checkbox" name="inmueble_no" class="check_inmueble inmueble_no">
+    </div>
+  </div>
+  <form action="https://www.orcuinmobiliaria.com.ar/resultados/detalles" method="POST">
+
+    <div class="row">
+
+      <div class="col-md-3 col-sm-6">
+        <div class="form-group">
+          <label for="formGroupExampleInput">Código de Inmueble</label>
+          <input type="text" name="id_inmueble" class="form-control">            
+        </div>
+      </div>
+
+      <div class="col-md-4 col-sm-6">
+        <div class="form-group">
+          <label for="formGroupExampleInput">&nbsp;</label>
+          <div class="col-sm-10">
+            <button type="submit" class="btn btn-secondary">Buscar</button>
+          </div>
+        </div>
+      </div>      
+    </div>
+  </form>
+</div> </section>
+<!-- fin buscador -->
+
+<!-- grilla de destacados -->
+<section id="como_alquilar" class="container-fluid px-0 pb-5">
+    <div class="bredcumb">
+        <div class="container">
+            <h2 class="py-3">Resultados de Búsqueda</h2>
+        </div>
+    </div>
+    <div class="container_fluid">
+                                    
+                                                                <div class="card-deck pt-5 px-5">
+                                <div class="card m=0">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/10094/CORRIENTES-3149---1º-PISO">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/10094/10094-01.jpg&h=215&w=290&zc=1"
+                                 alt="CORRIENTES 3149 - 1º PISO">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/10094/CORRIENTES-3149---1º-PISO">
+                                CORRIENTES 3149 - 1º PISO                            </a>
+                        </h5>
+                        <p class="card-text">2 dormitorios con placard, living comedor, cocina, baño, lavadero cubierto, terraza en común con tendedero, agua caliente y gas natural. Primer mes bonificado!</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 10094 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/10094/CORRIENTES-3149---1º-PISO">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                                
+                                                            <div class="card m=1">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/10159/4-DE-ENERO-2995---2º-PISO">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/10159/10159-01.jpg&h=215&w=290&zc=1"
+                                 alt="4 DE ENERO 2995 - 2º PISO">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/10159/4-DE-ENERO-2995---2º-PISO">
+                                4 DE ENERO 2995 - 2º PISO                            </a>
+                        </h5>
+                        <p class="card-text">2 dormitorios con placares, living comedor con balcón, cocina, lavadero cubierto, dos baños, terraza, agua caliente, gas natural.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 10159 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/10159/4-DE-ENERO-2995---2º-PISO">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                                
+                                                            <div class="card m=2">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/10370/M.-ZAPATA-1235---INTERNO">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/10370/10370-01.JPG&h=215&w=290&zc=1"
+                                 alt="M. ZAPATA 1235 - INTERNO">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/10370/M.-ZAPATA-1235---INTERNO">
+                                M. ZAPATA 1235 - INTERNO                            </a>
+                        </h5>
+                        <p class="card-text">2 dormitorios, living comedor, cocina, baño, lavadero cubierto, patio, agua caliente, gas natural</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 10370 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/10370/M.-ZAPATA-1235---INTERNO">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                                
+                                                            <div class="card m=3">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/10438/LA-RIOJA-3136---1º-PISO">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/10438/10438-01.JPG&h=215&w=290&zc=1"
+                                 alt="LA RIOJA 3136 - 1º PISO">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/10438/LA-RIOJA-3136---1º-PISO">
+                                LA RIOJA 3136 - 1º PISO                            </a>
+                        </h5>
+                        <p class="card-text">2 dormitorios alfombrados con placard, living, cocina comedor, dos baños, lavadero cubierto, terraza comun, agua caliente, gas natural</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 10438 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/10438/LA-RIOJA-3136---1º-PISO">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                    </div> <!-- fin del div que arma la fila -->
+                                                
+                                                                <div class="card-deck pt-5 px-5">
+                                <div class="card m=0">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/10885/AVENIDA-FREYRE-2341---3º-PISO">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/10885/10885-01.jpg&h=215&w=290&zc=1"
+                                 alt="AVENIDA FREYRE 2341 - 3º PISO">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/10885/AVENIDA-FREYRE-2341---3º-PISO">
+                                AVENIDA FREYRE 2341 - 3º PISO                            </a>
+                        </h5>
+                        <p class="card-text">2 dormitorios, living comedor, cocina, baño, balcón al frente, agua caliente, gas natural.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 10885 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/10885/AVENIDA-FREYRE-2341---3º-PISO">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                                
+                                                            <div class="card m=1">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/11635/TUCUMAN-3037---INTERNO-PLANTA-ALTA">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/11635/11635-01.jpg&h=215&w=290&zc=1"
+                                 alt="TUCUMAN 3037 - INTERNO PLANTA ALTA">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/11635/TUCUMAN-3037---INTERNO-PLANTA-ALTA">
+                                TUCUMAN 3037 - INTERNO PLANTA ALTA                            </a>
+                        </h5>
+                        <p class="card-text">1 dormitorio con aire acondicionado, living comedor, cocina lavadero, baño, patio compartido, agua caliente, gas natural.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 11635 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/11635/TUCUMAN-3037---INTERNO-PLANTA-ALTA">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                                
+                                                            <div class="card m=2">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/11787/AV.-FREYRE-1775-INTERNO">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/11787/11787-01.jpg&h=215&w=290&zc=1"
+                                 alt="AV. FREYRE 1775 INTERNO">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/11787/AV.-FREYRE-1775-INTERNO">
+                                AV. FREYRE 1775 INTERNO                            </a>
+                        </h5>
+                        <p class="card-text">2 dormitorios amplios, living comedor, cocina, baño, lavadero, dos patios chicos (c/asador), agua caliente, gas natura</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 11787 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/11787/AV.-FREYRE-1775-INTERNO">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                                
+                                                            <div class="card m=3">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/11985/IRIGOYEN-FREYRE-2273---PLANTA-ALTA">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/11985/11985-01.jpg&h=215&w=290&zc=1"
+                                 alt="IRIGOYEN FREYRE 2273 - PLANTA ALTA">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/11985/IRIGOYEN-FREYRE-2273---PLANTA-ALTA">
+                                IRIGOYEN FREYRE 2273 - PLANTA ALTA                            </a>
+                        </h5>
+                        <p class="card-text">1 dormitorio, living cocina comedor, lavadero cubierto, baño, agua caliente, gas natural.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 11985 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/11985/IRIGOYEN-FREYRE-2273---PLANTA-ALTA">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                    </div> <!-- fin del div que arma la fila -->
+                                                
+                                                                <div class="card-deck pt-5 px-5">
+                                <div class="card m=0">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/12030/9-DE-JULIO-1233---5º-PISO">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/no-disponible.png&h=215&w=290&zc=1"
+                                 alt="9 DE JULIO 1233 - 5º PISO">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/12030/9-DE-JULIO-1233---5º-PISO">
+                                9 DE JULIO 1233 - 5º PISO                            </a>
+                        </h5>
+                        <p class="card-text">3 dormitorios con pisos de parquet; dos con placares; living amplio con balcón al contrafrente, cocina comedor, baño, habitación y baño de servicio, lavadero cubierto, sin gas natural. Termotanque eléctrico.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 12030 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/12030/9-DE-JULIO-1233---5º-PISO">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                                
+                                                            <div class="card m=1">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/12039/4-DE-ENERO-2330---6º-PISO">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/12039/12039-01.jpg&h=215&w=290&zc=1"
+                                 alt="4 DE ENERO 2330 - 6º PISO">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/12039/4-DE-ENERO-2330---6º-PISO">
+                                4 DE ENERO 2330 - 6º PISO                            </a>
+                        </h5>
+                        <p class="card-text">1 dormitorio con placard, living comedor, cocina lavadero, antebaño con placard, baño, balcón, agua caliente, gas natural.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 12039 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/12039/4-DE-ENERO-2330---6º-PISO">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                                
+                                                            <div class="card m=2">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/12471/RIVADAVIA-2851---12º-PISO">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/12471/12471-01.jpg&h=215&w=290&zc=1"
+                                 alt="RIVADAVIA 2851 - 12º PISO">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/12471/RIVADAVIA-2851---12º-PISO">
+                                RIVADAVIA 2851 - 12º PISO                            </a>
+                        </h5>
+                        <p class="card-text">1 dormitorio con placard, living comedor, cocina, lavadero, antebaño y baño, agua caliente, gas natural.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 12471 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/12471/RIVADAVIA-2851---12º-PISO">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                                
+                                                            <div class="card m=3">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/12480/9-DE-JUILIO-1885---3º-PISO">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/12480/12480-01.jpg&h=215&w=290&zc=1"
+                                 alt="9 DE JUILIO 1885 - 3º PISO">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/12480/9-DE-JUILIO-1885---3º-PISO">
+                                9 DE JUILIO 1885 - 3º PISO                            </a>
+                        </h5>
+                        <p class="card-text">2 dormitorios con placard, living comedor con balcón, cocina con salida al balcón, baño, lavadero cubierto, agua caliente y gas natural.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 12480 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/12480/9-DE-JUILIO-1885---3º-PISO">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                    </div> <!-- fin del div que arma la fila -->
+                                                
+                                                                <div class="card-deck pt-5 px-5">
+                                <div class="card m=0">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/12504/AV.-FREYRE-1759">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/12504/12504-01.jpg&h=215&w=290&zc=1"
+                                 alt="AV. FREYRE 1759">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/12504/AV.-FREYRE-1759">
+                                AV. FREYRE 1759                            </a>
+                        </h5>
+                        <p class="card-text">Monoambiente amplio, cocina con amoblamiento, baño, patio chico, lavadero, agua caliente, gas natural.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 12504 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/12504/AV.-FREYRE-1759">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                                
+                                                            <div class="card m=1">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/12627/1º-DE-MAYO-3451---1º-PISO">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/12627/12627-01.jpg&h=215&w=290&zc=1"
+                                 alt="1º DE MAYO 3451 - 1º PISO">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/12627/1º-DE-MAYO-3451---1º-PISO">
+                                1º DE MAYO 3451 - 1º PISO                            </a>
+                        </h5>
+                        <p class="card-text">1 dormitorio con placard, living comedor, cocina lavadero, baño, balcón y patio, agua caliente, gas natural.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 12627 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/12627/1º-DE-MAYO-3451---1º-PISO">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                                
+                                                            <div class="card m=2">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/12702/SAN-LUIS-2666---INTERNO-PLANTA-BAJA">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/12702/12702-01.jpg&h=215&w=290&zc=1"
+                                 alt="SAN LUIS 2666 - INTERNO PLANTA BAJA">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/12702/SAN-LUIS-2666---INTERNO-PLANTA-BAJA">
+                                SAN LUIS 2666 - INTERNO PLANTA BAJA                            </a>
+                        </h5>
+                        <p class="card-text">2 dormitorios; uno con placard; living comedor, cocina, baño, amplio patio, lavadero cubierto, agua caliente, gas natural.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 12702 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/12702/SAN-LUIS-2666---INTERNO-PLANTA-BAJA">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                                
+                                                            <div class="card m=3">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/12815/9-DE-JULIO-3148---5º-PISO">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/12815/12815-01.jpg&h=215&w=290&zc=1"
+                                 alt="9 DE JULIO 3148 - 5º PISO">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/12815/9-DE-JULIO-3148---5º-PISO">
+                                9 DE JULIO 3148 - 5º PISO                            </a>
+                        </h5>
+                        <p class="card-text">1 dormitorio con placard, living comedor, cocina sectorizada con desayunador, balcón al frente, baño, agua caliente, gas natural.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 12815 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/12815/9-DE-JULIO-3148---5º-PISO">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                    </div> <!-- fin del div que arma la fila -->
+                                                
+                                                                <div class="card-deck pt-5 px-5">
+                                <div class="card m=0">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/12976/CRESPO-2647---2º-PISO">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/12976/12976-01.jpg&h=215&w=290&zc=1"
+                                 alt="CRESPO 2647 - 2º PISO">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/12976/CRESPO-2647---2º-PISO">
+                                CRESPO 2647 - 2º PISO                            </a>
+                        </h5>
+                        <p class="card-text">2 dormitorios con placard, living comedor, cocina, lavadero, baño, gas natural.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 12976 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/12976/CRESPO-2647---2º-PISO">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                                
+                                                            <div class="card m=1">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/13043/RIVADAVIA-2851---11º-PISO">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/13043/13043-01.jpg&h=215&w=290&zc=1"
+                                 alt="RIVADAVIA 2851 - 11º PISO">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/13043/RIVADAVIA-2851---11º-PISO">
+                                RIVADAVIA 2851 - 11º PISO                            </a>
+                        </h5>
+                        <p class="card-text">1 dormitorio con placard, living comedor, cocina, lavadero, baño, gas natural.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 13043 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/13043/RIVADAVIA-2851---11º-PISO">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                                
+                                                            <div class="card m=2">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/13146/SAN-JERONIMO-2886---2º-PISO">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/13146/13146-01.jpg&h=215&w=290&zc=1"
+                                 alt="SAN JERONIMO 2886 - 2º PISO">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/13146/SAN-JERONIMO-2886---2º-PISO">
+                                SAN JERONIMO 2886 - 2º PISO                            </a>
+                        </h5>
+                        <p class="card-text">3 dormitorios, living cocina comedor amplio, patio balcón al frente, lavadero, baño, agua caliente, gas natural.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 13146 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/13146/SAN-JERONIMO-2886---2º-PISO">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                                
+                                                            <div class="card m=3">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/13411/J.-M.-ZUVIRIA-2054---PLANTA-BAJA">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/13411/13411-01.jpg&h=215&w=290&zc=1"
+                                 alt="J. M. ZUVIRIA 2054 - PLANTA BAJA">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/13411/J.-M.-ZUVIRIA-2054---PLANTA-BAJA">
+                                J. M. ZUVIRIA 2054 - PLANTA BAJA                            </a>
+                        </h5>
+                        <p class="card-text">2 dormitorios, living cocina comedor, baño, patio chico, agua caliente, gas natural. Opcional cochera.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 13411 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/13411/J.-M.-ZUVIRIA-2054---PLANTA-BAJA">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                    </div> <!-- fin del div que arma la fila -->
+                                                
+                                                                <div class="card-deck pt-5 px-5">
+                                <div class="card m=0">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/13909/1º-DE-MAYO-2580---9º-PISO">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/13909/13909-01.jpg&h=215&w=290&zc=1"
+                                 alt="1º DE MAYO 2580 - 9º PISO">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/13909/1º-DE-MAYO-2580---9º-PISO">
+                                1º DE MAYO 2580 - 9º PISO                            </a>
+                        </h5>
+                        <p class="card-text">1 dormitorio con placard, living comedor, cocina lavadero, balcón al frente, baño, gas natural.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 13909 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/13909/1º-DE-MAYO-2580---9º-PISO">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                                
+                                                            <div class="card m=1">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/14239/GUEMES-4256---INTERNO">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/14239/14239-01.jpg&h=215&w=290&zc=1"
+                                 alt="GUEMES 4256 - INTERNO">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/14239/GUEMES-4256---INTERNO">
+                                GUEMES 4256 - INTERNO                            </a>
+                        </h5>
+                        <p class="card-text">1 dormitorio en planta alta con baño en suite, cocina comedor, baño de servicio, patio chico con asador, agua caliente, gas natural.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 14239 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/14239/GUEMES-4256---INTERNO">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                                
+                                                            <div class="card m=2">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/14683/JUAN-DEL-CAMPILLO-3175---INTERNO">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/14683/14683-01.jpg&h=215&w=290&zc=1"
+                                 alt="JUAN DEL CAMPILLO 3175 - INTERNO">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/14683/JUAN-DEL-CAMPILLO-3175---INTERNO">
+                                JUAN DEL CAMPILLO 3175 - INTERNO                            </a>
+                        </h5>
+                        <p class="card-text">2 dormitorios, living comedor, coccina, lavadero,baño, patio, agua caliente, gas natural.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 14683 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/14683/JUAN-DEL-CAMPILLO-3175---INTERNO">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                                
+                                                            <div class="card m=3">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/14750/GUEMES-3952---INTERNO-PLANTA-BAJA">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/14750/14750-01.JPG&h=215&w=290&zc=1"
+                                 alt="GUEMES 3952 - INTERNO PLANTA BAJA">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/14750/GUEMES-3952---INTERNO-PLANTA-BAJA">
+                                GUEMES 3952 - INTERNO PLANTA BAJA                            </a>
+                        </h5>
+                        <p class="card-text">DUPLEX: 2 Dormitorios con placard, living comedor, cocina, baño, patio chico con asador, agua caliente, gas natural.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 14750 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/14750/GUEMES-3952---INTERNO-PLANTA-BAJA">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                    </div> <!-- fin del div que arma la fila -->
+                                                
+                                                                <div class="card-deck pt-5 px-5">
+                                <div class="card m=0">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/14807/SUIPACHA-3185---20º-PISO">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/14807/14807-01.jpg&h=215&w=290&zc=1"
+                                 alt="SUIPACHA 3185 - 20º PISO">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/14807/SUIPACHA-3185---20º-PISO">
+                                SUIPACHA 3185 - 20º PISO                            </a>
+                        </h5>
+                        <p class="card-text">1 dormitorio con placard, living comedor, cocina lavadero, baño, balcón, gas natural.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 14807 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/14807/SUIPACHA-3185---20º-PISO">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                                
+                                                            <div class="card m=1">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/15342/AV.-FREYRE-2964---PLANTA-ALTA">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/15342/15342-01.jpg&h=215&w=290&zc=1"
+                                 alt="AV. FREYRE 2964 - PLANTA ALTA">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/15342/AV.-FREYRE-2964---PLANTA-ALTA">
+                                AV. FREYRE 2964 - PLANTA ALTA                            </a>
+                        </h5>
+                        <p class="card-text">2 dormitorios con placard, cocina comedor, lavadero, baño, balcón con asador, agua caliente, gas natural. No tiene expensas.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 15342 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/15342/AV.-FREYRE-2964---PLANTA-ALTA">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                                
+                                                            <div class="card m=2">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/15390/1ª-JUNTA-2667---6º-PISO">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/15390/15390-01.jpg&h=215&w=290&zc=1"
+                                 alt="1ª JUNTA 2667 - 6º PISO">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/15390/1ª-JUNTA-2667---6º-PISO">
+                                1ª JUNTA 2667 - 6º PISO                            </a>
+                        </h5>
+                        <p class="card-text">3 dormitorios con placard, living comedor, cocina, lavadero, 2 baños, vestidor, balcón, sin gas natural. Cocina y termotanque eléctrico.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 15390 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/15390/1ª-JUNTA-2667---6º-PISO">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                                
+                                                            <div class="card m=3">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/15595/LISANDRO-DE-LA-TORRE-2860---PLANTA-BAJA">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/15595/15595-01.jpg&h=215&w=290&zc=1"
+                                 alt="LISANDRO DE LA TORRE 2860 - PLANTA BAJA">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/15595/LISANDRO-DE-LA-TORRE-2860---PLANTA-BAJA">
+                                LISANDRO DE LA TORRE 2860 - PLANTA BAJA                            </a>
+                        </h5>
+                        <p class="card-text">2 dormitorios con piso de parquet; uno con placard; living comedor, cocina, patio con lavadero cubierto, baño principal y de servicio, agua caliente y gas natural. El departamento cuenta con dos aires acondicionados y dos ventiladores de techo.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 15595 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/15595/LISANDRO-DE-LA-TORRE-2860---PLANTA-BAJA">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                    </div> <!-- fin del div que arma la fila -->
+                                                
+                                                                <div class="card-deck pt-5 px-5">
+                                <div class="card m=0">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/15620/SAAVEDRA-2350---6º-PISO">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/15620/15620-01.jpg&h=215&w=290&zc=1"
+                                 alt="SAAVEDRA 2350 - 6º PISO">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/15620/SAAVEDRA-2350---6º-PISO">
+                                SAAVEDRA 2350 - 6º PISO                            </a>
+                        </h5>
+                        <p class="card-text">2 dormitorios con placard, living comedor, cocina, lavadero, balcón cerrado, baño, agua caliente, gas natural.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 15620 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/15620/SAAVEDRA-2350---6º-PISO">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                                
+                                                            <div class="card m=1">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/15640/AV.-ALEM-3295---6-PISO">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/15640/15640-01.jpg&h=215&w=290&zc=1"
+                                 alt="AV. ALEM 3295 - 6 PISO">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/15640/AV.-ALEM-3295---6-PISO">
+                                AV. ALEM 3295 - 6 PISO                            </a>
+                        </h5>
+                        <p class="card-text">2 dormitorios con placard, living comedor, cocina lavadero, balcón al frente, baño agua caliente, gas natural. Cochera Nº 9.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 15640 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/15640/AV.-ALEM-3295---6-PISO">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                                
+                                                            <div class="card m=2">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/15688/4-DE-ENERO-2768---1º-PISO">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/15688/15688-01.jpg&h=215&w=290&zc=1"
+                                 alt="4 DE ENERO 2768 - 1º PISO">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/15688/4-DE-ENERO-2768---1º-PISO">
+                                4 DE ENERO 2768 - 1º PISO                            </a>
+                        </h5>
+                        <p class="card-text">2 dormitorios con placard, living comedor, cocina lavadero, 2 baños, balcón al frente con rejas, gas natural.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 15688 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/15688/4-DE-ENERO-2768---1º-PISO">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                                
+                                                            <div class="card m=3">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/15775/FRANCIA-3749---INTERNO">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/15775/15775-01.jpg&h=215&w=290&zc=1"
+                                 alt="FRANCIA 3749 - INTERNO">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/15775/FRANCIA-3749---INTERNO">
+                                FRANCIA 3749 - INTERNO                            </a>
+                        </h5>
+                        <p class="card-text">2 dormitorios, living cocina comedor, baño, patio seco, agua caliente, gas natural.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 15775 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/15775/FRANCIA-3749---INTERNO">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                    </div> <!-- fin del div que arma la fila -->
+                                                
+                                                                <div class="card-deck pt-5 px-5">
+                                <div class="card m=0">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/16289/4-DE-ENERO-2768---1º-PISO">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/16289/16289-01.jpg&h=215&w=290&zc=1"
+                                 alt="4 DE ENERO 2768 - 1º PISO">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/16289/4-DE-ENERO-2768---1º-PISO">
+                                4 DE ENERO 2768 - 1º PISO                            </a>
+                        </h5>
+                        <p class="card-text">1 dormitorio con placard, living comedor, cocina lavadero, baño, balcón, agua caliente, gas natural.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 16289 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/16289/4-DE-ENERO-2768---1º-PISO">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                                
+                                                            <div class="card m=1">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/16321/LA-PAZ-4931---2º-PISO">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/16321/16321-01.jpg&h=215&w=290&zc=1"
+                                 alt="LA PAZ 4931 - 2º PISO">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/16321/LA-PAZ-4931---2º-PISO">
+                                LA PAZ 4931 - 2º PISO                            </a>
+                        </h5>
+                        <p class="card-text">1 dormitorio, cocina comedor, lavadero, baño, agua caliente, gas natural. Cochera. Se alquila sin muebles.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 16321 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/16321/LA-PAZ-4931---2º-PISO">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                                
+                                                            <div class="card m=2">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/16775/CALCHINES-1344---2º-PISO">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/16775/16775-01.jpg&h=215&w=290&zc=1"
+                                 alt="CALCHINES 1344 - 2º PISO">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/16775/CALCHINES-1344---2º-PISO">
+                                CALCHINES 1344 - 2º PISO                            </a>
+                        </h5>
+                        <p class="card-text">Duplex. P.A. Dos dormitorios con placard, baño y patio. P.B. living comedor, cocina lavadero y baño social, agua caliente, gas natural.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 16775 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/16775/CALCHINES-1344---2º-PISO">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                                
+                                                            <div class="card m=3">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/16955/IRIGOYEN-FREYRE-2359---2º-PISO">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/16955/16955-01.jpg&h=215&w=290&zc=1"
+                                 alt="IRIGOYEN FREYRE 2359 - 2º PISO">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/16955/IRIGOYEN-FREYRE-2359---2º-PISO">
+                                IRIGOYEN FREYRE 2359 - 2º PISO                            </a>
+                        </h5>
+                        <p class="card-text">2 dormitorios con placard, living comedor, cocina comedor, lavadero, baño, gas natural.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 16955 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/16955/IRIGOYEN-FREYRE-2359---2º-PISO">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                    </div> <!-- fin del div que arma la fila -->
+                                                
+                                                                <div class="card-deck pt-5 px-5">
+                                <div class="card m=0">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/17008/LA-PAZ-4933---1º-PISO">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/17008/17008-01.jpg&h=215&w=290&zc=1"
+                                 alt="LA PAZ 4933 - 1º PISO">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/17008/LA-PAZ-4933---1º-PISO">
+                                LA PAZ 4933 - 1º PISO                            </a>
+                        </h5>
+                        <p class="card-text">1 dormitorio con balcón al frente, living cocina comedor, lavadero, agua caliente, gas natural.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 17008 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/17008/LA-PAZ-4933---1º-PISO">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                                
+                                                            <div class="card m=1">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/17097/PASAJE-FERREYRA-1423---PLANTA-BAJA">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/17097/17097-01.jpg&h=215&w=290&zc=1"
+                                 alt="PASAJE FERREYRA 1423 - PLANTA BAJA">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/17097/PASAJE-FERREYRA-1423---PLANTA-BAJA">
+                                PASAJE FERREYRA 1423 - PLANTA BAJA                            </a>
+                        </h5>
+                        <p class="card-text">2 dormitorios, cocina comedor, baño, patio con pileta de lavar, agua caliente, gas natural. Entrada independiente con reja.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 17097 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/17097/PASAJE-FERREYRA-1423---PLANTA-BAJA">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                                
+                                                            <div class="card m=2">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/17144/1º-DE-MAYO-1378---2º-PISO">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/17144/17144-01.jpg&h=215&w=290&zc=1"
+                                 alt="1º DE MAYO 1378 - 2º PISO">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/17144/1º-DE-MAYO-1378---2º-PISO">
+                                1º DE MAYO 1378 - 2º PISO                            </a>
+                        </h5>
+                        <p class="card-text">2 dormitorios; solo uno con placard; living cocina comedor, lavadero, baño, balcón al frente, agua caliente, gas natural.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 17144 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/17144/1º-DE-MAYO-1378---2º-PISO">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                                
+                                                            <div class="card m=3">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/17528/AV.-FREYRE-3151---21º-PISO">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/17528/17528-01.jpg&h=215&w=290&zc=1"
+                                 alt="AV. FREYRE 3151 - 21º PISO">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/17528/AV.-FREYRE-3151---21º-PISO">
+                                AV. FREYRE 3151 - 21º PISO                            </a>
+                        </h5>
+                        <p class="card-text">2 dormitorios con placard, living comedor, cocina sectorizada con lavadero, 2 baños (uno en suite), balcón al contrafrente, gas natural. Cochera Nº 28. Edificio con sum, quincho y pileta.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 17528 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/17528/AV.-FREYRE-3151---21º-PISO">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                    </div> <!-- fin del div que arma la fila -->
+                                                
+                                                                <div class="card-deck pt-5 px-5">
+                                <div class="card m=0">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/17534/AV.-FREYRE-3151---2º-PISO">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/17534/17534-01.jpg&h=215&w=290&zc=1"
+                                 alt="AV. FREYRE 3151 - 2º PISO">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/17534/AV.-FREYRE-3151---2º-PISO">
+                                AV. FREYRE 3151 - 2º PISO                            </a>
+                        </h5>
+                        <p class="card-text">2 dormitorios con placard, living comedor, cocina lavadero, baño, sin balcón, todo eléctrico. Edificio con sum, quincho y pileta.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 17534 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/17534/AV.-FREYRE-3151---2º-PISO">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                                
+                                                            <div class="card m=1">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/17561/SAN-JERONIMO-3755---5º-PISO">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/17561/17561-01.jpg&h=215&w=290&zc=1"
+                                 alt="SAN JERONIMO 3755 - 5º PISO">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/17561/SAN-JERONIMO-3755---5º-PISO">
+                                SAN JERONIMO 3755 - 5º PISO                            </a>
+                        </h5>
+                        <p class="card-text">1 dormitorio con placard, living comedor, cocina, baño en suite, balcón con orientación este, agua caliente, gas natural.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 17561 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/17561/SAN-JERONIMO-3755---5º-PISO">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                                
+                                                            <div class="card m=2">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/17762/AV.-ALEM-3285---8º-PISO">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/17762/17762-01.jpg&h=215&w=290&zc=1"
+                                 alt="AV. ALEM 3285 - 8º PISO">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/17762/AV.-ALEM-3285---8º-PISO">
+                                AV. ALEM 3285 - 8º PISO                            </a>
+                        </h5>
+                        <p class="card-text">2 dormitorios, living comedor, cocina lavadero, baño, balcón, gas natural.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 17762 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/17762/AV.-ALEM-3285---8º-PISO">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                                
+                                                            <div class="card m=3">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/18029/BV.-PELLEGRINI-3127---9º-PISO">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/18029/18029-01.jpg&h=215&w=290&zc=1"
+                                 alt="BV. PELLEGRINI 3127 - 9º PISO">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/18029/BV.-PELLEGRINI-3127---9º-PISO">
+                                BV. PELLEGRINI 3127 - 9º PISO                            </a>
+                        </h5>
+                        <p class="card-text">1 dormitorio con placrad, living comedor, cocina lavadero, balcón, baño, agua caliente, gas natural.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 18029 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/18029/BV.-PELLEGRINI-3127---9º-PISO">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                    </div> <!-- fin del div que arma la fila -->
+                                                
+                                                                <div class="card-deck pt-5 px-5">
+                                <div class="card m=0">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/18037/FACUNDO-ZUVIRIA-4829---1º-PISO">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/18037/18037-01.jpg&h=215&w=290&zc=1"
+                                 alt="FACUNDO ZUVIRIA 4829 - 1º PISO">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/18037/FACUNDO-ZUVIRIA-4829---1º-PISO">
+                                FACUNDO ZUVIRIA 4829 - 1º PISO                            </a>
+                        </h5>
+                        <p class="card-text">Dos dormitorio con placard, living comedor, cocina lavadero, baño, balcón, gas natural.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 18037 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/18037/FACUNDO-ZUVIRIA-4829---1º-PISO">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                                
+                                                            <div class="card m=1">
+
+                                        <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/18040/MONSEÑOR-ZASPE-3050---6º-PISO">
+                                                    <img class="card-img-top img-fluid"
+                                 src="https://www.orcuinmobiliaria.com.ar/timthumb.php?src=https://www.orcuinmobiliaria.com.ar/imagenes/inmuebles/18040/18040-01.jpg&h=215&w=290&zc=1"
+                                 alt="MONSEÑOR ZASPE 3050 - 6º PISO">
+                                            </a>
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/18040/MONSEÑOR-ZASPE-3050---6º-PISO">
+                                MONSEÑOR ZASPE 3050 - 6º PISO                            </a>
+                        </h5>
+                        <p class="card-text">1 dormitorio con placard, living comedor, cocina, 2 balcones, uno con lavadero y otro con asador, baño, gas natural.</p>
+
+                    </div>
+                    <div class="card-footer azul">
+                        <div class="bloque_corazon">
+                                                        <i class="fas fa-heart corazon_fav 18040 https://www.orcuinmobiliaria.com.ar/ rem_fav"></i>
+                        </div>
+                        <small class="text-muted text-center">
+                            <a href="https://www.orcuinmobiliaria.com.ar/propiedades/detalles/18040/MONSEÑOR-ZASPE-3050---6º-PISO">Más
+                                Información</a>
+                        </small>
+                    </div>
+                </div>
+                                                    
+        
+        
+                    <div class="card" style="border:none;"></div>
+            <div class="card" style="border:none;"></div>
+
+        
+        
+    </div>
+
+</section>
+<!-- fin grilla destacados -->
+
+
+<!-- inicio formulario de contacto -->
+<section id="contacto" class="container-fluid bg_empresa_home my-5">
+    <div class="container h-100 py-5">
+        <div class="row">
+            <div class="col-md-3 col-xs-12 gris pt-2">
+                <h2 class="gris text-center mb-3">Casa Central</h2>
+                <img class="mx-auto d-block mb-3" src="https://www.orcuinmobiliaria.com.ar/img/orcu_logo.jpg" alt="">
+                <p class="text-center" style="font-size: 14px;">
+                    25 de Mayo 2727<br/>
+                    Tel: 0342 - 455 88 88<br/>
+                    <a href="mailto:orcu@orcuinmobiliaria.com">orcu@orcuinmobiliaria.com.ar</a>
+                </p>
+                <div class="container">
+                    <div class="row">
+                        <div class="col">
+                            <a href="https://www.facebook.com/ORCU.Inmobiliaria/" target="_blank">
+                                <img src="https://www.orcuinmobiliaria.com.ar/frontend/img/facebook.jpg" alt="">
+                            </a>
+                        </div>
+                        <div class="col">
+                            <a href="https://twitter.com/orcuinmob" target="_blank">
+                                <img src="https://www.orcuinmobiliaria.com.ar/frontend/img/twitter.jpg" alt="">
+                            </a>
+                        </div>
+                        <div class="col">
+                            <a href="https://www.instagram.com/orcuinmobiliaria/" target="_blank">
+                                <img src="https://www.orcuinmobiliaria.com.ar/frontend/img/instagram.jpg" alt="">
+                            </a>
+                        </div>
+                        <div class="col">
+                            <a href="https://www.youtube.com/channel/UC7C1lIt5H39p0UqL55LXvSw" target="_blank">
+                                <img src="https://www.orcuinmobiliaria.com.ar/frontend/img/youtube.jpg" alt="">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-1 col-xs-12 gris pt-2">
+            </div>
+
+            <div class="col-md-3 col-xs-12 gris pt-2">
+                <h2 class="gris text-center mb-3">Corredor Ruta 1</h2>
+                <img class="mx-auto d-block mb-3" src="https://www.orcuinmobiliaria.com.ar/img/logo_ruta.jpg" alt="">
+                <p class="text-center" style="font-size: 14px;">
+                    25 de Mayo 2727<br/>
+                    Tel: 0342 - 455 88 88<br/>
+                    <a href="mailto:ruta1@orcuinmobiliaria.com">ruta1@orcuinmobiliaria.com.ar</a>
+                </p>
+                <div class="container">
+                    <div class="row">
+
+                        <div class="col">
+                            <a href="https://www.facebook.com/OrcuRuta1/" target="_blank">
+                                <img src="https://www.orcuinmobiliaria.com.ar/frontend/img/facebook.jpg" alt="">
+                            </a>
+                        </div>
+                        <div class="col">
+                            <a href="https://twitter.com/orcuruta1" target="_blank">
+                                <img src="https://www.orcuinmobiliaria.com.ar/frontend/img/twitter.jpg" alt="">
+                            </a>
+                        </div>
+                        <div class="col">
+                            <a href="https://www.instagram.com/orcuruta1/?hl=es-la" target="_blank">
+                                <img src="https://www.orcuinmobiliaria.com.ar/frontend/img/instagram.jpg" alt="">
+                            </a>
+                        </div>
+                        <div class="col">
+                            <a href="https://www.youtube.com/channel/UC7BsOSX9R55dBl5F8d0dCwQ" target="_blank">
+                                <img src="https://www.orcuinmobiliaria.com.ar/frontend/img/youtube.jpg" alt="">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-1 col-xs-12 gris pt-2">
+            </div>
+            <div class="col-md-4 col-xs-12 gris pt-2">
+                <h2 class="gris text-center mb-3">Contáctenos</h2>
+
+                <form id="form_general">
+                    <div class="form-group">
+                        <label for="exampleFormControlInput1">Nombre y Apellido</label>
+                        <input type="text" class="form-control" id="nombre_general">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="exampleFormControlInput1">Email</label>
+                        <input type="email" class="form-control" id="email_general">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="exampleFormControlInput1">Operación</label>
+                        <select class="form-control" name="operacion_general" id="operacion_general">
+                            <option value="V">Ventas</option>
+                            <option value="A">Alquileres</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="exampleFormControlInput1">Asunto</label>
+                        <input type="text" class="form-control" id="asunto_general">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="exampleFormControlTextarea1">Consulta</label>
+                        <textarea class="form-control" id="consulta_general" rows="3"></textarea>
+                    </div>
+                    
+                                            <input type="hidden" id="tipo_general" name="tipo_general" value="2">
+                                            <button type="button" class="btn btn-primary mb-2 enviar_consulta_general">Enviar</button>
+                </form>
+                <br/>
+                <div id="mensaje_ok" class="alert alert-success ocultar" role="alert">
+                    Mensaje enviado correctamente!
+                </div>
+
+                <div id="mensaje_error" class="alert alert-danger ocultar" role="alert">
+                    El mensaje no pudo ser enviado, por favor intente más tarde
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+<!-- fin formulario de contacto -->
+
+
+<section class="wpp-button">
+    <div class="whats-float">
+        <a href="https://linktr.ee/orcuinmobiliaria"
+           target="_blank">
+            <i class=""><svg xmlns="http://www.w3.org/2000/svg" height="1em" viewBox="0 0 448 512"><!--! Font Awesome Free 6.4.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2023 Fonticons, Inc. --><style>svg{fill:#ffffff}</style><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg></i><span>Comunicate por Whatsapp<br></span>
+        </a>
+    </div>
+</section>
+
+<!-- inicio socket -->
+<section id="socket" class="container-fluid fondo_socket">
+    <div class="container h-100 py-2">
+        <div class="row texto-socket">
+            <strong>ORCU Inmobiliaria</strong> © 2018&nbsp; <a
+                    href="https://www.orcuinmobiliaria.com.ar/">orcuinmobiliaria.com.ar</a>&nbsp; |&nbsp; <a
+                    href="mailto:orcu@orcuinmobiliaria.com">orcu@orcuinmobiliaria.com.ar</a>&nbsp; - Santa Fe -
+            Argentina&nbsp;
+            <a href="http://qr.afip.gob.ar/?qr=EOQGdyy_3i--Y8EitxUhLw,," target="_F960AFIPInfo"
+               style="margin-left: 10px;">
+                <img src="http://www.afip.gob.ar/images/f960/DATAWEB.jpg" style="width: 30px;" border="0">
+            </a>
+        </div>
+    </div>
+</section>
+<!-- fin socket -->
+
+<!-- Optional JavaScript -->
+<!-- jQuery first, then Popper.js, then Bootstrap JS -->
+
+<script src="https://code.jquery.com/jquery-3.1.1.min.js"></script>
+<!-- <script  type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/jquery-smoove/0.2.6/jquery.smoove.min.js"></script>-->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js"></script>
+<script src="https://www.orcuinmobiliaria.com.ar/js_front/bootstrap.js"></script>
+
+<script src="https://www.orcuinmobiliaria.com.ar/js_front/funciones.js"></script>
+
+<!-- Latest compiled and minified CSS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-select@1.13.14/dist/css/bootstrap-select.min.css">
+<!-- Latest compiled and minified JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap-select@1.13.14/dist/js/bootstrap-select.min.js"></script>
+
+<script type="text/javascript">
+    jQuery(document).ready(function () {
+
+        $('.selectpickerTipo').selectpicker({
+            noneSelectedText: ''
+        });
+        $('.selectpickerDormitorio').selectpicker({
+            noneSelectedText: ''
+        });
+        $('.selectpickerZonas').selectpicker({
+            noneSelectedText: ''
+        });
+
+
+        jQuery('.enviar_consulta_general').click(function () {
+
+            var nombre_general = jQuery("#nombre_general").val();
+            var email_general = jQuery("#email_general").val();
+            var operacion_general = jQuery("#operacion_general").val();
+            var asunto_general = jQuery("#asunto_general").val();
+            var consulta_general = jQuery("#consulta_general").val();
+            var zona_general = jQuery("#zona_general").val();
+            var tipo_general = jQuery("#tipo_general").val();
+
+
+            if (nombre_general == "") {
+                jQuery('#nombre_general').addClass('error');
+                return false;
+            } else {
+                jQuery('#nombre_general').removeClass('error');
+            }
+
+            if (email_general == "") {
+                jQuery('#email_general').addClass('error');
+                return false;
+            } else {
+                jQuery('#email_general').removeClass('error');
+            }
+
+            if (asunto_general == "") {
+                jQuery('#asunto_general').addClass('error');
+                return false;
+            } else {
+                jQuery('#asunto_general').removeClass('error');
+            }
+
+            if (consulta_general == "") {
+                jQuery('#consulta_general').addClass('error');
+                return false;
+            } else {
+                jQuery('#consulta_general').removeClass('error');
+            }
+            if (operacion_general == "A") {
+                var url = "https://www.orcuinmobiliaria.com.ar/contacto/consulta_general";
+            } else {
+                var url = "https://www.orcuinmobiliaria.com.ar/consultas/general";
+            }
+
+
+            $.ajax({
+                type: "POST",
+                url: url,
+                async: true,
+                data: 'nombre=' + nombre_general + '&email=' + email_general + '&consulta=' + consulta_general + '&asunto=' + asunto_general + '&origen=' + operacion_general + '&zona_inmueble=' + zona_general + '&tipo_inmueble=' + tipo_general,
+                success: function (datos) {
+                    console.log("entra");
+                    if (datos == "si_mando") {
+                        $('#mensaje_ok').removeClass('ocultar');
+                        jQuery("#form_general").trigger("reset");
+                    } else {
+                        $('#mensaje_error').removeClass('ocultar');
+                    }
+                }
+            });
+
+        });
+    });
+
+
+    jQuery('.check_inmueble').click(function () {
+        var resultado = $(this).attr('class').split(' ')[1];
+        console.log(resultado);
+
+        if (resultado == "inmueble_si") {
+
+            $('.buscador_inmueble').removeClass('ocultar');
+            $('.buscador_completo').addClass('ocultar');
+        }
+
+        if (resultado == "inmueble_no") {
+
+            $('.buscador_completo').removeClass('ocultar');
+            $('.buscador_inmueble').addClass('ocultar');
+        }
+
+    });
+</script>
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-143964689-1"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+        dataLayer.push(arguments);
+    }
+
+    gtag('js', new Date());
+
+    gtag('config', 'UA-143964689-1');
+</script>
+
+</body>
+</html>

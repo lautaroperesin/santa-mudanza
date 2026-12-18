@@ -1,0 +1,16 @@
+{
+ "GET https://www.bottai.com.ar/inmuebles_list_Alquiler_Departamentos_seleccione_seleccione_0_0": {
+  "archivo": "f23321967a96c3dd.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=UTF-8"
+  }
+ },
+ "GET https://www.bottai.com.ar/inmuebles_list_Alquiler_Casas_seleccione_seleccione_0_0": {
+  "archivo": "f2b5603c9b471778.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=UTF-8"
+  }
+ }
+}

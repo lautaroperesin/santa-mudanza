@@ -1,0 +1,23 @@
+{
+ "GET https://www.salasinmobiliaria.com.ar/listado.php?id_operacion=3&id_tipo=5&dormitorios=&monoambientes=&id_zona=&rango=&pag=1": {
+  "archivo": "6fcd56b45e24ec39.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=UTF-8"
+  }
+ },
+ "GET https://www.salasinmobiliaria.com.ar/listado.php?id_operacion=3&id_tipo=5&dormitorios=&monoambientes=&id_zona=&rango=&pag=2": {
+  "archivo": "002eb47dbc2bb41b.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=UTF-8"
+  }
+ },
+ "GET https://www.salasinmobiliaria.com.ar/listado.php?id_operacion=3&id_tipo=5&dormitorios=&monoambientes=&id_zona=&rango=&pag=3": {
+  "archivo": "af161c18c1963327.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=UTF-8"
+  }
+ }
+}

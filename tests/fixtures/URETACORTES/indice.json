@@ -1,0 +1,23 @@
+{
+ "GET https://uretacortes.com.ar/?s=&tipo=&operacion=alquiler&location=santa-fe&moneda=&price_low=&price_high=": {
+  "archivo": "2e429bdb7c58e2fb.txt",
+  "status": 200,
+  "headers": {
+   "content-type": "text/html; charset=UTF-8"
+  }
+ },
+ "GET https://uretacortes.com.ar/page/2/?s=&tipo=&operacion=alquiler&location=santa-fe&moneda=&price_low=&price_high=": {
+  "archivo": "42b468d5c277ad9e.txt",
+  "status": 200,
+  "headers": {
+   "content-type": "text/html; charset=UTF-8"
+  }
+ },
+ "GET https://uretacortes.com.ar/page/3/?s=&tipo=&operacion=alquiler&location=santa-fe&moneda=&price_low=&price_high=": {
+  "archivo": "ffa85c13e655cc86.txt",
+  "status": 200,
+  "headers": {
+   "content-type": "text/html; charset=UTF-8"
+  }
+ }
+}

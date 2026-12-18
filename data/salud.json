@@ -1,0 +1,380 @@
+{
+ "ADMINYMANDATOS": {
+  "avisos": 10,
+  "ceros_seguidos": 0,
+  "cobertura": {
+   "dormitorios": 1.0,
+   "lat": 0.9,
+   "precio_num": 1.0,
+   "tipo": 1.0
+  },
+  "error": null,
+  "portal": "Administraciones y Mandatos",
+  "ultima_corrida": "2026-12-18T20:07:41Z",
+  "ultimo_ok": "2026-12-18T20:07:41Z"
+ },
+ "ALICANDRO": {
+  "avisos": 6,
+  "ceros_seguidos": 0,
+  "cobertura": {
+   "dormitorios": 1.0,
+   "lat": 1.0,
+   "precio_num": 1.0,
+   "tipo": 1.0
+  },
+  "error": null,
+  "portal": "Alicandro Inmobiliaria",
+  "ultima_corrida": "2026-12-18T20:05:47Z",
+  "ultimo_ok": "2026-12-18T20:05:47Z"
+ },
+ "APL": {
+  "avisos": 27,
+  "ceros_seguidos": 0,
+  "cobertura": {
+   "dormitorios": 0.89,
+   "lat": 0.0,
+   "precio_num": 0.0,
+   "tipo": 1.0
+  },
+  "error": null,
+  "portal": "APL Inmobiliaria",
+  "ultima_corrida": "2026-12-18T20:12:31Z",
+  "ultimo_ok": "2026-12-18T20:12:31Z"
+ },
+ "ARGENPROP": {
+  "avisos": 204,
+  "ceros_seguidos": 0,
+  "cobertura": {
+   "dormitorios": 0.99,
+   "lat": 0.0,
+   "precio_num": 0.98,
+   "tipo": 1.0
+  },
+  "error": null,
+  "portal": "Argenprop",
+  "ultima_corrida": "2026-12-18T20:12:05Z",
+  "ultimo_ok": "2026-12-18T20:12:05Z"
+ },
+ "BENUZZI": {
+  "avisos": 77,
+  "ceros_seguidos": 0,
+  "cobertura": {
+   "dormitorios": 0.91,
+   "lat": 1.0,
+   "precio_num": 0.83,
+   "tipo": 1.0
+  },
+  "error": null,
+  "portal": "Benuzzi",
+  "ultima_corrida": "2026-12-18T20:03:56Z",
+  "ultimo_ok": "2026-12-18T20:03:56Z"
+ },
+ "BOTTAI": {
+  "avisos": 68,
+  "ceros_seguidos": 0,
+  "cobertura": {
+   "dormitorios": 0.96,
+   "lat": 1.0,
+   "precio_num": 1.0,
+   "tipo": 1.0
+  },
+  "error": null,
+  "portal": "Bottai",
+  "ultima_corrida": "2026-12-18T20:10:35Z",
+  "ultimo_ok": "2026-12-18T20:10:35Z"
+ },
+ "CHRISTEN": {
+  "avisos": 16,
+  "ceros_seguidos": 0,
+  "cobertura": {
+   "dormitorios": 1.0,
+   "lat": 0.88,
+   "precio_num": 1.0,
+   "tipo": 1.0
+  },
+  "error": null,
+  "portal": "Christen Inmobiliaria",
+  "ultima_corrida": "2026-12-18T20:04:47Z",
+  "ultimo_ok": "2026-12-18T20:04:47Z"
+ },
+ "COFASA": {
+  "avisos": 8,
+  "ceros_seguidos": 0,
+  "cobertura": {
+   "dormitorios": 1.0,
+   "lat": 0.88,
+   "precio_num": 1.0,
+   "tipo": 1.0
+  },
+  "error": null,
+  "portal": "Cofasa Inmobiliaria",
+  "ultima_corrida": "2026-12-18T20:06:07Z",
+  "ultimo_ok": "2026-12-18T20:06:07Z"
+ },
+ "CONCEPTO": {
+  "avisos": 2,
+  "ceros_seguidos": 0,
+  "cobertura": {
+   "dormitorios": 1.0,
+   "lat": 1.0,
+   "precio_num": 0.5,
+   "tipo": 1.0
+  },
+  "error": null,
+  "portal": "Concepto Inmobiliaria",
+  "ultima_corrida": "2026-12-18T20:06:16Z",
+  "ultimo_ok": "2026-12-18T20:06:16Z"
+ },
+ "ESQUIVEL": {
+  "avisos": 25,
+  "ceros_seguidos": 0,
+  "cobertura": {
+   "dormitorios": 0.0,
+   "lat": 0.0,
+   "precio_num": 0.0,
+   "tipo": 1.0
+  },
+  "error": null,
+  "portal": "Esquivel Inmobiliaria",
+  "ultima_corrida": "2026-12-18T20:12:07Z",
+  "ultimo_ok": "2026-12-18T20:12:07Z"
+ },
+ "GIMENEZ": {
+  "avisos": 3,
+  "ceros_seguidos": 0,
+  "cobertura": {
+   "dormitorios": 1.0,
+   "lat": 1.0,
+   "precio_num": 0.33,
+   "tipo": 1.0
+  },
+  "error": null,
+  "portal": "Gimenez Inmobiliaria",
+  "ultima_corrida": "2026-12-18T20:06:30Z",
+  "ultimo_ok": "2026-12-18T20:06:30Z"
+ },
+ "GUASTAVINO": {
+  "avisos": 88,
+  "ceros_seguidos": 0,
+  "cobertura": {
+   "dormitorios": 0.98,
+   "lat": 0.94,
+   "precio_num": 1.0,
+   "tipo": 1.0
+  },
+  "error": null,
+  "portal": "Guastavino",
+  "ultima_corrida": "2026-12-18T20:04:04Z",
+  "ultimo_ok": "2026-12-18T20:04:04Z"
+ },
+ "LENARDUZZI": {
+  "avisos": 0,
+  "ceros_seguidos": 1,
+  "error": null,
+  "portal": "LENARDUZZI",
+  "ultima_corrida": "2026-12-18T20:12:16Z"
+ },
+ "MENZELLA": {
+  "avisos": 0,
+  "ceros_seguidos": 1,
+  "error": null,
+  "portal": "MENZELLA",
+  "ultima_corrida": "2026-12-18T20:10:35Z"
+ },
+ "MIGONE": {
+  "avisos": 90,
+  "ceros_seguidos": 0,
+  "cobertura": {
+   "dormitorios": 0.98,
+   "lat": 0.0,
+   "precio_num": 0.28,
+   "tipo": 1.0
+  },
+  "error": null,
+  "portal": "Migone",
+  "ultima_corrida": "2026-12-18T20:11:54Z",
+  "ultimo_ok": "2026-12-18T20:11:54Z"
+ },
+ "ORCU": {
+  "avisos": 53,
+  "ceros_seguidos": 0,
+  "cobertura": {
+   "dormitorios": 1.0,
+   "lat": 1.0,
+   "precio_num": 0.94,
+   "tipo": 1.0
+  },
+  "error": null,
+  "portal": "Orcu Inmobiliaria",
+  "ultima_corrida": "2026-12-18T20:10:11Z",
+  "ultimo_ok": "2026-12-18T20:10:11Z"
+ },
+ "PENALVA": {
+  "avisos": 32,
+  "ceros_seguidos": 0,
+  "cobertura": {
+   "dormitorios": 1.0,
+   "lat": 1.0,
+   "precio_num": 1.0,
+   "tipo": 1.0
+  },
+  "error": null,
+  "portal": "Penalva",
+  "ultima_corrida": "2026-12-18T20:12:15Z",
+  "ultimo_ok": "2026-12-18T20:12:15Z"
+ },
+ "PINOMAGLIONE": {
+  "avisos": 0,
+  "ceros_seguidos": 1,
+  "error": null,
+  "portal": "PINOMAGLIONE",
+  "ultima_corrida": "2026-12-18T20:06:09Z"
+ },
+ "RAFFIN": {
+  "avisos": 7,
+  "ceros_seguidos": 0,
+  "cobertura": {
+   "dormitorios": 1.0,
+   "lat": 1.0,
+   "precio_num": 0.0,
+   "tipo": 1.0
+  },
+  "error": null,
+  "portal": "Raffin Inmobiliaria",
+  "ultima_corrida": "2026-12-18T20:06:58Z",
+  "ultimo_ok": "2026-12-18T20:06:58Z"
+ },
+ "REMAX": {
+  "avisos": 77,
+  "ceros_seguidos": 0,
+  "cobertura": {
+   "dormitorios": 1.0,
+   "lat": 1.0,
+   "precio_num": 1.0,
+   "tipo": 1.0
+  },
+  "error": null,
+  "portal": "Remax",
+  "ultima_corrida": "2026-12-18T20:10:34Z",
+  "ultimo_ok": "2026-12-18T20:10:34Z"
+ },
+ "ROYO": {
+  "avisos": 19,
+  "ceros_seguidos": 0,
+  "cobertura": {
+   "dormitorios": 1.0,
+   "lat": 1.0,
+   "precio_num": 1.0,
+   "tipo": 1.0
+  },
+  "error": null,
+  "portal": "Royo Inmobiliaria",
+  "ultima_corrida": "2026-12-18T20:05:32Z",
+  "ultimo_ok": "2026-12-18T20:05:32Z"
+ },
+ "SALAS": {
+  "avisos": 106,
+  "ceros_seguidos": 0,
+  "cobertura": {
+   "dormitorios": 1.0,
+   "lat": 0.0,
+   "precio_num": 1.0,
+   "tipo": 1.0
+  },
+  "error": null,
+  "portal": "Salas Inmobiliaria",
+  "ultima_corrida": "2026-12-18T20:10:29Z",
+  "ultimo_ok": "2026-12-18T20:10:29Z"
+ },
+ "SAMAR": {
+  "avisos": 28,
+  "ceros_seguidos": 0,
+  "cobertura": {
+   "dormitorios": 1.0,
+   "lat": 0.0,
+   "precio_num": 1.0,
+   "tipo": 1.0
+  },
+  "error": null,
+  "portal": "Samar",
+  "ultima_corrida": "2026-12-18T20:12:13Z",
+  "ultimo_ok": "2026-12-18T20:12:13Z"
+ },
+ "SANTAFEPROPIEDADES": {
+  "avisos": 8,
+  "ceros_seguidos": 0,
+  "cobertura": {
+   "dormitorios": 1.0,
+   "lat": 0.0,
+   "precio_num": 1.0,
+   "tipo": 1.0
+  },
+  "error": null,
+  "portal": "Santa Fe Propiedades",
+  "ultima_corrida": "2026-12-18T20:13:01Z",
+  "ultimo_ok": "2026-12-18T20:13:01Z"
+ },
+ "SARRICCHIO": {
+  "avisos": 18,
+  "ceros_seguidos": 0,
+  "cobertura": {
+   "dormitorios": 0.94,
+   "lat": 0.0,
+   "precio_num": 0.0,
+   "tipo": 1.0
+  },
+  "error": null,
+  "portal": "Sarricchio Inmobiliaria",
+  "ultima_corrida": "2026-12-18T20:12:38Z",
+  "ultimo_ok": "2026-12-18T20:12:38Z"
+ },
+ "SAUCE": {
+  "avisos": 0,
+  "ceros_seguidos": 1,
+  "error": null,
+  "portal": "SAUCE",
+  "ultima_corrida": "2026-12-18T20:12:15Z"
+ },
+ "TAVERNA": {
+  "avisos": 1,
+  "ceros_seguidos": 0,
+  "cobertura": {
+   "dormitorios": 1.0,
+   "lat": 0.0,
+   "precio_num": 1.0,
+   "tipo": 1.0
+  },
+  "error": null,
+  "portal": "Taverna",
+  "ultima_corrida": "2026-12-18T20:04:08Z",
+  "ultimo_ok": "2026-12-18T20:04:08Z"
+ },
+ "URETACORTES": {
+  "avisos": 38,
+  "ceros_seguidos": 0,
+  "cobertura": {
+   "dormitorios": 1.0,
+   "lat": 0.0,
+   "precio_num": 0.89,
+   "tipo": 0.89
+  },
+  "error": null,
+  "portal": "Ureta Cortes Inmobiliaria",
+  "ultima_corrida": "2026-12-18T20:12:55Z",
+  "ultimo_ok": "2026-12-18T20:12:55Z"
+ },
+ "WEIDMANN": {
+  "avisos": 1,
+  "ceros_seguidos": 0,
+  "cobertura": {
+   "dormitorios": 1.0,
+   "lat": 1.0,
+   "precio_num": 1.0,
+   "tipo": 1.0
+  },
+  "error": null,
+  "portal": "Weidmann Inmobiliaria",
+  "ultima_corrida": "2026-12-18T20:07:05Z",
+  "ultimo_ok": "2026-12-18T20:07:05Z"
+ }
+}

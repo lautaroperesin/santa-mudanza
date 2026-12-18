@@ -1,0 +1,1135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-token" content="pKADZsXB1vAVVNmBBhf2ikD6WZ1rz499lS9HB5vd">
+
+    <meta name="description" content="    Departamento en Alquiler - Santa Fe, Santa Fe - Alquiler de departamento en barrio sur: Características: 2 Dormitorios con placard, 1 Baño, Living-Comedor, Cocina, Balcón con asador, cochera techada y baulera N°28. Todos los servicios. Muy buen estado. 
+COSTOS: -Alquiler: $900.000 + impuestos + expensas. -
+Honorarios: $1.080.000 (hasta 4 cuotas). Recargo 10% sobre saldo. 
+Seguro de Incendio mensual: $10.000 aprox. -
+Contrato por 2 años, actualización trimestral por ICL.
+">
+    <meta name="msapplication-TileColor" content="#009540">
+    <meta name="theme-color" content="#fbf9f0">
+        <meta property="og:title" content="APL Inmobiliaria | Departamento en Alquiler - Juan de Garay 3347 - Torre 2 - Piso 10 Dpto A - Cochera N°49, Santa Fe">
+<meta property="og:description" content="Departamento en Alquiler - Alquiler de departamento en barrio sur: Características: 2 Dormitorios con placard, 1 Baño, Living-Comedor, Cocina, Balcón con asador, cochera techada y baulera N°28. Todos los servicios. Muy buen estado. 
+COSTOS: -Alquiler: $900.000 + impuestos + expensas. -
+Honorarios: $1.080.000 (hasta 4 cuotas). Recargo 10% sobre saldo. 
+Seguro de Incendio mensual: $10.000 aprox. -
+Contrato por 2 años, actualización trimestral por ICL.">
+<meta property="og:image" content="https://images.mercado-unico.com/mu/image/upload/v1688133546/propiedades/1_vjapbe.jpg">
+<meta property="og:url" content="https://www.aplinmobiliaria.com/propiedades/Juan-de-Garay-3347-Piso-101688133586563">
+<meta name="twitter:card" content="summary_large_image">
+
+<meta property="og:site_name" content="APL Inmobiliaria">
+
+
+
+    <title>
+        APL Inmobiliaria |     Departamento en Alquiler - Santa Fe, Santa Fe
+    </title>
+
+    <link rel="manifest" href="/site.webmanifest">
+    <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png">
+    <link rel="mask-icon" href="/img/safari-pinned-tab.svg" color="#009540">
+
+    <link rel="preload" as="style" href="https://www.aplinmobiliaria.com/build/assets/styles-jbQuKnx_.css" /><link rel="stylesheet" href="https://www.aplinmobiliaria.com/build/assets/styles-jbQuKnx_.css" />    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8.4.4/swiper-bundle.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-select@1.14.0-beta3/dist/css/bootstrap-select.min.css">
+
+    </head>
+
+
+<!-- Cabecera -->
+<header class="nav sticky-top"
+        x-data="{ atTop: window.scrollY === 0 }"
+        @scroll.window.passive="atTop = window.scrollY === 0"
+        :class="{ 'at-top': atTop }">
+    <div class="navsocial bg-primary">
+    <div class="container">
+        <a href="https://wa.me/5493425665740" class="social-link" target="_blank">
+            <i class="icon-whatsapp" aria-label="Whatsapp"></i> 342 566-5740
+        </a>
+        <div class="social-accounts">
+            <a href="https://www.facebook.com/InmobiliariaAPL/" class="social-link" aria-label="APL Inmobiliaria en Facebook (se abre en otra pestaña)" target="_blank" rel="noopener">
+                <i class="icon-facebook-official" aria-hidden="true"></i>
+            </a>
+            <a href="https://www.instagram.com/apl.inmobiliaria/" class="social-link" aria-label="APL Inmobiliaria en Instagram (se abre en otra pestaña)" target="_blank" rel="noopener">
+                <i class="icon-instagram" aria-hidden="true"></i>
+            </a>
+        </div>
+    </div>
+</div>
+
+<nav class="navbar navbar-expand-lg bg-light">
+    <div class="container">
+        <a class="navbar-brand" href="https://www.aplinmobiliaria.com">
+            <img src="https://www.aplinmobiliaria.com/img/logos/logo.svg?v=1797438307" alt="APL Inmobiliaria" width="110px">
+        </a>
+
+        <a href="https://wa.me/5493425665740" class="social-link" target="_blank">
+            <i class="icon-whatsapp" aria-label="Whatsapp"></i> 342 566-5740
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                <li class="nav-item my-1 my-lg-0 mx-lg-2">
+                    <a class="nav-link"
+                        href="https://www.aplinmobiliaria.com/propiedades?operacion=58f554cebf61939961ee734c" title="Comprar">
+                        Comprar
+                    </a>
+                </li>
+                <li class="nav-item my-1 my-lg-0 mx-lg-2">
+                    <a class="nav-link"
+                        href="https://www.aplinmobiliaria.com/propiedades?operacion=58f554bf615347788ff291d2" title="Alquilar">
+                        Alquilar
+                    </a>
+                </li>
+                <li class="nav-item my-1 my-lg-0 mx-lg-2">
+                    <a class="nav-link"
+                       href="https://www.aplinmobiliaria.com/proyectos">
+                        Proyectos
+                    </a>
+                </li>
+                <li class="nav-item my-1 my-lg-0 mx-lg-2">
+                    <a class="nav-link"
+                       href="https://www.aplinmobiliaria.com/franquicias">
+                        Red de Inmobiliarias APL
+                    </a>
+                </li>
+                <li class="nav-item my-1 my-lg-0 mx-lg-2">
+                    <a class="nav-link"
+                       href="https://www.aplinmobiliaria.com/contacto">
+                        Contacto
+                    </a>
+                </li>
+                <li class="nav-item my-1 my-lg-0 mx-lg-2">
+                    <a class="nav-link"
+                       href="https://www.aplinmobiliaria.com/novedades">
+                        Novedades
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+</header>
+
+<!-- Contenido -->
+<main>
+    
+    <!-- Contenido -->
+
+    <div class="post-head bg-light">
+        <div id="postImagesMobile" class="rounded overflow-hidden d-lg-none mb-4">
+            <div class="swiper post-images-swiper mobile-post-images-swiper">
+                <div class="swiper-wrapper">
+                                            <div class="swiper-slide">
+                            <img
+                                src="https://images.mercado-unico.com/mu/image/upload/v1688133546/propiedades/1_vjapbe.jpg"
+                                alt="Foto 1 de 27 de Departamento en Alquiler" class="img-back">
+                        </div>
+                                            <div class="swiper-slide">
+                            <img
+                                src="https://images.mercado-unico.com/mu/image/upload/v1688133546/propiedades/2_i2kx2m.jpg"
+                                alt="Foto 2 de 27 de Departamento en Alquiler" class="img-back">
+                        </div>
+                                            <div class="swiper-slide">
+                            <img
+                                src="https://images.mercado-unico.com/mu/image/upload/v1688133546/propiedades/3_hnywpg.jpg"
+                                alt="Foto 3 de 27 de Departamento en Alquiler" class="img-back">
+                        </div>
+                                            <div class="swiper-slide">
+                            <img
+                                src="https://images.mercado-unico.com/mu/image/upload/v1688133547/propiedades/10_u1enla.jpg"
+                                alt="Foto 4 de 27 de Departamento en Alquiler" class="img-back">
+                        </div>
+                                            <div class="swiper-slide">
+                            <img
+                                src="https://images.mercado-unico.com/mu/image/upload/v1688133547/propiedades/11_htkjzs.jpg"
+                                alt="Foto 5 de 27 de Departamento en Alquiler" class="img-back">
+                        </div>
+                                            <div class="swiper-slide">
+                            <img
+                                src="https://images.mercado-unico.com/mu/image/upload/v1688133547/propiedades/12_bzw7x7.jpg"
+                                alt="Foto 6 de 27 de Departamento en Alquiler" class="img-back">
+                        </div>
+                                            <div class="swiper-slide">
+                            <img
+                                src="https://images.mercado-unico.com/mu/image/upload/v1688133548/propiedades/13_issfd0.jpg"
+                                alt="Foto 7 de 27 de Departamento en Alquiler" class="img-back">
+                        </div>
+                                            <div class="swiper-slide">
+                            <img
+                                src="https://images.mercado-unico.com/mu/image/upload/v1688133548/propiedades/14_lwecyx.jpg"
+                                alt="Foto 8 de 27 de Departamento en Alquiler" class="img-back">
+                        </div>
+                                            <div class="swiper-slide">
+                            <img
+                                src="https://images.mercado-unico.com/mu/image/upload/v1688133548/propiedades/15_lyncpy.jpg"
+                                alt="Foto 9 de 27 de Departamento en Alquiler" class="img-back">
+                        </div>
+                                            <div class="swiper-slide">
+                            <img
+                                src="https://images.mercado-unico.com/mu/image/upload/v1688133548/propiedades/16_aj4oko.jpg"
+                                alt="Foto 10 de 27 de Departamento en Alquiler" class="img-back">
+                        </div>
+                                            <div class="swiper-slide">
+                            <img
+                                src="https://images.mercado-unico.com/mu/image/upload/v1688133548/propiedades/17_s4v2j4.jpg"
+                                alt="Foto 11 de 27 de Departamento en Alquiler" class="img-back">
+                        </div>
+                                            <div class="swiper-slide">
+                            <img
+                                src="https://images.mercado-unico.com/mu/image/upload/v1688133548/propiedades/18_nbszpi.jpg"
+                                alt="Foto 12 de 27 de Departamento en Alquiler" class="img-back">
+                        </div>
+                                            <div class="swiper-slide">
+                            <img
+                                src="https://images.mercado-unico.com/mu/image/upload/v1688133549/propiedades/19_tpby8p.jpg"
+                                alt="Foto 13 de 27 de Departamento en Alquiler" class="img-back">
+                        </div>
+                                            <div class="swiper-slide">
+                            <img
+                                src="https://images.mercado-unico.com/mu/image/upload/v1688133549/propiedades/20_o6idgv.jpg"
+                                alt="Foto 14 de 27 de Departamento en Alquiler" class="img-back">
+                        </div>
+                                            <div class="swiper-slide">
+                            <img
+                                src="https://images.mercado-unico.com/mu/image/upload/v1688133549/propiedades/21_q6iaps.jpg"
+                                alt="Foto 15 de 27 de Departamento en Alquiler" class="img-back">
+                        </div>
+                                            <div class="swiper-slide">
+                            <img
+                                src="https://images.mercado-unico.com/mu/image/upload/v1688133549/propiedades/22_ehhdgl.jpg"
+                                alt="Foto 16 de 27 de Departamento en Alquiler" class="img-back">
+                        </div>
+                                            <div class="swiper-slide">
+                            <img
+                                src="https://images.mercado-unico.com/mu/image/upload/v1688133549/propiedades/23_dlmmgw.jpg"
+                                alt="Foto 17 de 27 de Departamento en Alquiler" class="img-back">
+                        </div>
+                                            <div class="swiper-slide">
+                            <img
+                                src="https://images.mercado-unico.com/mu/image/upload/v1688133549/propiedades/24_k2d7tx.jpg"
+                                alt="Foto 18 de 27 de Departamento en Alquiler" class="img-back">
+                        </div>
+                                            <div class="swiper-slide">
+                            <img
+                                src="https://images.mercado-unico.com/mu/image/upload/v1688133549/propiedades/25_qhipuq.jpg"
+                                alt="Foto 19 de 27 de Departamento en Alquiler" class="img-back">
+                        </div>
+                                            <div class="swiper-slide">
+                            <img
+                                src="https://images.mercado-unico.com/mu/image/upload/v1688133549/propiedades/26_intfej.jpg"
+                                alt="Foto 20 de 27 de Departamento en Alquiler" class="img-back">
+                        </div>
+                                            <div class="swiper-slide">
+                            <img
+                                src="https://images.mercado-unico.com/mu/image/upload/v1688133549/propiedades/27_s1avkq.jpg"
+                                alt="Foto 21 de 27 de Departamento en Alquiler" class="img-back">
+                        </div>
+                                            <div class="swiper-slide">
+                            <img
+                                src="https://images.mercado-unico.com/mu/image/upload/v1688133546/propiedades/4_ctapby.jpg"
+                                alt="Foto 22 de 27 de Departamento en Alquiler" class="img-back">
+                        </div>
+                                            <div class="swiper-slide">
+                            <img
+                                src="https://images.mercado-unico.com/mu/image/upload/v1688133546/propiedades/5_tyvchj.jpg"
+                                alt="Foto 23 de 27 de Departamento en Alquiler" class="img-back">
+                        </div>
+                                            <div class="swiper-slide">
+                            <img
+                                src="https://images.mercado-unico.com/mu/image/upload/v1688133546/propiedades/6_glsjbd.jpg"
+                                alt="Foto 24 de 27 de Departamento en Alquiler" class="img-back">
+                        </div>
+                                            <div class="swiper-slide">
+                            <img
+                                src="https://images.mercado-unico.com/mu/image/upload/v1688133547/propiedades/7_y5or2h.jpg"
+                                alt="Foto 25 de 27 de Departamento en Alquiler" class="img-back">
+                        </div>
+                                            <div class="swiper-slide">
+                            <img
+                                src="https://images.mercado-unico.com/mu/image/upload/v1688133547/propiedades/8_clzsn8.jpg"
+                                alt="Foto 26 de 27 de Departamento en Alquiler" class="img-back">
+                        </div>
+                                            <div class="swiper-slide">
+                            <img
+                                src="https://images.mercado-unico.com/mu/image/upload/v1688133547/propiedades/9_zxkglt.jpg"
+                                alt="Foto 27 de 27 de Departamento en Alquiler" class="img-back">
+                        </div>
+                                    </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                    <p class="pre-title h5 text-primary">
+                        Departamento en Alquiler
+                        <span class="badge badge-mobile text-bg-white d-lg-none">
+                            Santa Fe, Santa Fe
+                        </span>
+                    </p>
+                    <h1 class="text-semibold">
+                        Juan de Garay 3347 - Torre 2 - Piso 10 Dpto A - Cochera N°49
+                    </h1>
+                    <ul class="property-list list-inline">
+                        <li class="list-inline-item d-none d-lg-inline-block">
+                            <span class="badge badge-desktop text-bg-white">
+                                Santa Fe, Santa Fe
+                            </span>
+                        </li>
+                                                                                                    <li class="list-inline-item">
+                                <span class="property-detail">
+                                    <i class="icon-dormitorio text-primary" aria-label="Dormitorios"></i>2 Dormitorios
+                                </span>
+                            </li>
+                                                                            <li class="list-inline-item">
+                                <span class="property-detail">
+                                    <i class="icon-baño text-primary" aria-label="Baños"></i>1 Baño
+                                </span>
+                            </li>
+                                                                            <li class="list-inline-item">
+                                <span class="property-detail">
+                                    <i class="icon-cochera text-primary" aria-label="Cochera"></i> Cochera
+                                </span>
+                            </li>
+                                            </ul>
+                </div>
+                <div class="col-lg-4 hstack gap-1 align-items-end">
+                    <a href="#consultar-precio" class="btn btn-primary flex-grow-1 flex-lg-grow-0 me-2"
+                       aria-label="Consultar precio">
+                        Consultar precio
+                    </a>
+                    <a href="#map" class="btn btn-outline-primary d-lg-none flex-grow-1" aria-label="Ver mapa">
+                        Ver mapa
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="post-body">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                    <div id="postImagesDesktop" class="rounded overflow-hidden d-none d-lg-block mb-5">
+                        <div class="swiper post-images-swiper desktop-post-images-swiper">
+                            <div class="swiper-wrapper">
+                                                                    <div class="swiper-slide">
+                                        <img
+                                            src="https://images.mercado-unico.com/mu/image/upload/v1688133546/propiedades/1_vjapbe.jpg"
+                                            alt="Foto 1 de 27 de Departamento en Alquiler" class="img-back">
+                                    </div>
+                                                                    <div class="swiper-slide">
+                                        <img
+                                            src="https://images.mercado-unico.com/mu/image/upload/v1688133546/propiedades/2_i2kx2m.jpg"
+                                            alt="Foto 2 de 27 de Departamento en Alquiler" class="img-back">
+                                    </div>
+                                                                    <div class="swiper-slide">
+                                        <img
+                                            src="https://images.mercado-unico.com/mu/image/upload/v1688133546/propiedades/3_hnywpg.jpg"
+                                            alt="Foto 3 de 27 de Departamento en Alquiler" class="img-back">
+                                    </div>
+                                                                    <div class="swiper-slide">
+                                        <img
+                                            src="https://images.mercado-unico.com/mu/image/upload/v1688133547/propiedades/10_u1enla.jpg"
+                                            alt="Foto 4 de 27 de Departamento en Alquiler" class="img-back">
+                                    </div>
+                                                                    <div class="swiper-slide">
+                                        <img
+                                            src="https://images.mercado-unico.com/mu/image/upload/v1688133547/propiedades/11_htkjzs.jpg"
+                                            alt="Foto 5 de 27 de Departamento en Alquiler" class="img-back">
+                                    </div>
+                                                                    <div class="swiper-slide">
+                                        <img
+                                            src="https://images.mercado-unico.com/mu/image/upload/v1688133547/propiedades/12_bzw7x7.jpg"
+                                            alt="Foto 6 de 27 de Departamento en Alquiler" class="img-back">
+                                    </div>
+                                                                    <div class="swiper-slide">
+                                        <img
+                                            src="https://images.mercado-unico.com/mu/image/upload/v1688133548/propiedades/13_issfd0.jpg"
+                                            alt="Foto 7 de 27 de Departamento en Alquiler" class="img-back">
+                                    </div>
+                                                                    <div class="swiper-slide">
+                                        <img
+                                            src="https://images.mercado-unico.com/mu/image/upload/v1688133548/propiedades/14_lwecyx.jpg"
+                                            alt="Foto 8 de 27 de Departamento en Alquiler" class="img-back">
+                                    </div>
+                                                                    <div class="swiper-slide">
+                                        <img
+                                            src="https://images.mercado-unico.com/mu/image/upload/v1688133548/propiedades/15_lyncpy.jpg"
+                                            alt="Foto 9 de 27 de Departamento en Alquiler" class="img-back">
+                                    </div>
+                                                                    <div class="swiper-slide">
+                                        <img
+                                            src="https://images.mercado-unico.com/mu/image/upload/v1688133548/propiedades/16_aj4oko.jpg"
+                                            alt="Foto 10 de 27 de Departamento en Alquiler" class="img-back">
+                                    </div>
+                                                                    <div class="swiper-slide">
+                                        <img
+                                            src="https://images.mercado-unico.com/mu/image/upload/v1688133548/propiedades/17_s4v2j4.jpg"
+                                            alt="Foto 11 de 27 de Departamento en Alquiler" class="img-back">
+                                    </div>
+                                                                    <div class="swiper-slide">
+                                        <img
+                                            src="https://images.mercado-unico.com/mu/image/upload/v1688133548/propiedades/18_nbszpi.jpg"
+                                            alt="Foto 12 de 27 de Departamento en Alquiler" class="img-back">
+                                    </div>
+                                                                    <div class="swiper-slide">
+                                        <img
+                                            src="https://images.mercado-unico.com/mu/image/upload/v1688133549/propiedades/19_tpby8p.jpg"
+                                            alt="Foto 13 de 27 de Departamento en Alquiler" class="img-back">
+                                    </div>
+                                                                    <div class="swiper-slide">
+                                        <img
+                                            src="https://images.mercado-unico.com/mu/image/upload/v1688133549/propiedades/20_o6idgv.jpg"
+                                            alt="Foto 14 de 27 de Departamento en Alquiler" class="img-back">
+                                    </div>
+                                                                    <div class="swiper-slide">
+                                        <img
+                                            src="https://images.mercado-unico.com/mu/image/upload/v1688133549/propiedades/21_q6iaps.jpg"
+                                            alt="Foto 15 de 27 de Departamento en Alquiler" class="img-back">
+                                    </div>
+                                                                    <div class="swiper-slide">
+                                        <img
+                                            src="https://images.mercado-unico.com/mu/image/upload/v1688133549/propiedades/22_ehhdgl.jpg"
+                                            alt="Foto 16 de 27 de Departamento en Alquiler" class="img-back">
+                                    </div>
+                                                                    <div class="swiper-slide">
+                                        <img
+                                            src="https://images.mercado-unico.com/mu/image/upload/v1688133549/propiedades/23_dlmmgw.jpg"
+                                            alt="Foto 17 de 27 de Departamento en Alquiler" class="img-back">
+                                    </div>
+                                                                    <div class="swiper-slide">
+                                        <img
+                                            src="https://images.mercado-unico.com/mu/image/upload/v1688133549/propiedades/24_k2d7tx.jpg"
+                                            alt="Foto 18 de 27 de Departamento en Alquiler" class="img-back">
+                                    </div>
+                                                                    <div class="swiper-slide">
+                                        <img
+                                            src="https://images.mercado-unico.com/mu/image/upload/v1688133549/propiedades/25_qhipuq.jpg"
+                                            alt="Foto 19 de 27 de Departamento en Alquiler" class="img-back">
+                                    </div>
+                                                                    <div class="swiper-slide">
+                                        <img
+                                            src="https://images.mercado-unico.com/mu/image/upload/v1688133549/propiedades/26_intfej.jpg"
+                                            alt="Foto 20 de 27 de Departamento en Alquiler" class="img-back">
+                                    </div>
+                                                                    <div class="swiper-slide">
+                                        <img
+                                            src="https://images.mercado-unico.com/mu/image/upload/v1688133549/propiedades/27_s1avkq.jpg"
+                                            alt="Foto 21 de 27 de Departamento en Alquiler" class="img-back">
+                                    </div>
+                                                                    <div class="swiper-slide">
+                                        <img
+                                            src="https://images.mercado-unico.com/mu/image/upload/v1688133546/propiedades/4_ctapby.jpg"
+                                            alt="Foto 22 de 27 de Departamento en Alquiler" class="img-back">
+                                    </div>
+                                                                    <div class="swiper-slide">
+                                        <img
+                                            src="https://images.mercado-unico.com/mu/image/upload/v1688133546/propiedades/5_tyvchj.jpg"
+                                            alt="Foto 23 de 27 de Departamento en Alquiler" class="img-back">
+                                    </div>
+                                                                    <div class="swiper-slide">
+                                        <img
+                                            src="https://images.mercado-unico.com/mu/image/upload/v1688133546/propiedades/6_glsjbd.jpg"
+                                            alt="Foto 24 de 27 de Departamento en Alquiler" class="img-back">
+                                    </div>
+                                                                    <div class="swiper-slide">
+                                        <img
+                                            src="https://images.mercado-unico.com/mu/image/upload/v1688133547/propiedades/7_y5or2h.jpg"
+                                            alt="Foto 25 de 27 de Departamento en Alquiler" class="img-back">
+                                    </div>
+                                                                    <div class="swiper-slide">
+                                        <img
+                                            src="https://images.mercado-unico.com/mu/image/upload/v1688133547/propiedades/8_clzsn8.jpg"
+                                            alt="Foto 26 de 27 de Departamento en Alquiler" class="img-back">
+                                    </div>
+                                                                    <div class="swiper-slide">
+                                        <img
+                                            src="https://images.mercado-unico.com/mu/image/upload/v1688133547/propiedades/9_zxkglt.jpg"
+                                            alt="Foto 27 de 27 de Departamento en Alquiler" class="img-back">
+                                    </div>
+                                                            </div>
+                            <div class="swiper-button-next"></div>
+                            <div class="swiper-button-prev"></div>
+                            <div class="swiper-pagination"></div>
+                        </div>
+                    </div>
+                    <h2 class="h5 text-semibold text-primary">Descripción</h2>
+
+                    <p>Alquiler de departamento en barrio sur: Características: 2 Dormitorios con placard, 1 Baño, Living-Comedor, Cocina, Balcón con asador, cochera techada y baulera N°28. Todos los servicios. Muy buen estado. 
+COSTOS: -Alquiler: $900.000 + impuestos + expensas. -
+Honorarios: $1.080.000 (hasta 4 cuotas). Recargo 10% sobre saldo. 
+Seguro de Incendio mensual: $10.000 aprox. -
+Contrato por 2 años, actualización trimestral por ICL.</p>
+
+                    <div class="row">
+
+                        <div class="col-12 col-sm-4">
+        <ul class="list-unstyled">
+            <li>
+                <h2 class="h6 text-semibold text-primary">Servicios</h2>
+            </li>
+                            <li>Alumbrado Público</li>
+                            <li>Electricidad</li>
+                            <li>Gas Natural</li>
+                            <li>Pavimento</li>
+                            <li>Cloacas</li>
+                            <li>Agua Corriente</li>
+                            <li>Desagües Pluviales</li>
+                            <li>Cordón Cuneta</li>
+                            <li>Agua Caliente</li>
+                    </ul>
+    </div>
+                        <div class="col-12 col-sm-4">
+        <ul class="list-unstyled">
+            <li>
+                <h2 class="h6 text-semibold text-primary">Adicionales</h2>
+            </li>
+                            <li>Balcón</li>
+                    </ul>
+    </div>
+                        
+                    </div>
+
+
+                </div>
+                <div class="col-lg-4">
+
+                    <div id="map" class="post-map rounded mb-5">
+    
+</div>
+<script>
+    // Initialize and add the map
+    window.initMap = function () {
+        // The location of propiedad
+        const propiedad = {
+            lat: -31.6508536,
+            lng: -60.7181569
+        };
+        // The map, centered at propiedad
+        const map = new google.maps.Map(document.getElementById("map"), {
+            zoom: 16,
+            center: propiedad,
+        });
+        // The marker, positioned at propiedad
+        const marker = new google.maps.Marker({
+            position: propiedad,
+            map: map,
+        });
+    }
+
+</script>
+
+<script async defer
+        src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDex93q-58vq7MtDSNYLyFHvtKTvUt46xE&callback=initMap">
+</script>
+
+                    <div class="row">
+                        <div class="col-12 col-md-6 col-lg-12">
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item">
+                                    <h2 class="h6 text-semibold text-primary">
+                                        Características
+                                    </h2>
+                                </li>
+                                                                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                                        Dormitorios: <span> 2</span>
+                                    </li>
+                                                                                                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                                        Baños: <span> 1</span>
+                                    </li>
+                                                                <li class="list-group-item d-flex justify-content-between align-items-center">
+                                    Cochera: <span> Si</span>
+                                </li>
+                                                                                                                                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                                        Antigüedad: <span>10 años</span>
+                                    </li>
+                                                            </ul>
+                        </div>
+
+                                                <div class="col-12 col-md-6 col-lg-12">
+    <div class="card mt-4" data-testid="tarjeta-corredor">
+        <div class="card-body">
+            <div class="d-flex flex-row align-items-center mb-3">
+                <img src="https://images.mercado-unico.com/mu/image/upload/v1653000642/usuarios/WhatsApp_Image_2022-03-04_at_11.26.44_AM_nx9ds9.jpg"
+                     alt="Foto de Equipo de ventas APL" class="rounded-circle" style="height: 5rem;"/>
+                <div class="p-3">
+                    <p class="card-title text-secondary mb-0">Ejecutivo de ventas</p>
+                    <p class="card-text h5">Equipo de ventas APL</p>
+                </div>
+            </div>
+                            <hr>
+                
+                <form action="https://www.aplinmobiliaria.com/propiedades/649edfd265e05712dc59911a/consultas" method="post"
+      id="consultar-precio" class="mt-3" data-testid="consulta-rapida" data-consulta-rapida
+      data-wame-url="https://wa.me/5493425665740">
+    <input type="hidden" name="_token" value="pKADZsXB1vAVVNmBBhf2ikD6WZ1rz499lS9HB5vd" autocomplete="off">        <input type="hidden" name="propiedad_id" value="649edfd265e05712dc59911a">
+    <input type="hidden" name="recaptcha_response" value="">
+    <input type="hidden" name="mensaje"
+           value="Quisiera saber más sobre Departamento en Alquiler (2DM-72308)">
+
+    <p class="fw-semibold mb-2">¿Te interesa? Dejanos tus datos</p>
+    <div class="mb-2">
+        <label for="consulta-rapida-6b259281321db-nombre" class="form-label small mb-1">Nombre</label>
+        <input type="text" class="form-control border" id="consulta-rapida-6b259281321db-nombre" name="nombre"
+               maxlength="255" autocomplete="name" required>
+    </div>
+    <div class="mb-2">
+        <label for="consulta-rapida-6b259281321db-telefono" class="form-label small mb-1">Celular</label>
+        <input type="tel" class="form-control border" id="consulta-rapida-6b259281321db-telefono" name="telefono" data-telefono-pais
+               autocomplete="tel" pattern="[0-9+\-\s]+" title="Solo números, espacios, guiones y +. Ej.: +54 911 1234-5678" required>
+    </div>
+    <div class="mb-2">
+        <label for="consulta-rapida-6b259281321db-email" class="form-label small mb-1">Email (opcional)</label>
+        <input type="email" class="form-control border" id="consulta-rapida-6b259281321db-email" name="email"
+               autocomplete="email">
+    </div>
+
+    <div class="d-grid gap-2">
+        <button type="submit" class="btn btn-primary" data-accion="consultar">Consultar</button>
+        <button type="submit" class="btn btn-success" data-accion="whatsapp">
+            <i class="icon-whatsapp me-2" aria-hidden="true"></i>Seguir por WhatsApp
+        </button>
+    </div>
+    <div class="small mt-2" role="status" aria-live="polite" tabindex="-1" data-consulta-rapida-estado></div>
+</form>
+
+                    </div>
+    </div>
+</div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Relacionados -->
+    <div class="section bg-gray">
+        <h2 class="h5 text-semibold mb-4 text-primary container">Propiedades similares</h2>
+        <div id="cardsCarousel" class="related-content">
+            <div class="swiper cards-swiper container overflow-hidden">
+                <div class="swiper-wrapper">
+                                            <div class="swiper-slide">
+                            <div class="card card-property" style="height: 350px;">
+    <div class="card-img-container">
+        <img
+            src="https://images.mercado-unico.com/mu/image/upload/v1797620417/propiedades/jfp-575_edyccn.jpg"
+            class="img-back"
+            alt="Departamento en Alquiler">
+    </div>
+    <div class="card-body">
+        <p class="card-text">
+            Departamento
+            <span class="badge text-bg-gray">Santa Fe</span>
+        </p>
+        <h3 class="card-title h5">
+            
+            <a href="https://www.aplinmobiliaria.com/propiedades/Alquiler-Santa-Fe-Santa-Fe-San-Lorenzo-2756-Piso-2-B-Cochera-N6_6ae0b3c002f016e35181b37f" class="stretched-link text-reset text-decoration-none">
+                <span class="visually-hidden">Departamento en </span>San Lorenzo 2756 - Piso 2-B - Cochera N°6
+            </a>
+        </h3>
+        <div class="card-property-details">
+            
+                                        <span class="property-detail" title="Dormitorios">
+                    <i class="icon-dormitorio" aria-hidden="true"></i> 2
+                </span>
+                                        <span class="property-detail" title="Baños">
+                    <i class="icon-baño" aria-hidden="true"></i> 2
+                </span>
+            
+            
+                            <span class="badge bg-success d-md-none text-right" title="Alquiler">
+                    Alquiler
+                </span>
+                    </div>
+    </div>
+</div>
+
+                        </div>
+                                            <div class="swiper-slide">
+                            <div class="card card-property" style="height: 350px;">
+    <div class="card-img-container">
+        <img
+            src="https://images.mercado-unico.com/mu/image/upload/v1796124819/propiedades/WhatsApp_Image_2026-11-25_at_13.26.39_ux1orr.jpg"
+            class="img-back"
+            alt="Departamento en Alquiler">
+    </div>
+    <div class="card-body">
+        <p class="card-text">
+            Departamento
+            <span class="badge text-bg-gray">Santa Fe</span>
+        </p>
+        <h3 class="card-title h5">
+            
+            <a href="https://www.aplinmobiliaria.com/propiedades/Alquiler-Santa-Fe-Santa-Fe-Chacabuco-1819-Piso-2-Departamento-A_6b0eb0ec08c7ca1599b95b4b" class="stretched-link text-reset text-decoration-none">
+                <span class="visually-hidden">Departamento en </span>Chacabuco 1819 - Piso 2 Departamento A - Cochera N°4
+            </a>
+        </h3>
+        <div class="card-property-details">
+            
+                                        <span class="property-detail" title="Dormitorios">
+                    <i class="icon-dormitorio" aria-hidden="true"></i> 2
+                </span>
+                        
+            
+                            <span class="badge bg-success d-md-none text-right" title="Alquiler">
+                    Alquiler
+                </span>
+                    </div>
+    </div>
+</div>
+
+                        </div>
+                                            <div class="swiper-slide">
+                            <div class="card card-property" style="height: 350px;">
+    <div class="card-img-container">
+        <img
+            src="https://images.mercado-unico.com/mu/image/upload/v1796912144/propiedades/WhatsApp_Image_2026-12-10_at_10.53.39_2_vunf2h.jpg"
+            class="img-back"
+            alt="Departamento en Alquiler">
+    </div>
+    <div class="card-body">
+        <p class="card-text">
+            Departamento
+            <span class="badge text-bg-gray">Santa Fe</span>
+        </p>
+        <h3 class="card-title h5">
+            
+            <a href="https://www.aplinmobiliaria.com/propiedades/Alquiler-Santa-Fe-Santa-Fe-Av.-Rivadavia-2851-2-D-y-Cochera-95_6b1ab495872da83055c5053c" class="stretched-link text-reset text-decoration-none">
+                <span class="visually-hidden">Departamento en </span>Av. Rivadavia 2851 - 2° D y Cochera 95
+            </a>
+        </h3>
+        <div class="card-property-details">
+            
+                                        <span class="property-detail" title="Dormitorios">
+                    <i class="icon-dormitorio" aria-hidden="true"></i> 2
+                </span>
+                                        <span class="property-detail" title="Baños">
+                    <i class="icon-baño" aria-hidden="true"></i> 1
+                </span>
+            
+            
+                            <span class="badge bg-success d-md-none text-right" title="Alquiler">
+                    Alquiler
+                </span>
+                    </div>
+    </div>
+</div>
+
+                        </div>
+                                    </div>
+            </div>
+        </div>
+    </div>
+
+
+</main>
+
+<!-- Footer -->
+<footer class="footer bg-primary">
+    <div class="container py-5">
+        <div class="row">
+            <div class="col-12 col-lg-3">
+                <a href="https://www.aplinmobiliaria.com">
+                    <img src="https://www.aplinmobiliaria.com/img/logos/logo-white.svg?v=1797438307" alt="APL Inmobiliaria" height="48px">
+                </a>
+            </div>
+            <div class="col-12 col-lg-9">
+                <ul class="footer-nav row">
+                    <li class="footer-item col-12 col-md-4">
+                        <h2 class="text-light my-3 text-uppercase h6">Explorar</h2>
+                        <ul class="footer-subnav">
+                            <li class="footer-item">
+                                <a href="/propiedades" class="footer-link">Catálogo de propiedades</a>
+                            </li>
+                            <li class="footer-item">
+                                <a href="https://wa.me/5493424851025?text=Hola,%20quisiera%20mas%20informaci%C3%B3n%20sobre%20inversiones" target="_blank" class="footer-link"><i class="icon-whatsapp me-1"></i>Quiero hacer una inversión</a>
+                            </li>
+                            <li class="footer-item">
+                                <a href="https://wa.me/5493425840685?text=Hola,%20me%20gustar%C3%ADa%20trabajar%20con%20APL" target="_blank" class="footer-link"><i class="icon-whatsapp me-1"></i>Quiero trabajar con APL</a>
+                            </li>
+                        </ul>
+                    </li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <!-- <li class="footer-item col-12 col-md-4"> -->
+                        <!-- <h4 class="text-light my-3 text-uppercase h6">Nosotros</h4> -->
+                        <!-- <ul class="footer-subnav"> -->
+                            <!-- <li class="footer-item">
+                                <a href="#" class="footer-link">Misión, visión y valores</a>
+                            </li> -->
+                            <!-- <li class="footer-item">
+                                <a href="/franquicias" class="footer-link">Red de Inmobiliarias APL</a>
+                            </li> -->
+                        <!-- </ul> -->
+                    <!-- </li> -->
+                    <li class="footer-item col-12 col-md-8">
+                        <h2 class="text-light my-3 text-uppercase h6">Oficinas</h2>
+                        <ul class="footer-subnav">
+                                                            <li class="footer-item">
+                                    <a href="https://maps.app.goo.gl/o7bHxCsSCLkb9Ry8A" class="footer-link" target="_blank">
+                                        APL Matriz: Bv Galvez y Mitre, Santa Fe, Santa Fe
+                                    </a>
+
+
+
+                                </li>
+                                                            <li class="footer-item">
+                                    <a href="https://maps.app.goo.gl/fsTCPYXij9Ff5C378" class="footer-link" target="_blank">
+                                        APL Gattas: Av. San Martín 541, San Carlos de Bariloche, Río Negro
+                                    </a>
+
+
+
+                                </li>
+                                                            <li class="footer-item">
+                                    <a href="https://goo.gl/maps/WAhR1XXB3AMnjMeq9" class="footer-link" target="_blank">
+                                        APL Iriondo: Iriondo 2087, Santo Tomé, Santa Fe
+                                    </a>
+
+
+
+                                </li>
+                                                            <li class="footer-item">
+                                    <a href="https://goo.gl/maps/xgfe1ZLJK51G7ZNe9" class="footer-link" target="_blank">
+                                        APL Luciano Molinas: Luciano Molinas 1347, Santa Fe, Santa Fe
+                                    </a>
+
+
+
+                                </li>
+                                                            <li class="footer-item">
+                                    <a href="https://www.google.com/maps/search/?api=1&amp;query=Av.+San+Mart%C3%ADn+5885%2C+Monte+Vera%2C+Santa+Fe" class="footer-link" target="_blank">
+                                        APL Monte Vera: Av. San Martín 5885, Monte Vera, Santa Fe
+                                    </a>
+
+
+
+                                </li>
+                                                    </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="https://www.google.com/recaptcha/api.js?render=6Lf8znwqAAAAACYS0rjx8qsNkUCPKLOdWJlHdWYs"/></script>
+
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.5.0/dist/jquery.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
+        crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap-select@1.14.0-beta3/dist/js/bootstrap-select.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@8.4.4/swiper-bundle.min.js"></script>
+<link rel="modulepreload" as="script" href="https://www.aplinmobiliaria.com/build/assets/scripts-B3Cvh-_z.js" /><script type="module" src="https://www.aplinmobiliaria.com/build/assets/scripts-B3Cvh-_z.js"></script><link rel="modulepreload" as="script" href="https://www.aplinmobiliaria.com/build/assets/app-xkB50-Z3.js" /><script type="module" src="https://www.aplinmobiliaria.com/build/assets/app-xkB50-Z3.js"></script>
+        <script>
+            (function () {
+                const SITE_KEY = "6Lf8znwqAAAAACYS0rjx8qsNkUCPKLOdWJlHdWYs";
+                const TEXTO_OK = "\u00a1Recibimos tu mensaje! Lo atenderemos a la brevedad.";
+                const TEXTO_FALLA = "No pudimos enviar tu consulta. Escribinos por \u003Ca href=\u0022https:\/\/wa.me\/5493425665740\u0022\u003EWhatsApp\u003C\/a\u003E y te respondemos enseguida.";
+                const TEXTO_ENVIANDO = 'Enviando…';
+                const TEXTO_ENVIADA = 'Consulta enviada ✓';
+                const TEXTO_REVISAR = 'Revisá tus datos y volvé a tocar el botón.';
+                const TEXTO_SIN_CONFIRMAR = 'No pudimos confirmar el envío. Puede que tu consulta ya se haya registrado; si no te contactamos, escribinos por WhatsApp.';
+                const CAMPOS_RECAPTCHA = ['success', 'score'];
+                // Si el CRM tarda, el WhatsApp no espera. La consulta queda registrada solo si el servidor
+                // la acepta: con el recaptcha vencido o rechazado responde 422 y no se registra.
+                const LIMITE_WHATSAPP_MS = 8000;
+                const LIMITE_CONSULTA_MS = 15000;
+                const LIMITE_RECAPTCHA_MS = 3000;
+                const CLAVE_CONTACTO = 'apl.contacto.v1';
+                const CAMPOS_CONTACTO = ['nombre', 'telefono', 'email'];
+
+                function conLimite(promesa, ms, valorPorDefecto) {
+                    return Promise.race([promesa, new Promise(function (resolve) {
+                        setTimeout(resolve, ms, valorPorDefecto);
+                    })]);
+                }
+
+                // El token de recaptcha vence a los 2 minutos: se pide en el momento del envío.
+                function recaptchaToken() {
+                    return conLimite(new Promise(function (resolve) {
+                        if (!window.grecaptcha) {
+                            resolve('');
+                            return;
+                        }
+                        grecaptcha.ready(function () {
+                            grecaptcha.execute(SITE_KEY, {action: 'contacto'}).then(resolve, function () {
+                                resolve('');
+                            });
+                        });
+                    }), LIMITE_RECAPTCHA_MS, '');
+                }
+
+                function primerError(errores) {
+                    const campos = Object.keys(errores || {});
+                    // Un rechazo de recaptcha no se le explica al usuario con el texto de la regla.
+                    if (!campos.length || campos.some(function (campo) {
+                        return CAMPOS_RECAPTCHA.includes(campo);
+                    })) {
+                        return null;
+                    }
+                    return errores[campos[0]][0];
+                }
+
+                async function registrarConsulta(form, limiteMs) {
+                    const datos = new FormData(form);
+                    datos.set('recaptcha_response', await recaptchaToken());
+                    const control = new AbortController();
+                    const temporizador = limiteMs ? setTimeout(function () {
+                        control.abort();
+                    }, limiteMs) : null;
+                    try {
+                        const respuesta = await fetch(form.action, {
+                            method: 'POST',
+                            headers: {'Accept': 'application/json'},
+                            body: datos,
+                            signal: control.signal,
+                        });
+                        const json = await respuesta.json().catch(function () {
+                            return {};
+                        });
+                        return {
+                            ok: respuesta.ok && json.ok === true,
+                            error: primerError(json.errors),
+                            rechazada: respuesta.status === 422,
+                        };
+                    } catch (e) {
+                        return {ok: false, error: null, cortada: e.name === 'AbortError'};
+                    } finally {
+                        clearTimeout(temporizador);
+                    }
+                }
+
+                // Se lee al abrir la ficha y otra vez al usar el formulario: así una pestaña abierta al
+                // mismo tiempo que otra toma los datos que se cargaron después en esa otra.
+                function leerContacto() {
+                    try {
+                        const datos = JSON.parse(localStorage.getItem(CLAVE_CONTACTO));
+                        return datos !== null && typeof datos === 'object' && !Array.isArray(datos) ? datos : null;
+                    } catch (e) {
+                        // Almacenamiento bloqueado o datos corruptos: el formulario sigue sin precarga.
+                        return null;
+                    }
+                }
+
+                // Un campo enviado vacío no borra lo que ya estaba guardado.
+                function guardarContacto(form) {
+                    const datos = leerContacto() || {};
+                    CAMPOS_CONTACTO.forEach(function (campo) {
+                        const valor = form.elements[campo].value.trim();
+                        if (valor) {
+                            datos[campo] = valor;
+                        }
+                    });
+                    try {
+                        localStorage.setItem(CLAVE_CONTACTO, JSON.stringify(datos));
+                    } catch (e) {
+                        // Modo privado o cuota llena: la consulta sale igual, solo no se recuerda.
+                    }
+                }
+
+                // Solo campos vacíos: nunca se pisa lo que la persona escribió. Devuelve el primero completado.
+                function completarVacios(form, datos) {
+                    let primero = null;
+                    CAMPOS_CONTACTO.forEach(function (campo) {
+                        const input = form.elements[campo];
+                        const valor = datos[campo];
+                        if (!input.value.trim() && typeof valor === 'string' && valor) {
+                            input.value = valor;
+                            primero = primero || input;
+                        }
+                    });
+                    return primero;
+                }
+
+                function formularioEditado(form) {
+                    return CAMPOS_CONTACTO.some(function (campo) {
+                        return form.elements[campo].dataset.editado;
+                    });
+                }
+
+                // Si la persona ya escribió en este formulario no se precarga nada: así no se mezclan
+                // datos de dos personas. Devuelve el primer campo completado, o null.
+                function precargar(form) {
+                    if (formularioEditado(form)) {
+                        return null;
+                    }
+                    const datos = leerContacto();
+                    return datos ? completarVacios(form, datos) : null;
+                }
+
+                function textoResultado(resultado) {
+                    if (resultado.ok) {
+                        return TEXTO_OK;
+                    }
+                    // Cortada por tiempo: la consulta puede haber entrado, no se invita a reintentar.
+                    if (resultado.cortada) {
+                        return TEXTO_SIN_CONFIRMAR;
+                    }
+                    return resultado.error || TEXTO_FALLA;
+                }
+
+                function mostrarEstado(form, texto, ok) {
+                    const estado = form.querySelector('[data-consulta-rapida-estado]');
+                    // TEXTO_FALLA trae el enlace a WhatsApp y lo arma el servidor; el resto va como texto.
+                    if (texto === TEXTO_FALLA) {
+                        estado.innerHTML = texto;
+                    } else {
+                        estado.textContent = texto;
+                    }
+                    estado.className = 'small mt-2 ' + (ok ? 'text-success' : 'text-danger');
+                    // Los botones se deshabilitan al enviar y el foco cae al body: se lo devuelve al error.
+                    if (!ok) {
+                        estado.focus();
+                    }
+                }
+
+                function bloquear(form, bloqueado) {
+                    form.querySelectorAll('button[data-accion]').forEach(function (boton) {
+                        if (boton.dataset.contenido === undefined) {
+                            boton.dataset.contenido = boton.innerHTML;
+                        }
+                        boton.disabled = bloqueado;
+                        if (bloqueado) {
+                            boton.textContent = TEXTO_ENVIANDO;
+                        } else {
+                            boton.innerHTML = boton.dataset.contenido;
+                        }
+                    });
+                }
+
+                // Tras un envío OK el botón queda bloqueado para no duplicar la consulta en el CRM;
+                // si la persona cambia algún dato es otra consulta y se vuelve a habilitar.
+                function marcarEnviada(form, enviada) {
+                    const boton = form.querySelector('button[data-accion="consultar"]');
+                    if (!boton) {
+                        return;
+                    }
+                    form.dataset.enviada = enviada ? '1' : '';
+                    boton.disabled = enviada;
+                    if (enviada) {
+                        boton.textContent = TEXTO_ENVIADA;
+                    } else {
+                        boton.innerHTML = boton.dataset.contenido;
+                    }
+                }
+
+                function abrirWhatsapp(form) {
+                    const texto = encodeURIComponent(form.elements.mensaje.value);
+                    // Misma pestaña: un window.open después de un await lo bloquea el navegador como popup.
+                    window.location.href = form.dataset.wameUrl + '?text=' + texto;
+                }
+
+                async function enviar(form) {
+                    // Si algo se completa recién al enviar, la persona no lo vio: se pide revisar.
+                    const completado = precargar(form);
+                    if (completado) {
+                        mostrarEstado(form, TEXTO_REVISAR, false);
+                        completado.focus();
+                        return;
+                    }
+                    const whatsapp = form.dataset.accion === 'whatsapp';
+                    bloquear(form, true);
+                    const resultado = await registrarConsulta(form, whatsapp ? LIMITE_WHATSAPP_MS : LIMITE_CONSULTA_MS);
+                    // Se guarda salvo que el servidor rechace los datos (422): con un timeout o un error de
+                    // red no sabemos qué pasó, y los datos ya pasaron la validación del navegador.
+                    if (!resultado.rechazada) {
+                        guardarContacto(form);
+                    }
+                    // Antes de salir: si vuelve con "atrás", el navegador restaura la página tal cual.
+                    bloquear(form, false);
+                    if (whatsapp) {
+                        // Si el CRM falla el WhatsApp se abre igual: la consulta no se pierde.
+                        abrirWhatsapp(form);
+                        return;
+                    }
+                    mostrarEstado(form, textoResultado(resultado), resultado.ok);
+                    if (resultado.ok) {
+                        marcarEnviada(form, true);
+                    }
+                }
+
+                const formularios = document.querySelectorAll('[data-consulta-rapida]');
+                formularios.forEach(function (form) {
+                    precargar(form);
+                    // Al entrar a un campo (no a un botón), una vez por formulario.
+                    form.addEventListener('focusin', function (evento) {
+                        if (form.dataset.precargado || !evento.target.matches('input')) {
+                            return;
+                        }
+                        form.dataset.precargado = '1';
+                        precargar(form);
+                    });
+                    form.addEventListener('input', function (evento) {
+                        if (form.dataset.enviada) {
+                            marcarEnviada(form, false);
+                        }
+                        if (CAMPOS_CONTACTO.includes(evento.target.name)) {
+                            evento.target.dataset.editado = '1';
+                        }
+                    });
+                    form.querySelectorAll('button[data-accion]').forEach(function (boton) {
+                        boton.addEventListener('click', function () {
+                            form.dataset.accion = boton.dataset.accion;
+                        });
+                    });
+                    form.addEventListener('submit', function (evento) {
+                        evento.preventDefault();
+                        enviar(form);
+                    });
+                });
+
+                // "Consultar precio" de arriba: lleva al formulario y deja el cursor en Nombre.
+                document.querySelectorAll('a[href="#consultar-precio"]').forEach(function (enlace) {
+                    enlace.addEventListener('click', function (evento) {
+                        const form = document.getElementById('consultar-precio');
+                        if (!form) {
+                            return;
+                        }
+                        evento.preventDefault();
+                        const suave = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+                        form.scrollIntoView({behavior: suave ? 'smooth' : 'auto', block: 'center'});
+                        form.elements.nombre.focus({preventScroll: true});
+                    });
+                });
+
+                // Otra pestaña guardó datos: las abiertas completan sus campos vacíos.
+                window.addEventListener('storage', function (evento) {
+                    if (evento.key !== CLAVE_CONTACTO) {
+                        return;
+                    }
+                    formularios.forEach(function (form) {
+                        precargar(form);
+                    });
+                });
+            })();
+        </script>
+            <link rel="preload" as="style" href="https://www.aplinmobiliaria.com/build/assets/telefono-qMmoApsL.css" /><link rel="modulepreload" as="script" href="https://www.aplinmobiliaria.com/build/assets/telefono-TuzBZBgU.js" /><link rel="stylesheet" href="https://www.aplinmobiliaria.com/build/assets/telefono-qMmoApsL.css" /><script type="module" src="https://www.aplinmobiliaria.com/build/assets/telefono-TuzBZBgU.js"></script>    </html>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6c0cb39cf1de29e',t:'MTc5NzYyNDQ0Nw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6c0cb39cf1de29e',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script>

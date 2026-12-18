@@ -1,0 +1,65 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/inter';
+
+@theme {
+  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+}
+
+@keyframes aparecer { from { opacity: 0 } }
+@keyframes subir { from { transform: translateY(24px); opacity: 0 } }
+
+html, body, #root { height: 100%; }
+body { @apply bg-white font-sans text-zinc-900 antialiased; font-feature-settings: 'cv11', 'ss01'; }
+
+/* ------------------------------------------------------------ pines de precio */
+.pin {
+  position: relative;
+  padding: 5px 9px;
+  border-radius: 999px;
+  background: #fff;
+  color: #18181b;
+  font: 650 12px/1 var(--font-sans);
+  letter-spacing: -.01em;
+  white-space: nowrap;
+  cursor: pointer;
+  box-shadow: 0 0 0 1px rgb(0 0 0 / .09), 0 2px 6px rgb(0 0 0 / .14);
+  transition: transform .12s ease, background-color .12s, color .12s;
+}
+.pin--aprox { background: #fffbeb; color: #92400e; box-shadow: 0 0 0 1.5px #f59e0b, 0 2px 6px rgb(0 0 0 / .12); }
+.pin--nuevo::after {
+  content: ''; position: absolute; top: -3px; right: -3px; width: 9px; height: 9px;
+  border-radius: 50%; background: #14b8a6; border: 2px solid #fff;
+}
+.pin--hover { background: #18181b; color: #fff; transform: scale(1.08); }
+.pin--sel { background: #0f766e; color: #fff; transform: scale(1.14); box-shadow: 0 0 0 3px rgb(15 118 110 / .25), 0 6px 16px rgb(15 118 110 / .4); }
+
+.maplibregl-ctrl-group { border-radius: 14px !important; box-shadow: 0 2px 10px rgb(0 0 0 / .12) !important; overflow: hidden; }
+.maplibregl-ctrl-group button { width: 36px; height: 36px; }
+
+/* ------------------------------------------------------------ rango doble de precio */
+.rango input[type=range] {
+  position: absolute; inset: 0; width: 100%; margin: 0; background: none;
+  pointer-events: none; appearance: none; -webkit-appearance: none;
+}
+.rango::before { content: ''; position: absolute; left: 0; right: 0; top: 50%; height: 2px; background: #e4e4e7; }
+.rango input[type=range]::-webkit-slider-thumb {
+  pointer-events: auto; -webkit-appearance: none; width: 22px; height: 22px; border-radius: 50%;
+  background: #fff; border: 1px solid #d4d4d8; box-shadow: 0 1px 4px rgb(0 0 0 / .18); cursor: grab;
+}
+.rango input[type=range]::-moz-range-thumb {
+  pointer-events: auto; width: 22px; height: 22px; border-radius: 50%;
+  background: #fff; border: 1px solid #d4d4d8; box-shadow: 0 1px 4px rgb(0 0 0 / .18); cursor: grab;
+}
+
+/* ------------------------------------------------------------ interruptor */
+.interruptor {
+  appearance: none; flex-shrink: 0; width: 40px; height: 24px; border-radius: 999px; background: #d4d4d8;
+  position: relative; cursor: pointer; transition: background .15s;
+}
+.interruptor::after {
+  content: ''; position: absolute; top: 3px; left: 3px; width: 18px; height: 18px; border-radius: 50%;
+  background: #fff; box-shadow: 0 1px 3px rgb(0 0 0 / .2); transition: transform .15s;
+}
+.interruptor:checked { background: #0f766e; }
+.interruptor:checked::after { transform: translateX(16px); }
+.interruptor:focus-visible { outline: 2px solid #0f766e; outline-offset: 2px; }

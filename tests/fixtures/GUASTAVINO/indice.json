@@ -1,0 +1,38 @@
+{
+ "GET https://guastavinoeimbert.com.ar/wp-json/wp/v2/estatus-propiedad ?{\"per_page\": 100}": {
+  "archivo": "6fab221cd9562a5c.txt",
+  "status": 200,
+  "headers": {
+   "X-WP-Total": "2",
+   "X-WP-TotalPages": "1",
+   "Content-Type": "application/json; charset=UTF-8"
+  }
+ },
+ "GET https://guastavinoeimbert.com.ar/wp-json/wp/v2/tipos-propiedad ?{\"per_page\": 100}": {
+  "archivo": "ccb2f8cb8b6f9d6a.txt",
+  "status": 200,
+  "headers": {
+   "X-WP-Total": "12",
+   "X-WP-TotalPages": "1",
+   "Content-Type": "application/json; charset=UTF-8"
+  }
+ },
+ "GET https://guastavinoeimbert.com.ar/wp-json/wp/v2/ciudades-propiedad ?{\"per_page\": 100}": {
+  "archivo": "18882b47d812a39e.txt",
+  "status": 200,
+  "headers": {
+   "X-WP-Total": "15",
+   "X-WP-TotalPages": "1",
+   "Content-Type": "application/json; charset=UTF-8"
+  }
+ },
+ "GET https://guastavinoeimbert.com.ar/wp-json/wp/v2/properties ?{\"ciudades-propiedad\": \"64\", \"estatus-propiedad\": \"75\", \"page\": 1, \"per_page\": 100, \"tipos-propiedad\": \"141,59,57,61,139,140\"}": {
+  "archivo": "1caa0b9ad7fa8075.txt",
+  "status": 200,
+  "headers": {
+   "X-WP-Total": "88",
+   "X-WP-TotalPages": "1",
+   "Content-Type": "application/json; charset=UTF-8"
+  }
+ }
+}

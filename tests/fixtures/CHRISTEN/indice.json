@@ -1,0 +1,30 @@
+{
+ "GET https://www.christen.com.ar/Buscar?operation=2&o=2,2&1=1": {
+  "archivo": "13f1c00edeed917f.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=utf-8"
+  }
+ },
+ "GET https://www.christen.com.ar/Buscar?operation=2&o=2,2&1=1&p=2": {
+  "archivo": "22d9c31f2bbbfbcf.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=utf-8"
+  }
+ },
+ "GET https://www.christen.com.ar/Buscar?operation=2&o=2,2&1=1&p=3": {
+  "archivo": "4c2b2f9c97fd26c0.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=utf-8"
+  }
+ },
+ "GET https://www.christen.com.ar/p/5831669-Departamento-en-Alquiler-en-Mariano-Comas-Pje-Irala-al-2800": {
+  "archivo": "13f05254fcce487f.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=utf-8"
+  }
+ }
+}

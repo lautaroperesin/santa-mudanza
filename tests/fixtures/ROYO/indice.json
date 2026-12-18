@@ -1,0 +1,30 @@
+{
+ "GET https://www.royoinmobiliaria.com.ar/Buscar?operation=2&o=2,2&1=1": {
+  "archivo": "6ba86c264e892f4b.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=utf-8"
+  }
+ },
+ "GET https://www.royoinmobiliaria.com.ar/Buscar?operation=2&o=2,2&1=1&p=2": {
+  "archivo": "40052aafcffd87f3.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=utf-8"
+  }
+ },
+ "GET https://www.royoinmobiliaria.com.ar/Buscar?operation=2&o=2,2&1=1&p=3": {
+  "archivo": "fc20e8ba766e2a9d.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=utf-8"
+  }
+ },
+ "GET https://www.royoinmobiliaria.com.ar/p/12422348-Casa-en-Alquiler-en-Mayoraz-Pasaje-Iturri-2708": {
+  "archivo": "8a3834d694659728.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=utf-8"
+  }
+ }
+}

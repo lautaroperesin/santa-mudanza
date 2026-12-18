@@ -1,0 +1,4191 @@
+﻿<!DOCTYPE html>
+<html lang="ES">
+<head>
+<meta charset="UTF-8"/>
+<meta name="description" content="ALQUILER DE DEPARTAMENTO DE 1 DORMITORIO, SANTA FE.                                    CONSTA DE 1 DORMITORIO, PLACAR CON INTERIORES, LIVING"/>
+<meta property="og:title" content="Departamento en Alquiler"/>
+<meta property="og:site_name" content=""/>
+<meta property="og:description" content="ALQUILER DE DEPARTAMENTO DE 1 DORMITORIO, SANTA FE.                                    CONSTA DE 1 DORMITORIO, PLACAR CON INTERIORES, LIVING"/>
+<meta property="og:locale" content="es_LA"/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="http://migoneinmobiliaria.com.ar/ficha.php?ficha=MIG5418&_=1797624425"/>
+<meta property="og:image" content="https://rd45xzpdrc3qe6uvqzqdor3e7q0eymtj.lambda-url.us-east-1.on.aws/?param=600x315_maxHeight&path=faf4532571c4a53e1bca13b270f84b13.jpg&_223084"/>
+<meta property="og:image:url" content="https://rd45xzpdrc3qe6uvqzqdor3e7q0eymtj.lambda-url.us-east-1.on.aws/?param=600x315_maxHeight&path=faf4532571c4a53e1bca13b270f84b13.jpg&_223084"/>
+<meta property="og:image:type" content="image/jpeg"/>
+<meta itemprop="name" content="Migone Inmobiliaria"/>
+<meta itemprop="description" content="ALQUILER DE DEPARTAMENTO DE 1 DORMITORIO, SANTA FE.                                    CONSTA DE 1 DORMITORIO, PLACAR CON INTERIORES, LIVING"/>
+<meta itemprop="image" content=""/>
+<link rel="image_src" href="https://rd45xzpdrc3qe6uvqzqdor3e7q0eymtj.lambda-url.us-east-1.on.aws/?param=600x315_maxHeight&path=faf4532571c4a53e1bca13b270f84b13.jpg&_223084"/>
+<title>Departamento en Alquiler - Migone Inmobiliaria</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon"/>
+<link type="text/css" rel="stylesheet" href="http://fonts.googleapis.com/css?family=Roboto:300,400,500,700,900"/>
+<link type="text/css" rel="stylesheet" href="http://fonts.googleapis.com/css?family=Montserrat:400,700"/>
+<link type="text/css" rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css"/>
+<link type="text/css" rel="stylesheet" href="css/flaticon.css"/>
+<link type="text/css" rel="stylesheet" href="css/bootstrap.min.css"/>
+<link type="text/css" rel="stylesheet" href="css/animate.css"/>
+<link type="text/css" rel="stylesheet" href="css/slick.css"/>
+<link type="text/css" rel="stylesheet" href="css/index.css"/>
+<style type="text/css">
+.hotels-layout .image-wrapper .link:before,.tours-layout .image-wrapper .link:before{display:none}
+.hotels-layout .image-wrapper .title-wrapper .title,.tours-layout .image-wrapper .title-wrapper .title{text-shadow:0 0 5px rgba(0,0,0,.9)}
+@media all and (max-width: 768px){
+.page-title-wrapper{height:220px}
+.page-banner{height:250px}
+.servicios .col-sm-4:nth-child(2),.servicios .col-sm-4:nth-child(3){margin-top:25px}
+.find-widget.find-cruises-widget.widget{margin-top:-60px}
+.find-widget .ffw-radio-selection span.ffw-radio-btn-wrapper{width:100%;margin:12px 0;display:inline-block}
+.buscador .col-xs-12{padding:0}
+.find-widget.find-cruises-widget.widget form.content-widget{background:#fff;box-shadow:0 0 0 20px;-moz-box-shadow:0 0 0 20px;-o-box-shadow:0 0 0 20px;-webkit-box-shadow:0 0 0 20px;-ms-box-shadow:0 0 0 20px;padding:20px}
+.buscador{margin:0!important;padding:0!important}
+.find-widget .ffw-radio-selection span.ffw-radio-btn-wrapper .ffw-radio-label,.find-widget .text-box-wrapper .tb-label{color:#175838!important}
+.tab-search-default .text-input{padding-top:20px}
+.tab-search-default .find-widget{padding:30px 0 0 0}
+.sbSelector:link,.sbSelector:visited,.sbSelector:hover,.find-widget .text-box-wrapper .tb-input{border:solid 1px rgba(0,0,0,.2)}
+}
+</style>
+</head>
+<body>
+<div id="fb-root"></div>
+<script>(function(d, s, id) {
+  var js, fjs = d.getElementsByTagName(s)[0];
+  if (d.getElementById(id)) return;
+  js = d.createElement(s); js.id = id;
+  js.src = "//connect.facebook.net/es_LA/sdk.js#xfbml=1&version=v2.6&appId=119316064930414";
+  fjs.parentNode.insertBefore(js, fjs);
+}(document, 'script', 'facebook-jssdk'));</script>
+  <div class="body-wrapper">
+    <div class="wrapper-mobile-nav">
+      <div class="header-main">
+        <div class="menu-mobile">
+          <ul class="nav-links nav navbar-nav">
+            <li><a href="index" class="main-menu"><span class="text">Inicio</span></a></li>
+            <li><a href="la-empresa" class="main-menu"><span class="text">La empresa</span></a></li>
+            <li><a href="servicios" class="main-menu"><span class="text">Servicios</span></a></li>
+            <li><a href="contacto" class="main-menu"><span class="text">Contacto</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="wrapper-content">
+      <header>
+        <div class="bg-transparent header-01">
+          <div class="header-topbar">
+            <div class="container">
+              <ul class="topbar-left list-unstyled list-inline pull-left">
+                <li><a href="javascript:void(0)" class="country dropdown-text"><i class="topbar-icon icons-dropdown fa fa-phone"></i> <span>(0342) 4526317</span></a></li>
+                <li><a href="javascript:void(0)" class="language dropdown-text"><span>(0342) 4536857</span></a></li>
+              </ul>
+              <ul class="topbar-right pull-right list-unstyled list-inline login-widget">
+                <li><a target="_blank" class="item" href="https://www.facebook.com/migone.inmobiliaria/"><i class="fa fa-facebook"></i> Facebook</a></li>
+                <li><a target="_blank" class="item" href="https://twitter.com/migoneinmobilia"><i class="fa fa-twitter"></i> Twitter</a></li>
+                <li><a target="_blank" class="item" href="https://plus.google.com/108567701849535950314/about"><i class="fa fa-google-plus"></i> Google+</a></li>
+                <li><a target="_blank" class="item" href="https://www.youtube.com/channel/UC1l3Gmvz5hm8QpZEsofkqEg"><i class="fa fa-youtube-play"></i> YouTube</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="header-main">
+            <div class="container">
+              <div class="header-main-wrapper">
+                <div class="hamburger-menu">
+                  <div class="hamburger-menu-wrapper">
+                    <div class="icons"></div>
+                  </div>
+                </div>
+                <div class="navbar-header">
+                  <div class="logo"><a href="index" class="header-logo"><img src="img/logo.png" alt=""/></a></div>
+                </div>
+                <nav class="navigation">
+                  <ul class="nav-links nav navbar-nav">
+                    <li><a href="index" class="main-menu"><span class="text">Inicio</span></a></li>
+                    <li><a href="la-empresa" class="main-menu"><span class="text">La empresa</span></a></li>
+                    <li><a href="servicios" class="main-menu"><span class="text">Servicios</span></a></li>
+                    <li class="dropdown"><a href="propiedades?p=0&b=All&ope=V&tipo=All&a1=All&cod=" class="main-menu"><span class="text">Ventas</span><span class="icons-dropdown"><i class="fa fa-angle-down"></i></span></a>
+                      <ul class="dropdown-menu dropdown-menu-1">
+                        <li><a href="propiedades?p=0&b=All&ope=V&tipo=C&a1=All&cod=" class="link-page">Casas en venta</a></li>
+                        <li><a href="propiedades?p=0&b=All&ope=V&tipo=D&a1=All&cod=" class="link-page">Departamentos en venta</a></li>
+                        <li><a href="propiedades?p=0&b=All&ope=V&tipo=G&a1=All&cod=" class="link-page">Galpones en venta</a></li>
+                        <li><a href="propiedades?p=0&b=All&ope=V&tipo=H&a1=All&cod=" class="link-page">Cocheras en venta</a></li>
+                        <li><a href="propiedades?p=0&b=All&ope=V&tipo=L&a1=All&cod=" class="link-page">Locales en venta</a></li>
+                        <li><a href="propiedades?p=0&b=All&ope=V&tipo=O&a1=All&cod=" class="link-page">Oficinas en venta</a></li>
+                        <li><a href="propiedades?p=0&b=All&ope=V&tipo=Q&a1=All&cod=" class="link-page">Quintas en venta</a></li>
+                        <li><a href="propiedades?p=0&b=All&ope=V&tipo=T&a1=All&cod=" class="link-page">Lotes en venta</a></li>
+                      </ul>
+                    </li>
+                    <li class="dropdown"><a href="propiedades?p=0&b=All&ope=A&tipo=All&a1=All&cod=" class="main-menu"><span class="text">Alquileres</span><span class="icons-dropdown"><i class="fa fa-angle-down"></i></span></a>
+                      <ul class="dropdown-menu dropdown-menu-1">
+                        <li><a href="propiedades?p=0&b=All&ope=A&tipo=C&a1=All&cod=" class="link-page">Casas en alquiler</a></li>
+                        <li><a href="propiedades?p=0&b=All&ope=A&tipo=D&a1=All&cod=" class="link-page">Departamentos en alquiler</a></li>
+                        <li><a href="propiedades?p=0&b=All&ope=A&tipo=G&a1=All&cod=" class="link-page">Galpones en alquiler</a></li>
+                        <li><a href="propiedades?p=0&b=All&ope=A&tipo=H&a1=All&cod=" class="link-page">Cocheras en alquiler</a></li>
+                        <li><a href="propiedades?p=0&b=All&ope=A&tipo=L&a1=All&cod=" class="link-page">Locales en alquiler</a></li>
+                        <li><a href="propiedades?p=0&b=All&ope=A&tipo=O&a1=All&cod=" class="link-page">Oficinas en alquiler</a></li>
+                        <li><a href="propiedades?p=0&b=All&ope=A&tipo=Q&a1=All&cod=" class="link-page">Quintas en alquiler</a></li>
+                        <li><a href="propiedades?p=0&b=All&ope=A&tipo=T&a1=All&cod=" class="link-page">Lotes en alquiler</a></li>
+                      </ul>
+                    </li>
+                    <!--<li><a href="index" class="main-menu"><span class="text">Emprendimientos</span></a></li>-->
+                    <li><a href="index" class="main-menu"><span class="text">Blog</span></a></li>
+                    <li><a href="index#tasaciones" class="main-menu"><span class="text">Tasaciones</span></a></li>
+                    <li><a href="contacto" class="main-menu"><span class="text">Contacto</span></a></li>
+                  </ul>
+                  <div class="nav-search hide">
+                    <form><input type="text" placeholder="Search" class="searchbox" />
+                      <button type="submit" class="searchbutton fa fa-search"></button>
+                    </form>
+                  </div>
+                </nav>
+                <div class="clearfix"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+
+<!DOCTYPE html>
+<html class="fichaama">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5, user-scalable=yes">
+
+<meta charset="UTF-8"/>
+
+<title>Cargando...</title>
+
+
+<link rel="stylesheet" type="text/css" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css"/>
+<link rel="stylesheet" type="text/css" href="https://ficha.amaira.com.ar/nue/css/ficha.css?1797624425"/>
+
+<!----------------------------------------------------------------------------------------->
+
+
+
+
+<!----------------------------------------------------------------------------------------->
+
+
+
+
+</head>
+<body class="fichaama">
+<input type="hidden" id="in_num"/>
+<input type="hidden" id="codemp"/>
+<input type="hidden" id="codsuc"/>
+<input type="hidden" id="coorfic"/>
+<input type="hidden" id="logofic"/>
+<input type="hidden" id="codintfic"/>
+<input type="hidden" id="apikfic"/>
+<input type="hidden" id="publicfic"/>
+<input type="hidden" id="tour"/>
+<div id="contactowsp">
+	<a href="#" title="WhatsApp" target="_blank"><i class="fa fa-whatsapp"></i></a>
+	<div class="contbtnc">
+		<a href="#" title="Llamar" class="llamarinm">Llamar</a>
+		<a href="#contactogen" title="Contactar" class="btncontacta btnmobilecontacto">Contacta</a>
+	</div>
+</div>
+
+
+
+
+
+
+<style type="text/css">
+
+
+
+
+
+
+.marcaagua {
+    background: transparent;
+    width: 80%;
+    height: 80%;
+    position: absolute;
+    top: 10%;
+    left: 10% !important;
+    z-index: 9;
+    opacity: 0.7;
+}
+
+
+.marcaagua img {
+    height: auto;
+    width: 33%!important;
+    object-fit: cover;
+    margin: 10% auto;
+    position: relative;
+    display: block;
+}
+.idioma_en, .idioma_es{
+	width: auto;
+    height:auto;
+    padding: 5px;
+    margin: 15px;
+    border-radius: 4px!important;
+    background: #eae6e1!important;
+    border: none!important;
+    box-shadow: 0 0 5px rgb(0 0 0 / 50%);
+}
+
+.idioma_en img, .idioma_es img{
+	height: auto;
+    width: 50px;
+    margin: auto;
+}
+
+.franjarenta{position:relative}
+.franjarenta:before{background:#e61923;font-family:'Montserrat',sans-serif;font-weight:700;font-size:27px;color:#fff;text-transform:uppercase;line-height:55px;letter-spacing:0;padding:10px 105px 10px 95px;transform:rotate(-35deg);-moz-transform:rotate(-35deg);-o-transform:rotate(-35deg);-webkit-transform:rotate(-35deg);-ms-transform:rotate(-35deg);position:absolute;left:-85px;top:21px;position:absolute;content:'Retasada'}
+.franjapromo{position:relative}
+.franjapromo:before{background:#8BC34A;font-family:'Montserrat',sans-serif;font-weight:700;font-size:27px;color:#fff;text-transform:uppercase;line-height:55px;letter-spacing:0;padding:10px 105px 10px 95px;transform:rotate(-35deg);-moz-transform:rotate(-35deg);-o-transform:rotate(-35deg);-webkit-transform:rotate(-35deg);-ms-transform:rotate(-35deg);position:absolute;left:-85px;top:50px;position:absolute;content:'En promoción'}
+
+.franjaestrenar{position:relative}
+.franjaestrenar:before{background:#1965e6!important;font-family:'Montserrat',sans-serif;font-weight:700;font-size:27px;color:#fff;text-transform:uppercase;line-height:55px;letter-spacing:0;padding:10px 105px 10px 95px;transform:rotate(-35deg);-moz-transform:rotate(-35deg);-o-transform:rotate(-35deg);-webkit-transform:rotate(-35deg);-ms-transform:rotate(-35deg);position:absolute;left:-85px;top:21px;position:absolute;content:'A Estrenar'}
+
+
+
+#disponiblidad{background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.15);margin-bottom:15px;padding:15px;height:450px;display:none}
+.nar{background-color:#ffdec0!important}
+.nodis{background-color:#ffb6b6!important}
+
+
+@media(max-width: 768px) {
+.calendar .estado{width:100%!important;margin-bottom:5px}
+}
+span.text{border-radius:5px;width:85px;top:-135%!important;left:-26px!important}
+span.text:before{display:none}
+.cal1 .clndr .clndr-controls{display:inline-block;width:100%;position:relative;margin-bottom:10px}
+.cal1 .clndr .clndr-controls .month{float:left;width:33%;text-align:center}
+.cal1 .clndr .clndr-controls .clndr-control-button{float:left;width:33%}
+.cal1 .clndr .clndr-controls .clndr-control-button.rightalign{text-align:right;width:34%}
+.cal1 .clndr .clndr-controls .clndr-control-button .clndr-next-button{cursor:pointer;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none}
+.cal1 .clndr .clndr-controls .clndr-control-button .clndr-next-button:hover{background:#ddd}
+.cal1 .clndr .clndr-controls .clndr-control-button .clndr-next-button.inactive{opacity:.5}
+.cal1 .clndr .clndr-controls .clndr-control-button .clndr-next-button.inactive:hover{background:none;cursor:default}
+.cal1 .clndr .clndr-controls .clndr-control-button .clndr-previous-button{cursor:pointer;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none}
+.cal1 .clndr .clndr-controls .clndr-control-button .clndr-previous-button:hover{background:#ddd}
+.cal1 .clndr .clndr-controls .clndr-control-button .clndr-previous-button.inactive{opacity:.5}
+.cal1 .clndr .clndr-controls .clndr-control-button .clndr-previous-button.inactive:hover{background:none;cursor:default}
+.cal1 .clndr .clndr-table{table-layout:fixed;width:100%}
+.cal1 .clndr .clndr-table .header-days{height:30px;font-size:10px;background:#0D70A6}
+.cal1 .clndr .clndr-table .header-days .header-day{vertical-align:middle;text-align:center;color:#fff}
+.cal1 .clndr .clndr-table tr{height:85px}
+.cal1 .clndr .clndr-table tr td{vertical-align:top}
+.cal1 .clndr .clndr-table tr .day{width:100%;height:inherit}
+.cal1 .clndr .clndr-table tr .day:hover{background:#eee}
+.cal1 .clndr .clndr-table tr .day.today,.cal1 .clndr .clndr-table tr .day.my-today{background:#9AD6E3}
+.cal1 .clndr .clndr-table tr .day.today:hover,.cal1 .clndr .clndr-table tr .day.my-today:hover{background:#72c6d8}
+.cal1 .clndr .clndr-table tr .day.today.event,.cal1 .clndr .clndr-table tr .day.my-today.event{background:#a7dbc1}
+.cal1 .clndr .clndr-table tr .day.event,.cal1 .clndr .clndr-table tr .day.my-event{background:#B4E09F}
+.cal1 .clndr .clndr-table tr .day.event:hover,.cal1 .clndr .clndr-table tr .day.my-event:hover{background:#96d478}
+.cal1 .clndr .clndr-table tr .day.inactive,.cal1 .clndr .clndr-table tr .day.my-inactive{background:#ddd}
+.cal1 .clndr .clndr-table tr .day:last-child{border-right:1px solid #000}
+.cal1 .clndr .clndr-table tr .day .day-contents{box-sizing:border-box;padding:8px;font-size:12px;text-align:right}
+.cal1 .clndr .clndr-table tr .empty,.cal1 .clndr .clndr-table tr .adjacent-month,.cal1 .clndr .clndr-table tr .my-empty,.cal1 .clndr .clndr-table tr .my-adjacent-month{width:100%;height:inherit;background:#eee}
+.cal1 .clndr .clndr-table tr .empty:hover,.cal1 .clndr .clndr-table tr .adjacent-month:hover,.cal1 .clndr .clndr-table tr .my-empty:hover,.cal1 .clndr .clndr-table tr .my-adjacent-month:hover{background:#ddd}
+.cal2{max-width:177px;margin:0 auto;font-family:'Open Sans',sans-serif}
+.cal2 .clndr .clndr-controls{display:block;display:inline-block;width:100%;margin-bottom:3px}
+.cal2 .clndr .clndr-controls .clndr-previous-button{float:left;width:10%;text-align:left;cursor:pointer;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none}
+.cal2 .clndr .clndr-controls .clndr-previous-button:hover{background-color:#f4f4f4}
+.cal2 .clndr .clndr-controls .month{float:left;width:80%;text-align:center}
+.cal2 .clndr .clndr-controls .clndr-next-button{float:left;width:10%;text-align:right;cursor:pointer;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none}
+.cal2 .clndr .clndr-controls .clndr-next-button:hover{background-color:#f4f4f4}
+.cal2 .clndr .clndr-grid{text-align:center;display:inline-block}
+.cal2 .clndr .clndr-grid .header-day{float:left;width:25px;height:25px;background:#FF4545}
+.cal2 .clndr .clndr-grid .day{float:left;width:25px;height:25px}
+.cal2 .clndr .clndr-grid .day.event{background-color:#B4E09F}
+.cal2 .clndr .clndr-grid .day.today{background-color:#E3C57F}
+.cal2 .clndr .clndr-grid .empty,.cal2 .clndr .clndr-grid .adjacent-month{float:left;width:25px;height:25px;background:#ddd}
+.cal2 .clndr .clndr-today-button{width:100%;text-align:center;cursor:pointer}
+.cal2 .clndr .clndr-today-button:hover{background-color:#ddd}
+.multiple-calendar .calendar{background:#efefef;border-right:solid 1px #f0f0f0;width:33%;min-height:390px;float:left}
+.clndr-controls{position:relative}
+.calendar .clndr-controls,.calendar .days,.calendar .days-of-the-week{*zoom:1}
+.calendar .clndr-controls:before,.calendar .days:before,.calendar .days-of-the-week:before,.calendar .clndr-controls:after,.calendar .days:after,.calendar .days-of-the-week:after{content:" ";display:table}
+.calendar .clndr-controls:after,.calendar .days:after,.calendar .days-of-the-week:after{clear:both}
+.calendar{margin:0 auto;width:700px}
+.calendar *{font-family:'Roboto',sans-serif;margin:0;padding:0}
+.calendar ul{list-style-type:none}
+.calendar .clndr-controls{height:50px;color:#e8e8e8;background-color:#08c}
+.calendar .clndr-controls button{border:none;height:100%;width:14.28571%;font-size:25px;font-weight:700;color:#e8e8e8;background-color:#282828;position:absolute;left:0;cursor:pointer}
+.calendar .clndr-controls button:hover{background:#3c3c3c}
+.calendar .previous-btn,.calendar .month{float:left}
+.calendar .next-btn{left:auto!important;right:0}
+.calendar .month{text-transform:capitalize;height:100%;width:100%;text-align:center}
+.calendar .month span{display:inline-block;margin:14px 0}
+.calendar .days{background:#fff;box-shadow:0 0 5px rgba(0,0,0,.1);border-radius:0 0 3px 3px}
+.calendar .days span,.calendar .days-of-the-week span{font-size:14px;font-weight:400;text-transform:capitalize;line-height:40px;display:inline-block}
+.calendar .days li,.calendar .days-of-the-week li{float:left;height:40px;width:14.28571%;cursor:pointer}
+.calendar .days li{opacity:.85}
+.calendar .days li:hover{opacity:1}
+.calendar .days li{line-height:50px;height:50px}
+.calendar .days div,.calendar .days-of-the-week div{height:100%;text-align:center}
+.calendar .days-of-the-week{color:#e8e8e8;background-color:#4b4b4b}
+.calendar .days .last-month,.calendar .days .next-month{color:#afafaf}
+.calendar .days .event,.calendar .days .today{font-weight:700}
+.calendar .days .selected div{background:#fff;box-shadow:0 -2px #08c inset}
+.nodisnar{background: #ffdec0 !important;}
+
+.nodisnar{background: #ffdec0;}
+span.day_{position:relative}
+span.text{background:rgba(0,0,0,.7);color:#fff;padding:5px;line-height:normal!important;border-radius:5px;top:-65%;left:-200%;display:none!important;position:absolute;z-index:2}
+span.text:before{font-family:'FontAwesome';text-align:center;color:#000;width:100%;position:absolute;left:0;bottom:-10px;content:'\f0d7';opacity:.7}
+span.day_:hover span.text{display:block!important}
+@media all and (max-width:620px) {
+.multiple-calendar .calendar,.calendar{width:100%!important;margin:0 0 15px}
+}
+.ad-image img{box-shadow:0 0 2px #000}
+.img-box{height:500px!important;background:url() no-repeat center center fixed;background-size:cover}
+.ad-gallery .ad-nav{bottom:0;position:absolute!important;width:50%!important;left:25%;margin:0 auto}
+.ad-gallery .ad-image-wrapper .ad-image{overflow:hidden;top:0;left:0;z-index:9;text-align:center}
+.close_r{font-family:'open sans';color:#BDBCBB;font-size:80px;padding:0;cursor:pointer;margin:0;line-height:70px;float:right;margin-bottom:30px}
+.ad-gallery .ad-thumbs li a{width:100px}
+.img_logo_back{position:absolute;max-width:152px;bottom:-35px}
+.calendar .precio{position:absolute;color:#0171BB;font-size:44px;font-family:'Roboto',sans-serif;right:20%;bottom:0;background:#fff;padding:10px;margin:0}
+.img-box1{position:relative;width:100%;height:500px}
+form.formapr,form.formapr input[type="submit"]{width:100%}
+form.formapr input,form.formapr textarea{width:100%;padding:4px;font-size:14px;border:1px solid gray;border-radius:5px;margin-bottom:5px}
+.dropdown-menu{z-index:999999999999}
+.expandable .expandable-content.expandable-content-long,.react-expandable .expandable-content.expandable-content-long{height:auto!important}
+@media (max-width: 500px) {
+.calendar .precio{float:right!important;color:#0171BB!important;font-size:38px!important;font-family:'Roboto',sans-serif!important;display:block!important;display:none!important;margin-left:0!important}
+.calendar .description{margin-top:0!important}
+.calendar .titulo{float:left;font-size:30px;font-family:'Roboto',sans-serif;margin-top:75px;display:block;margin-top:37px!important}
+.show-sm{display:none!important}
+h3,.h3{font-size:22px!important;text-align:left}
+#contacto{margin-top:17px!important}
+#mobile{display:block!important;float:right;font-size:20px;color:#fff;padding-top:11px;position:absolute;max-width:50px;top:0;right:10px}
+#precio2{display:block!important;display:block!important;margin:0;float:left;margin-bottom:6px;color:#0171BB;font-size:21px}
+}
+#precio2{display:none}
+#mobile{display:none}
+.requiredinput{background:red;position:absolute;left:-1000%;top:-1000%}
+#calendar2 table td,#calendar2 table th{border-color:#FFF #CCC #CCC #FFF;border-style:solid;border-width:1px;margin:0;padding:2px 2px 4px}
+#calendar2 table td{font-size:14px;text-align:right;width:45px;height:45px}
+#calendar2 table th{font-weight:700;text-align:center;width:48px;background-color:#DEDEDE}
+#calendar2 table td div.extra{font-size:12px;margin-top:5px}
+#calendar2 table td span.dom{color:#666;float:right;font-family:Verdana,Arial,Helvetica,sans-serif;font-size:10px;font-weight:700}
+#calendar2 td.is_dirty span{text-decoration:underline}
+#calendar2 td.clickable{cursor:pointer}
+#calendar2 td.selected{border:2px solid #000}
+#calendar2{width:380px}
+#calendar2 .available{background-color:#acdba8}
+#calendar2 .unavailable{background-color:#e07272}
+#calendar2 .in_the_past{background-color:#e1e1e1}
+#calendar2 .key{width:30px;margin-right:5px;float:left}
+#calendar2 .key-text{margin-right:10px;float:left}
+#calendar2 #legend{margin-top:5px}
+#lwlb_overlay[id]{position:fixed}
+.padding_trbl{padding:0px 30px}
+.dnone{display:none;}
+.bottom-margin35{margin-bottom:35px}
+.clearboth{´clear:both!important}
+.calendar .days li{background:#9de59d;color:rgba(0,0,0,.5)}
+.calendar .days li:hover{background:#8ce18c}
+.calendar .days li.red{background:#e16e78!important;color:#fff!important}
+.calendar .days li.green{background:#8ce18c!important;color:rgba(0,0,0,.5)!important}
+.multiple-calendar .calendar{background:#fff;border-right:solid 1px #fff;width:33%;min-height:390px;float:left}
+.calendar .clndr-controls button{border:none;height:100%;width:14.28571%;font-size:25px;font-weight:700;color:#e8e8e8;background-color:#fff;position:absolute;left:0;cursor:pointer}
+.calendar .days-of-the-week{color:#fff;background-color:gray}
+.multiple-calendar .calendar{background:#fff;border-right:solid 1px #fff;width:33%;min-height:390px;float:left}
+.calendar .clndr-controls button{border:none;height:100%;width:14.28571%;font-size:25px;font-weight:700;color:#7f7f7f;background-color:#fff;position:absolute;left:0;cursor:pointer}
+.calendar .clndr-controls{height:50px;color:#4b4b4b;background-color:#fff}
+
+
+
+.verplano {
+    text-align: center;
+    width: 100%;
+    padding: 0;
+    position: absolute;
+    bottom: -50px;
+    opacity: 0;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.verplano span {
+    background: #f1f1f1;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, .5);
+    border-radius: 3px;
+    font-size: 14px;
+    color: #272727;
+    padding: 5px 15px 2px 15px;
+    cursor: pointer;
+}
+#fic-plano:hover .verplano {
+    bottom: 50px;
+    opacity: 1;
+    pointer-events: initial;
+    z-index: 999;
+}
+#fic-plano:hover .verplano, .verplano{
+    transition: all .3s;
+    -moz-transition: all .3s;
+    -o-transition: all .3s;
+    -webkit-transition: all .3s;
+    -ms-transition: all .3s;
+}
+
+#fic-plano.fullplano {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 99999999;
+}
+
+#fic-plano {
+    overflow: hidden;
+}
+
+
+
+#fic-plano.fullplano .fichaimg .sliprop, #fic-plano.fullplano .fichaplano .sliprop {
+    background-color: #3a3a3a;
+    background-size: contain !important;
+    height: 100vh;
+    min-height: 500px;
+}
+#fic-plano.fullplano .verplano {
+    text-align: right;
+    bottom: auto;
+    top: 15px;
+    right: 15px;
+    opacity: 1;
+    pointer-events: initial;
+    z-index: 999;
+}
+
+</style>
+
+
+<div id="general" class="generalficha">
+
+
+	<div id="cab">
+		<div class="cont">
+			<ul class="caractit">
+				<li class="opefic"><i class="fa fa-circle-o-notch fa-spin fa-fw"></i></li>
+				<li class="locfic notranslate"><i class="fa fa-circle-o-notch fa-spin fa-fw"></i></li>
+				<li class="barfic notranslate"><i class="fa fa-circle-o-notch fa-spin fa-fw"></i></li>
+								<li class="calfic"><i class="fa fa-circle-o-notch fa-spin fa-fw"></i></li>
+								<li class="codfic"><strong>Código</strong> <span><i class="fa fa-circle-o-notch fa-spin fa-fw"></i></span></li>
+                <li style="display: none;" class="llave"><strong>Llave</strong> <i class="fa fa-key"></i><span></span></li>
+			</ul>
+			<ul class="caractit caractinmo">
+				<li class="inmomail"></li>
+				<li class="inmotel"></li>
+				<li class="inmodir"></li>
+				<li class="codfic"><span class="inmonom"></span><strong>Código</strong> <span><i class="fa fa-circle-o-notch fa-spin fa-fw"></i></span></li>
+                
+			</ul>
+		</div>
+	</div>
+	<div class="cbi"></div>
+	<div id="tit">
+		<div class="cont lepdiv">
+			<div class="tipoinfo col-tri">
+
+				
+				<!--AAAA PEDIDO POR FURIO via INTERCOM 16/07. 
+                    <span class="opefic" style="text-transform:lowercase"> -->
+				<h1><span class="tipofic"><i class="fa fa-circle-o-notch fa-spin fa-fw"></i></span> en <span class="opefic"><i class="fa fa-circle-o-notch fa-spin fa-fw"></i></span></h1>
+				
+                
+
+                
+								<h2><span class="locfic"></span><span class="barfic"></span></h2>
+												<h3><span class="calfic"></span></h3>
+				
+               
+			</div>
+			<div class="precioinfo col-tri">
+				<div class="preciogen">
+					<h3 class="precioven"><span>Precio venta</span> <strong>-</strong><span class="financiacion"></span></h3>
+
+					<h3 class="precioalq"><span>Precio alquiler</span> <strong>-</strong></h3>
+					<h3 class="promocion"></h3>
+									</div>
+			</div>
+			<div class="icoinfo col-tri">
+				<ul>
+                    
+					<li class="suptotal">
+						<img src="https://ficha.amaira.com.ar/nue/img/desc/sup.svg"/>
+						<strong></strong>
+						<span>Sup. total</span>
+					</li>
+                    <li class="suterreno">
+                        <img src="https://ficha.amaira.com.ar/nue/img/desc/sup.svg"/>
+                        <strong></strong>
+                        <span>Sup. terreno</span>
+                    </li>
+                    <li class="supcub">
+                        <img src="https://ficha.amaira.com.ar/nue/img/desc/sup.svg"/>
+                        <strong class="scubfic"></strong>
+                        <span>Sup. Edificada</span>
+                    </li>
+
+
+										
+                                        <li class="ambcant">
+						<img src="https://ficha.amaira.com.ar/nue/img/ico/ambientes2.svg"/>
+						<strong></strong>
+						<span>Ambientes</span>
+					</li>
+                                        <li class="dorcant">
+                        <img src="https://ficha.amaira.com.ar/nue/img/desc/amb.svg"/>
+                        <strong></strong>
+                        <span>Dormitorios</span>
+                    </li>
+					<li class="bancant">
+						<img src="https://ficha.amaira.com.ar/nue/img/desc/bano.svg"/>
+						<strong></strong>
+						<span>Baños</span>
+					</li>
+					<li class="coccant">
+						<img src="https://ficha.amaira.com.ar/nue/img/desc/cochera.svg"/>
+						<strong></strong>
+						<span>Cocheras</span>
+					</li>
+					<li class="gargcant">
+						<img src="https://ficha.amaira.com.ar/nue/img/desc/cochera.svg"/>
+						<strong></strong>
+						<span>Garage</span>
+					</li>
+				</ul>
+			</div>
+		</div>
+	</div>
+	<div class="cbi"></div>
+		<div class="cont">
+						<div id="ficha">
+							<div class="fichainfo">
+                					<ul class="menuficha">
+<!------------------------------------------------MOSTRAR BOTON DE VIDEO Y FOTO PRIMERO-------------------------------------->                      
+                        <!------------------------------------------------MOSTRAR BOTON DE VIDEO Y FOTO PRIMERO-------------------------------------->   
+
+<!------------------------------------------------OCULTAMOS BOTON DE FOTO PRIMERO-------------------------------------->   
+                        						<li class="fototab activo"><a href="#fic-fotos"><i class="fa fa-picture-o"></i> Fotos</a></li>
+                        <!------------------------------------------------OCULTAMOS BOTON DE FOTO PRIMERO-------------------------------------->  
+
+						<li class="planotab"><a href="#fic-plano"><i class="fa fa-object-group"></i> Plano</a></li>
+						
+                                                <li class="pdftab"><a href="#fic-pdf"><i class="fa fa-file-pdf-o"></i> PDF</a></li>
+                        
+<!------------------------------------------------OCULTAMOS BOTON DE VIDEO-------------------------------------->  
+    <li class="videotab"><a href="#fic-video"><i class="fa fa-video-camera"></i> Video</a></li>
+<!------------------------------------------------OCULTAMOS BOTON DE VIDEO-------------------------------------->
+
+
+						<li class="tourtab"><a href="#fic-tour"><i class="fa fa-dot-circle-o"></i> Tour 360º</a></li>
+						<li class="stviewtab"><a href="#fic-stview"><i class="fa fa-street-view"></i> Street View</a></li>
+                        						<li class="mapatab"><a href="#fic-mapa"><i class="fa fa-map-o"></i> Mapa</a></li>
+                        						<li class="ediftab"><a href="#" target="_blank"><i class="fa fa-building-o"></i> <span>Edificio asociado</span> <i class="fa fa-external-link"></i></a></li>
+
+                    
+                        
+                    </ul>
+                
+
+<!---------------------------------------------------GME------------------------------------------------------------------------->
+
+                <!---------------------------------------------------GME------------------------------------------------------------------------->
+
+
+
+
+
+					<div class="cbi"></div>
+<!-----------------------------COLOCAR PRIMERO EL CONTENEDOR DE VIDEO-------------------------------------------------------------------------->
+                    <!-----------------------------COLOCAR PRIMERO EL CONTENEDOR DE VIDEO-------------------------------------------------------------------------->
+
+					<div id="fic-fotos" class="fichacont" >
+						<div class="fichaimg"></div>
+																		
+                        
+
+                        
+                        
+                        
+
+                        
+
+                        
+                                            
+
+                       
+					</div>
+					<div id="fic-pdf" class="fichacont">
+						<div class="fichaimg"></div>
+					</div>
+					<div id="fic-plano" class="fichacont">
+						<div class="fichaimg"></div>
+					</div>
+
+<!-----------------------------OCULTAR CONTENEDOR DE VIDEO-------------------------------------------------------------------------->
+                    					<div id="fic-video" class="fichacont">
+						<div class="fichaimg"></div>
+					</div>
+                    <!-----------------------------OCULTAR CONTENEDOR DE VIDEO-------------------------------------------------------------------------->
+
+					<div id="fic-tour" class="fichacont">
+						<div class="fichaimg"></div>
+					</div>
+                    					<div id="fic-mapa" class="fichacont">
+						<div id="mapaficha"></div>
+					</div>
+                    					<div id="fic-stview" class="fichacont">
+						<div id="stviewficha" class="fichaimg"></div>
+					</div>
+				</div>
+				
+				<div class="cbi"></div>
+				<div class="btnscont">
+					<a class="quiero">Quiero visitar</a>
+					<a class="quiero">Quiero que me llamen</a>
+					<a class="quiero">Quiero saber más</a>
+				</div>
+				
+                
+                
+
+				<div class="cbi"></div>
+				<!-- Impresión / INICIO -->
+				<div class="fichaimpr">
+					<div class="fichaimgimp"></div>
+					<div class="fichamapaimp" id="mapafichaimp"></div>
+				</div>
+				<div class="cbi"></div>
+
+
+                <!-----------------------------COLOCAR PRIMERO EL CONTENEDOR DE VIDEO-------------------------------------------------------------------------->
+                    
+
+           
+
+				<!-- Impresión / FIN -->
+				<div class="fichacarac">
+					<div class="infofic infodesc">
+						<h4><span>Descripción</span></h4>
+						<p class="txtobs"></p>
+                       <p class="txtobs2"></p>
+                        
+						<div style="display: none" class="idioma_obs">
+							<button class="idioma_en"><img src="https://xintelweb.com/assets/img/bandera/en.png"></button>
+							<button style="display: none" class="idioma_es"><img src="https://xintelweb.com/assets/img/bandera/es.png"></button>
+						</div>
+					</div>
+
+
+                    <div style="display:none" class="infofic infomedid">
+                        <h4><span>Medidas</span></h4>
+                        <ul>
+                            <li><strong>Sup. total</strong><span class="stofic"></span></li>
+                            <li><strong>Sup. cubierta</strong><span class="scubfic"></span></li>
+                            <li><strong>Sup. semi-cubierta</strong><span class="ssemific"></span></li>
+                            <li><strong>Sup. libre</strong><span class="sulfic"></span></li>
+                            <li><strong>Sup. terreno</strong><span class="sutfic"></span></li>
+                            <li class="medidali1" style="display: none;"><strong>Hall de entrada</strong><span class="medida1"></span></li>
+                            <li class="medidali2" style="display: none;"><strong>Living</strong><span class="medida2"></span></li>
+                            <li class="medidali3" style="display: none;"><strong>Comedor</strong><span class="medida3"></span></li>
+            
+                            <li class="medidali4" style="display: none;"><strong>Baños</strong><span class="medida4"></span></li>
+                    
+                            <li class="medidali5" style="display: none;"><strong>Cocina</strong><span class="medida5"></span></li>
+                            <li class="medidali6" style="display: none;"><strong>1 Dormitorio</strong><span class="medida6"></span></li>
+                            <li class="medidali7" style="display: none;"><strong>2 Dormitorio</strong><span class="medida7"></span></li>
+                            <li class="medidali8" style="display: none;"><strong>3 Dormitorio</strong><span class="medida8"></span></li>
+                            <li class="medidali9" style="display: none;"><strong>4 Dormitorio</strong><span class="medida9"></span></li>
+                            <li class="medidali10" style="display: none;"><strong>Com.Diario</strong><span class="medida10"></span></li>
+                            <li class="medidali11" style="display: none;"><strong>Dep.Serv.</strong><span class="medida11"></span></li>
+                            <li class="medidali12" style="display: none;"><strong>Patio</strong><span class="medida12"></span></li>
+                            <li class="medidali13" style="display: none;"><strong>Lavadero</strong><span class="medida13"></span></li>
+                            <li class="medidali14" style="display: none;"><strong>Placards</strong><span class="medida14"></span></li>
+                            <li class="medidali15" style="display: none;"><strong>Balcon</strong><span class="medida15"></span></li>
+                            <li class="medidali16" style="display: none;"><strong>Cochera</strong><span class="medida16"></span></li>
+                            <li class="medidali17" style="display: none;"><strong>Escritorio</strong><span class="medida17"></span></li>
+                            <li class="medidali18" style="display: none;"><strong>Monoambiente</strong><span class="medida18"></span></li>
+                        </ul>
+                         <p>Las superficies y medidas son aproximadas y a solo efecto orientativo.</p>                    </div>
+
+
+
+					<div class="infofic infoficgen">
+						<h4><span>Detalles de la propiedad</span></h4>
+						<ul>
+                            							<li><strong>Nombre</strong><span class="nomfic"></span></li>
+                            							<li><strong><i class="fa fa-tag"></i> Operación</strong><span class="opefic"></span></li>
+							<!-- <li><strong>Provincia</strong><span class="profic"></span></li> -->
+							<!-- <li><strong>Zona</strong><span class="zonafic"></span></li> -->
+							<li><strong><i class="fa fa-map-marker"></i>  Localidad</strong><span class="locfic notranslate"></span></li>
+							<li><strong><i class="fa fa-location-arrow"></i> Barrio</strong><span class="barfic notranslate"></span></li>
+														<li><strong><i class="fa fa-thumb-tack"></i> Dirección</strong><span class="calfic"></span></li>
+														<li class="retli"><strong>Retorno</strong><span class="retfic"></span></li>
+							
+                            <!--<li><strong><i class="fa fa-bed"></i> Ambientes</strong><span class="ambfic"></span></li>-->
+                            <li><strong><i class="fa fa-bed"></i> Dormitorios</strong><span class="dormfic"></span></li>
+
+							<li><strong>Categoría</strong><span class="ecofic"></span></li>
+							<li><strong>Antigüedad</strong><span class="antfic"></span></li>
+							<li><strong>Año</strong><span class="anofic"></span></li>
+							<li><strong>Expensas</strong><span class="expfic"></span></li>
+							<li><strong>Impuesto</strong><span class="impfic"></span></li>
+							<li><strong>Otros valores</strong><span class="otrosfic"></span></li>
+							<!--  -->
+							<li><strong class="at1"></strong><span class="av1"></span></li>
+							<li><strong class="at2"></strong><span class="av2"></span></li>
+							<li><strong class="at3"></strong><span class="av3"></span></li>
+							<!--  -->
+							<li><strong>Gastos</strong><span class="gatfic"></span></li>
+							<li><strong>Ubicación</strong><span class="ubific"></span></li>
+							<li><strong>Orientación</strong><span class="orific"></span></li>
+							<li><strong>Tipo de <em class="tipofic" style="font-style:normal;text-transform:lowercase"></em></strong><span class="tprfic"></span></li>
+							<li><strong>Tipo planta</strong><span class="tplfic"></span></li>
+							<li><strong>Tipo de piso</strong><span class="qinfic"></span></li>
+							<li><strong>Seguridad</strong><span class="riefic"></span></li>
+							<li><strong>Alarma</strong><span class="alafic"></span></li>
+							<li><strong>Amoblado</strong><span class="amufic"></span></li>
+							<li><strong>Dependencia</strong><span class="depfic"></span></li>
+							<li><strong>Escritorio</strong><span class="escrific"></span></li>
+															<li ><strong>Deptos.</strong><span class="dptosfic"></span></li>
+																						<li><strong>Pisos</strong><span class="pisosfic"></span></li>
+							
+                            							<li><strong>Baulera</strong><span class="baufic"></span></li>
+							<!--<li><strong>Agua caliente</strong><span class="agufic"></span></li>-->
+							<!--<li><strong>Aire acondicionado</strong><span class="paqfic"></span></li>-->
+							<li><strong>Ascensores</strong><span class="ascfic"></span></li>
+							
+							
+
+						
+
+							<li><strong>Baños</strong><span class="banfic"></span></li>
+
+					
+
+							<li><strong>Estado</strong><span class="estadofic"></span></li>
+							<li><strong>Pileta</strong><span class="pilfic"></span></li>
+							<li><strong>Iluminación</strong><span class="porfic"></span></li>
+							<li><strong>Cocheras</strong><span class="cocfic"></span></li>
+							<li><strong>Garage</strong><span class="gargfic"></span></li>
+							<li><strong>Parking</strong><span class="parkfic"></span></li>
+							<li><strong>Emprendimiento</strong><span class="edific"></span></li>
+							<li><strong>Pavimento</strong><span class="pavfic"></span></li>
+							<li><strong>Cloaca</strong><span class="clofic"></span></li>
+							<!-- Campos -->
+							<li><strong>Actividad 1</strong><span class="ac1fic"></span></li>
+							<li><strong>Actividad 2</strong><span class="ac2fic"></span></li>
+							<li><strong>Actividad 3</strong><span class="ac3fic"></span></li>
+							<li><strong>Valor por Ha.</strong><span class="vhafic"></span></li>
+							<li><strong>Código</strong><span class="confic"></span></li>
+							<!-- Galpones / Lotes -->
+							<li><strong>Zonificación</strong><span class="zonfic"></span></li>
+							<li><strong>F.O.T.</strong><span class="fotfic"></span></li>
+							<li><strong>F.O.S.</strong><span class="fosfic"></span></li>
+							<li><strong>Fracción</strong><span class="fracfic"></span></li>
+							<li><strong>Demolición</strong><span class="demfic"></span></li>
+							<!-- <li><strong>Ancho calle</strong><span class="m18fic"></span></li> -->
+							<li><strong>Planos apr.</strong><span class="aprfic"></span></li>
+							<!-- <li><strong>Frente</strong><span class="m14fic"></span></li> -->
+							<!-- <li><strong>Fondo</strong><span class="m15fic"></span></li> -->
+							<!-- <li><strong>Lateral der.</strong><span class="m17fic"></span></li> -->
+							<!-- <li><strong>Lateral izq.</strong><span class="m16fic"></span></li> -->
+							<!-- <li><strong>Mejoras</strong><span class="m13fic"></span></li> -->
+							<li><strong>Altura</strong><span class="alturafic"></span></li>
+							<li><strong>Cant. naves</strong><span class="linfic"></span></li>
+							<!--  -->
+							<li><strong>Ideal para</strong><span class="idefic"></span></li>
+							<!-- <li><strong>Estado actual</strong><span class="estactfic"></span></li> -->
+							<li><strong>Usos y limit.</strong><span class="usofic"></span></li>
+							<li><strong>Rubro actual</strong><span class="rubfic"></span></li>
+							<li><strong>Tipo de piso</strong><span class="arqfic"></span></li>
+							<li class="masco" style="display: none;"><strong>Acepta Mascotas</strong><span class="mascotas">SI</span></li>
+						</ul>
+					</div>
+					<div class="infofic infocarac">
+						<h4><span>Características</span></h4>
+						<ul></ul>
+					</div>
+
+                    
+					<div style="" class="infofic infomedid">
+						<h4><span>Medidas</span></h4>
+						<ul>
+							<li><strong>Sup. total</strong><span class="stofic"></span></li>
+							<li><strong>Sup. cubierta</strong><span class="scubfic"></span></li>
+							<li><strong>Sup. semi-cubierta</strong><span class="ssemific"></span></li>
+							<li><strong>Sup. libre</strong><span class="sulfic"></span></li>
+							<li><strong>Sup. terreno</strong><span class="sutfic"></span></li>
+							<li class="medidali1" style="display: none;"><strong>Hall de entrada</strong><span class="medida1"></span></li>
+							<li class="medidali2" style="display: none;"><strong>Living</strong><span class="medida2"></span></li>
+							<li class="medidali3" style="display: none;"><strong>Comedor</strong><span class="medida3"></span></li>
+			
+							<li class="medidali4" style="display: none;"><strong>Baños</strong><span class="medida4"></span></li>
+					
+							<li class="medidali5" style="display: none;"><strong>Cocina</strong><span class="medida5"></span></li>
+							<li class="medidali6" style="display: none;"><strong>1 Dormitorio</strong><span class="medida6"></span></li>
+							<li class="medidali7" style="display: none;"><strong>2 Dormitorio</strong><span class="medida7"></span></li>
+							<li class="medidali8" style="display: none;"><strong>3 Dormitorio</strong><span class="medida8"></span></li>
+							<li class="medidali9" style="display: none;"><strong>4 Dormitorio</strong><span class="medida9"></span></li>
+							<li class="medidali10" style="display: none;"><strong>Com.Diario</strong><span class="medida10"></span></li>
+							<li class="medidali11" style="display: none;"><strong>Dep.Serv.</strong><span class="medida11"></span></li>
+							<li class="medidali12" style="display: none;"><strong>Patio</strong><span class="medida12"></span></li>
+							<li class="medidali13" style="display: none;"><strong>Lavadero</strong><span class="medida13"></span></li>
+							<li class="medidali14" style="display: none;"><strong>Placards</strong><span class="medida14"></span></li>
+							<li class="medidali15" style="display: none;"><strong>Balcon</strong><span class="medida15"></span></li>
+							<li class="medidali16" style="display: none;"><strong>Cochera</strong><span class="medida16"></span></li>
+							<li class="medidali17" style="display: none;"><strong>Escritorio</strong><span class="medida17"></span></li>
+							<li class="medidali18" style="display: none;"><strong>Monoambiente</strong><span class="medida18"></span></li>
+						</ul>
+						<p>Las superficies y medidas son aproximadas y a solo efecto orientativo.</p>					</div>
+
+
+                    
+
+
+                                        <div class="infofic infodisponib" id="infodisponib">
+                        <h4>
+                            <span>
+
+                                
+                                                            
+                                <em>
+                                    <strong><i class="fa fa-circle"></i> Disponible</strong>
+                                    <strong><i class="fa fa-circle"></i> Ocupado</strong>
+                                    <strong><i class="fa fa-circle"></i> No disponible</strong>
+                                </em>
+                                                            </span>
+                        </h4>
+                                                <div class="cbi"></div>
+                        <div class="listapreciosalq" id="listapreciosalq">
+                            <h4><span>Precios de alquiler</span></h4>
+                            <ul class="preciosalq"></ul>
+                            <div class="cbi"></div>
+                        </div>
+                    </div>
+    					<div id="disponiblidad" class="bottom-margin35" >
+						<h4 class="row-space-4 text-center-sm"><span>Disponibilidad</span></h4>
+						
+						<main>
+						  <div id="multipleCalendar" class="multiple-calendar">
+							  <div class="center">
+								  <div id="calendarLeft" class="calendar calendar-left" data-calendar="left"></div>
+								  <div id="calendarMiddle" class="calendar calendar-middle" data-calendar="middle"></div>
+								  <div id="calendarRight" class="calendar calendar-right"  data-calendar="right"></div>
+							  </div>
+						  </div>
+						  <script id="template-left" type="html/template">
+						  <section class="clndr-controls">
+							  <button class="previous-btn">‹</button>
+							  <div class="month">
+								  <span><%= month %></span>
+							  </div>
+						  </section>
+						  <section class="clndr-grid">
+							  <ul class="days-of-the-week">
+							  	
+							  <li><div>
+										  <span>Lun</span>
+									  </div>
+									  </li><li>
+									  <div>
+										  <span>Mar</span>
+									  </div>
+									  </li><li>
+									  <div>
+										  <span>Mié</span>
+									  </div>
+									  </li><li>
+									  <div>
+										  <span>Jue</span>
+									  </div>
+									  </li><li>
+									  <div>
+										  <span>Vie</span>
+									  </div>
+									  </li><li>
+									  <div>
+										  <span>Sab</span>
+									  </div>
+									  </li>
+									  <li>
+									  <div>
+										  <span>Dom</span>
+									  </div>
+									  </li>
+							  </ul>
+							  <ul class="days">
+								  <% _.each(days, function (day) { %>
+								  <li class="<%= day.classes %> <% _.each(day.events, function(event){ %><%= event.class %><% }) %>" id="<%= day.id %>">
+									  <div>
+										  <span class="day_"><%= day.day %>
+										  <span class="text"><% _.each(day.events, function(event){ %><%= event.title %><% }) %></span>
+										  </span>
+									  </div>
+								  </li>
+								  <% }); %>
+							  </ul>
+						  </section>
+						  </script>
+						  <script id="template-middle" type="html/template">
+						  <section class="clndr-controls">
+							  <div class="month">
+								  <span><%= month %></span>
+							  </div>
+						  </section>
+
+						  <section class="clndr-grid">
+							  <ul class="days-of-the-week">
+							  	
+								  <li><div>
+										  <span>Lun</span>
+									  </div>
+									  </li><li>
+									  <div>
+										  <span>Mar</span>
+									  </div>
+									  </li><li>
+									  <div>
+										  <span>Mié</span>
+									  </div>
+									  </li><li>
+									  <div>
+										  <span>Jue</span>
+									  </div>
+									  </li><li>
+									  <div>
+										  <span>Vie</span>
+									  </div>
+									  </li><li>
+									  <div>
+										  <span>Sab</span>
+									  </div>
+									  </li>
+									  <li>
+									  <div>
+										  <span>Dom</span>
+									  </div>
+									  </li>
+							  </ul>
+							  <ul class="days">
+								  <% _.each(days, function (day) { %>
+								  <li class="<%= day.classes %> <% _.each(day.events, function(event){ %><%= event.class %><% }) %>" id="<%= day.id %>">
+									  <div>
+										  <span class="day_"><%= day.day %>
+										  <span class="text"><% _.each(day.events, function(event){ %><%= event.title %><% }) %></span>
+										  </span>
+									  </div>
+								  </li>
+								  <% }); %>
+							  </ul>
+						  </section>
+						  </script>
+						  <script id="template-right" type="html/template">
+						  <section class="clndr-controls">
+							  <div class="month">
+								  <span><%= month %></span>
+							  </div>
+							  <button class="next-btn">›</button>
+						  </section>
+
+						  <section class="clndr-grid">
+							  <ul class="days-of-the-week">
+							  
+							   <li><div>
+										  <span>Lun</span>
+									  </div>
+									  </li><li>
+									  <div>
+										  <span>Mar</span>
+									  </div>
+									  </li><li>
+									  <div>
+										  <span>Mié</span>
+									  </div>
+									  </li><li>
+									  <div>
+										  <span>Jue</span>
+									  </div>
+									  </li><li>
+									  <div>
+										  <span>Vie</span>
+									  </div>
+									  </li><li>
+									  <div>
+										  <span>Sab</span>
+									  </div>
+									  </li>
+									  <li>
+									  <div>
+										  <span>Dom</span>
+									  </div>
+									  </li>
+							  </ul>
+							  <ul class="days">
+								  <% _.each(days, function (day) { %>
+								  <li class=" <%= day.classes %> <% _.each(day.events, function(event){ %><%= event.class %><% }) %>" id="<%= day.id %>">
+									  <div>
+										  <span class="day_"><%= day.day %>
+										  <span class="text"><% _.each(day.events, function(event){ %><%= event.title %><% }) %></span>
+										  </span>
+									  </div>
+								  </li>
+								  <% }); %>
+							  </ul>
+						  </section>
+						  </script>
+							<div class="clearboth"></div>
+						</main>
+						<div class="clearboth"></div>
+					</div>
+				
+				</div>
+			</div>
+<style type="text/css">
+#the_months{width:100%}
+.cal_month{width:calc(100% / 3);margin:0;padding:10px}
+.cal_month ul{float:left;columns:initial!important;-webkit-columns:initial!important;-moz-columns:initial!important;box-sizing:border-box}
+.cal_month ul li{width:calc(100% / 7);height:34.56px;margin:0;box-sizing:border-box}
+.cal_month ul li:before{display:none}
+ul.cal_weekday{height:30px}
+#key .cal_title,.cal_month .cal_title{font-family:'Martel Sans',sans-serif;font-size:15px;margin-top:-11px}
+#key_wrapper{display:none}
+#cal_prev button:hover,#cal_next button:hover{box-shadow:0 2px 6px rgba(0,0,0,.05);transform:translateY(-3px);-moz-transform:translateY(-3px);-o-transform:translateY(-3px);-webkit-transform:translateY(-3px);-ms-transform:translateY(-3px)}
+.cal_month ul li.today{font-weight:700;border-color:rgba(255,255,255,.6)}
+@media all and (max-width: 768px){
+.cal_month{width:100%}
+.cal_month ul li{height:48px;line-height:34px}
+ul.cal_weekday{height:39px}
+#key .cal_title,.cal_month .cal_title{margin-top:0}
+#cal_controls{margin-bottom:0}
+}
+.franjacimas {
+transform: rotate(-35deg);width: 100%;position: absolute;left: -31%;top: 16%;padding-top: 18px;padding-bottom: 18px;padding-left: 6px;text-align: center;color: white;background: #86c127;z-index: 9999999;overflow: hidden;	
+}
+@media(max-width: 768px) {
+.franjacimas {
+	transform: rotate(-35deg);
+    width: 143%;
+    position: absolute;
+    left: -28%;
+    top: 25%;
+    padding-top: 18px;
+    padding-bottom: 18px;
+    padding-left: 6px;
+    text-align: center;
+    color: white;
+    background: #86c127;
+    z-index: 9999999;
+    overflow: hidden;	
+}	
+}
+@media (max-width: 768px) {
+    ul.menuficha li.infolin {
+        float: left;
+        margin-left: 15px;
+    }
+}
+</style>
+<style type="text/css">@media(max-width: 768px){#rukir{bottom:139px!important}}</style>
+			<!--  -->
+						<div class="contactocont" id="contactogen">
+				<div class="contactoform" id="contactoinmo">
+
+									<h5 class="nombreFacebook">Contactá a la inmobiliaria</h5>
+					
+
+
+
+
+
+					<div class="infoinmo">
+						<img src=""/>
+						<div class="descinmo">
+							<p class="inmodir"><i class="fa fa-circle-o-notch fa-spin fa-fw"></i></p>
+							<p class="inmomail"><a href="#"><i class="fa fa-circle-o-notch fa-spin fa-fw"></i></a></p>
+							<p class="inmotel"><i class="fa fa-circle-o-notch fa-spin fa-fw"></i></p>
+						</div>
+					</div>
+
+					
+					<div class="cbi"></div>
+					<form onsubmit="return enviarficha();" >
+						<div class="fichaenviado">¡Mensaje enviado correctamente!<br/>Se estarán contactando a la brevedad</div>
+						<div class="error" style="color:red;"></div>
+						<div class="datosfic">
+							<input type="text" name="nombrefic" placeholder="Nombre" required/>
+							<input type="email" name="emailfic" placeholder="E-mail" required/>
+														<input type="number" name="telefonofic" placeholder="Teléfono (sin el 15)" required/>
+																												<textarea name="mensajefic" placeholder="Vi esta propiedad y me gustaría que me contacten..."></textarea>
+
+
+
+<button type="submit" class="btncontacta" onclick="if($('input[name=nombrefic]').val() != '' && $('input[name=emailfic]').val()){this.disabled=true; enviarficha();};">Contactarse</button>
+
+																				</div>
+						<a href="https://wa.me/" class="btncontacta btncontactawsp" target="_blank"><i class="fa fa-whatsapp"></i> Contactar operador</a>
+						
+
+						  						<div class="cbi"></div>
+					</form>
+					<p class="txtcoordinarvisita" style="display:none;margin-top:12px;margin-bottom:4px;font-size:14px;font-weight:600;color:#444;">¿Te gustaría conocer la propiedad?</p>
+				<a href="#" class="btncoordinarvisita" target="_blank" style="display:none;margin-top:8px;align-items:center;justify-content:center;gap:8px;background:var(--colorprific);box-shadow:none;border:none;padding:10px 10px 10px;color:#fff;font-size:17px;font-weight:800;line-height:9px;text-transform:uppercase;cursor:pointer;opacity:.8;text-decoration:none;width:100%;box-sizing:border-box;border-radius:3px;overflow:hidden;">
+					<svg style="width:22px;height:22px;flex-shrink:0;" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+					Coordinar una visita
+				</a>
+				</div>
+				<div class="contactoform" id="contactofotos" >
+					<h5>Descargar imágenes</h5>
+					<div class="cbi"></div>
+					<form onsubmit="return false;">
+						<div class="fichafotoenviado">¡Gracias por descargar las imágenes!</div>
+						<div class="fichafotoenviado nodesc">Clave incorrecta</div>
+						<div class="datosfic">
+							<input type="text" name="clavefoto" placeholder="Clave" required/>
+							<button><i class="fa fa-download"></i></button>
+						</div>
+						<div class="cbi"></div>
+					</form>
+				</div>
+				<div class="contactoform">
+					<h5>Compartir</h5>
+					<ul class="redesficha">
+						<li><a href="javascript:compartirFicha('https://www.facebook.com/sharer/sharer.php?u=',520,350)" title="Compartir en Facebook"><i class="fa fa-facebook"></i></a></li>
+						<li class="linke"><a href="javascript:compartirFicha('https://www.linkedin.com/shareArticle?mini=true&url=',520,350)" title="Compartir en LinkedIn"><i class="fa fa-linkedin"></i></a></li>
+						<li><a target="_blank" href="#" title="Compartir en WhatsApp"><i class="fa fa-whatsapp"></i></a></li>
+						<li><a href="#" title="Compartir por mail"><i class="fa fa-envelope"></i></a></li>
+												<li><a href="#" title="Imprimir" onclick="javascript:imprimirFicha('https://ficha.amaira.com.ar/nue/ficha?ficha=MIG5418&imprimir=si',805,625)" class="imprimirbtn"><i class="fa fa-print"></i></a></li>
+											</ul>
+				</div>
+				
+								
+							</div>
+					</div>
+	</div>
+</div>
+<div class="modalfic"></div>
+<script type="text/javascript" src="https://ficha.amaira.com.ar/nue/js/jquery-3.3.1.min.js"></script>
+<script type="text/javascript" src="https://ficha.amaira.com.ar/nue/calendar/ac-includes/js/mootools-cal-public.js?1111111"></script>
+<script type="text/javascript" src="https://ficha.amaira.com.ar/nue/js/printThis.js"></script>
+<script type="text/javascript" src="https://ficha.amaira.com.ar/nue/js/leaflet.js"></script>
+<script type="text/javascript" src="https://ficha.amaira.com.ar/nue/js/slick.min.js?1111111"></script>
+<!-- <script type="text/javascript" src="https://ficha.amaira.com.ar/nue/js/calendariofic.js"></script> -->
+<script type="text/javascript">
+$('#general.generalficha img[src$=".svg"]').each(function(){var i=$(this),t=i.attr('src'),a=i.attr('id');$.get(t,function(t){var r=$(t).find('svg');void 0!==a&&(r=r.attr('id',a)),r=r.removeAttr('xmlns:a'),i.replaceWith(r)},'xml')});
+var locationSinHash=location.href.replace('#contactogen','');
+$('.btnmobilecontacto').attr('href',locationSinHash+'#contactogen');
+var amaira=false;
+var utm='';
+var $=jQuery;
+// 
+!function(){function o(t,n,o){return void 0===o||0==+o?Math[t](n):(n=+n,o=+o,isNaN(n)||'number'!=typeof o||o%1!=0?NaN:(n=n.toString().split('e'),+((n=(n=Math[t](+(n[0]+'e'+(n[1]?+n[1]-o:-o)))).toString().split('e'))[0]+'e'+(n[1]?+n[1]+o:o))))}Math.round10||(Math.round10=function(t,n){return o('round',t,n)}),Math.floor10||(Math.floor10=function(t,n){return o('floor',t,n)}),Math.ceil10||(Math.ceil10=function(t,n){return o('ceil',t,n)})}();
+function urlParam(n){var e=new RegExp("[?&]"+n+"=([^&#]*)").exec(window.location.search);return null!==e?e[1]||0:''}
+function uctodo(e){return(e=e.toLowerCase()).replace(/(^([a-zA-Z\p{M}]))|([ -][a-zA-Z\p{M}])/g,function(e){return e.toUpperCase()})};
+function ucpri(e,r){return(e=(e=e.toLowerCase()).substr(0,1).toUpperCase()+e.substr(1)).replace('Indistinto',r)};
+function acortar(str,lng){if((str.length)>lng){return str.substr(0,lng)+'…';}else{return str;}}
+function getNumfic(str){return str.replace(/[^d.,]+/,'');}
+function pies(valor){valor=(valor*10.764);return (valor.toFixed(2));}
+
+const formatNum = n => {
+  const clean = String(n).replace(/\D/g, ''); // elimina todo menos dígitos
+  return Array.from(clean)
+    .reverse()
+    .map((a, i) => (i % 3 === 0 && i > 0 ? a + '.' : a))
+    .reverse()
+    .join('');
+};
+
+function htmlDecode(value){return $('<div/>').html(value).text();}
+String.prototype.nl2br=function(){return this.replace(/\n/g,'<br/>');}
+function youtube_parser(url){var regExp=/^.*((youtu.be\/)|(v\/)|(\/u\/\w\/)|(embed\/)|(watch\?))\??v?=?([^#\&\?]*).*/;var match=url.match(regExp);return(match&&match[7].length==11)?match[7]:false;}
+var fichaUrl="https://ficha.amaira.com.ar/ficha.php?ficha=mig5418";
+function compartirFicha(t,e,h){var i=fichaUrl,o=screen.height/2-h/2,r=screen.width/2-e/2;window.open(t+i,"sharer","top="+o+",left="+r+",toolbar=0,status=0,width="+e+",height="+h)}
+function imprimirFicha(t,e,h){var o=screen.height/2-h/2,r=screen.width/2-e/2;window.open(t,"sharer","top="+o+",left="+r+",toolbar=0,status=0,width="+e+",height="+h)}
+function limpiartel(tel){if(tel.length==13){tel=tel.replace(/(\d{3})(\d{2})(\d{4})(\d{4})/,'+$1 $2 $3-$4');}else{tel=tel.replace(/(\d{4})(\d{0})/,'+$1 $2');}return tel;}
+limpiarfic=function(e){var p=e.toLowerCase();return p=(p=(p=(p=(p=(p=(p=(p=(p=(p=(p=(p=(p=(p=p.trim().replace(new RegExp(/[àáâãäå]/g),"a")).replace(new RegExp(/æ/g),"ae")).replace(new RegExp(/ç/g),"c")).replace(new RegExp(/[èéêë]/g),"e")).replace(new RegExp(/[ìíîï]/g),"i")).replace(new RegExp(/ñ/g),"n")).replace(new RegExp(/[òóôõö]/g),"o")).replace(new RegExp(/œ/g),"oe")).replace(new RegExp(/[ùúûü]/g),"u")).replace(new RegExp(/[ýÿ]/g),"y")).replace(new RegExp(/\W/g),"-")).replace(new RegExp(/-de-/g),"-")).replace(new RegExp(/-en-/g),"-")).replace(new RegExp(/-por-/g),"-").replace(new RegExp(/-con-/g),"-").replace(new RegExp(/---/g),"-").replace(new RegExp(/-para-/g),"-").replace(new RegExp(/-a-/g),"-")};
+/*****/
+$('.btncontacta,.btnscont a,#contactowsp .contbtnc a').click(function(t){$('.rippleficha').remove();var i=$(this).offset().left,p=$(this).offset().top,a=$(this).width(),e=$(this).height();$(this).prepend('<span class="rippleficha"></span>'),e<=a?e=a:a=e;var s=t.pageX-i-a/2,c=t.pageY-p-e/2;$('.rippleficha').css({width:a,height:e,top:c+'px',left:s+'px'}).addClass('ripplefichaeff')});
+/*****/
+var cod=urlParam('cod');
+var codsuc='MIG';
+var formficha='<div class="contactoform" id="contactoinmo"><h5 class="nombreFacebook">Contactá a la inmobiliaria</h5><div class="infoinmo"><img src=""/><div class="descinmo"><p class="inmodir"><i class="fa fa-circle-o-notch fa-spin fa-fw"></i></p><p class="inmomail"><a href="#"><i class="fa fa-circle-o-notch fa-spin fa-fw"></i></a></p><p class="inmotel"><i class="fa fa-circle-o-notch fa-spin fa-fw"></i></p></div></div><div class="cbi"></div><form onsubmit="return enviarficha2();"><div class="fichaenviado">¡Mensaje enviado correctamente!<br/>Se estarán contactando a la brevedad</div><div class="error" style="color:red;"></div><div class="datosfic"><input type="text" class="nombre1" name="nombrefic" placeholder="Nombre" required/><input type="email" class="mail1" name="emailfic" placeholder="E-mail" required/><input type="number" class="tel1" name="telefonofic" placeholder="Teléfono (sin el 15)" required/><textarea name="mensajefic" class="mensaje1" placeholder="Vi esta propiedad y me gustaría que me contacten..."></textarea><button type="submit" class="btncontacta" onclick="this.disabled=true; enviarficha2();};">Contactarse</button></div><a href="https://wa.me/" class="btncontacta btncontactawsp" target="_blank"><i class="fa fa-whatsapp"></i> Contactar operador</a><div class="cbi"></div></form></div>';
+var codemp;
+var apikfic;
+var msjfichacomp='Hola, te comparto esta ficha: '+location.href+'&comparte=true';
+// $('ul.redesficha li a[title^="Compartir en WhatsApp"]').attr('href','https://wa.me/?text='+msjfichacomp);
+$('ul.redesficha li a[title^="Compartir en WhatsApp"]').attr('href',`https://api.whatsapp.com/send?phone=&text=${encodeURIComponent(msjfichacomp)}&source=&data=`);
+$('ul.redesficha li a[title^="Compartir por mail"]').attr('href','mailto:?body='+msjfichacomp);
+/*****/
+
+$('.fichaimg,#mapaficha').parent().append('<div class="contcargaficha"><div class="cargaficha"></div></div>');
+
+if(codsuc=='CRP'){
+$('.fichaimg').slick({autoplay: true,autoplaySpeed: 2000,dots:true,infinite:true,speed:500,slidesToShow:1,slidesToScroll:1,arrows:true});
+}else if(codsuc=='ALH'){
+
+$('.fichaimg').slick({
+  dots:true,infinite:true,speed:500,slidesToShow:1,slidesToScroll:1,arrows:true,
+  asNavFor: '.slider-nav'
+});
+$('.slider-nav').slick({
+  slidesToShow:4,
+  slidesToScroll: 1,
+  asNavFor: '#fic-fotos .fichaimg',
+  dots: false,
+  centerMode: false,
+  focusOnSelect: true,
+  responsive:[
+		{breakpoint:780,settings:{
+			slidesToShow:3,
+			slidesToScroll:1}}
+		]
+});
+
+}else{
+	$('.fichaimg').slick({dots:true,infinite:true,speed:500,slidesToShow:1,slidesToScroll:1,arrows:true});
+}
+
+
+/*if(codsuc=='FRO'){
+	$('.fichaimg').slick({dots:true,infinite:true,speed:500,slidesToShow:1,slidesToScroll:1,arrows:true,adaptiveHeight: true,
+    mobileFirst: true,
+    swipe: true,
+    touchMove: true});
+}*/
+
+
+
+$('.fichacont').hide();//OCULTA TODOS LOS CONTENEDORES (VIDEO, FOTO, MAPA, PLANO)
+if(codsuc!='DEI'){
+
+$('#fic-fotos').show();//HACE VISIBLE EL CONTENEDOR DE FOTOS
+
+}
+
+if(codsuc=='DEI'){
+
+
+}
+
+$('.menuficha li:not(.linksimil) a').bind('click',function(e){e.preventDefault();});
+
+$('.menuficha li:not(.ediftab):not(.linksimil) a').click(function(){
+	var tabID=$(this).attr('href');
+
+	$('.menuficha li a').parent('li').removeClass('activo');
+	$('a[href="'+tabID+'"]').parent('li').addClass('activo');
+
+	$('.fichacont').hide();
+
+	
+
+	$(tabID).show();
+	 $('.fichaimg').slick('refresh');
+});
+// $('.fichaimg').click(function(){
+// 	$(this).toggleClass('fichaimgfull');
+// 	$('.fichaimg').slick('refresh');
+// });
+// $('.icoinfo ul').slick({slidesToShow:4,autoplay:true,speed:800,autoplaySpeed:1500,arrows:false,infinite:true});
+if(window.matchMedia('(max-width: 768px)').matches){
+/* $('.menuficha').slick({dots:false,infinite:false,speed:300,slidesToScroll:3,variableWidth:true}); */
+}
+/*****/
+$('.modalfic').html(formficha);
+$('.btnscont a').click(function(){$('.modalfic').fadeIn();$('input[name=nombrefic]').focus();});
+$('.modalfic').click(function(){$('.modalfic').fadeOut();});
+$('.contactoform').click(function(event){event.stopPropagation();});
+$(document).keyup(function(e){if(e.keyCode===27)$('.modalfic').fadeOut();});
+/*****/
+
+
+function fuerafull(){
+	$('#fic-fotos').removeClass('fullfotos');
+	$('#fic-fotos .fichaimg').slick('refresh');
+	$('.verfotos span').html('Ampliar fotos');}
+
+$(document).on('keyup',function(evt){if(evt.keyCode==27){fuerafull();}});
+
+$(document).on('click','.verfotosfull',function(){
+	$('#fic-fotos').addClass('fullfotos');
+	$('#fic-fotos.fullfotos .fichaimg').slick('refresh').on('afterChange',function(){$('#fic-fotos .slick-current').focus();});
+	$('.verfotos span').text('Cerrar');
+});
+
+$(document).on('click','.fullfotos .verfotosfull',function(){fuerafull();});
+
+/////////////////////////////////ampliarplano/////////////////////////////////////////////
+
+function fuerafullplano(){
+	$('#fic-plano').removeClass('fullplano');
+	$('#fic-plano .fichaimg').slick('refresh');
+	$('.verplano span').html('Ampliar plano');}
+
+$(document).on('click','.verplanofull',function(){
+	$('#fic-plano').addClass('fullplano');
+	 $('#fic-plano.fullplano .fichaimg').slick('refresh').on('afterChange',function(){$('#fic-fotos .slick-current').focus();});
+	$('.verplano span').text('Cerrar');
+});
+
+$(document).on('click','.fullplano .verplanofull',function(){fuerafullplano();});
+
+$(document).ajaxComplete(function(){
+var browsers=['Opera','Edge','Chrome','Safari','Firefox','MSIE','Trident'];var userbrowser,useragent=navigator.userAgent;for(var i=0;i<browsers.length;i++){if(useragent.indexOf(browsers[i])>-1){userbrowser=browsers[i];break;}};
+if(userbrowser=='Safari'){$('.infofic ul.caracgen li').css('display','inline-block')}
+});
+
+</script>
+
+<script type="text/javascript">
+	function enviarcurcio(){
+	var respuestaRecaptcha = grecaptcha.getResponse();
+
+	if (respuestaRecaptcha.length !== 0) {
+		enviarficha();
+	}else{
+		alert('Por favor, complete el captcha.');}
+
+
+
+}
+</script>
+
+
+<script type="text/javascript">
+	if(codsuc=='IES'){
+	$('.nombreFacebook').text('Contactá a la desarrolladora');
+}
+
+
+ if (codsuc=='RUR'){
+$('.infoinmo img').css('background-color','#000');
+		}
+</script><script type="text/javascript">
+    
+
+    $.ajax({
+      type:'GET',
+      url:'https://xintelapi.com.ar/',
+      cache:false,
+      data:{
+      'json':'datos.sucursal.website2',
+      'inm':'',
+      'codsuc':'MIG',
+      'apiK' :'4m17zq256jvsm24wOnqbev43y',
+      'website' : 'ficha.amaira.com.ar',
+      'sistema':'true',
+      },
+      success:function(response){
+        //
+
+        //
+
+
+        $('.txtobs2').text(response.sistema.disclaimer);
+
+      //RESPONSE  
+      }
+    });
+
+
+</script>
+
+
+
+
+<style>
+    .contenido-ficha-ia {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+}
+</style>
+<div class="contenido-ficha-ia">
+
+    <h1>
+        Departamento en alquiler  2 ambientes    </h1>
+
+    <p>
+        Alquiler        Departamento        en
+        ,
+        Ciudad de Santa Fe    </p>
+
+            <p>
+            Precio:
+            $ 600.000        </p>
+    
+            <p>
+            2 ambientes
+        </p>
+    
+            <p>
+            1 dormitorios
+        </p>
+    
+    
+            <p>
+            Superficie cubierta:
+            42.00 m²
+        </p>
+    
+            <p>
+            Superficie de terreno:
+            0.00 m²
+        </p>
+    
+            <p>
+            Piso:
+            8        </p>
+    
+    
+    
+    
+    
+            <div class="descripcion">
+            &lt;p&gt;ALQUILER DE DEPARTAMENTO DE 1 DORMITORIO, SANTA FE.
+&lt;/p&gt;            
+            
+        
+&lt;p&gt;CONSTA DE 1 DORMITORIO, PLACAR CON INTERIORES, LIVING-COMEDOR, COCINA, BA&Ntilde;O Y  BALCON.&lt;/p&gt;&lt;p&gt;Comercializa:&lt;/p&gt;&lt;p&gt;Migone Inmobiliaria srl - 4 de Enero 2900 Santa Fe - Tel. 0342 - 4536857 - WhatsApp 3426140680 - IG @migone_inmobiliaria - www.migoneinmobiliaria.com.ar&amp;nbsp;&lt;/p&gt;        </div>
+    
+</div>
+
+<script type="text/javascript">
+
+
+//
+/** Buscador **/
+$.ajax({
+	type:'GET',
+	url:'https://xintelapi.com.ar/',
+	cache:false,
+	data:{
+	'cache':'18122026',
+	'json':'fichas.propiedades',
+	'amaira':amaira,
+	'suc':'MIG',
+	'global':'LU3AIKPR4F6ZSUY8GQODKWRO8',
+	'emprendimiento':'True',
+	'oppel':urlParam('oppel'),
+	'esweb':urlParam('web'),
+	'esweb':urlParam('web'),
+	'apiK':'4m17zq256jvsm24wOnqbev43y',
+	'id':'5418',
+	'compartida':'false'
+	},
+	success:function(response){
+
+        console.log(response)
+		//
+		operacionHTML=tipoHTML=localidadHTML=ambientesHTML=medidasHTML=imgHTML=imgHTMLminiatura=planoHTML=videosHTML=pdfHTML=fechasHTML=caracteristicasHTML=caracteristicasgenHTML=caracteristicasperHTML=wspope=vendedor=tipofic=nomfic=opefic=locfic=barfic=profic=zonafic=codintfic=nrofic=mznfic=lotfic=calfic=calficsolo=numeropiso=ambfic=prepotipotxta=stotalfic=ambcant=bancant=coccant=monedaventa=valorventa=monedaalquiler=valoralquiler=perialq=antfic=retfic=expfic=impfic=otrosfic=gatfic=stofic=scubfic=ssemific=sulfic=sutfic=ubific=esific=orific=tprfic=tplfic=qinfic=riefic=alafic=amufic=depfic=escrific=dptosfic=pisosfic=baufic=banfic=estfic=cocfic=medidasTitulo=medidasDato=codemp=ecofic=anofic=agufic=paqfic=calefic=gasfic=ascfic=pilfic=porfic=gargfic=parkfic=edific=pavfic=clofic=zonfic=fotfic=fosfic=alturafic=linfic=idefic=estactfic=usofic=rubfic=arqfic=fracfic=demfic=m18fic=aprfic=m14fic=m15fic=m17fic=m16fic=m13fic=ac1fic=ac2fic=ac3fic=confic=vhafic=suptip=planosHTML='';
+
+
+
+		$(function(){
+            setTimeout(function() {
+                $('.infofic:not(.infodesc) li:not(#the_months ul li)').each(function(){if($.trim($(this).find('span').text()).length==0){$(this).hide();}});
+            }, 2000);
+        });
+
+		$(function() {
+    $('.infofic:not(.infodesc) li:not(#the_months ul li)').each(function() {
+        var spanElement = $(this).find('span.banfic'); // Selecciona el <span> con la clase 'banfic' dentro de este <li>
+        var textoSpan = $.trim(spanElement.text()); // Obtiene el texto dentro del <span> y lo limpia de espacios en blanco al inicio y al final
+
+        // Comprueba si el texto dentro del <span> es igual a '0' y si es así, oculta el <li>
+        if (textoSpan === '0') {
+            $(this).hide();
+        }
+    });
+});
+
+		$('.infofic ul').show();
+		codemp=response.resultado.datos.codemp;
+		codsuc=response.resultado.ficha[0].in_suc;
+		codintfic=response.resultado.ficha[0].in_cod;
+        llavefic=response.resultado.ficha[0].in_lla;
+		numcod=response.resultado.ficha[0].in_fic;
+		$('#codemp').val(codemp);
+		$('#codsuc').val(codsuc);
+
+		if(codemp=='EST'){
+			$('.infodesc').after($('#disponiblidad'),$('.infodisponib'));
+		}
+
+		if((codsuc == 'MRI')||(codsuc == 'CDS')||(codsuc == 'MCN')){
+
+
+        //
+			if(response.resultado.ficha[0].in_int !== 'True'){
+				$('.generalficha').hide();
+			}
+		}
+		if(codsuc=='DET'){
+            logofic='https://casasdetroit.com/img/logo.png';}
+        else if (codsuc=='RUR'){
+            logofic='https://russobienesraices.com.ar/ituzaingo/img/logos/ituzaingo-sin-fondo-min.png';
+        }else if (codsuc=='GM1'){
+            logofic='https://cdn-images.xintelweb.com/upload/logos/GM1_logo.png?';
+        }else if (codsuc=='MJ2'){
+            logofic='https://cdn-images.xintelweb.com/upload/logos/MJ2_logo.png?1769197450';
+	   }else if (codsuc=='DS1'){
+            logofic='https://cdn-images.xintelweb.com/upload/logos/DS1_logo.png?1769197450';
+        }else{
+            logofic='https://cdn-images.xintelweb.com/upload/logos/'+codemp+'_logo.png?1797624425';
+        }
+
+
+		$('#in_num').val(response.resultado.datos.codemp);
+		$('#odeno').val(response.resultado.datos.codemp);
+		$('#logofic').val(logofic);
+		$('#codintfic').val(codintfic);
+		var fichas=response.resultado.ficha;
+		var operacion=response.resultado.operacion;
+		var tipo=response.resultado.tipo;
+		var ambientes=response.resultado.ambientes;
+		var localidad=response.resultado.localidades;
+		var emprendimiento=response.resultado.emprendimiento;
+		var urlficha='https://ficha.amaira.com.ar/';
+		if(response.resultado.ficha[0].in_int=='False'){
+			$('#general.generalficha').append('<p class="propnoint">La propiedad no se encuentra disponible.</p>');
+			$('#ficha').css('float','none').css('margin','0 auto');
+			$('.contactocont,#contactowsp').hide();
+            $('.btnscont').hide();
+            var publicada = response.resultado.ficha[0].in_int;
+            $('#publicfic').val(publicada);
+		}
+    if(codsuc == 'BPV') {
+      //console.dir(response.resultado);
+     // 
+      if (response.resultado.datos.publica_web == false) {
+        if (!window.location.href.includes("amaira")) {
+          $('#general.generalficha').after('<p class="propnoint">La propiedad no se encuentra disponible.</p>');
+          $('.generalficha').remove();
+        }
+      }
+    }
+		/** Nuevo **/
+		/** Nuevo **/
+		
+		if(codsuc=='IBP'){
+			$('.caractit .codfic span').html(codintfic);
+		}else{
+        }
+
+
+        if(codsuc=='FLM'){
+            $('.llave').show();
+            $('.llave span').text(llavefic);
+        }
+
+				$('.caractit .codfic span').html(codsuc+response.resultado.datos.codigo_ficha);
+		
+
+									if(codemp == 'RBI'){
+$('.inmonom').text('Rocío Bodaño Irrazabal');
+$('.inmodir').text('AV. ROCA 979, HURLINGHAM');
+$('.inmomail').text('info@bodañoirrazabalinmobiliaria.com');
+$('.inmomail a').attr('href','mailto:info@bodañoirrazabalinmobiliaria.com');
+$('.inmotel').text('01153858338');
+
+}
+
+
+/*///////////////////////////////////////////DECLARO VARIABLES PARA SIMPLIFICAR///////////////////////*/
+
+var sucursal_Ficha =response.resultado.sucursales[0];
+var muestra_Foto = response.resultado.sucursales[0].muestraFotoOperador;
+var nombre_Vendedor =response.resultado.ficha[0].vendedor_nombre;
+var apellido_Vendedor =response.resultado.ficha[0].vendedor_apellido;
+var correo_Vendedor = response.resultado.ficha[0].vendedor_correo;
+var celular_Vendedor = response.resultado.ficha[0].vendedor_celular;
+var telefono_Vendedor = response.resultado.ficha[0].vendedor_telefono;
+var foto_Vendedor = response.resultado.ficha[0].vendedor_foto;
+
+var vendedores_Array = response.resultado.ficha[0].vendedores;
+	
+
+	///** COMPROBAR SI EXISTE SUCURSAL **/
+	if(sucursal_Ficha != null && sucursal_Ficha.length !== 0){
+
+    //** COMPROBAR SI ESTA ACTIVO 'MOSTRAR FOTO' **/
+		if(muestra_Foto=='True'){
+		
+            /*/////////////////////////////////IBP/////////////////////////////////////////////////////////////*/
+				if(codsuc=='IBP'){
+					$('.caractit .codfic span').html(codintfic);
+				}else{
+					$('.caractit .codfic span').html(codsuc+response.resultado.datos.codigo_ficha);
+				}
+            /*/////////////////////////////////IBP/////////////////////////////////////////////////////////////*/    
+
+
+
+//** COMPROBAR SI EXISTE NOMBRE VENDEDOR (ESTO PUEDE OCURRIR SI NO HAY NINGÚN VENDEDOR O SI HAY MÁS DE UNO) Y SI EL ARREGLO DE LOS VENDEDORES ES MAYOR A 0. SI ES ASÍ REEMPLAZA VARIABLES DE DATOS POR LAS QUE ESTÁN DENTRO DE ESE ARREGLO (ALEATORIO) **/        
+if (
+    (nombre_Vendedor == '' || !nombre_Vendedor) &&
+    Array.isArray(vendedores_Array) &&
+    vendedores_Array.length > 0
+) {
+    // Seleccionar un vendedor aleatorio.
+    var indice_Vendedor = Math.floor(Math.random() * vendedores_Array.length);
+    var vendedor_Aleatorio = vendedores_Array[indice_Vendedor];
+
+    nombre_Vendedor = vendedor_Aleatorio.vendedor_nombre || '';
+    apellido_Vendedor = vendedor_Aleatorio.vendedor_apellido || '';
+    correo_Vendedor = vendedor_Aleatorio.vendedor_correo || '';
+    celular_Vendedor = vendedor_Aleatorio.vendedor_celular || '';
+    telefono_Vendedor = vendedor_Aleatorio.vendedor_telefono || '';
+    foto_Vendedor = vendedor_Aleatorio.vendedor_foto || '';
+}         
+
+
+            //** COMPROBAR SI EXISTE NOMBRE VENDEDOR (CUANDO TIENE 2 O MÁS VENDEDORES VIENE VACÍO) **/
+				if(nombre_Vendedor !== ''){
+
+            //** DECLARA VENDEDOR = TRUE LO CUAL ANULA DATOS DE EMPRESA (VER emrpefic.php) **/
+					vendedor=true;
+
+
+	/*/////////////////////////////////UBC/////////////////////////////////////////////////////////////*/				
+					if(codsuc == 'UBC'){
+						$('#contactoinmo h5').text('Contactanos');
+					}else{
+						$('#contactoinmo h5').text('Contactá al asesor inmobiliario');}
+    /*/////////////////////////////////UBC/////////////////////////////////////////////////////////////*/   
+    
+
+                  //** SI EXISTE NOMBRE VENDEDOR AVANZA E IMPRIME EN inmodir (reemplaza dirección de empresa) **/              
+
+					$('.inmodir').html(nombre_Vendedor+' '+apellido_Vendedor);
+
+/*/////////////////////////////////Alhambra/////////////////////////////////////////////////////////////*/
+					if(codsuc=='ALH'){
+						if(nombre_Vendedor =='Jose Pedro'){
+							$('.inmodir').html('José Pedro '+apellido_Vendedor);
+
+						}
+					}
+/*/////////////////////////////////Alhambra/////////////////////////////////////////////////////////////*/
+
+                //** IMPRIME EMAIL DEL VENDEDOR (reemplaza email de empresa) **/   
+                  
+					$('.inmomail').html('<a href="mailto:'+correo_Vendedor+'">'+correo_Vendedor+'</a>');
+
+					
+        //** COMPRUEBA SI EXISTE CELUAR DEL VENDEDOR, DECLARA VENDEDORNUM = TRUE E IMPRIME EN inmotel (reemplaza numero de empresa) **/ 
+					if(celular_Vendedor.length != 0) {
+						vendedornum=true;
+						$('.inmotel').html('<a href="https://wa.me/'+celular_Vendedor+'?text=¡Hola! Me contacto por la siguiente propiedad: '+location.href+'" target="_blank">'+limpiartel(celular_Vendedor)+'</a>');
+					}
+
+
+
+/*/////////////////////////////////UBC/////////////////////////////////////////////////////////////*/
+                if(codemp=='UBC'){
+                    if(telefono_Vendedor.length != 0) {
+                        
+                        $('.inmotel').html('<a href="tel:'+telefono_Vendedor+'" target="_blank">'+limpiartel(telefono_Vendedor)+'</a>');
+                    }
+                }
+/*/////////////////////////////////UBC/////////////////////////////////////////////////////////////*/
+
+
+        //** COMPRUEBA SI EXISTE FOTO DEL VENDEDOR Y REEMPLAZA LOGO DE EMPRESA POR LA FOTO, SINO DEJA LOGO **/ 
+					if(foto_Vendedor.length!=0){
+						$('.infoinmo img').attr('src','https://cdn-images.xintelweb.com/upload/profile/'+foto_Vendedor).addClass('imgvende').show();
+					}else{
+						$('.infoinmo img').attr('src',logofic).show();
+					}
+
+                    //** ELIMINA CODIGO DE AREA DE TELEFONO **/ 
+                   var telefono_modificado = celular_Vendedor.replace(/^549/, "");
+					$('.llamarinm').attr('href','tel:'+telefono_modificado);
+
+
+				}else{
+					$('.infoinmo img').attr('src',logofic).show();
+				}
+			}else{
+				$('.infoinmo img').attr('src',logofic).show();
+			}
+		}
+
+
+
+
+
+
+
+
+		if(codsuc=='CA5'){
+			$('.caractit .codfic span').html(numcod);
+		}else{
+        }
+		var caracteristicas=response.resultado.caracteristicas_generales_personalizadas;
+		var caracteristicasgen=response.resultado.caracteristicas_generales;
+		var caracteristicasper=response.resultado.caracteristicas_personalizadas;
+		var medidas=response.resultado.medidas;
+        //
+		var img=response.resultado.img;
+		var plano=response.resultado.plano;
+        var lista_planos=response.resultado.lista_planos;
+        //
+        //
+		var videos=response.resultado.videos;
+		var pdf=response.resultado.pdf;
+		var wspope=response.resultado.ficha[0].whatsapp;
+
+       // 
+
+        if(response.resultado.ficha[0].in_tpr.length!=0){
+		  var tipofic=response.resultado.ficha[0].in_tpr;
+          //
+        }else{
+            var tipofic=response.resultado.ficha[0].in_tip;
+        }
+
+		var mascotas = response.resultado.ficha[0].acepta_mascota;
+		//
+
+		
+
+		var opefic=response.resultado.ficha[0].operacion;
+		var nomfic=response.resultado.ficha[0].in_nom;
+		var locfic=uctodo(htmlDecode(response.resultado.ficha[0].in_loc));
+		var barfic=uctodo(htmlDecode(response.resultado.ficha[0].in_bar));
+		var profic=uctodo(response.resultado.ficha[0].in_pro);
+		var zonafic=uctodo(response.resultado.ficha[0].in_par);
+		var coorfic=response.resultado.ficha[0].in_coo;
+		var nrofic=response.resultado.ficha[0].in_nro;
+		var mznfic=response.resultado.ficha[0].in_mzn;
+		var lotfic=response.resultado.ficha[0].in_lot;
+		if(opefic != 'Alquiler temporario'){$('.date').hide();}
+        if(opefic != 'Alquiler'){$('.formalq').hide();}
+		if(opefic == 'Alquiler temporario'){$('#disponiblidad').show();}
+ if(response.resultado.ficha[0].in_cal){
+            var calfic=uctodo(htmlDecode(response.resultado.ficha[0].in_cal));
+             //
+               // 
+        }
+        
+		if(response.resultado.ficha[0].in_cal && nrofic){
+			if(nrofic!=='0'&&nrofic.length!==0&&nrofic!=='NaN'){
+
+				//
+
+				if(codemp=='SRT'){
+					var calfic=uctodo(htmlDecode(response.resultado.ficha[0].in_cal))+' al '+nrofic;
+					//calfic=calfic.replace('al 0','al 100');
+				}else{
+
+                    if (Number(nrofic)) {
+var calfic=uctodo(htmlDecode(response.resultado.ficha[0].in_cal))+' al '+Math.floor10(nrofic,2);
+                    calfic=calfic.replace('al 0','al 100');
+}else{
+
+					var calfic=uctodo(htmlDecode(response.resultado.ficha[0].in_cal));
+                   
+}
+
+                }
+
+
+			}else{
+				   var calfic=uctodo(htmlDecode(response.resultado.ficha[0].in_cal));
+               
+			}
+		}
+
+
+if(codemp=='SRT'){
+	var wspnum;
+
+	if((opefic == 'Venta')||(opefic == 'Alquiler')){
+		wspnum = '3517619860';
+	}else if(opefic == 'Alquiler temporario'){
+		wspnum = '3517619857';
+	}
+
+	var msjfichacompsrt='Hola, me interesa esta ficha: '+location.href+'&comparte=true';
+
+	$('.wspnum').attr('href',`https://api.whatsapp.com/send?phone=${wspnum}&text=${encodeURIComponent(msjfichacompsrt)}&source=&data=`);
+
+		//
+		//
+}
+
+
+if(codemp=='JMZ'){
+	var wspnum = '5491140633567';
+
+	
+
+	var msjfichacompsrt='Hola, me interesa esta ficha: '+location.href+'&comparte=true';
+
+	$('.wspnum').attr('href',`https://api.whatsapp.com/send?phone=${wspnum}&text=${encodeURIComponent(msjfichacompsrt)}&source=&data=`);
+
+		//
+		//
+}
+
+
+
+if(codemp=='ATT'){
+	var wspnum = '5491133208780';
+
+	
+
+	var msjfichacompsrt='Hola, me interesa esta ficha: '+location.href+'&comparte=true';
+
+	$('.wspnum').attr('href',`https://api.whatsapp.com/send?phone=${wspnum}&text=${encodeURIComponent(msjfichacompsrt)}&source=&data=`);
+
+		//
+		//
+}
+
+
+if(codemp=='MEN'){
+	var wspnum = '5491157007373';
+
+	
+
+	var msjfichacompsrt='Hola, me interesa esta ficha: '+location.href+'&comparte=true';
+
+	$('.wspnum').attr('href',`https://api.whatsapp.com/send?phone=${wspnum}&text=${encodeURIComponent(msjfichacompsrt)}&source=&data=`);
+
+		//
+		//
+}
+
+
+if(calfic!=null&&calfic.length!==0){
+            $('.calfic').text(calfic);
+            }else{
+            $('.calfic').hide();
+        }
+		if(codemp=='ZON' || codemp=='JYB'  || codemp=='MBP' || codemp=='UCI'){
+            var calfic=response.resultado.ficha[0].in_cal+' entre '+ response.resultado.ficha[0].in_en1+' y '+response.resultado.ficha[0].in_en2;
+    $('.calfic').text(calfic);
+        }
+
+        if(codemp=='MJ2'|| codemp=='MUJ' || codemp=='UCI'){
+            console.log(calfic);
+            function decodeHtml(html) {
+  var txt = document.createElement("textarea");
+  txt.innerHTML = html;
+  return txt.value;
+}
+
+            var cal_prin = decodeHtml(response.resultado.ficha[0].in_cal) + ' al ' + Math.floor10(nrofic,2);
+var cal_entre1 = decodeHtml(response.resultado.ficha[0].in_en1);
+var cal_entre2 = decodeHtml(response.resultado.ficha[0].in_en2);
+            
+            //var cal_nro=response.resultado.ficha[0].in_nro;
+
+            if(cal_entre1.length!=0 && cal_entre2.length!=0){
+                var calfic =cal_prin+' entre '+cal_entre1+' y '+cal_entre2;
+            }else if(cal_entre1.length!=0 && cal_entre2.length==0){
+                var calfic =cal_prin+' y '+cal_entre1;
+            }else if(cal_entre1.length==0 && cal_entre2.length==0){
+                var calfic =cal_prin;
+            }
+
+            if(cal_entre1.length==0 && cal_entre2.length==0 && nrofic!=='0'&&nrofic.length!==0&&nrofic!=='NaN'&&nrofic!=='s/n'){
+               var calfic=uctodo(htmlDecode(response.resultado.ficha[0].in_cal))+' al '+Math.floor10(nrofic,2);
+            }
+
+            }
+
+
+
+
+        
+
+        if(codemp=='C21'){
+            var cal_prin=response.resultado.ficha[0].in_cal;
+            var cal_entre1=response.resultado.ficha[0].in_en1;
+            var cal_entre2=response.resultado.ficha[0].in_en2;
+
+            if(cal_entre1.length!=0 && cal_entre2.length!=0){
+                var calfic =cal_prin+' entre '+cal_entre1+' y '+cal_entre2;
+            }
+
+            if(cal_entre1.length!=0 && cal_entre2.length==0){
+                var calfic =cal_prin+' '+cal_entre1;
+            }
+
+            if(cal_entre1.length==0 && cal_entre2.length==0){
+                var calfic =cal_prin;
+            }
+
+            }
+
+        if(codemp=='RAN'){
+            var cal_prin=response.resultado.ficha[0].in_cal;
+            var cal_entre1=response.resultado.ficha[0].in_en1;
+            var cal_entre2=response.resultado.ficha[0].in_en2;
+
+            if(cal_entre1.length!=0 && cal_entre2.length!=0){
+                var calfic =cal_prin+' entre '+cal_entre1+' y '+cal_entre2;
+            }
+
+            if(cal_entre1.length!=0 && cal_entre2.length==0){
+                var calfic =cal_prin+' '+cal_entre1;
+            }
+
+            if(cal_entre1.length==0 && cal_entre2.length==0){
+                var calfic =cal_prin;
+            }
+
+            }
+
+            console.log(calfic);
+
+console.log(response.resultado.ficha[0].in_pai)
+if (response.resultado.ficha[0].in_pai == 'Uruguay'){
+    console.log('cambiar placeholder telefono')
+$('input[name="telefonofic"]').attr('placeholder','Teléfono (sin el +598)')
+}
+
+        if(codemp=='JRS'){
+            var cal_prin=response.resultado.ficha[0].in_cal;
+            var cal_entre1=response.resultado.ficha[0].in_en1;
+            var cal_entre2=response.resultado.ficha[0].in_en2;
+
+            if(cal_entre1.length!=0 && cal_entre2.length!=0){
+                var calfic =cal_prin+' entre '+cal_entre1+' y '+cal_entre2;
+            }
+
+            if(cal_entre1.length!=0 && cal_entre2.length==0){
+                var calfic =cal_prin+' '+cal_entre1;
+            }
+
+            if(cal_entre1.length==0 && cal_entre2.length==0){
+                var calfic =cal_prin;
+            }
+
+            }
+
+		var calficsolo=uctodo(htmlDecode(response.resultado.ficha[0].in_cal));
+		if(response.resultado.ficha[0].in_pis!=='0' && response.resultado.ficha[0].in_pis.length!==0){
+			if(response.resultado.ficha[0].in_dto.length!==0){
+				var numeropiso=' — '+response.resultado.ficha[0].in_pis+'° "'+response.resultado.ficha[0].in_dto+'"';
+			}else{
+				var numeropiso=' — '+response.resultado.ficha[0].in_pis+'° piso';
+			}
+		}
+
+        if(codemp=='BNP'){
+        if(response.resultado.ficha[0].in_dto!=='0' && response.resultado.ficha[0].in_dto.length!==0){
+            if(response.resultado.ficha[0].in_pis.length!==0){
+                var numeropiso=' — '+response.resultado.ficha[0].in_pis+'° "'+response.resultado.ficha[0].in_dto+'"';
+            }else{
+                var numeropiso=' — Depto.'+response.resultado.ficha[0].in_dto;
+            }
+        }
+        }
+
+               
+
+
+                   
+              console.log(calfic);  
+
+		var muestramapa=response.resultado.ficha[0].in_mpa;
+		var tour360=response.resultado.ficha[0].in_tou;
+		var streetviewfic=response.resultado.ficha[0].in_str;
+		var preciofic=response.resultado.ficha[0].precio;
+		var precioficD=response.resultado.ficha[0].in_vdi;
+		var precioficS=response.resultado.ficha[0].in_vse;
+		var precioficQ=response.resultado.ficha[0].in_vqu;
+		var precioficM=response.resultado.ficha[0].in_vme;
+		var stotalfic=response.resultado.ficha[0].in_sto.replace('.00','');
+		var ambfic=response.resultado.ficha[0].ambientes;
+        var dorfic=response.resultado.ficha[0].dormitorios;
+        var dormfic=response.resultado.ficha[0].dormitorios;
+
+
+
+		var ambcant=response.resultado.ficha[0].in_amb;
+
+if (codemp=='GME'){
+if(opefic == 'Venta'){
+    var opesigla = 'V' ;
+}
+if(opefic == 'Alquiler'){
+    var opesigla = 'A' ;
+}
+
+if(opefic == 'Alquiler temporario'){
+    var opesigla = 'T' ;
+}
+
+
+       
+        $('.linkambientes').attr('href','propiedades?ope='+opesigla+'&a1='+ambcant);
+        //
+       }
+
+
+		var ambdesc=ambfic.split(' ');
+        var dordesc=dorfic.split(' ');
+		var bancant=response.resultado.ficha[0].in_bao;
+		var coccant=response.resultado.ficha[0].in_coc;
+		var antfic=response.resultado.ficha[0].in_ant;
+		var retfic=response.resultado.ficha[0].in_valor_retorno;
+		var expfic=response.resultado.ficha[0].in_exp;
+		var impfic=response.resultado.ficha[0].in_imp;
+		var gatfic=response.resultado.ficha[0].in_gat;
+		var stofic=response.resultado.ficha[0].in_sto.replace('.00','');
+		var scubfic=response.resultado.ficha[0].in_cub.replace('.00','');
+		var ssemific=response.resultado.ficha[0].sup_semicubierta.replace('.00','');
+		var sulfic=response.resultado.ficha[0].in_sul.replace('.00','');
+		var sutfic=response.resultado.ficha[0].in_sut.replace('.00','');
+		var ubific=response.resultado.ficha[0].ubicacion;
+		var esific=response.resultado.ficha[0].in_esi;
+		var orific=response.resultado.ficha[0].in_ori;
+		var tprfic=htmlDecode(response.resultado.ficha[0].in_tpr);
+
+
+		var titfic = response.resultado.ficha[0].in_tpi.replace("&iacute;", "í").replace("&eacute;", "é").replace("&aacute;", "á").replace("&oacute;", "ó").replace("&uacute;", "ú").replace("&deg;", "°") ;
+
+
+
+		if ((codemp=='FDE')||(codemp=='CXR')||(codemp=='BNP') ||(codemp=='MJ2') ||(codemp=='MUJ')||(codemp=='SZP')||(codemp=='MCN')||(codemp=='MPV')){
+			var subtipo= response.resultado.ficha[0].in_tpr;
+			//
+			if (subtipo=='PH' || subtipo=='DUPLEX' || subtipo=='TRIPLEX'){
+				tipofic=subtipo;}
+			//
+		}else{
+
+			tipofic=response.resultado.ficha[0].in_tip;
+
+
+		}
+
+
+		var tplfic=response.resultado.ficha[0].in_tpl;
+		var qinfic=response.resultado.ficha[0].in_qin;
+		var riefic=htmlDecode(response.resultado.ficha[0].in_rie);
+		var alafic=response.resultado.ficha[0].in_ala;
+		var dptosfic=response.resultado.ficha[0].in_dpi;
+		var amufic=response.resultado.ficha[0].in_amu;
+		var depfic=response.resultado.ficha[0].in_dep;
+		var escrific=response.resultado.ficha[0].in_escritorio;
+		var pisosfic=response.resultado.ficha[0].in_npi;
+
+        var pisfic=response.resultado.ficha[0].in_pis;
+        var dtofic=response.resultado.ficha[0].in_dto;
+
+		var baufic=response.resultado.ficha[0].in_bau;
+		var banfic=response.resultado.ficha[0].in_bao;
+		var estfic=ucpri(htmlDecode(response.resultado.ficha[0].in_esa));
+		var ecofic=response.resultado.ficha[0].in_eco;
+		var anofic=response.resultado.ficha[0].in_anio;
+		var agufic=htmlDecode(response.resultado.ficha[0].in_agu);
+		var paqfic=htmlDecode(response.resultado.ficha[0].in_paq);
+        //
+		var calefic=htmlDecode(response.resultado.ficha[0].in_ale);
+		//var gasfic=response.resultado.ficha[0].in_gas;
+		var ascfic=response.resultado.ficha[0].in_asc;
+		var pilfic=response.resultado.ficha[0].in_pil;
+		var porfic=response.resultado.ficha[0].in_por;
+		var gargfic=response.resultado.ficha[0].garage;
+		var parkfic=response.resultado.ficha[0].in_parking;
+		var edific=htmlDecode(response.resultado.ficha[0].in_edi);
+		var pavfic=response.resultado.ficha[0].in_pav;
+		var clofic=response.resultado.ficha[0].in_clo;
+		var zonfic=response.resultado.ficha[0].in_zon;
+		var fotfic=response.resultado.ficha[0].in_fot;
+		var fosfic=response.resultado.ficha[0].in_fos;
+		var alturafic=response.resultado.ficha[0].in_alt;
+		var linfic=response.resultado.ficha[0].in_lin;
+		var idefic=htmlDecode(response.resultado.ficha[0].in_ide);
+		var estactfic=htmlDecode(response.resultado.ficha[0].in_esa);
+		var usofic=response.resultado.ficha[0].in_uso;
+		var rubfic=response.resultado.ficha[0].in_rub;
+		var arqfic=htmlDecode(response.resultado.ficha[0].in_arq);
+		var fracfic=response.resultado.ficha[0].in_fra;
+		var demfic=response.resultado.ficha[0].in_dem;
+		var aprfic=response.resultado.ficha[0].in_apr;
+		var m13fic=response.resultado.ficha[0].in_m13;
+		var m14fic=response.resultado.ficha[0].in_m14;
+		var m15fic=response.resultado.ficha[0].in_m15;
+		var m16fic=response.resultado.ficha[0].in_m16;
+		var m17fic=response.resultado.ficha[0].in_m17;
+		var m18fic=response.resultado.ficha[0].in_m18;
+		var ac1fic=response.resultado.ficha[0].in_ac1;
+		var ac2fic=response.resultado.ficha[0].in_ac2;
+		var ac3fic=response.resultado.ficha[0].in_ac3;
+		var confic=response.resultado.ficha[0].in_con;
+		var vhafic=response.resultado.ficha[0].in_mt2;
+		var aptocred=response.resultado.ficha[0].in_cre;
+		var aptoprof=response.resultado.ficha[0].in_apt;
+		var aptofinaer=response.resultado.ficha[0].garantiaFinaer;
+		var aptofin=response.resultado.ficha[0].apto_financiacion;
+		var conpermuta=response.resultado.ficha[0].in_per;
+		var conrent=response.resultado.ficha[0].in_ren;
+		var segcau=response.resultado.ficha[0].seguro_caucion;
+		/** Temporarios **/
+		var valortemporario=response.resultado.valores_temporarios;
+		var valorfechas=valortemporario.fechas;
+		/** Precio venta **/
+		var monedaventa=response.resultado.ficha[0].in_mov;
+		var monedadiario=response.resultado.ficha[0].in_vdi_mon;
+		var monedaquincena=response.resultado.ficha[0].in_vqu_mon;
+		var monedasemana=response.resultado.ficha[0].in_vse_mon;
+		var monedames=response.resultado.ficha[0].in_vme_mon;
+		var valorventa=response.resultado.ficha[0].in_val;
+		var valor_promocion=response.resultado.ficha[0].in_var;
+		var valorimpuesto=response.resultado.ficha[0].in_imp;
+		var medida1 = response.resultado.ficha[0].in_m01;
+		var medida2 = response.resultado.ficha[0].in_m02;
+		var medida3 = response.resultado.ficha[0].in_m03;
+		var medida4 = response.resultado.ficha[0].in_m04;
+		var medida5 = response.resultado.ficha[0].in_m05;
+		var medida6 = response.resultado.ficha[0].in_m06;
+		var medida7 = response.resultado.ficha[0].in_m07;
+		var medida8 = response.resultado.ficha[0].in_m08;
+		var medida9 = response.resultado.ficha[0].in_m09;
+		var medida10 = response.resultado.ficha[0].in_m10;
+		var medida11 = response.resultado.ficha[0].in_m11;
+		var medida12 = response.resultado.ficha[0].in_m12;
+		var medida13 = response.resultado.ficha[0].in_m13;
+		var medida14 = response.resultado.ficha[0].in_m14;
+		var medida15 = response.resultado.ficha[0].in_m15;
+		var medida16 = response.resultado.ficha[0].in_m16;
+		var medida17 = response.resultado.ficha[0].in_m17;
+		var medida18 = response.resultado.ficha[0].in_m18;
+        var tipo_medida = (response.resultado.ficha[0].tipo_medida || 'MTS').replace('MTS','m²').replace('HAS',' HAS');
+
+		if(codsuc == 'UBC'){
+			if(monedaventa=='D'){monedaventa='U$D';}
+		if(monedaventa=='P'){monedaventa='$';}
+		if(monedaventa=='G'){monedaventa='Gs';}
+		if(monedaventa=='E'){monedaventa='€';}
+		if(monedadiario=='D'){monedadiario='U$D';}
+		if(monedadiario=='P'){monedadiario='$';}
+		if(monedadiario=='E'){monedadiario='€';}
+		if(monedadiario==0){monedadiario='U$D';}
+		if(monedaquincena=='D'){monedaquincena='U$D';}
+		if(monedaquincena=='P'){monedaquincena='$';}
+		if(monedaquincena=='E'){monedaquincena='€';}
+		if(monedaquincena==0){monedaquincena='U$D';}
+		if(monedasemana=='D'){monedasemana='U$D';}
+		if(monedasemana=='P'){monedasemana='$';}
+		if(monedasemana=='E'){monedasemana='€';}
+		if(monedasemana==0){monedasemana='U$D';}
+		if(monedames=='D'){monedames='U$D';}
+		if(monedames=='P'){monedames='$';}
+		if(monedames=='E'){monedames='€';}
+	}else{
+		
+
+
+		if(monedaventa=='D'){monedaventa='U$S';}
+		if(monedaventa=='P'){monedaventa='$';}
+		if(monedaventa=='G'){monedaventa='Gs';}
+		if(monedaventa=='E'){monedaventa='€';}
+		if(monedadiario=='D'){monedadiario='U$S';}
+		if(monedadiario=='P'){monedadiario='$';}
+		if(monedadiario=='E'){monedadiario='€';}
+		if(monedadiario==0){monedadiario='U$S';}
+		if(monedaquincena=='D'){monedaquincena='U$S';}
+		if(monedaquincena=='P'){monedaquincena='$';}
+		if(monedaquincena=='E'){monedaquincena='€';}
+		if(monedaquincena==0){monedaquincena='U$S';}
+		if(monedasemana=='D'){monedasemana='U$S';}
+		if(monedasemana=='P'){monedasemana='$';}
+		if(monedasemana=='E'){monedasemana='€';}
+		if(monedasemana==0){monedasemana='U$S';}
+		if(monedames=='D'){monedames='U$S';}
+		if(monedames=='P'){monedames='$';}
+		if(monedames=='E'){monedames='€';}
+		if(monedames==0){monedames='U$S';}
+	}
+
+
+		//
+
+
+/****************************************MARIANO DAMIANI*****************************************************************************/
+		if (response.resultado.ficha[0].in_tpi.length !== 0){
+		$('.titfic').html('<span>'+titfic+'</span>');}else{
+		$('.titfic').html('<span class="tipofic"><i class="fa fa-circle-o-notch fa-spin fa-fw"></i></span> en <span class="opefic"><i class="fa fa-circle-o-notch fa-spin fa-fw"></i></span>')
+
+		}
+/****************************************MARIANO DAMIANI*****************************************************************************/
+
+
+		if(valorventa!=='0'){$('.precioven').show();}
+
+
+
+			if((codsuc=='JNC')&&(response.resultado.datos.codigo_ficha=='562')){
+
+				$('.precioven .financiacion').text('u$d 50.000 + cuotas');
+			}
+
+			if((codsuc=='JNC')&&(response.resultado.datos.codigo_ficha=='595')){
+
+				$('.precioven .financiacion').text('u$d 40.000 + cuotas');
+			}
+
+
+		
+
+
+											$('.precioven strong').text(monedaventa+' '+formatNum(valorventa)); 
+
+		/** Precio alquiler **/
+		var monedaalquiler=response.resultado.ficha[0].in_moa;
+		var valoralquiler=response.resultado.ficha[0].in_vaa;
+		if(monedaalquiler=='D'){monedaalquiler='U$S';}
+		if(monedaalquiler=='P'){monedaalquiler='$';}
+		if(monedaalquiler=='G'){monedaalquiler='Gs';}
+		if(monedaalquiler=='E'){monedaalquiler='€';}
+		if(valoralquiler!=='0'){$('.precioalq').show();}
+
+		/*if((codemp=='FRO')&&(opefic == 'Alquiler temporario')){$('.precioalq').hide();}*/
+		$('.precioalq strong').text(monedaalquiler+' '+formatNum(valoralquiler));
+		/** Período **/
+		var perialq=response.resultado.ficha[0].in_pva;
+		if(perialq=='D'||perialq=='d'){perialq='por día';}
+		if(perialq=='S'||perialq=='s'){perialq='por semana';}
+		if(perialq=='M'||perialq=='m'){perialq='por mes';}
+		if(perialq=='Q'||perialq=='q'){perialq='por quincena';}
+		if(perialq.length!==0){
+			$('.precioalq').append('<em class="perialq" style="    padding: 7px 0 5px 0;">'+perialq+'</em>');
+		}
+		if(codemp=='BPV'){
+			$(document).ajaxComplete(function(){
+				if($('#infodisponib').text().length){
+					$(document).on('click','.btnlistapreciosalq',function(event){event.preventDefault();$('.listapreciosalq').addClass('listapreciosalqzoom');$('html,body').animate({scrollTop:$($.attr(this,'href')).offset().top},500);});
+					if($('ul.preciosalq').is(':empty')){
+						
+					}else{
+						$('.precioalq').html('<a href="#listapreciosalq" class="btnlistapreciosalq">Ver precios alquiler</a>')
+					}
+				}
+			});
+		}
+
+				/** Expensas **/
+		var monedaexpensas=response.resultado.ficha[0].in_moe;
+		var valorexpensas=response.resultado.ficha[0].in_exp;
+        //
+		if(monedaexpensas=='D'){monedaexpensas='U$S';}
+		if(monedaexpensas=='P'){monedaexpensas='$';}
+		if(monedaexpensas=='G'){monedaexpensas='Gs';}
+		if(monedaexpensas=='E'){monedaexpensas='€';}
+		if(parseFloat(valorexpensas)!==0 && valorexpensas!=null && valorexpensas!==''){
+			$('.expfic').text(monedaexpensas+' '+formatNum(valorexpensas));
+			$('.precioalq').append('<em>+'+monedaexpensas+' '+formatNum(valorexpensas)+' de expensas</em>');
+            if((codemp=='BNR')||(codemp=='HXM')){
+                
+                $('.precioven').append('<em>+'+monedaexpensas+' '+formatNum(valorexpensas)+' de expensas</em>');
+            }
+		}
+
+
+
+            if((codemp=='OMP')&&(opefic=='Alquiler')){
+                //
+                if(valorexpensas=='0' || valorexpensas.length==0){
+                        $('.precioalq').append('<em>SIN EXPENSAS</em>');
+                }
+
+            }
+
+//console.log(codemp + opefic)
+           if((codemp=='EME')&&(opefic=='Alquiler temporario')){
+                
+          
+                        $('.precioalq').hide();
+                
+
+            }
+
+        
+		/** Impuestos **/
+		var monedaimpuestos=response.resultado.ficha[0].moneda_impuesto;
+		var valorimpuesto=response.resultado.ficha[0].in_imp;
+		if(monedaimpuestos=='D'){monedaimpuestos='U$S';}
+		if(monedaimpuestos=='P'){monedaimpuestos='$';}
+		if(monedaimpuestos=='G'){monedaimpuestos='Gs';}
+		if(valorimpuesto!=='0' && valorimpuesto.length!==0){
+			/* var imputxt=valorimpuesto.replace(valorimpuesto.match(/(\d+)/g)[0],'').trim(); */
+			/* imputxt=htmlDecode(imputxt); */
+			/* var impunum=valorimpuesto.replace(/[^0-9]/gi,''); */
+			/* $('.impfic').text(monedaimpuestos+' '+formatNum(impunum)+' '+imputxt); */
+			$('.impfic').text(monedaimpuestos+' '+formatNum(valorimpuesto));
+			if(codemp=='LEP'){
+				$('.precioalq').append('<em>+'+monedaimpuestos+' '+valorimpuesto+' de impuestos</em>');
+
+			}else{
+			$('.precioalq').append('<em>+'+monedaimpuestos+' '+formatNum(valorimpuesto)+' de impuestos</em>');}
+
+
+
+		}
+		if(fichas[0].in_at1.length!=0){$('.at1').text(uctodo(htmlDecode(fichas[0].in_at1)));}
+		if(fichas[0].in_at2.length!=0){$('.at2').text(uctodo(htmlDecode(fichas[0].in_at2)));}
+		if(fichas[0].in_at3.length!=0){$('.at3').text(uctodo(htmlDecode(fichas[0].in_at3)));}
+		if(fichas[0].in_av1.length!=0){$('.av1').text(fichas[0].in_av1);}
+		if(fichas[0].in_av2.length!=0){$('.av2').text(fichas[0].in_av2);}
+		if(fichas[0].in_av3.length!=0){$('.av3').text(fichas[0].in_av3);}
+		// otrosfic=fichas[0].in_at1+',';
+		// otrosfic+=fichas[0].in_at2+',';
+		// otrosfic+=fichas[0].in_at3+',';
+		// otrosfic+=fichas[0].in_av1+',';
+		// otrosfic+=fichas[0].in_av2+',';
+		// otrosfic+=fichas[0].in_av3+',';
+		// if(otrosfic!=null&&otrosfic.length!==0){
+		// 	otrosfic=otrosfic.split(',');
+		// 	otrosfic=otrosfic.filter(function(e){return e===0||e});
+		// 	otrosfic=otrosfic.join(',');
+		// 	otrosfic=otrosfic.replace(/,/g,', ');
+		// 	otrosfic=otrosfic.replace(/,([^,]*)$/,' y $1');
+		// 	otrosfic=otrosfic.replace('  ',' ');
+		// }
+		// $('.otrosfic').text(otrosfic);
+		if((retfic!=='0.00')&&(retfic!=='0')){
+			$('.retfic').text(retfic+'%');
+		}
+		/** Anula precio **/
+		if((valorventa!=='0' && valorventa.length!==0||valoralquiler!=='0' && valoralquiler.length!==0||valorexpensas!=='0' && valorexpensas.length!==0)&&(response.resultado.ficha[0].in_anp=='True')){
+			$('.precioven strong,.precioalq strong').text('A consultar');
+			$('.expfic,.precioalq em').hide();
+			$('.expfic').parent().hide();
+		}
+
+				/** WhatsApp operador **/
+
+			//
+		if(codemp == 'MMI'){
+
+			
+				wspope ='+5492945588605';
+				//
+				
+
+	
+			}
+
+			
+
+		if(wspope.length!=0){
+			wspope=wspope.replace(/[^0-9]/g,'');
+			$('.btncontactawsp,#contactowsp a[title^="WhatsApp"]').show();
+			$('.btncontactawsp,#contactowsp a[title^="WhatsApp"]').attr('href','https://wa.me/'+wspope+'?text=¡Hola! Me contacto por la siguiente propiedad: '+location.href+'&comparte=true');
+
+
+
+
+			$('#contactowsp .contbtnc').css('width','calc(100% - 75px)');
+		}else{
+			$('#contactowsp .contbtnc').css('width','100%');
+		}
+		if(codemp=='MLM'){
+			$('#contactoinmo form').hide();
+			$('#contactoinmo').append('<a href="https://wa.me/5491125512890?text=¡Hola!%20Me%20contacto%20por%20la%20siguiente%20propiedad:%20'+encodeURIComponent(location.href)+'" target="_blank" style="display:block;text-align:center;background:#25d366;color:#fff;padding:14px;border-radius:6px;font-size:16px;font-weight:bold;margin-top:10px;text-decoration:none;"><i class="fa fa-whatsapp"></i> Contactar por WhatsApp</a>');
+		}
+		if(orific.length!==0){
+			if(orific=='E'){orific='Este';}
+			if(orific=='NE'){orific='Noreste';}
+			if(orific=='NO'){orific='Noroeste';}
+			if(orific=='S'){orific='Sur';}
+			if(orific=='N'){orific='Norte';}
+			if(orific=='SE'){orific='Sudeste';}
+			if(orific=='SO'){orific='Sudoeste';}
+			if(orific=='O'){orific='Oeste';}
+			if(orific=='VM'){orific='Vista al mar';}
+		}
+		if(ubific.length!==0){
+			ubific=uctodo(ubific);
+			if(ubific=='F'){ubific='Frente';}
+			if(ubific=='I'){ubific='Interno';}
+			if(ubific=='C'){ubific='Contrafrente';}
+			if(ubific=='L'){ubific='Lateral';}
+			if(ubific=='P'){ubific='Primera línea';}
+			if(ubific=='Z'){ubific='Central';}
+			if(ubific=='X'){ubific='Perimetral';}
+		}
+		if(antfic.length!==0){
+			if(antfic=='-2'){antfic='En construcción';}
+			else if(antfic=='-1'){antfic='En pozo';}
+			else if(antfic=='0'){antfic='A estrenar';}
+			else{antfic=antfic+' años';}
+		}
+
+    
+		if(esific.length!==0){
+			if(esific=='N'){esific='';}
+			if(esific=='R'){esific='Reservada';}
+			if(esific=='S'){esific='Suspendida';}
+			if(esific=='V'){esific='Vendida';}
+			if(esific=='A'){esific='Alquilada';}
+			if(esific=='T'){esific='';}
+			if(esific){
+
+    
+                if(codemp!='CIM'){
+                    $('#fic-fotos').prepend('<div class="franjaest"><span>'+esific+'</span></div>');
+                }else{
+                    $('#fic-fotos').prepend('<div class="franjacimas"><p style="color: #ffffff;font-weight: 600;font-size: 25px;">'+esific+'</p></div>');
+                }
+				
+			}
+		}
+
+		var reeacti	={'G':'Ganadería','A':'Agricultura','P':'Porcinos','C':'Apicultura','T':'Turístico','H':'Haras'}
+		$('#coorfic').val(coorfic);
+		$('.fracfic').text(fracfic);
+		$('.demfic').text(demfic);
+		$('.aprfic').text(aprfic);
+		$('.m13fic').text(m13fic);
+		$('.m14fic').text(m14fic);
+		$('.m15fic').text(m15fic);
+		$('.m16fic').text(m16fic);
+		$('.m17fic').text(m17fic);
+		$('.m18fic').text(m18fic);
+		$('.antfic').text(antfic);
+		$('.gatfic').text(gatfic);
+		$('.orific').text(orific);
+		$('.tprfic').text(tprfic);
+		$('.tplfic').text(tplfic);
+		$('.qinfic').text(qinfic);
+		$('.riefic').text(riefic);
+		$('.alafic').text(alafic);
+		
+		$('.banfic').text(banfic);
+        $('.estadofic').text(estfic);
+        if((codemp=='RUS')||(codemp=='BNP')||(codemp=='FRC')){
+
+            if(tipofic=='Departamento'){
+
+                $('.dptofic').text(dtofic);
+                $('.pisofic').text(pisfic+'°');
+            }
+        }
+
+
+        $('.dptosfic').text(dptosfic);
+        $('.pisosfic').text(pisosfic);
+        
+		$('.zonfic').text(zonfic);
+		$('.fotfic').text(fotfic);
+		$('.fosfic').text(fosfic);
+		$('.alturafic').text(alturafic);
+		$('.idefic').text(idefic);
+		$('.estactfic').text(estactfic);
+		$('.usofic').text(usofic);
+		$('.rubfic').text(rubfic);
+		$('.arqfic').text(arqfic);
+		$('.ecofic').text(ecofic);
+		$('.paqfic').text(paqfic);
+        $('.agufic').text(agufic);
+		//$('.gasfic').text(gasfic);
+		//$('.calefic').text(calefic);
+		$('.ascfic').text(ascfic);
+		$('.porfic').text(porfic);
+		$('.pilfic').text(pilfic);
+		$('.edific').text(edific);
+		$('.tipofic').text(tipofic);
+        $('.subtipofic').text(tprfic);
+
+
+		if(locfic!=null&&locfic.length!==0){
+			$('.locfic').text(locfic);
+		}else{
+			$('.locfic').hide();
+			$('.tipoinfo .barfic').addClass('sinloc');
+		}
+		$('.profic').text(profic);
+		$('.zonafic').text(zonafic);
+		$('.barfic').text(barfic);
+		$('.opefic').text(opefic);
+
+		if(codemp=='PBI'||codemp=='CRR'){
+			$('.nomfic').parent().find('li').hide();
+		}else{
+			$('.nomfic').text(nomfic);
+		}
+
+	if(ambfic != '0 ambientes'){	$('.ambfic').text(ambfic.toLowerCase());}
+     if(dormfic != '0 dormitorios'){   $('.dormfic').text(dormfic.toLowerCase());}
+
+        
+		$('.ac1fic').text(reeacti[ac1fic]);
+		$('.ac2fic').text(reeacti[ac2fic]);
+		$('.ac3fic').text(reeacti[ac3fic]);
+		$('.confic').text(confic);
+		if(tipofic=='Casa'){
+			if(codemp=='BPV'){
+				$('.suptotal svg').hide();
+				$('.suptotal').prepend('<img src="https://ficha.amaira.com.ar/nue/img/desc/suptc.svg"/>');
+			}
+			if(codemp=='LGP'){
+				$('.supcub img').attr('src','https://ficha.amaira.com.ar/nue/img/desc/cub.svg');
+			}
+			$('#general.generalficha img[src$=".svg"]').each(function(){var i=$(this),t=i.attr('src'),a=i.attr('id');$.get(t,function(t){var r=$(t).find('svg');void 0!==a&&(r=r.attr('id',a)),r=r.removeAttr('xmlns:a'),i.replaceWith(r)},'xml')});
+		}
+		if((tipofic=='Departamento')||(tipofic=='Apartamento')||(tipofic=='Casa')){
+			$('.linfic').parent().find('strong').text('Línea telefónica');
+		}
+		if(tipofic=='Galpon'){
+			$('.pisosfic').parent().find('strong').text('Nro. plantas');
+			$('.paqfic').parent().find('strong').text('Clase');
+			$('.calefic').parent().find('strong').text('Estado ofic.');
+			$('.edific').parent().find('strong').text('Playa Man.');
+			$('.baufic').parent().find('strong').text('Incendios');
+			$('.porfic').parent().find('strong').text('Fondo');
+			$('.qinfic').parent().find('strong').text('Sup. oficina');
+			$('.pilfic').parent().find('strong').text('Frente');
+		}
+		if(tipofic=='Local'){
+			$('.qinfic').parent().find('strong').text('Sótano');
+			$('.riefic').parent().find('strong').text('Entrepiso');
+			$('.pisosfic').parent().find('strong').text('Plantas');
+			$('.porfic').parent().find('strong').text('Fondo');
+			$('.pilfic').parent().find('strong').text('Frente');
+		}
+		if((tipofic=='Lote')||(tipofic=='Terreno')){
+
+			$('.paqfic').parent().find('strong').text('Parque');
+
+			if(codsuc == 'LAO'){
+			$('.scubfic').parent().find('strong').text('Sup. construida');
+			}else{
+			$('.scubfic').parent().find('strong').text('Sup. construible');
+			}
+		}
+		if(tipofic=='Edificio'){
+			$('.paqfic').parent().find('strong').text('Tipo edificio');
+			$('.riefic').parent().find('strong').text('Estructura int.');
+		}
+		if((tipofic=='Quinta')||(tipofic=='Chacra')){
+			$('.porfic').parent().find('strong').text('Portón');
+			$('.riefic').parent().find('strong').text('Riego');
+			$('.paqfic').parent().find('strong').text('Parque');
+			$('.estactfic').parent().find('strong').text('Estilo');
+		}
+		//
+		if((tipofic=='Campo')||(tipofic=='Quinta')){
+            $('.pilfic').parent().find('strong').text('Tipo de acceso');
+			$('.stofic').parent().find('strong').text('Área');
+			$('li.suptotal span').text('Área');
+
+            $('.suterreno strong').text(sutfic+' '+tipo_medida);
+            if((sutfic.length!=0)&&(sutfic!='0.00')&&(sutfic!='0')){
+                 $('.suterreno').show();
+            }
+
+		}
+        if(tipofic=='Lote'){
+            $('.pilfic').parent().find('strong').text('Tipo de acceso');
+            $('.stofic').parent().find('strong').text('Área');
+            $('li.suptotal span').text('Área');
+
+            $('.suterreno strong').text(sutfic+' m²');
+            if((sutfic.length!=0)&&(sutfic!='0.00')&&(sutfic!='0')){
+                 $('.suterreno').show();
+            }
+
+        }
+
+        if(codemp == 'JPD' && tipofic!='Campo'){
+            $('.suterreno strong').text(sutfic+' m²');
+            if((sutfic.length!=0)&&(sutfic!='0.00')&&(sutfic!='0')){
+                 $('.suterreno').show();
+            }
+        }
+
+		/*****/
+		/* Empresas con m² en chacras en superficie total y superficie cubierta */
+		var codempchacra=['ATM','PBI','HRT','HOG','FRN','IEA'];
+		// if(tipofic=='Campo' && codemp == 'BRC'){suptip='HAS';}else{suptip='m²';}
+		
+		if((stofic!=='0.00')&&(stofic!=='0')){
+			if(($.inArray(codemp,codempchacra)>-1)&&(tipofic=='Chacra'||tipofic=='Campo')){
+				$('.stofic').text(stofic+' '+tipo_medida);
+				//
+			}else if(tipofic=='Campo'){
+					$('.stofic').text(stofic+' '+tipo_medida);
+					//
+				}else{
+				$('.stofic').text(stofic+' '+tipo_medida);
+				//
+			}
+			if(codemp=='MIA'){
+				$('.stofic').append(' <small>('+pies(stofic)+' sqft)</small>');
+				$('li.suptotal span').text(pies(stofic)+' sqft');
+			}
+		}
+		if((tipofic=='Campo')||(tipofic=='Chacra')){suptip=tipo_medida;}else{suptip=tipo_medida;}
+		if((scubfic!=='0.00')&&(scubfic!=='0')&&(scubfic!=='')){
+			if(($.inArray(codemp,codempchacra)>-1)&&(tipofic=='Chacra')){
+				$('.scubfic').text(scubfic+tipo_medida);
+			}else{
+				$('.scubfic').text(scubfic+tipo_medida);
+			}
+			if(codemp=='MIA'){
+				$('.scubfic').append(' <small>('+pies(scubfic)+' sqft)</small>');
+			}
+		}
+		if((ssemific!=='0.00')&&(ssemific!=='0')&&(ssemific!=='')){
+			if(($.inArray(codemp,codempchacra)>-1)&&(tipofic=='Chacra')){
+				$('.ssemific').text(ssemific+'m²');
+			}else{
+				$('.ssemific').text(ssemific+suptip);
+			}
+			if(codemp=='MIA'){
+				$('.ssemific').append(' <small>('+pies(ssemific)+' sqft)</small>');
+			}
+		}
+		if((sulfic!=='0.00')&&(sulfic!=='0')&&(sulfic!=='')){
+			$('.sulfic').text(sulfic+suptip);
+			if(codemp=='MIA'){
+				$('.sulfic').append(' <small>('+pies(sulfic)+' sqft)</small>');
+			}
+		}
+		if((sutfic!=='0.00')&&(sutfic!=='0')&&(sutfic!=='')){
+			if(tipofic=='Campo'||(tipofic=='Chacra')){
+			$('.sutfic').text(sutfic+tipo_medida);
+			}else{
+			$('.sutfic').text(sutfic+suptip);
+			}
+			if(codemp=='MIA'){
+				$('.sutfic').append(' <small>('+pies(sutfic)+' sqft)</small>');
+			}
+		}
+		if((vhafic!=='0.00')&&(vhafic!=='0')&&(vhafic!=='')){$('.vhafic').text(vhafic);}
+		if((stotalfic.length!=0)&&(stotalfic!='0.00')&&(stotalfic!='0')&&(stotalfic!='')){
+			if(tipofic=='Campo'||(tipofic=='Chacra')){
+				if(($.inArray(codemp,codempchacra)>-1)&&(tipofic=='Chacra'||tipofic=='Campo')){
+					$('.suptotal strong').text(stotalfic+' '+tipo_medida);
+					//
+				}else if(tipofic=='Campo'){
+					$('.suptotal strong').text(stotalfic+' '+tipo_medida);
+					//
+				}else{
+					$('.suptotal strong').text(stotalfic+' '+tipo_medida);
+					//
+				}
+			}else{
+				$('.suptotal strong').text(stotalfic+suptip);
+			}
+			$('#tit .icoinfo ul li.suptotal').show();
+		}
+		if(tipofic=='Campo'||(tipofic=='Chacra')){
+			// $('li.suptotal strong').text(sutfic+' HAS');
+			// $('li.suptotal span').text('Sup. terreno');
+		}
+				if((sutfic.length!=0)&&(sutfic!='0.00')&&(sutfic!='0')){
+									if(tipofic=='Campo'||(tipofic=='Chacra')){
+									if(tipofic=='Campo'||(tipofic=='Chacra')){
+				$('.supterreno strong').text(sutfic+' '+tipo_medida);
+				$('.supterreno strong').text(sutfic+tipo_medida);
+			}else{
+				$('.supterreno strong').text(sutfic+' '+tipo_medida);
+			}
+						$('#tit .icoinfo ul li.supterreno').show();
+						}
+					}
+						
+
+		$('.ubific').text(ubific);
+		if(anofic!=='0'){$('.anofic').text(anofic);}
+		if(gargfic!=='0'){$('.gargfic').text(gargfic);}
+		if(parkfic!=='0'){$('.parkfic').text(parkfic);}
+		if(amufic!=='0'){if(amufic=='S'){$('.amufic').text('Sí');}}
+		if(pavfic!=='0'){if(pavfic=='S'){$('.pavfic').text('Sí');}}
+		
+		if(mascotas!=='False'){
+			$('.masco').show();}
+
+
+		/*if((tipofic == 'Departamento')||(tipofic == 'Casa')&&(opefic == 'Alquiler')&&(mascotas!=='False')){
+			$('.masco').show();
+
+		}*/
+		
+		//if(mascotas!=='True'){$('.mascotas').text('No');}else{$('.mascotas').text('Si');}
+		
+
+		if(clofic!=='0'){if(clofic=='S'){$('.clofic').text('Sí');}}
+		if(escrific=='True'){if(escrific=='S'){$('.escrific').text('Sí');}}
+		if(depfic!=='0'){if(depfic=='S'){$('.depfic').text('Sí');}}
+		if(paqfic!=='0'){if((paqfic=='S')||(paqfic=='si')){$('.paqfic').text('Sí');}}
+		if(linfic!=='0'){if(linfic=='S'){$('.linfic').text('Sí');}}
+		if(baufic!=='0'){if(baufic=='S'){$('.baufic').text('Sí');}}
+		/*****/
+		if(ambfic.length!=0 && ambdesc[0] != 0 && codemp != 'MAG'){
+
+			if(ambdesc[1]){
+				
+			if(codemp == 'GPU'){
+                $('.ambcant strong').text(ambdesc[1]);
+                $('.ambcant span').text('Dormitorios');
+
+            }else{
+                $('.ambcant strong').text(ambdesc[0].replace('MONOAMBIENTE','Monoamb.'));
+				$('.ambcant span').text(ucpri(ambdesc[1]));
+			}
+
+			if(codemp == 'BKB'){
+                $('.ambcant strong').text(ambdesc[1]);
+                $('.ambcant span').text('Dormitorios');}
+				
+			}else{
+				$('.ambcant img').css('margin','10px auto -10px');
+				$('.ambcant strong').text(ambdesc[0].replace('MONOAMBIENTE','Monoamb.'));
+				$('.ambcant span').text(ucpri(ambdesc[0]));
+			}
+			$('#tit .icoinfo ul li.ambcant').show();
+		}
+
+
+
+
+        if(dorfic.length!=0 && dordesc[0] != 0){
+            if(dordesc[1]){
+                
+                $('.dorcant span').text(ucpri(dordesc[1]));
+                $('.dorcant strong').text(dordesc[0]);
+                }
+
+           
+            $('#tit .icoinfo ul li.dorcant').show();
+        }
+		if(bancant.length!=0){
+			if(bancant=='1'){
+				$('.bancant span').text('Baño');
+			}
+			$('.bancant strong').text(bancant);
+			$('#tit .icoinfo ul li.bancant').show();
+		}
+		if(bancant == 0){$('#tit .icoinfo ul li.bancant').hide();	$('.bancant strong').hide();$('.bancant span').hide();}
+
+        if(codsuc!='AYL'){
+		if((coccant.length!=0)&&(coccant!=='0')&&(gargfic.length!=0)&&(gargfic!=='0')){
+			var cocgar=parseFloat(coccant)+parseFloat(gargfic);
+			$('.coccant span').css('font-size','10px').css('padding-top','1px');
+			if(cocgar=='1'){$('.coccant span').text('Cochera + Garage');}else{$('.coccant span').text('Cocheras + Garages');}
+			$('.coccant strong').text(cocgar);
+			$('.cocfic').text(coccant);
+			$('#tit .icoinfo ul li.coccant').show();
+		}
+		else if((gargfic.length!=0)&&(gargfic!=='0')){
+			if(gargfic=='1'){$('.coccant span').text('Garage');}else{$('.coccant span').text('Garages');}
+			$('.coccant strong').text(gargfic);
+			$('.gargfic').text(gargfic);
+			$('#tit .icoinfo ul li.coccant').show();
+		}
+		else if((coccant.length!=0)&&(coccant!=='0')){
+			if(coccant=='1'){$('.coccant span').text('Cochera');}
+			$('.coccant strong').text(coccant);
+			$('.cocfic').text(coccant);
+			$('#tit .icoinfo ul li.coccant').show();
+		}
+
+    }else{
+
+        if((coccant.length!=0)&&(coccant!=='0')){
+            if(coccant=='1'){$('.coccant span').text('Cochera');}else{$('.coccant span').text('Cocheras');}
+
+            $('.coccant strong').text(coccant);
+            $('.cocfic').text(coccant);
+            $('#tit .icoinfo ul li.coccant').show();
+        }
+
+    }
+
+
+
+		$('.infodesc p.txtobs').html(htmlDecode(response.resultado.ficha[0].in_obs).nl2br());
+
+		if (response.resultado.ficha[0].in_obi.length != 0){
+
+			$('.idioma_obs').show();
+
+			$( ".idioma_en" ).click(function() {
+				var obsidioma = htmlDecode(response.resultado.ficha[0].in_obi).nl2br();
+				//
+				//
+  				$('.infodesc p.txtobs').html(htmlDecode(response.resultado.ficha[0].in_obi).nl2br());
+  				$( ".idioma_en" ).hide();
+  				$( ".idioma_es" ).show();
+			});
+
+			$( ".idioma_es" ).click(function() {
+  				$('.infodesc p.txtobs').html(htmlDecode(response.resultado.ficha[0].in_obs).nl2br());
+  				$( ".idioma_es" ).hide();
+  				$( ".idioma_en" ).show();
+			});
+
+
+
+
+			}
+
+
+
+				
+			
+
+		
+
+
+		
+
+
+
+		if(codsuc=='AUG'){
+			if(response.resultado.ficha[0].in_ope=='A'){$('.infodesc p.txtobs').html(htmlDecode(response.resultado.ficha[0].in_obs).nl2br()+'<br> Para los casos de alquiler de vivienda, el monto máximo de comisión que se le puede requerir a los propietarios será el equivalente al cuatro con quince centésimos por ciento (4,15%) del valor total del respectivo contrato. Se encuentra prohibido cobrar a los inquilinos que sean personas físicas comisiones inmobiliarias y gastos de gestoría de informes.');}
+			if(opefic.indexOf('alquiler')!=-1){
+			$('.infodesc p.txtobs').html(htmlDecode(response.resultado.ficha[0].in_obs).nl2br()+'<br> Para los casos de alquiler de vivienda, el monto máximo de comisión que se le puede requerir a los propietarios será el equivalente al cuatro con quince centésimos por ciento (4,15%) del valor total del respectivo contrato. Se encuentra prohibido cobrar a los inquilinos que sean personas físicas comisiones inmobiliarias y gastos de gestoría de informes.');
+			}
+		}
+
+
+      /*  if(codsuc=='ANC'){
+
+            if (opefic=='Venta'){
+                $('.txtobsanc').text('La venta queda sujeta al cumplimiento por parte del propietario de lo establecido por la resolución general N 2371 de la AFIP, sus modificatorias y complementarias.Las superficies y medidas son aproximadas y se proporcionan únicamente con fines orientativos, al igual que las imágenes.');
+            }else{
+                 $('.txtobsanc').text('Las superficies y medidas son aproximadas y se proporcionan únicamente con fines orientativos, al igual que las imágenes.');
+            }
+        }*/
+
+		if(codemp == 'PBI' && tipofic=='Chacra'){
+			$('.stofic').text(stofic+' m²');
+			$('.suptotal strong').text(stotalfic+'m²');
+		}
+
+
+		if((codemp == 'MAG')||(codemp == 'MA1')){
+			if(tipofic=='Chacra'){
+				//$('.icoinfo ul').append('<li class="supcub"><img src="https://ficha.amaira.com.ar/nue/img/desc/sup.svg"/><strong></strong><span>Sup. Cubierta</span></li>');
+				$('.icoinfo ul').append('<li class="supter"><img src="https://ficha.amaira.com.ar/nue/img/desc/sup.svg"/><strong></strong><span>Sup. Terreno</span></li>');
+
+
+			if(scubfic.length!=0){
+				$('.supcub').show();
+			}
+			if(sutfic.length!=0){
+				$('.supter').show();
+
+			}
+			if(sutfic.length!=0){
+				$('.suptotal').hide();
+			}
+			
+			$('.supcub strong').text(scubfic+' '+tipo_medida);
+			$('.supter strong').text(sutfic+' '+tipo_medida);
+		}
+	}
+
+
+        if(codemp == 'BON'){
+
+            if(tipofic=='Casa'){
+            if(scubfic.length!=0){
+                $('.supcub').show();
+            }
+
+            if(sutfic.length!=0){
+                $('.suptotal').hide();
+            }
+            }
+
+            if(tipofic=='Apartamento'){
+                $('.suptotal span').text('Sup. edificada total')
+
+            }
+    }
+
+        if(codemp == 'LGP'){
+            if((scubfic.length!=0)&&(scubfic!='0.00')&&(scubfic!='0')){
+                $('.supcub span').text('Sup. cubierta');
+                $('.supcub strong').text(scubfic+' m²');
+                $('.supcub').show();
+                $.get('https://ficha.amaira.com.ar/nue/img/desc/cub.svg', function(data){
+                    var svgCub=$(data).find('svg').removeAttr('xmlns:a');
+                    $('.supcub svg, .supcub img').first().replaceWith(svgCub);
+                }, 'xml');
+            }
+        }
+
+
+
+	   if(response.resultado.ficha[0].in_cpr=='True'){$('ul.menuficha').append('<li class="infolin bajoprecio"><i class="fa fa-check"></i> Bajo de precio</li>');}
+
+		if(aptocred=='True'){$('ul.menuficha').append('<li class="infolin"><i class="fa fa-check"></i> Apto crédito</li>');}
+		if(aptoprof.length!=0){$('ul.menuficha').append('<li class="infolin"><i class="fa fa-check"></i> Apto profesional</li>');}
+		if(aptofin=='True'){$('ul.menuficha').append('<li class="infolin aptofin"><i class="fa fa-check"></i> Apto financiación</li>');}
+		if(conpermuta=='True'){$('ul.menuficha').append('<li class="infolin"><i class="fa fa-check"></i> Acepta permuta</li>');}
+		if(conrent=='True'){$('ul.menuficha').append('<li class="infolin"><i class="fa fa-university"></i> Con renta</li>');}
+		if(segcau=='True'){$('ul.menuficha').append('<li class="infolin"><i class="fa fa-shield"></i> Seguro caución</li>');}
+		if(response.resultado.ficha[0].in_esi=='T'){$('ul.menuficha').append('<li class="infolin"> Propiedad Retasada</li>');}
+
+
+		if(response.resultado.ficha[0].in_esa=='Estrenar'){$('ul.menuficha').append('<li class="infolin"><i class="fa fa-shield"></i>A Estrenar</li>');}
+		/** Medidas **/
+
+		if(codemp == 'ABD'){
+			if(aptoprof.length!=0){$('.inapt').show('');}
+		}
+        if(codemp == 'MZZ'){
+            if(aptocred!='False'){$('.incre').show('');}
+            //
+        }
+        if(codemp == 'IAG'){
+            if(aptocred!='False'){$('.incre').show('');}
+            //
+        }
+
+        if(codemp == 'JBD'){
+            if(aptocred!='False'){$('.incre').show('');}
+            //
+        }
+
+        if(codemp == 'OMP'){
+            if(aptocred!='False'){$('.incre').show('');}
+            //
+        }
+
+
+        /* if(codemp == 'DEH'){
+            if(response.resultado.ficha[0].in_esi=='T'){$('.retasada').show('');}
+            if(response.resultado.ficha[0].promocion=='True'){$('.en_promo').show('');}
+        }*/
+
+
+if(codemp == 'LEP'){
+	if(medida1.length!=0){$('.medidali1').show();$('.medida1').text(medida1);}
+	if(medida2.length!=0){$('.medidali2').show();$('.medida2').text(medida2);}
+	if(medida3.length!=0){$('.medidali3').show();$('.medida3').text(medida3);}
+	if(medida4.length!=0){$('.medidali4').show();$('.medida4').text(medida4);}
+	if(medida5.length!=0){$('.medidali5').show();$('.medida5').text(medida5);}
+	if(medida6.length!=0){$('.medidali6').show();$('.medida6').text(medida6);}
+	if(medida7.length!=0){$('.medidali7').show();$('.medida7').text(medida7);}
+	if(medida8.length!=0){$('.medidali8').show();$('.medida8').text(medida8);}
+	if(medida9.length!=0){$('.medidali9').show();$('.medida9').text(medida9);}
+	if(medida10.length!=0){$('.medidali10').show();$('.medida10').text(medida10);}
+	if(medida11.length!=0){$('.medidali11').show();$('.medida11').text(medida11);}
+	if(medida12.length!=0){$('.medidali12').show();$('.medida12').text(medida12);}
+	if(medida13.length!=0){$('.medidali13').show();$('.medida13').text(medida13);}
+	if(medida14.length!=0){$('.medidali14').show();$('.medida14').text(medida14);}
+	if(medida15.length!=0){$('.medidali15').show();$('.medida15').text(medida15);}
+	if(medida16.length!=0){$('.medidali16').show();$('.medida16').text(medida16);}
+	if(medida17.length!=0){$('.medidali17').show();$('.medida17').text(medida17);}
+	if(medida18.length!=0){$('.medidali18').show();$('.medida18').text(medida18);}
+		}else{
+
+		var medidasTitulo=$.map(medidas.title,function(index,medidas){return'<strong style="font-weight:normal">'+index+'</strong>';});
+		if(window.matchMedia('(min-width: 768px)').matches){
+			var medidasDato=$.map(medidas.dato,function(index,medidas){return'<span title="'+ucpri(index)+'">'+ucpri(acortar(index,18))+'</span>';});
+		}else{
+			var medidasDato=$.map(medidas.dato,function(index,medidas){return'<span title="'+ucpri(index)+'">'+ucpri(index)+'</span>';});
+		}
+		var medidasFinal=[];
+
+		for(var i=0,len=medidasTitulo.length;i<len;i++){medidasFinal[medidasFinal.length]='<li>'+medidasTitulo[i]+medidasDato[i]+'</li>';}
+            
+		$('.infomedid ul').append(medidasFinal);
+}
+
+
+		/** Características generales **/
+		$.each(caracteristicasgen,function(index,caracteristicasgen){caracteristicasgenHTML+='<li><span><i class="amaf-'+limpiarfic(caracteristicasgen)+'"></i> <em>'+ucpri(caracteristicasgen)+'</em></span></li>';});
+		/** Características personalizadas **/
+		$.each(caracteristicasper,function(index,caracteristicasper){caracteristicasperHTML+='<li><span><i class="fa fa-check"></i> '+ucpri(caracteristicasper)+'</span></li>';});
+		if((caracteristicasgen!=null&&caracteristicasgen.length!==0)||(caracteristicasper!=null&&caracteristicasper.length!==0)){
+			$('.infocarac').show();
+		}
+		$('.infocarac').html('<h4><span>Características</span></h4><ul class="caracgen">'+caracteristicasgenHTML+'</ul><div class="cbi"></div><ul>'+caracteristicasperHTML+'</ul>');
+
+
+
+
+		/** Imágenes **/
+		$.each(img,function(index,img){
+            imgHTML+='<div class="sliprop" style="background-image:url(\''+img+')"></div>';
+            imgHTMLminiatura+='<div class="sliprop" style="background-image:url('+img+');height:115px;    background-size: cover;margin: 5px;    background-repeat: no-repeat;background-position: center;"></div>';
+        });
+
+
+/*if (codsuc=='LBB') {
+  if(videos!=null&&videos.length!==0){
+      $.each(videos,function(index,videos){
+        videosHTML+='<div><iframe style="height: 485px;width: 80%;margin: 0 10%;" src="https://www.youtube.com/embed/'+youtubeUrlParser(videos.video_url)+'?rel=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe></div>';
+        });
+      $('#fic-fotos .fichaimg').prepend(videosHTML);
+            
+        }
+    }*/
+
+		if(img!=null&&img.length!==0){
+			$('.fichaimgimp').css('background-image','url('+img[0]+')');
+			$('#fic-fotos .fichaimg').append(imgHTML).slick('refresh');
+
+            
+			$('#fic-fotos').append('<a class="verfotos"><span class="verfotosfull">Ver fotos</span></a>');
+			//if(codemp == 'ABL'){
+				$('#fic-fotos a span').text('Ampliar fotos');
+			//}
+			$('.fototab').show();
+		}
+
+
+        /** Imágenes **/
+        $.each(lista_planos,function(index,planos){
+            planosHTML+='<div class="sliprop" style="background-image:url(\''+planos+')"></div>';
+           
+        });
+
+
+		/** Plano **/
+		if(lista_planos!=null&&lista_planos.length!==0){
+			$('.planotab').show();
+			$('.planotab').one('click',function(e){
+				e.preventDefault();
+
+
+				$('#fic-plano .fichaimg').html(planosHTML).slick('refresh');
+				//if(codemp == 'ABL'){
+				$('#fic-plano').append('<a class="verplano"><span class="verplanofull">Ampliar Plano</span></a>');
+				//}
+			});
+		}
+
+        /** Plano **/
+        /*if(plano!=null&&plano.length!==0){
+            $('.planotab').show();
+            $('.planotab').one('click',function(e){
+                e.preventDefault();
+                $('#fic-plano .fichaimg').html('<div class="sliprop" style="background-image:url(\''+plano+')"></div>');
+                //if(codemp == 'ABL'){
+                $('#fic-plano').append('<a class="verplano"><span class="verplanofull">Ampliar Plano</span></a>');
+                //}
+            });
+        }*/
+
+		/** Mapa **/
+		if(muestramapa=='True'){
+			$('.mapatab').hide();
+		}
+		/** Tour 360 **/
+		if(tour360!=null&&tour360.length!==0){
+			$('.tourtab').show();
+			$('.tourtab').one('click',function(e){
+				e.preventDefault();
+				$('#fic-tour .fichaimg').html('<iframe src="'+tour360+'"></iframe>');
+			});
+
+            if(codemp == 'GME'){
+
+            $('#fic-tour .fichaimg').html('<iframe src="'+tour360+'"></iframe>');
+            $('input#tour').val(tour360);
+
+            var tour =  $('input#tour').val();
+            if(tour !=''){
+                $('#fic-fotos').hide();
+                $('#fic-tour').show();
+            }
+
+            }
+            //
+		}
+
+		if($('.infolin:contains("Propiedad Retasada")').length>0){
+			$('.sliprop:nth-child(2)').addClass('franjarenta');
+		}
+
+        if(response.resultado.ficha[0].promocion=='True'){
+            $('.sliprop:nth-child(2)').addClass('franjapromo');
+        }
+
+		if($('.infolin:contains("A Estrenar")').length>0){
+			$('.sliprop:nth-child(2)').addClass('franjaestrenar');
+		}
+		/** Street View **/
+		$(document).ajaxComplete(function(){
+			apikfic=$('#apikfic').val();
+			if(streetviewfic=='True'){
+				if((apikfic!='[object Object]')&&(apikfic.length!='')){
+					$('.stviewtab').show();
+				}
+			}
+		});
+		if(amaira){if(streetviewfic=='True'){$('.stviewtab').show();}}
+
+
+function youtubeUrlParser(url) {
+  
+  var timeToSec = function(str) {
+    var sec = 0;
+    if (/h/.test(str)) { sec += parseInt(str.match(/(\d+)h/,'$1')[0],10) * 60 * 60; }
+    if (/m/.test(str)) { sec += parseInt(str.match(/(\d+)m/,'$1')[0],10) * 60; }
+    if (/s/.test(str)) { sec += parseInt(str.match(/(\d+)s/,'$1')[0],10); }
+    return sec;
+  };
+  
+  //var videoId = /^https?\:\/\/(www\.)?youtu\.be/.test(url) ? url.replace(/^https?\:\/\/(www\.)?youtu\.be\/([\w-]{11}).*/,"$2") : url.replace(/.*\?v\=([\w-]{11}).*/,"$1");
+
+  //videoId = videoId.replace('https://youtube.com/shorts/','');
+
+
+let videoId = null;
+
+  if (/youtu\.be/.test(url)) {
+    videoId = url.replace(/^https?:\/\/(www\.)?youtu\.be\/([\w-]{11}).*/, "$2");
+  } else if (/youtube\.com\/watch\?v=/.test(url)) {
+    videoId = url.replace(/.*\?v=([\w-]{11}).*/, "$1");
+  } else if (/youtube\.com\/shorts\//.test(url)) {
+    videoId = url.replace(/^.*\/shorts\/([\w-]{11}).*/, "$1");
+  }
+
+
+
+  var videoStartTime = /[^a-z]t\=/.test(url) ? url.replace(/^.+t\=([\dhms]+).*$/,'$1') : 0;
+  var videoStartSeconds = videoStartTime ? timeToSec(videoStartTime) : 0;
+  var videoShowRelated = ~~/rel\=1/.test(url);
+
+
+  
+  return(videoId)
+  }; // youtubeParser();
+
+
+var idficha = response.resultado.ficha[0].in_num;
+var insuc = response.resultado.ficha[0].in_suc;
+  //console.log(insuc+idficha)
+/*//////////////////////////////OCULTAMOS SCRIPT EN DEI////////////////////////////////////////////////////////////////*/
+//
+//
+//
+		if(videos!=null&&videos.length!==0){
+			
+		      
+			$('.videotab').show();
+			$('.videotab').one('click',function(e){
+				e.preventDefault();
+				$.each(videos,function(index,videos){
+					//
+						//
+
+					if (codsuc=='MHP') {
+						videosHTML+='<div><iframe src="'+videos.video_url+'" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe></div>';}else{
+
+
+
+							
+					videosHTML+='<div><iframe src="https://www.youtube.com/embed/'+youtubeUrlParser(videos.video_url)+'?rel=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe></div>';}} );
+				$('.videosficha').html('<h1>Videos</h1>'+videosHTML);
+
+				$('#fic-video .fichaimg').html(videosHTML).slick('refresh');;
+                $('#fic-video .fichaimg').css('position','relative');
+			});
+		}
+/*//////////////////////////////OCULTAMOS SCRIPT EN DEI////////////////////////////////////////////////////////////////*/
+
+
+
+/*//////////////////////////////SCRIPT PARA QUE APAREZCA VIDEO SIN HACER CLICK////////////////////////////////////////////////////////////////*/
+/*//////////////////////////////SCRIPT PARA QUE APAREZCA VIDEO SIN HACER CLICK////////////////////////////////////////////////////////////////*/
+
+
+
+
+if((codemp == 'MCN')||(codemp == 'MBP')){
+
+    function decodeHtml(html) {
+        var txt = document.createElement("textarea");
+        txt.innerHTML = html || '';
+        return txt.value;
+    }
+
+    var cal_prin = decodeHtml(response.resultado.ficha[0].in_cal);
+    var cal_entre1 = decodeHtml(response.resultado.ficha[0].in_en1);
+    var cal_entre2 = decodeHtml(response.resultado.ficha[0].in_en2);
+
+    console.log(cal_prin, cal_entre1, cal_entre2);
+
+    if(cal_entre1.length != 0 && cal_entre2.length != 0){
+
+        var calfic = cal_prin + ' al ' + Math.floor10(nrofic, 2) +
+                     ' entre ' + cal_entre1 + ' y ' + cal_entre2;
+
+    }else if(cal_entre1.length != 0 && cal_entre2.length == 0){
+
+        var calfic = cal_prin + ' al ' + Math.floor10(nrofic, 2) +
+                     ' y ' + cal_entre1;
+
+    }else{
+
+        var calfic = cal_prin + ' al ' + Math.floor10(nrofic, 2);
+
+    }
+
+    console.log('CALFIC:', calfic);
+
+    
+}
+
+
+
+ if(response.resultado.sucursales[0].redondeaDireccionPropiedad == 'False'){
+                        
+                        if(mznfic!=='0'&&mznfic.length!==0){
+                            nrofic=nrofic+' — M: '+mznfic;
+                        }
+                        if(lotfic!=='0'&&lotfic.length!==0){
+                            nrofic=nrofic+' — L: '+lotfic;
+                        }
+                        $('.calfic').text(calficsolo+' '+nrofic);
+                        
+                    }
+
+		/** PDF **/
+		if(pdf!=null&&pdf.length!==0){
+			$('.pdftab').show();
+			$('.pdftab').one('click',function(e){
+				e.preventDefault();
+				$.each(pdf,function(index,videos){
+					const mq = window.matchMedia( "(min-width: 700px)" );
+					if (mq.matches) {
+						window.open('https://ficha.amaira.com.ar/view_pdf.php?file=pdf/'+pdf[index].pdf_name);
+					}
+					pdfHTML+='<div><iframe src="https://ficha.amaira.com.ar/view_pdf.php?file=pdf/'+pdf[index].pdf_name+'" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe></div>';});
+				$('.pdfficha').html('<h1>PDF</h1>'+pdfHTML);
+				$('#fic-pdf .fichaimg').html(pdfHTML).slick('refresh');
+			});
+		}
+		/** Emprendimiento asociado **/
+		if(emprendimiento!=null&&emprendimiento.length!==0){
+			if(emprendimiento.ed_tip=='B'){emprendimiento.ed_tip='Barrio cerrado';}
+			else if(emprendimiento.ed_tip=='C'){emprendimiento.ed_tip='Cocheras';}
+			else if(emprendimiento.ed_tip=='T'){emprendimiento.ed_tip='Countries';}
+			else if(emprendimiento.ed_tip=='E'){emprendimiento.ed_tip='Edificio';}
+			else if(emprendimiento.ed_tip=='I'){emprendimiento.ed_tip='Industrial';}
+			else if(emprendimiento.ed_tip=='L'){emprendimiento.ed_tip='Loteo';}
+			else if(emprendimiento.ed_tip=='P'){emprendimiento.ed_tip='Parque industrial';}
+			else if(emprendimiento.ed_tip=='K'){emprendimiento.ed_tip='Semi torre';}
+			else if(emprendimiento.ed_tip=='V'){emprendimiento.ed_tip='Vivienda';}
+			else{emprendimiento.ed_tip='Edificio';}
+			$('.ediftab').show();
+			$('.ediftab span').text(emprendimiento.ed_tip);
+		}
+		/** Valores temporarios - Con ocupación **/
+		var opealqfic=['T','B','L','O'];
+		if ($.inArray(fichas[0].in_ope,opealqfic)!='-1'){
+			$('.infofic.infodisponib').show();
+
+			if(valortemporario.cantidad!==0){
+					$('ul.preciosalq').append('<li class="tituni"><span>Periodo</span><span>Valor periodo</span><span>Valor diario</span><span>Estado</span></li><div class="cbi"></div>');
+					$('.listapreciosalq').show();
+					var vperiodoalq=vdiarioalq=classalqt=periodonomalq=classpnomalq='';
+					$.each(valorfechas,function(index,valorfechas){
+
+
+						
+
+						
+
+						if(valorfechas.vpreiodo==null||valorfechas.vpreiodo.length==0||valorfechas.vpreiodo=='0'||valorfechas.vpreiodo.length==undefined){vperiodoalq='-';}else{vperiodoalq=valorfechas.vpreiodo.split(' ')[0]+' '+formatNum(valorfechas.vpreiodo.split(' ')[1]);}
+
+						if(valorfechas.vdiario==null||valorfechas.vdiario.length==0||valorfechas.vdiario=='0'||valorfechas.vdiario.length==undefined){vdiarioalq='-';}else{  vdiarioalq=valorfechas.vdiario.split(' ')[0]+' '+formatNum(valorfechas.vdiario.split(' ')[1]);}
+
+						if(valorfechas.periodo!=null&&valorfechas.periodo.length!==0&&valorfechas.periodo.length!==undefined){
+							periodonomalq='<em>'+uctodo(valorfechas.periodo)+'</em>';
+							classpnomalq=' class="pnomalqt"';
+						}
+
+                    if((codemp == 'ESE')||(codemp == 'EME')){
+
+                        if (valorfechas.estado == 'No disponible'){valorfechas.estado = 'Reservado'}
+						if(valorfechas.estado=='Disponible'){classalqt=' class="alqtdisp"';}
+						if(valorfechas.estado=='Reservado'){classalqt=' class="alqtnodisp"';vperiodoalq=vdiarioalq='';}
+						if(valorfechas.estado=='Ocupado'){classalqt=' class="alqtocup"';vperiodoalq=vdiarioalq='';}
+                    }else{
+                        if(valorfechas.estado=='Disponible'){classalqt=' class="alqtdisp"';}
+                        if(valorfechas.estado=='No disponible'){classalqt=' class="alqtnodisp"';vperiodoalq=vdiarioalq='';}
+                        if(valorfechas.estado=='Ocupado'){classalqt=' class="alqtocup"';vperiodoalq=vdiarioalq='';}
+
+                    }
+						
+						if(codemp == 'FPB'){
+								vperiodoalq =vperiodoalq.replace('$','R$');
+								vdiarioalq =vdiarioalq.replace('$','R$');
+						}
+
+						//
+						//
+
+
+						fechasHTML+=`
+						<li${classalqt}>
+							<span${classpnomalq} data-label="Periodo">${periodonomalq}<strong>${valorfechas.desde}</strong> al <strong>${valorfechas.hasta}</strong></span>
+							<span data-label="Valor periodo">${vperiodoalq}</span>
+							<span data-label="Valor diario">${vdiarioalq}</span>
+							<span data-label="Estado"><em class="valorfecha">${valorfechas.estado}</em></span>
+						</li>
+						`;
+					;});
+					$('ul.preciosalq').append(fechasHTML);
+			}
+			/** Valores temporarios - No recomendado **/
+			/** Diciembre **/
+			if(fichas[0].in_dec||fichas[0].in_1de||fichas[0].in_2de||fichas[0].in_ene||fichas[0].in_1en||fichas[0].in_2en||fichas[0].in_feb||fichas[0].in_1fe||fichas[0].in_2fe||fichas[0].in_mar||fichas[0].in_1ma||fichas[0].in_2ma){
+				$('ul.preciosalq').append('<li class="tituni"><span>Periodo</span><span>Valor mes completo</span><span>Valor 1º quincena</span><span>Valor 2º quincena</span></li><div class="cbi"></div>');
+				if((fichas[0].in_dec||fichas[0].in_1de||fichas[0].in_2de)){
+					dicpriquin=dicsegquin='';
+					$('.listapreciosalq').show();
+					if(fichas[0].in_1de!=null&&fichas[0].in_1de.length!==0&&fichas[0].in_1de!=='0'&&fichas[0].in_1de.length!==undefined){
+						if($.isNumeric(fichas[0].in_1de)){dicpriquin=formatNum(fichas[0].in_1de);}else{dicpriquin=uctodo(fichas[0].in_1de);}
+					}
+					if(fichas[0].in_2de!=null&&fichas[0].in_2de.length!==0&&fichas[0].in_2de!=='0'&&fichas[0].in_2de.length!==undefined){
+						if($.isNumeric(fichas[0].in_2de)){dicsegquin=formatNum(fichas[0].in_2de);}else{dicsegquin=uctodo(fichas[0].in_2de);}
+					}
+					fechasHTML=
+					`
+					<li>
+						<span><strong>Diciembre</strong></span>
+						<span>${formatNum(fichas[0].in_dec).replace('..','.').replace('$.','$ ')}</span>
+						<span>${dicpriquin.replace('..','.').replace('$.','$ ')}</span>
+						<span>${dicsegquin.replace('..','.').replace('$.','$ ')}</span>
+					</li>
+					`;
+					$('ul.preciosalq').append(fechasHTML);
+				}
+				/** Enero **/
+				if((fichas[0].in_ene||fichas[0].in_1en||fichas[0].in_2en)){
+					enepriquin=enesegquin='';
+					$('.listapreciosalq').show();
+					if(fichas[0].in_1en!=null&&fichas[0].in_1en.length!==0&&fichas[0].in_1en!=='0'&&fichas[0].in_1en.length!==undefined){
+						if($.isNumeric(fichas[0].in_1en)){enepriquin=formatNum(fichas[0].in_1en);}else{enepriquin=uctodo(fichas[0].in_1en);}
+					}
+					if(fichas[0].in_2en!=null&&fichas[0].in_2en.length!==0&&fichas[0].in_2en!=='0'&&fichas[0].in_2en.length!==undefined){
+						if($.isNumeric(fichas[0].in_2en)){enesegquin=formatNum(fichas[0].in_2en);}else{enesegquin=uctodo(fichas[0].in_2en);}
+					}
+					fechasHTML=
+					`
+					<li>
+						<span><strong>Enero</strong></span>
+						<span>${formatNum(fichas[0].in_ene).replace('..','.').replace('$.','$ ')}</span>
+						<span>${enepriquin.replace('..','.').replace('$.','$ ')}</span>
+						<span>${enesegquin.replace('..','.').replace('$.','$ ')}</span>
+					</li>
+					`;
+					$('ul.preciosalq').append(fechasHTML);
+				}
+				/** Febrero **/
+				if((fichas[0].in_feb||fichas[0].in_1fe||fichas[0].in_2fe)){
+					febpriquin=febsegquin='';
+					$('.listapreciosalq').show();
+					if(fichas[0].in_1fe!=null&&fichas[0].in_1fe.length!==0&&fichas[0].in_1fe!=='0'&&fichas[0].in_1fe.length!==undefined){
+						if($.isNumeric(fichas[0].in_1fe)){febpriquin=formatNum(fichas[0].in_1fe);}else{febpriquin=uctodo(fichas[0].in_1fe);}
+					}
+					if(fichas[0].in_2fe!=null&&fichas[0].in_2fe.length!==0&&fichas[0].in_2fe!=='0'&&fichas[0].in_2fe.length!==undefined){
+						if($.isNumeric(fichas[0].in_2fe)){febsegquin=formatNum(fichas[0].in_2fe);}else{febsegquin=uctodo(fichas[0].in_2fe);}
+					}
+					fechasHTML=
+					`
+					<li>
+						<span><strong>Febrero</strong></span>
+						<span>${formatNum(fichas[0].in_feb).replace('..','.').replace('$.','$ ')}</span>
+						<span>${febpriquin.replace('..','.').replace('$.','$ ')}</span>
+						<span>${febsegquin.replace('..','.').replace('$.','$ ')}</span>
+					</li>
+					`;
+					$('ul.preciosalq').append(fechasHTML);
+				}
+				/** Marzo **/
+				if((fichas[0].in_mar||fichas[0].in_1ma||fichas[0].in_2ma)){
+					marpriquin=marsegquin='';
+					$('.listapreciosalq').show();
+					if(fichas[0].in_1ma!=null&&fichas[0].in_1ma.length!==0&&fichas[0].in_1ma!=='0'&&fichas[0].in_1ma.length!==undefined){
+						if($.isNumeric(fichas[0].in_1ma)){marpriquin=formatNum(fichas[0].in_1ma);}else{marpriquin=uctodo(fichas[0].in_1ma);}
+					}
+					if(fichas[0].in_2ma!=null&&fichas[0].in_2ma.length!==0&&fichas[0].in_2ma!=='0'&&fichas[0].in_2ma.length!==undefined){
+						if($.isNumeric(fichas[0].in_2ma)){marsegquin=formatNum(fichas[0].in_2ma);}else{marsegquin=uctodo(fichas[0].in_2ma);}
+					}
+					fechasHTML=
+					`
+					<li>
+						<span><strong>Marzo</strong></span>
+						<span>${formatNum(fichas[0].in_mar).replace('..','.').replace('$.','$ ')}</span>
+						<span>${marpriquin.replace('..','.').replace('$.','$ ')}</span>
+						<span>${marsegquin.replace('..','.').replace('$.','$ ')}</span>
+					</li>
+					`;
+					$('ul.preciosalq').append(fechasHTML);
+				}
+			}
+		}else{
+			$('.infofic.infodisponib').empty();
+		}
+		//
+		codemp=$('#codemp').val();
+
+		/** Datos empresa **/
+
+		$.ajax({
+			type:'GET',
+			url:'https://xintelapi.com.ar/',
+			cache:false,
+			data:{
+			'json':'datos.empresa',
+			'inm':codemp,
+			'codsuc':codsuc,
+			'global':'LU3AIKPR4F6ZSUY8GQODKWRO8',
+			'apiK':'4m17zq256jvsm24wOnqbev43y',
+			},
+			success:function(response){
+				console.log(response)
+				//
+				var inmoinfo=response.resultado.empresa[0];
+				var ambcantst=$('.ambcant strong').text();
+				var ambcantsp=$('.ambcant span').text();
+				var ambitit=ambcantst+' '+ambcantsp;
+
+
+				inmoinfo.mail = inmoinfo.mail.replace(/"/g, '');
+				//var vendedor;
+				var vendedornum;
+				apikfic=$('#apikfic').val(inmoinfo.apiKeyGMaps);
+				//AMAIRA
+				if(!amaira){
+					if(vendedor!== true){
+
+							$('.inmonom').text(inmoinfo.empresa);
+							$('.inmodir').text(inmoinfo.direccion.replace('Per?n', 'Perón'));
+							$('.inmomail').text(inmoinfo.mail.toLowerCase());
+
+
+							$('.inmomail a').attr('href','mailto:'+inmoinfo.mail);
+							if(vendedornum!== true){
+							$('.inmotel').text(inmoinfo.caracteristica+' '+inmoinfo.Telefono);
+							}
+							$('.llamarinm').attr('href','tel:'+inmoinfo.caracteristica+' '+inmoinfo.Telefono);
+
+							if(codemp == 'MYL'){
+								$('.llamarinm').attr('href','tel:'+inmoinfo.caracteristica+' 4410765');
+							}
+
+
+							if(codemp == 'MMI'){
+								if(opefic == 'Alquiler'){
+									$('.inmomail').text('alquileres@martinezinmobiliaria.com.ar');
+								}else{
+								$('.inmomail').text('ventas@martinezinmobiliaria.com.ar');
+								}
+							}
+						
+						}else{
+
+
+							if(codemp == 'KNK'){
+							$('.inmonom').text(inmoinfo.empresa);
+							$('.inmodir').text(inmoinfo.direccion);
+							$('.inmomail').text(inmoinfo.mail.toLowerCase());
+							$('.inmomail a').attr('href','mailto:'+inmoinfo.mail);
+							
+							}
+						}
+				}
+				//
+				//AMAIRA
+
+
+				if(inmoinfo.Pais=='Uruguay'){
+					//$('.ambcant span').text('Dormitorios');
+					//$('.ambfic').parent().find('strong').text('Dormitorios');
+					$('.depfic').parent().find('strong').text('Dorm. servicio');
+					$('.baufic').parent().find('strong').text('Bodega');
+				}
+				if(amaira){$('.infoinmo').hide();}
+				/** Cambio título **/
+				var titulogen='';
+
+
+				if(!amaira){
+					if(ambcantst!=null&&ambcantst.length!==0){
+					if(codsuc != 'ISN'){	titulogen=tipofic+' en '+opefic.toLowerCase()+' en '+barfic+', '+locfic+' de '+ambitit.toLowerCase()+' - '+$('.codfic span.inmonom').text();
+						titulogen=titulogen.replace('en en','en');
+						document.title=titulogen;}
+					}else{
+					if(codsuc != 'ISN'){	titulogen=tipofic+' en '+opefic.toLowerCase()+' en '+barfic+', '+locfic+' - '+$('.codfic span.inmonom').text();
+						titulogen=titulogen.replace('en en','en');
+						document.title=titulogen;}
+					}
+				}
+ if(codsuc == 'FCI'){
+$('.inmotel').html('2916448800');
+$('.llamarinm').attr('href','tel: 2916448800');
+}
+
+			//RESPONSE	
+			}
+		});
+
+		/** Colores **/
+		$.ajax({
+			type:'GET',
+			url:'https://xintelapi.com.ar/',
+			cache:false,
+			data:{
+			'json':'datos.empresa.estilos',
+			'inm':codemp,
+			'codsuc':codsuc,
+			'global':'LU3AIKPR4F6ZSUY8GQODKWRO8',
+			'apiK':'4m17zq256jvsm24wOnqbev43y',
+			},
+			success:function(response){
+				//
+				var datosempre=response.resultado.empresa[0];
+				var colorgen=datosempre.color_fondoencabezados;
+				$('.contactoform form button').show();
+				apikfic=$('#apikfic').val(datosempre.apiKeyGMaps);
+				if(!amaira){
+					$(':root').css('--colorprific','#'+colorgen);
+				}
+
+				var publicada = $('#publicfic').val();;
+				//
+
+				if(publicada !='False'){
+				$('.btnscont').show();
+				}
+				
+				if(numeropiso){
+					if(datosempre.muestra_numero_piso=='true'){
+						$('.calfic').append(numeropiso);
+					}
+				}else if(codemp == 'MYB'){
+$('.calfic').append(numeropiso);
+			}
+				if(datosempre.co_cim){
+					$('.contactoform#contactofotos').show();
+					$('.contactoform#contactofotos button').click(function(){
+						if($('input[name=clavefoto]').val()==datosempre.co_cim){
+							// alert(datosempre.co_cim);
+							$('.fichafotoenviado:not(.nodesc)').show();
+							$('.contactoform#contactofotos .datosfic,.fichafotoenviado.nodesc').hide();
+							window.open('https://yyypa7x3c4ucp6ycgib45zvssi0rgbvg.lambda-url.us-east-1.on.aws?codemp='+codemp.toLowerCase()+'&ficha=5418&model=inmueble','_self');
+						}else{
+							$('.fichafotoenviado:not(.nodesc)').hide();
+							$('.fichafotoenviado.nodesc').show();
+						}
+					});
+				}
+								//if(emprendimiento!=null&&emprendimiento.length!==0){
+					$('.ediftab').click(function(){
+						if(amaira){
+						window.open('emprendimiento/desarrollo/'+(emprendimiento.ed_tip).toLowerCase()+'-'+datosempre.co_suc+emprendimiento.ed_idl,'_blank');
+						}else{
+							if(datosempre.url_ficha_emprendimiento!=='https://ficha.amaira.com.ar/ficha-emp.php'){
+								//window.open(datosempre.url_ficha_emprendimiento+'?ficha='+emprendimiento.ed_idl);
+								window.open(urlficha+'nue/ficha-emp?ficha='+codemp+emprendimiento.ed_idl,'_blank');
+							}else{
+								window.open(urlficha+'nue/ficha-emp?ficha='+codemp+emprendimiento.ed_idl,'_blank');
+								//window.open(emprendimiento.ed_url);
+							}
+						}
+					});
+				//}
+				
+		}
+		});
+
+		if(response.resultado.calendario){
+			$('.txtcoordinarvisita').show();
+			$('.btncoordinarvisita').attr('href', response.resultado.calendario).css('display','flex');
+		}
+
+	}
+});
+/** Enviar **/
+//
+//
+function enviarficha(){
+
+
+
+
+
+	var paisfic='';
+	$('.datosfic .btncontacta').prop('disabled',true).html('<i class="fa fa-circle-o-notch fa-spin fa-fw"></i>').addClass('btnenviando');
+	var nombrefic=$('input[name=nombrefic]').val();
+	var emailfic=$('input[name=emailfic]').val();
+	var telfic=$('input[name="telefonofic"]').val();
+			var mensajefic=$('textarea[name="mensajefic"]').val();
+		var desde;
+  if (codsuc=='DET') {
+	desde = 'PAGWEB DETROIT'
+  }else{
+	desde = 'PAGWEB';
+  }
+
+  if(!amaira){
+	desde=desde;
+	}else{
+		if(utm)
+			desde=utm;
+		else
+			desde='AMAIRA';
+	}
+		if(emailfic!=''||nombrefic!=''){
+	$.ajax({
+
+		type:'GET',
+		url:'https://xintelapi.com.ar/',
+		cache:false,
+		data:{
+		'json':'consultas',
+		'global':'LU3AIKPR4F6ZSUY8GQODKWRO8',
+		'ip':desde+'_'+codemp+'MIG5418',
+		'apiK':'4m17zq256jvsm24wOnqbev43y',
+		'inm':codemp,
+		//'codsuc':codsuc,
+		'method':'POST',
+		'desde':desde,
+		// 'enviomail':'true',
+		'codsuc':'MIG',
+		'id':'5418',
+		'nombre':nombrefic,
+		'telefono':telfic,
+		'email':emailfic,
+		'comentario':'Mensaje recibido de contacto: '+mensajefic+' '+paisfic,
+        //'g-recaptcha-response': captchaResponse
+		},
+
+
+		success:function(response){
+			//
+			if(response.code == 400){
+
+                $('.error').show();$('.error').html(response.error);
+                $('.datosfic .btncontacta').prop('disabled',false).html('Enviar').removeClass('btnenviando');
+            }else{
+                $('.fichaenviado').show();
+                $('.contactoform#contactoinmo .datosfic').hide();
+                        
+                        window.dataLayer = window.dataLayer || [];
+
+                        window.dataLayer.push({
+                            event: 'Lead',
+                            email: emailfic,
+                            phone: telfic
+                        });
+            }
+
+
+
+				if(codemp == 'LBB'){window.location.href = 'https://labbategreco.com.ar/gracias';}
+				if(codemp == 'MRI'){window.location.href = 'https://marinarisso.com/gracias.php';}
+				if(codemp == 'DSB'){window.location.href = 'https://dmasbinmobiliaria.com/gracias';}
+				if(codemp == 'LEP'){window.location.href = 'https://lepore.com.ar/gracias';}
+				if(codemp == 'DIP'){window.location.href = 'https://www.dipaolopropiedades.com.ar/gracias';}
+				if(codemp == 'MMI'){window.location.href = 'https://www.martinezinmobiliaria.com.ar/gracias?ficha=5418';}
+				if(codemp == 'IES'){window.location.href = 'https://iesdesarrollos.com.ar/gracias.php';}
+					
+
+				/*if(codemp == 'MIA'){window.location.href = 'https://miamitangoinvestments.com/index?e=enviado&todo=si';}
+				if(codsuc == 'DET'){window.location.href = 'https://casasdetroit.com/index?e=enviado&todo=si';}*/
+		}
+	});
+	}else{
+		
+	}
+	return false;
+}
+function enviarficha2(){
+	$('.datosfic .btncontacta').prop('disabled',true).html('<i class="fa fa-circle-o-notch fa-spin fa-fw"></i>').addClass('btnenviando');
+	var nombrefic=$('.nombre1').val();
+	var emailfic=$('.mail1').val();
+	var telfic=$('.tel1').val();
+		var mensajefic=$('textarea[name="mensajefic"]').val();
+		var desde;
+
+  if (codsuc=='DET') {
+	desde = 'PAGWEB DETROIT'
+  }else{
+	desde = 'PAGWEB';
+  }
+
+	if(!amaira){
+		desde=desde;
+	}else{
+		if(utm)
+			desde=utm;
+		else
+			desde='AMAIRA';
+	}
+	if(emailfic!=''||nombrefic!=''){
+	$.ajax({
+		type:'GET',
+		url:'https://xintelapi.com.ar/',
+		cache:false,
+		data:{
+		'json':'consultas',
+		'global':'LU3AIKPR4F6ZSUY8GQODKWRO8',
+		'ip':desde+'_'+codemp+'MIG5418',
+		'apiK':'4m17zq256jvsm24wOnqbev43y',
+		'inm':codemp,
+		'method':'POST',
+		'desde':desde,
+		'codsuc':'MIG',
+		'id':'5418',
+		'nombre':nombrefic,
+		// 'enviomail':'true',
+		'telefono':telfic,
+		'email':emailfic,
+		'comentario':'Mensaje recibido de contacto: '+mensajefic
+		},
+		success:function(response){
+			//
+			if(response.code == 400){$('.error').show();$('.error').html(response.error);$('.datosfic .btncontacta').prop('disabled',false).html('Enviar').removeClass('btnenviando');}else{$('.fichaenviado').show();
+			$('.contactoform#contactoinmo .datosfic').hide();}
+
+			if(codemp == 'LBB'){window.location.href = 'https://labbategreco.com.ar/gracias';}
+			if(codemp == 'MRI'){window.location.href = 'https://marinarisso.com/gracias.php';}
+			/*if(codemp == 'MMI'){window.location.href = 'https://miamitangoinvestments.com/index?e=enviado&todo=si';}
+			if(codemp == 'DET'){window.location.href = 'https://casasdetroit.com/index?e=enviado&todo=si';}*/
+			
+			
+		}
+	});
+	}else{
+	}
+	return false;
+}
+
+
+
+
+/** Mapa **/
+
+
+$('.mapatab').one('click',function(e){e.preventDefault();
+
+var tipoFic = $('span.tipofic').text();
+
+if((tipoFic=='Lote')||(tipoFic=='Terreno')||(tipoFic=='Campo')){
+
+			var tipoMapa ='satellite';
+		}else{
+			var tipoMapa ='roadmap';
+		}
+
+
+
+var url = window.location.href;
+
+// Encontrar la posición del primer "/" después del protocolo
+var pos = url.indexOf('//'); // encontrar el primer //
+pos = url.indexOf('/', pos + 2); // encontrar el siguiente /
+
+// Verificar si se encontró el /
+if (pos !== -1) {
+    // Obtener la parte de la URL hasta la primera barra (incluyendo la barra)
+    var url_part = url.substring(0, pos + 1);
+
+    // Imprimir o utilizar la variable url_part según tus necesidades
+} else {
+}
+
+
+
+	
+	var coorficfin=$('#coorfic').val();
+	coorficfin=coorficfin.split(',');
+	apikfic=$('#apikfic').val();
+	if((apikfic!='[object Object]')&&(apikfic.length!='')&&(url_part !='ficha.amaira.com.ar/')&&(url_part !='https://ficha.amaira.com.ar/')){
+		// $('#mapaficha').html('<iframe height="450" frameborder="0" style="border:0;width:100%" src="https://www.google.com/maps/embed/v1/place?q='+coorficfin+'&key='+apikfic+'" allowfullscreen></iframe>');
+		$.getScript('https://maps.googleapis.com/maps/api/js?key='+apikfic+'&callback=initMap&libraries=&v=weekly',function(){
+			function initMap(){
+				var coorficfin=$('#coorfic').val();
+				coorficfin=coorficfin.split(',');
+				const myLatLng={lat:parseFloat(coorficfin[0]),lng:parseFloat(coorficfin[1])};
+				const map=new google.maps.Map(document.getElementById('mapaficha'),{zoom:16,center:myLatLng,mapTypeId:tipoMapa});
+				new google.maps.Marker({position:myLatLng,map});
+
+				// Configura los controles de tipo de mapa y su posición
+        map.setOptions({
+            mapTypeControl: true,
+            mapTypeControlOptions: {
+                style: google.maps.MapTypeControlStyle.HORIZONTAL_BAR,
+                position: google.maps.ControlPosition.TOP_RIGHT
+            }
+        });
+
+        
+			}
+			initMap();
+		});
+	}else{
+		if(!amaira){
+			var mapficha=L.map('mapaficha',{scrollWheelZoom:true}).setView(coorficfin,16);
+			L.tileLayer('http://{s}.tile.osm.org/{z}/{x}/{y}.png',{minZoom:12}).addTo(mapficha);
+			var mapfichaico=L.icon({iconUrl:'https://ficha.amaira.com.ar/nue/img/mapa/mapfichaico.svg',iconSize:[35,69]});
+			var marker=L.marker(coorficfin,{icon:mapfichaico}).addTo(mapficha);
+		}else{
+			$('#mapaficha').html('<iframe height="450" frameborder="0" style="border:0;width:100%" src="https://www.google.com/maps/embed/v1/place?q='+coorficfin+'&key=AIzaSyAW7GV4ZSUzkouWXnmMLmqI8xXHrOlfW2s" allowfullscreen></iframe>');
+		}
+	}
+});
+/*****/
+if(amaira){
+	$('.stviewtab').one('click',function(e){
+		e.preventDefault();
+		var coorficfin=$('#coorfic').val();
+		coorficfin=coorficfin.split(',');
+		$('#stviewficha').html('<iframe height="450" frameborder="0" style="border:0;width:100%" src="https://www.google.com/maps/embed/v1/streetview?location='+coorficfin+'&key=AIzaSyAW7GV4ZSUzkouWXnmMLmqI8xXHrOlfW2s" allowfullscreen></iframe>');
+	});
+}
+/*****/
+$(document).ready(function(){
+	$(document).ajaxComplete(function(){
+		apikfic=$('#apikfic').val();
+		if((apikfic!='[object Object]')&&(apikfic.length!='')){
+			$('.stviewtab').one('click',function(e){
+				e.preventDefault();
+				apikfic=$('#apikfic').val();
+				var coorficfin=$('#coorfic').val();
+				coorficfin=coorficfin.split(',');
+				$('#stviewficha').html('<iframe height="450" frameborder="0" style="border:0;width:100%" src="https://www.google.com/maps/embed/v1/streetview?location='+coorficfin+'&key='+apikfic+'" allowfullscreen></iframe>');
+			});
+		}
+	});
+});
+/*****/
+
+
+
+
+
+function validarEmail(valor) {
+  if (/^\w+([\.-]?\w+)*@\w+([\.-]?\w+)*(\.\w{2,3,4})+$/.test(valor)){
+  enviarficha();
+  } else {
+  alert('La direccion de mail es incorrecta');
+  }
+}
+
+$( ".quiero" ).click(function() {
+
+  $('.fichaenviado').hide();
+  $('.contactoform#contactoinmo .datosfic').show();
+  $('.datosfic .btncontacta').prop('disabled',false).html('Enviar').removeClass('btnenviando');
+});
+
+</script>
+<!-- CALENDARIO -->
+<script src="https://ficha.amaira.com.ar/js/underscore-min.js"></script>
+<script src="https://ficha.amaira.com.ar/js/json2.js"></script>
+<script src="https://ficha.amaira.com.ar/js/moment-2.8.3.js"></script>
+<script src="https://ficha.amaira.com.ar/js/clndr.js"></script>
+<script src="https://ficha.amaira.com.ar/js/site.js"></script>
+<script>
+(function(window,document,undef){
+'use strict';
+var $multipleCalendar={left:undef,middle:undef,right:undef};
+var events=[	];
+	var loadClndr = function(){
+		var isEnglish = moment.locale() === 'es';
+		$multipleCalendar.left = $('#calendarLeft').clndr({
+			template: $('#template-left').html(),
+			events: events,
+			numberOfRows: 7,
+			startWithMonth: moment().subtract(1, 'months'),
+			daysOfTheWeek: [
+				moment.weekdaysShort(isEnglish ? 0 : 1),
+				moment.weekdaysShort(isEnglish ? 1 : 2),
+				moment.weekdaysShort(isEnglish ? 2 : 3),
+				moment.weekdaysShort(isEnglish ? 3 : 4),
+				moment.weekdaysShort(isEnglish ? 4 : 5),
+				moment.weekdaysShort(isEnglish ? 5 : 6),
+				moment.weekdaysShort(isEnglish ? 6 : 0)
+			],
+			events: events,
+
+			clickEvents: {
+				onMonthChange: function (month) {
+					var otherCalendars = _.omit($multipleCalendar, this.element.data('calendar')),
+						forEachCalendar = function (calendar, idx) { calendar.back(); };
+					_.each(otherCalendars, forEachCalendar);
+				}
+			},
+			showAdjacentMonths: true,
+			targets: {
+				nextButton: 'next-btn',
+				previousButton: 'previous-btn',
+				todayButton: 'today-btn',
+				day: 'day',
+				empty: 'empty'
+			}
+		});
+		$multipleCalendar.middle = $('#calendarMiddle').clndr({
+			template: $('#template-middle').html(),
+			numberOfRows: 7,
+						daysOfTheWeek: [
+				moment.weekdaysShort(isEnglish ? 0 : 1),
+				moment.weekdaysShort(isEnglish ? 1 : 2),
+				moment.weekdaysShort(isEnglish ? 2 : 3),
+				moment.weekdaysShort(isEnglish ? 3 : 4),
+				moment.weekdaysShort(isEnglish ? 4 : 5),
+				moment.weekdaysShort(isEnglish ? 5 : 6),
+				moment.weekdaysShort(isEnglish ? 6 : 0)
+			],
+			events: events,
+			clickEvents: {
+				onMonthChange: function (month) {
+					//
+				}
+			},
+			showAdjacentMonths: true,
+			targets: {
+				nextButton: 'next-btn',
+				previousButton: 'previous-btn',
+				todayButton: 'today-btn',
+				day: 'day',
+				empty: 'empty'
+			}
+		});
+		$multipleCalendar.right = $('#calendarRight').clndr({
+			template: $('#template-right').html(),
+			numberOfRows: 7,
+			startWithMonth:  moment().add(1, 'months'),
+			daysOfTheWeek: [
+				moment.weekdaysShort(isEnglish ? 0 : 1),
+				moment.weekdaysShort(isEnglish ? 1 : 2),
+				moment.weekdaysShort(isEnglish ? 2 : 3),
+				moment.weekdaysShort(isEnglish ? 3 : 4),
+				moment.weekdaysShort(isEnglish ? 4 : 5),
+				moment.weekdaysShort(isEnglish ? 5 : 6),
+				moment.weekdaysShort(isEnglish ? 6 : 0)
+			],
+			events: events,
+			clickEvents: {
+				onMonthChange: function (month) {
+					var otherCalendars = _.omit($multipleCalendar, this.element.data('calendar')),
+						forEachCalendar = function (calendar, idx) { calendar.forward(); };
+
+					_.each(otherCalendars, forEachCalendar);
+				}
+			},
+			showAdjacentMonths: true,
+			targets: {
+				nextButton: 'next-btn',
+				previousButton: 'previous-btn',
+				todayButton: 'today-btn',
+				day: 'day',
+				empty: 'empty'
+			}
+		});
+	};
+	var onDomReady = function (event) {
+		moment.locale($('html').attr('lang'));
+		moment().startOf('isoWeek');
+				loadClndr();
+	};
+	$(onDomReady);
+}(this,this.document));
+
+
+
+</script>
+<style type="text/css">
+.ambcant path {
+  stroke: var(--colorprific) !important;       /* color naranja */
+
+}
+
+    .contactoform form button{display:block!important}
+#fic-fotos.fullfotos .fichaimg .sliprop, #fic-fotos.fullfotos .fichafotos .sliprop{background-color:#3a3a3a;background-size:contain!important;height:100vh;min-height:500px}
+
+
+
+
+
+
+
+
+
+
+
+
+</style>
+<script>
+/*function enviarAltura() {
+  const height = document.documentElement.scrollHeight;
+  parent.postMessage({ iframeHeight: height }, '*');
+}
+
+window.addEventListener('load', enviarAltura);
+window.addEventListener('resize', enviarAltura);*/
+
+
+</script>
+</body>
+</html>
+
+
+<script>
+(function(){
+
+    function enviarAltura(){
+
+        var contenedor = document.querySelector('.generalficha');
+
+        if(!contenedor) return;
+
+        var altura = contenedor.getBoundingClientRect().height;
+
+
+        window.parent.postMessage({
+            tipo: 'alturaIframe',
+            altura: Math.ceil(altura)
+        }, '*');
+
+    }
+
+    window.addEventListener('load', enviarAltura);
+
+    setTimeout(enviarAltura, 500);
+    setTimeout(enviarAltura, 1000);
+    setTimeout(enviarAltura, 2000);
+    setTimeout(enviarAltura, 3000);
+
+    new MutationObserver(enviarAltura).observe(document.body, {
+        childList: true,
+        subtree: true
+    });
+
+})();
+</script>
+<style type="text/css">header{background:url(img/hotel-result.jpg) no-repeat center / cover}header,footer,.hyperlink{font-family:'Roboto',sans-serif}.contactocont{top:58px}#tit{z-index:9}</style>
+      <footer>
+        <div class="footer-main padding-top padding-bottom">
+          <div class="container">
+            <div class="footer-main-wrapper">
+              <a href="index" class="logo-footer"><img src="img/logo.png" alt="" class="img-responsive" /></a>
+              <div class="row">
+                <div class="col-2">
+                  <div class="col-md-3 col-xs-5">
+                    <div class="contact-us-widget widget">
+                      <div class="title-widget">Contáctenos</div>
+                      <div class="content-widget">
+                        <div class="info-list">
+                          <ul class="list-unstyled">
+                            <li><i class="icons fa fa-map-marker"></i><a href="#" class="link">1ro de Mayo 2539. <strong>Santa Fe</strong> - Argentina</a></li>
+                            <li><i class="icons fa fa-phone"></i><a href="#" class="link">(0342) 4526317 / 4536857</a></li>
+                            <li><i class="icons fa fa-envelope-o"></i><a href="mailto:ventas@migoneinmobiliaria.com.ar" class="link">ventas@migoneinmobiliaria.com.ar</a></li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-2 col-xs-3">
+                    <div class="top-deals-widget widget">
+                      <div class="title-widget">Ventas</div>
+                      <div class="content-widget">
+                        <ul class="list-unstyled">
+                        <li><a href="propiedades?p=0&b=All&ope=V&tipo=C&a1=All&cod=" class="link">Casas en venta</a></li>
+                        <li><a href="propiedades?p=0&b=All&ope=V&tipo=D&a1=All&cod=" class="link">Departamentos en venta</a></li>
+                        <li><a href="propiedades?p=0&b=All&ope=V&tipo=G&a1=All&cod=" class="link">Galpones en venta</a></li>
+                        <li><a href="propiedades?p=0&b=All&ope=V&tipo=H&a1=All&cod=" class="link">Cocheras en venta</a></li>
+                        <li><a href="propiedades?p=0&b=All&ope=V&tipo=L&a1=All&cod=" class="link">Locales en venta</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-2 col-xs-4">
+                    <div class="explore-widget widget">
+                      <div class="title-widget">Alquileres</div>
+                      <div class="content-widget">
+                        <ul class="list-unstyled">
+                        <li><a href="propiedades?p=0&b=All&ope=A&tipo=C&a1=All&cod=" class="link">Casas en alquiler</a></li>
+                        <li><a href="propiedades?p=0&b=All&ope=A&tipo=D&a1=All&cod=" class="link">Departamentos en alquiler</a></li>
+                        <li><a href="propiedades?p=0&b=All&ope=A&tipo=G&a1=All&cod=" class="link">Galpones en alquiler</a></li>
+                        <li><a href="propiedades?p=0&b=All&ope=A&tipo=H&a1=All&cod=" class="link">Cocheras en alquiler</a></li>
+                        <li><a href="propiedades?p=0&b=All&ope=A&tipo=L&a1=All&cod=" class="link">Locales en alquiler</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-2">
+                  <div class="col-md-2 col-xs-6">
+                    <div class="top-deals-widget widget">
+                      <div class="title-widget">Redes sociales</div>
+                      <div class="content-widget">
+                        <ul class="list-unstyled">
+                          <li><a target="_blank" class="link" href="https://www.facebook.com/migone.inmobiliaria/"><i class="fa fa-facebook"></i> Facebook</a></li>
+                          <li><a target="_blank" class="link" href="https://twitter.com/migoneinmobilia"><i class="fa fa-twitter"></i> Twitter</a></li>
+                          <li><a target="_blank" class="link" href="https://plus.google.com/108567701849535950314/about"><i class="fa fa-google-plus"></i> Google+</a></li>
+                          <li><a target="_blank" class="link" href="https://www.youtube.com/channel/UC1l3Gmvz5hm8QpZEsofkqEg"><i class="fa fa-youtube-play"></i> YouTube</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-3 col-xs-6">
+                    <div class="top-deals-widget widget">
+                      <div class="title-widget">Suscríbase</div>
+                      <div class="content-widget">
+                        <div class="form-email">
+                          <p class="text">Reciba las últimas ofertas</p>
+                          <form action="index">
+                            <div class="input-group">
+                              <input type="text" placeholder="Tu e-mail" class="form-control form-email-widget"/>
+                              <span class="input-group-btn"><button type="submit" class="btn-email">&#10004;</button></span>
+                            </div>
+                          </form>
+                        </div>
+                      </div>
+                    </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="hyperlink">
+          <div class="container">
+            <div class="name-company">
+              <span>
+                Provisto por <a href="http://xintel.com.ar" rel="nofollow">Xintel</a>
+                <small>Perteneciente a <a href="http://amaira.com.ar" rel="nofollow">Amaira</a></small>
+              </span>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+    <script src="js/jquery.selectbox-0.2.js"></script>
+  <!--<script src="js/please-wait.min.js"></script>-->
+  <!--script(src="assets/libs/parallax/jquery.data-parallax.min.js")--><!-- MAIN JS-->
+    <script type="text/javascript">
+  $('a').click(function(){
+    $('html, body').animate({
+        scrollTop: $( $(this).attr('href') ).offset().top
+    }, 1550);
+    return false;
+  });
+  </script>
+  </body> 
+</html>

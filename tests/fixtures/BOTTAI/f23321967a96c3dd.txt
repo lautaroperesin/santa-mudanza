@@ -1,0 +1,1880 @@
+
+
+<!DOCTYPE html>
+<html lang="es" class="wide wow-animation">
+  <head>
+    <meta charset="utf-8">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+    <meta name="google-site-verification" content="0yBDnjfoYJPcTceuLB0_fkmv7f2E7lgMhuEEd0I53d0" />
+
+    
+<!-- SEO: Title -->
+<title>Propiedades en Alquiler - Departamentos en Santa Fe | Bottai Inmobiliaria</title>
+
+<!-- SEO: Meta Description -->
+<meta name="description" content="Encontrá las mejores propiedades en alquiler en Santa Fe y Rosario. Departamentos, casas, terrenos y más.">
+
+<!-- SEO: Canonical URL -->
+<link rel="canonical" href="https://bottai.com.ar/inmuebles_list_Alquiler_Departamentos_seleccione_seleccione_0_0">
+
+<!-- SEO: Robots -->
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+
+<!-- SEO: Open Graph Tags -->
+<meta property="og:site_name" content="Bottai Inmobiliaria">
+<meta property="og:locale" content="es_AR">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Propiedades en Alquiler - Departamentos en Santa Fe | Bottai Inmobiliaria">
+<meta property="og:description" content="Encontrá las mejores propiedades en alquiler en Santa Fe y Rosario. Departamentos, casas, terrenos y más.">
+<meta property="og:url" content="https://bottai.com.ar/inmuebles_list_Alquiler_Departamentos_seleccione_seleccione_0_0">
+<meta property="og:image" content="https://bottai.com.ar/img/og-default.jpg">
+
+<!-- SEO: Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Propiedades en Alquiler - Departamentos en Santa Fe | Bottai Inmobiliaria">
+<meta name="twitter:description" content="Encontrá las mejores propiedades en alquiler en Santa Fe y Rosario. Departamentos, casas, terrenos y más.">
+<meta name="twitter:image" content="https://bottai.com.ar/img/og-default.jpg">
+
+<!-- SEO: JSON-LD Structured Data -->
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": [
+                "Organization",
+                "RealEstateAgent"
+            ],
+            "@id": "https://bottai.com.ar/#organization",
+            "name": "Bottai Inmobiliaria",
+            "url": "https://bottai.com.ar",
+            "logo": {
+                "@type": "ImageObject",
+                "url": "https://bottai.com.ar/img/logo-bottai.png"
+            },
+            "telephone": [
+                "(0342) 4594008",
+                "(0341) 4405602"
+            ],
+            "email": "ventas@bottai.com.ar",
+            "foundingDate": "1985",
+            "description": "Inmobiliaria con más de 40 años de trayectoria en Santa Fe y Rosario. Venta, alquiler y administración de propiedades.",
+            "address": [
+                {
+                    "@type": "PostalAddress",
+                    "streetAddress": "San Martín 1697",
+                    "addressLocality": "Santa Fe",
+                    "addressRegion": "Santa Fe",
+                    "postalCode": "3000",
+                    "addressCountry": "AR"
+                },
+                {
+                    "@type": "PostalAddress",
+                    "streetAddress": "Montevideo 1889",
+                    "addressLocality": "Rosario",
+                    "addressRegion": "Santa Fe",
+                    "postalCode": "2000",
+                    "addressCountry": "AR"
+                }
+            ],
+            "sameAs": [
+                "https://www.facebook.com/BottaiInmobiliaria/",
+                "https://www.instagram.com/bottaiinmobiliaria/"
+            ],
+            "openingHoursSpecification": {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": [
+                    "Monday",
+                    "Tuesday",
+                    "Wednesday",
+                    "Thursday",
+                    "Friday"
+                ],
+                "opens": "08:00",
+                "closes": "17:00"
+            }
+        }
+    ]
+}
+</script>
+
+    <link rel="icon" href="img/favicon.ico" type="image/x-icon">
+    <!-- Stylesheets-->
+    <link rel="stylesheet" type="text/css" href="//fonts.googleapis.com/css?family=Ubuntu:400,300,300italic,700%7CMontserrat:400,700">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/estilos.css">
+    <!--[if lt IE 10]>
+    <div style="background: #212121; padding: 10px 0; box-shadow: 3px 3px 5px 0 rgba(0,0,0,.3); clear: both; text-align:center; position: relative; z-index:1;"><a href="http://windows.microsoft.com/en-US/internet-explorer/"><img src="images/ie8-panel/warning_bar_0000_us.jpg" border="0" height="42" width="820" alt="You are using an outdated browser. For a faster, safer browsing experience, upgrade for free today."></a></div>
+    <script src="js/html5shiv.min.js"></script>
+    <![endif]-->
+    <script language="javascript" src="https://code.jquery.com/jquery-3.3.1.min.js"></script>
+    
+<!-- google analytics -->
+<script type="text/javascript">
+
+  var _gaq = _gaq || [];
+  _gaq.push(['_setAccount', 'UA-22257244-1']);
+  _gaq.push(['_trackPageview']);
+
+  (function() {
+    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  })();
+
+</script>
+<!-- fin google analytics -->
+
+<!-- Facebook Pixel Code -->
+<script>
+	!function(f,b,e,v,n,t,s)
+	{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+		n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+		if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+		n.queue=[];t=b.createElement(e);t.async=!0;
+		t.src=v;s=b.getElementsByTagName(e)[0];
+		s.parentNode.insertBefore(t,s)}(window,document,'script',
+		'https://connect.facebook.net/en_US/fbevents.js');
+	fbq('init', '1717598164950685'); 
+	fbq('track', 'PageView');
+</script>
+<noscript>
+	<img height="1" width="1"	src="https://www.facebook.com/tr?id=1717598164950685&ev=PageView&noscript=1"/>
+</noscript>
+
+<!-- End Facebook Pixel Code -->  </head>
+    <body >
+    <!-- Page-->
+    <div class="page">
+      <!-- Page Header-->
+      <header class="page-head">
+        <!-- RD Navbar-->
+                <div class="rd-navbar-wrap header_corporate">
+          <nav class="rd-navbar" data-layout="" data-sm-layout="rd-navbar-fullwidth" data-md-layout="rd-navbar-fullwidth" data-lg-layout="rd-navbar-fullwidth" data-device-layout="" data-sm-device-layout="" data-md-device-layout="" data-lg-device-layout="rd-navbar-fullwidth">
+
+          <!--<nav class="rd-navbar" data-layout="rd-navbar-fixed" data-sm-layout="rd-navbar-fullwidth" data-md-layout="rd-navbar-fullwidth" data-lg-layout="rd-navbar-fullwidth" data-device-layout="rd-navbar-fixed" data-sm-device-layout="rd-navbar-fixed" data-md-device-layout="rd-navbar-fixed" data-lg-device-layout="rd-navbar-fullwidth" data-stick-up-offset="100px">
+            RD Navbar Panel-->
+
+            <div class="rd-navbar-top-panel">
+              <div class="rd-navbar-top-panel-wrap">
+                <div class="contact-info">
+                  <a>San Mart&iacute;n 1697 (Santa Fe)&nbsp;&nbsp;
+                  <span class="material-icons-local_phone"></span> (0342) 4594008 </a>
+                  <a class="bordes">Montevideo 1889 (Rosario)&nbsp;&nbsp;
+                  <span class="material-icons-local_phone"></span> (0341) 4405602 </a>
+                  <a><span class="material-icons-watch"></span> Lunes a Viernes de 8 a 17hs</a>
+                  <a class="borde" target="_blank" href="https://api.whatsapp.com/send?phone=543425086149&text=Consulta%3A%20"><img style=" width:32px" src="img/icon_whatsapp.png" /> +54 342 5086149</a></a>
+                </div>
+                <!--
+                <ul class="list-inline">
+                  <li><a href="#" class="fa-facebook"></a></li>
+                  <li><a href="#" class="fa-twitter"></a></li>
+                  <li><a href="#" class="fa-pinterest-p"></a></li>
+                  <li><a href="#" class="fa-vimeo"></a></li>
+                  <li><a href="#" class="fa-google"></a></li>
+                  <li><a href="#" class="fa-rss"></a></li>
+                </ul>
+                -->
+                <div class="btn-group"><a href="submit-property.html" class="btn btn-sm btn-primary">Submit Property</a></div>
+              </div>
+              
+            </div>
+
+            
+            <div class="rd-navbar-inner inner-wrap">
+              <div class="rd-navbar-panel">
+                <!-- RD Navbar Toggle-->
+                <button data-rd-navbar-toggle=".rd-navbar-nav-wrap" class="rd-navbar-toggle"><span></span></button>
+                <!-- RD Navbar Brand-->
+                <div class="rd-navbar-brand"><a href="inicio" class="brand-name"></a></div>
+              </div>
+
+              <div class="form_areacliente">
+						<form name="form_area" method="post" action="areacliente">
+							<input name="action" value="user_login" type="hidden" />
+ 							               <div class="form-group">
+                  <input type="text" class="form-control" id="usuario" name="usuario" placeholder="Usuario">
+                  <input type="password" class="form-control" id="contrasenia" name="contrasenia" placeholder="Contrase&ntilde;a">
+								<a href="javascript:;" class="btn btn-sm btn-primary boton" onclick="javascript:document.form_area.submit()">ingreso &aacute;rea clientes</a>
+								<a href="area_cliente.php?sec=sol" class="link">Solicitar contrase&ntilde;a</a>
+                <!--
+                <a href="javascript:;" class="btn btn-sm btn-primary boton" onclick="javascript:alert('\n\nIMPORTANTE\n\u00AF\u00AF\u00AF\u00AF\u00AF\u00AF\u00AF\u00AF\u00AF\u00AF\u00AF\u00AF\u00AF\u00AF\nEl \u00C1rea de Cliente est\u00E1 en mantenimiento y se encuentra momentaneamente desabilitada.\nDisculpas por las molestias.\n\n')">ingreso &aacute;rea clientes</a>
+								-->
+                </div>
+							                
+						</form>
+              </div>
+
+
+
+             <div class="rd-navbar-nav-wrap">
+                <!-- RD Navbar Nav-->
+                <ul class="rd-navbar-nav">
+                  <li class="menu active"><a href="inicio">INICIO</a></li>
+                  <li><a href="empresa">EMPRESA</a></li>
+                  <li><a href="fideicomisos-al-costo">FIDEICOMISOS AL COSTO</a>
+									<!--
+                    <ul class="rd-navbar-dropdown">
+                      <li><a href="fideicomisos-al-costo_sembrando-I">SEMBRANDO I</a></li>
+                      <li><a href="fideicomisos-al-costo_sembrando-II">SEMBRANDO II</a></li>
+                      <li><a href="fideicomisos-al-costo_sembrando-III">SEMBRANDO III</a></li>
+                      <li><a href="fideicomisos-al-costo_sembrando-IV">SEMBRANDO IV</a></li>
+                      <li><a href="fideicomisos-al-costo_sembrando-V">SEMBRANDO V</a></li>
+                      <li><a href="fideicomisos-al-costo_litoral-I">LITORAL - PARANA</a></li>
+                      <li><a href="fideicomisos-al-costo_sembrando-VI">SEMBRANDO VI</a></li>
+                      <li><a href="fideicomisos-al-costo_sembrando-VII">SEMBRANDO VII</a></li>
+                      <li><a href="fideicomisos-al-costo_sembrando-VIII">SEMBRANDO VIII</a></li>
+                      <li><a href="fideicomisos-al-costo_sembrando-IX">SEMBRANDO IX</a></li>
+                    </ul>-->
+                  </li>
+                  <li><a href="rosario">SUCURSAL ROSARIO</a></li>
+                  <li><a href="garantia">GARANT&Iacute;A</a></li>
+                  <li><a href="contacto">CONTACTO</a></li>
+                  <li class="hidden-md hidden-lg"><a href="areacliente">&Aacute;REA CLIENTES</a></li>
+                  <!--
+                  <li class="link-group"><a href="callto:#"><span class="icon icon-xxs-mod-1 material-icons-local_phone"></span> 1-800-1234-567</a><a href="mailto:#"><span class="icon icon-xxs-mod-1 material-icons-drafts"></span> info@demolink.org</a><a href="register.html"><span class="icon icon-xxs-mod-1 fa-user"></span> Login/Registration</a><a href="submit-property.html" class="btn btn-sm btn-primary">Submit Property</a></li>
+                -->
+                </ul>
+              </div>
+              <div class="wraper"></div>
+							
+							              <section class="section-sm section-sm-mod-1 ">
+                <div class="container position-margin-top undefined">
+                                         <div class="search-form-wrap bg-white container-shadow">
+              <!--
+              <h3 id="titulo">Encontr&aacute; tu pr&oacute;ximo hogar</h3>
+              -->
+              <form action="" name="search_form" class="form-variant-1" method="get">
+
+                <input type="hidden" name="action" value="inmuebles">
+                <input type="hidden" id="seccion" name="seccion" value="inmuebles"> 
+                              <input type="hidden" id="id_seccion" name="id_seccion" value="0">
+
+                <!--
+                <div class="form-group">
+                  <label for="keyword">Keyword</label>
+                  <input id="keyword" type="text" name="keyword" placeholder="Any">
+                </div>
+                -->
+                <div class="search-main-fields">
+                <div class="form-group search-main-field">
+                  <label for="tipo_operacion"><strong>Tipo de operaci&oacute;n</strong></label>
+                  <select id="tipo_operacion" name="tipo_operacion" class="rd-mailform-select">
+                    <option value="seleccione">seleccione</option>
+                    <option  value="Venta">Venta</option>
+                    <option  selected="selected" value="Alquiler" >Alquiler</option>
+                    
+                  </select>
+                </div>
+                <div class="form-group search-main-field">
+                  <label for="tipo_inmueble"><strong>Tipo de inmueble</strong></label>
+                  <select id="tipo_inmueble" name="tipo_inmueble" class="rd-mailform-select">
+                    <option value="seleccione">seleccione</option>
+                                          <option   value="Casas">Casas</option>
+                                            <option  selected="selected"  value="Departamentos">Departamentos</option>
+                                            <option   value="Internos">Internos</option>
+                                            <option   value="Locales">Locales</option>
+                                            <option   value="Oficinas">Oficinas</option>
+                                            <option   value="Terrenos">Terrenos</option>
+                                            <option   value="Quintas">Quintas</option>
+                                            <option   value="Galpones">Galpones</option>
+                                            <option   value="Campos">Campos</option>
+                                            <option   value="Cocheras">Cocheras</option>
+                                      </select>
+                </div>
+                <div class="form-group search-main-field search-main-field-rooms">
+                  <label for="cant_hab"><strong>Habitaciones</strong> <i>(solo Casas y Deptos)</i></label>
+                  <select id="cant_hab" name="cant_hab" class="rd-mailform-select">
+                    <option value="seleccione">seleccione</option>
+                                          <option  value="Monoambiente">Monoambiente</option>
+                                            <option  value="1 dormitorio">1 dormitorio</option>
+                                            <option  value="2 dormitorios">2 dormitorios</option>
+                                            <option  value="3 dormitorios">3 dormitorios</option>
+                                            <option  value="4 o mas dormitorios">4 o mas dormitorios</option>
+                                        </select>
+                </div>
+                 <button id="btn_buscar" type="submit" class="btn btn-md btn-primary search-submit">BUSCAR</button>
+                </div>
+                <div class="features search-features">
+                  <div class="search-advanced-actions">
+                    <span class="advanced-search-trigger active"><span></span>B&uacute;squeda avanzada</span>
+                  </div>
+                  <div id="busqueda-avanzada" class="advanced-fields">
+                    <div class="form-group advanced-field">
+                      <label for="cochera"><strong>Cochera</strong></label>
+                      <input type="checkbox" id="cochera" name="cochera" value="1" >
+                    </div>
+                    <div class="form-group advanced-field">
+                      <label for="sum"><strong>SUM</strong></label>
+                      <input type="checkbox" id="sum" name="sum" value="1" >
+                    </div>
+                    <div class="form-group advanced-field">
+                      <label for="pileta"><strong>Pileta</strong></label>
+                      <input type="checkbox" id="pileta" name="pileta" value="1" >
+                    </div>
+                    <div class="form-group advanced-field">
+                      <label for="radiadores"><strong>Calefacci&oacute;n por radiadores</strong></label>
+                      <input type="checkbox" id="radiadores" name="radiadores" value="1" >
+                    </div>
+                    <div class="form-group advanced-field advanced-keyword-field">
+                      <label for="palabra"><strong>B&uacute;squeda por palabra</strong></label>
+                      <input type="text" id="palabra" name="palabra" placeholder="Buscar en inmueble y descripci&oacute;n" value="">
+                    </div>
+                  </div>
+                </div>
+              </form>
+            </div>
+						<script>
+              $(document).ready(function(){
+               $('form[name="search_form"]').on('submit', function(e) {
+                e.preventDefault(); // evita envío por defecto
+
+                const tipoOperacion = $('#tipo_operacion').val().replace(/\s+/g, '-');
+                const tipoInmueble = $('#tipo_inmueble').val().replace(/\s+/g, '-');
+                const cantHab = $('#cant_hab').val().replace(/\s+/g, '-');
+                const cochera = $('#cochera').is(':checked') ? '1' : '0';
+                const sum = $('#sum').is(':checked') ? '1' : '0';
+                const pileta = $('#pileta').is(':checked') ? '1' : '0';
+                const radiadores = $('#radiadores').is(':checked') ? '1' : '0';
+                const palabra = $('#palabra').val().trim();
+
+
+                // Verificar si al menos uno está seleccionado
+                if (tipoOperacion === 'seleccione' && tipoInmueble === 'seleccione' && cantHab === 'seleccione' && cochera === '0' && sum === '0' && pileta === '0' && radiadores === '0' && palabra === '') {
+                  alert('Debe seleccionar al menos un criterio de búsqueda.');
+                  return;
+                }
+
+                
+                let actionUrl = 'inmuebles_list_' + tipoOperacion + '_' + tipoInmueble + '_' + cantHab + '_seleccione_0_0';
+                const advancedParams = new URLSearchParams();
+                if (cochera === '1') advancedParams.set('cochera', '1');
+                if (sum === '1') advancedParams.set('sum', '1');
+                if (pileta === '1') advancedParams.set('pileta', '1');
+                if (radiadores === '1') advancedParams.set('radiadores', '1');
+                if (palabra !== '') advancedParams.set('palabra', palabra);
+                advancedParams.set('registro_busqueda', Date.now().toString(36) + Math.random().toString(36).slice(2));
+                if (advancedParams.toString() !== '') actionUrl += '?' + advancedParams.toString();
+                window.location.href = actionUrl;
+              });
+                
+              })
+            </script>
+                </div>
+              </section>
+							
+            </div>
+          </nav>
+        </div>
+     </header>
+   
+      
+<!-- Leaflet CSS y JS -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+<!-- Leaflet MarkerCluster CSS y JS -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster/dist/MarkerCluster.css" />
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster/dist/MarkerCluster.Default.css" />
+<script src="https://unpkg.com/leaflet.markercluster/dist/leaflet.markercluster.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+
+<main class="page-content text-left">
+    <section class="section-xs">
+        <div class="container">
+            <h2>Resultado de la búsqueda (58)</h2>
+            <hr>
+
+            <!-- Contenedor del mapa -->
+            <style>
+            #mapa-inmuebles {
+                width: 100%;
+                height: 500px;
+                margin-bottom: 30px;
+            }
+
+            @media (max-width: 768px) {
+                #mapa-inmuebles {
+                height: 300px;
+                }
+            }
+            </style>
+
+            <div id="mapa-inmuebles"></div>
+
+
+            <div class="wraper"></div>
+        </div>
+    </section>
+
+    <section class="section-sm">
+        <div class="container">
+            <div class="row">
+                <div class="col-xs-12 col-lg-8">
+                    
+
+
+                    <div class="row">
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6210" class="img-link">
+                                        <img src="thumbs/220261217105930_1.jpg" alt="RIVADAVIA 2465" width="270" />
+                                        <span class="thumbnail-price">
+                                            $1.200.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6210">RIVADAVIA 2465 - Santa Fe</a></h4>
+                                    <p>Espectacular departamento de 2 dormitorios y cochera con vista al puerto!!  Living- comedor, cocina- lavadero, 2 ba&ntilde;os ( 1 en suite), 2 dormitorios con  placares y amplio balc&oacute;n al frente con excelente vista al puerto y cochera.  Equipado con aire acondicionado y luminaria en todos los ambientes. Adem&aacute;s  cuenta con calefacci&oacute;n por radiadores, puerta de seguridad, doble vidrio en  ventanas, etc. El edificio cuenta con SUM, pileta y gimnasio.&nbsp;&nbsp;</p>
+                                                                            <small><strong>Impuestos</strong>: $71.000 aprox</small><br>                                        <small><strong>Expensas</strong>: $270.000 aprox</small><br>                                                                        									<div style="margin: 20px 0;">
+										<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+											<span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> Cochera</span><span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> Pileta</span><span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> SUM</span><span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> Calefacción por radiadores</span>										</div>
+									</div>
+								                                        
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6205" class="img-link">
+                                        <img src="thumbs/220261217091222_4.jpg" alt="RUPERTO PEREZ 1900 INTERNO" width="270" />
+                                        <span class="thumbnail-price">
+                                            $1.150.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6205">RUPERTO PEREZ 1900 INTERNO - Santa Fe</a></h4>
+                                    <p>Duplex Interno de 2 dormitorios con patio y cochera: Living-comedor, cocina, 2 dormitorios con placard, patio y cochera.</p>
+                                                                            <small><strong>Impuestos</strong>: $90.000 aprox</small><br>                                        <small><strong>Expensas</strong>: $107.000 aprox</small><br>                                                                        									<div style="margin: 20px 0;">
+										<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+											<span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> Cochera</span>										</div>
+									</div>
+								                                        
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6203" class="img-link">
+                                        <img src="thumbs/220261215093939_20230929_113016.jpg" alt="4 de Enero y 1era Junta" width="270" />
+                                        <span class="thumbnail-price">
+                                            $850.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6203">4 de Enero y 1era Junta - Santa Fe</a></h4>
+                                    <p>Centro- Semipiso muy luminoso de 2 dormitorios con placares, amplia cocina-estar-comedor, ba&ntilde;o, balc&oacute;n al frente y contrafrente.-</p>
+                                                                            <small><strong>Impuestos</strong>: $12.000 aprox.</small><br>                                        <small><strong>Expensas</strong>: $95.000 aprox.</small><br>                                                                                                            
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6197" class="img-link">
+                                        <img src="thumbs/220261210093304_5 (30).png" alt="FRANCIA 2500" width="270" />
+                                        <span class="thumbnail-price">
+                                            $700.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6197">FRANCIA 2500 - Santa Fe</a></h4>
+                                    <p>Departamento Interno semi-amoblado de 2 dormitorios con patio y terraza: Cocina- comedor, ba&ntilde;o, 2 dormitorios, patio, lavadero y terraza.</p>
+                                                                                                                                                                                                                                
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6196" class="img-link">
+                                        <img src="thumbs/220261209134217_1.jpg" alt="AMARRAS 3 - PUERTO DE SANTA FE" width="270" />
+                                        <span class="thumbnail-price">
+                                            $700.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6196">AMARRAS 3 - PUERTO DE SANTA FE - Santa Fe</a></h4>
+                                    <p>Amarras 3- Puerto Amarras-&nbsp; Monoambiente sectorizado con placard, ba&ntilde;o y cocina separada.</p>
+                                                                                                                    <small><strong>Expensas</strong>: $220.000 aprox</small><br>                                                                        									<div style="margin: 20px 0;">
+										<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+											<span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> Pileta</span><span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> SUM</span>										</div>
+									</div>
+								                                        
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6195" class="img-link">
+                                        <img src="thumbs/220261204140436_1.jpg" alt="25 DE MAYO 1700" width="270" />
+                                        <span class="thumbnail-price">
+                                            $600.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6195">25 DE MAYO 1700 - Santa Fe</a></h4>
+                                    <p>A metros de la Facultad de Ciencias Economicas: Departamento de 1 dormitorio, Living-comedor, cocina, lavadero y balcon cerrado.</p>
+                                                                                                                                                                                                                                
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6194" class="img-link">
+                                        <img src="thumbs/220261204113103_1.jpg" alt="TUCUMAN 2880" width="270" />
+                                        <span class="thumbnail-price">
+                                            $700.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6194">TUCUMAN 2880 - Santa Fe</a></h4>
+                                    <p>Gran vista plaza San Martin: departamento de 1 dormitorio con placard, cocina, estar comedor, ante&nbsp; ba&ntilde;o, ba&ntilde;o y balcon. El edificio cuenta con salon de usos multiples y piscina con solarium.</p>
+                                                                                                                    <small><strong>Expensas</strong>: $105.000 aprox</small><br>                                                                        									<div style="margin: 20px 0;">
+										<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+											<span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> Pileta</span><span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> SUM</span>										</div>
+									</div>
+								                                        
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6193" class="img-link">
+                                        <img src="thumbs/220261204112140_1.jpg" alt="BV. GALVEZ 1453" width="270" />
+                                        <span class="thumbnail-price">
+                                            $1.300.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6193">BV. GALVEZ 1453 - Santa Fe</a></h4>
+                                    <p>Sobre Boulevard G&aacute;lvez!! Sembrando 7 . Departamento de excelente calidad y con cochera!!! 2 dormitorios con placares, estar-comedor, cocina, 2 ba&ntilde;os (1 en suite), cochera cubierta y amplio balc&oacute;n al frente. Radiadores para calefacci&oacute;n por agua caliente en todos los ambientes, doble vidrio en ventanas, puerta de seguridad, agua caliente por energ&iacute;a solar. El edificio cuenta con 2 salones de usos m&uacute;ltiples totalmente equipados y gran piscina con amplio solarium.-</p>
+                                                                                                                    <small><strong>Expensas</strong>: $312.000 aprox</small><br>                                                                        									<div style="margin: 20px 0;">
+										<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+											<span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> Cochera</span><span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> Pileta</span><span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> SUM</span><span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> Calefacción por radiadores</span>										</div>
+									</div>
+								                                        
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6183" class="img-link">
+                                        <img src="thumbs/220261127125146_1.jpg" alt="SAN JERONIMO 1900" width="270" />
+                                        <span class="thumbnail-price">
+                                            $700.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6183">SAN JERONIMO 1900 - Santa Fe</a></h4>
+                                    <p>Barrio Centro - Sur: 2 dormitorios con placard, living-comedor, cocina, lavadero sectorizado y ba&ntilde;o.</p>
+                                                                            <small><strong>Impuestos</strong>: $20000 APROX +AGUA</small><br>                                        <small><strong>Expensas</strong>: $140.000 aprox</small><br>                                                                                                            
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6181" class="img-link">
+                                        <img src="thumbs/220261130164335_1.jpg" alt="9 DE JULIO 2049" width="270" />
+                                        <span class="thumbnail-price">
+                                            $850.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6181">9 DE JULIO 2049 - Santa Fe</a></h4>
+                                    <p>Centro: living- comedor, cocina- lavadero, 2 dormitorios con placard, ba&ntilde;o y balcon al frente.</p>
+                                                                            <small><strong>Impuestos</strong>: $65.000 aprox</small><br>                                        <small><strong>Expensas</strong>: $70.000 aprox</small><br>                                                                                                            
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6180" class="img-link">
+                                        <img src="thumbs/220261120151459_20261120_105734.jpg" alt="Uruguay 3147" width="270" />
+                                        <span class="thumbnail-price">
+                                            $700.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6180">Uruguay 3147 - Santa Fe</a></h4>
+                                    <p>Barrio Sur: Departamento impecable de 2 dormitorios con placares, estar-comedor, cocina-lavadero, ba&ntilde;o y balc&oacute;n con asador.-</p>
+                                                                            <small><strong>Impuestos</strong>: $25.000 aprox.-</small><br>                                        <small><strong>Expensas</strong>: $120.000 aprox</small><br>                                                                                                            
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6171" class="img-link">
+                                        <img src="thumbs/220261116162249_1.jpg" alt="URQUIZA 1000" width="270" />
+                                        <span class="thumbnail-price">
+                                            $800.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6171">URQUIZA 1000 - Santa Fe</a></h4>
+                                    <p>Departamento al frente en Planta&nbsp; Baja en Barrio Sur: Living- comedor, cocina separada, 2 dormitorios con placares, ba&ntilde;o, lavadero y patio</p>
+                                                                            <small><strong>Impuestos</strong>: 110000</small><br>                                        <small><strong>Expensas</strong>: $50000 aprox</small><br>                                                                                                            
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6162" class="img-link">
+                                        <img src="thumbs/220261113081936_20220105_120826 (640x480).jpg" alt="Tucumán 3492" width="270" />
+                                        <span class="thumbnail-price">
+                                            $700.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6162">Tucumán 3492 - Santa Fe</a></h4>
+                                    <p>Tucum&aacute;n esquina Avda. Freyre: semipiso de 2 dormitorios con placares, estar-comedor, cocina, ba&ntilde;o y balc&oacute;n al frente.-</p>
+                                                                            <small><strong>Impuestos</strong>: $40000 aprox</small><br>                                        <small><strong>Expensas</strong>: $60000</small><br>                                                                                                            
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6156" class="img-link">
+                                        <img src="thumbs/220261111140509_20261105_123924(0).jpg" alt="4 DE ENERO 2398" width="270" />
+                                        <span class="thumbnail-price">
+                                            $850.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6156">4 DE ENERO 2398 - Santa Fe</a></h4>
+                                    <p>Centro- a metros de Plaza San Mart&iacute;n: Semipiso al frente muy luminoso de 2 dormitorios con placares, cocina-estar-comedor, ba&ntilde;o y 2 balcones.-</p>
+                                                                            <small><strong>Impuestos</strong>: $18.000 aprox.</small><br>                                        <small><strong>Expensas</strong>: $55.000 aprox.</small><br>                                                                                                            
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6153" class="img-link">
+                                        <img src="thumbs/220261111084632_20261105_121923.jpg" alt="San Jerónimo 3433" width="270" />
+                                        <span class="thumbnail-price">
+                                            $600.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6153">San Jerónimo 3433 - Santa Fe</a></h4>
+                                    <p>A metros de Facultad de Derecho: Departamento de 1 dormitorio con placard, estar-comedor, cocina, ba&ntilde;o y balc&oacute;n.-</p>
+                                                                            <small><strong>Impuestos</strong>: $60.000 aprox.</small><br>                                        <small><strong>Expensas</strong>: $60000 aprox.</small><br>                                                                                                            
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6152" class="img-link">
+                                        <img src="thumbs/220261111083150_20230919_120117.jpg" alt="Monseñor Zazpe 2823" width="270" />
+                                        <span class="thumbnail-price">
+                                            $780.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6152">Monseñor Zazpe 2823 - Santa Fe</a></h4>
+                                    <p>Barrio Sur: Departamento interno en planta alta de 2 dormitorios con placares, amplia cocina-estar-comedor, ba&ntilde;o, toilette y patio-terraza. Sin expensas!!!</p>
+                                                                            <small><strong>Impuestos</strong>: $55.000 aprox.</small><br>                                                                                                                                                    
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6151" class="img-link">
+                                        <img src="thumbs/220261111081111_20261029_083527.jpg" alt="San Martín 2053" width="270" />
+                                        <span class="thumbnail-price">
+                                            $500.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6151">San Martín 2053 - Santa Fe</a></h4>
+                                    <p>Sobre Peatonal San Mart&iacute;n- frente a Teatro Municipal: departamento de 1 dormitorio con placard, estar-comedor, cocina y ba&ntilde;o.-</p>
+                                                                            <small><strong>Impuestos</strong>: $45.000 aprox.</small><br>                                        <small><strong>Expensas</strong>: $85.000 aprox.</small><br>                                                                                                            
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6148" class="img-link">
+                                        <img src="thumbs/220261106111839_20241031_130957.jpg" alt="Cruz Roja Argentina 1862" width="270" />
+                                        <span class="thumbnail-price">
+                                            $650.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6148">Cruz Roja Argentina 1862 - Santa Fe</a></h4>
+                                    <p>Centro- Sur: Departamento a metros de Facultad de Ciencias Econ&oacute;micas y Peatonal San Mart&iacute;n: 1 dormitorio con placard, estar-comedor-cocina, ba&ntilde;o y balc&oacute;n-lavadero.&nbsp;</p>
+                                                                            <small><strong>Impuestos</strong>: $40.000 aprox.-</small><br>                                        <small><strong>Expensas</strong>: $65.000 aprox.-</small><br>                                                                                                            
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6136" class="img-link">
+                                        <img src="thumbs/220261030123821_20261027_131537.jpg" alt="Urquiza 2346" width="270" />
+                                        <span class="thumbnail-price">
+                                            $800.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6136">Urquiza 2346 - Santa Fe</a></h4>
+                                    <p>Departamento al frente de 2 dormitorios con placares, 2 ba&ntilde;os, estar-comedor, cocina-lavadero y balc&oacute;n.-&nbsp;</p>
+                                                                            <small><strong>Impuestos</strong>: $70.000 aprox.-</small><br>                                        <small><strong>Expensas</strong>: $85.000 aprox.</small><br>                                                                                                            
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6130" class="img-link">
+                                        <img src="thumbs/220261028133049_1 (27).png" alt="TUCUMAN 3492" width="270" />
+                                        <span class="thumbnail-price">
+                                            $700.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6130">TUCUMAN 3492 - Santa Fe</a></h4>
+                                    <p>Semipiso al frente de 2 dormitorios con placares, estar-comedor, cocina, ba&ntilde;o y balc&oacute;n al frente. Bajas expensas.-</p>
+                                                                            <small><strong>Impuestos</strong>: $40000</small><br>                                        <small><strong>Expensas</strong>: $60000</small><br>                                                                                                            
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6128" class="img-link">
+                                        <img src="thumbs/220261027110929_1.jpg" alt="SAN MARTIN 1655" width="270" />
+                                        <span class="thumbnail-price">
+                                            $600.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6128">SAN MARTIN 1655 - Santa Fe</a></h4>
+                                    <p>Departamento en zona Sur de 2 dormitorios con cochera: Living- comedor, cocina, 2 ba&ntilde;os, lavadero, 2 dormitorios con placard, balcon al frente. Posibilidad de cochera.</p>
+                                                                            <small><strong>Impuestos</strong>: $40000</small><br>                                        <small><strong>Expensas</strong>: $190.000 aprox</small><br>                                                                                                            
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6114" class="img-link">
+                                        <img src="thumbs/220261015153755_20240515_132752.jpg" alt="Suipacha 3075" width="270" />
+                                        <span class="thumbnail-price">
+                                            $1.100.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6114">Suipacha 3075 - Santa Fe</a></h4>
+                                    <p>Constituyentes- a metros de Colegio Calvario: Impecable departamento de 2 dormitorios con placares, estar-comedor, cocina, ba&ntilde;o, toilette, balc&oacute;n al frente y cochera cubierta.-&nbsp;</p>
+                                                                            <small><strong>Impuestos</strong>: A confirmar</small><br>                                        <small><strong>Expensas</strong>: $205.000 aprox.-</small><br>                                                                                                            
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6109" class="img-link">
+                                        <img src="thumbs/220261009115153_1 (9).png" alt="MONSEÑOR ZAZPE 2645" width="270" />
+                                        <span class="thumbnail-price">
+                                            $750.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6109">MONSEÑOR ZAZPE 2645 - Santa Fe</a></h4>
+                                    <p>Torre Monse&ntilde;or Zazpe:&nbsp; Inmejorable ubicaci&oacute;n, a media cuadra de calle San Mart&iacute;n y a 1 cuadra  de Plaza 25 de Mayo y Casa de Gobierno.&nbsp;Departamento a estrenar de 1 dormitorio con  terminaciones premium. living comedor, cocina, 1 dormitorio con placard,  ba&ntilde;o, amplio balc&oacute;n y luminaria completa. El edificio cuenta con SUM y  pileta en terraza, puerta de seguridad en el ingreso a la unidad, doble  vidrio en ventanas, calefaccion por agua caliente con caldera  individual y grupo electr&oacute;geno.</p>
+                                                                                                                    <small><strong>Expensas</strong>: $190000 aprox</small><br>                                                                        									<div style="margin: 20px 0;">
+										<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+											<span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> Pileta</span><span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> SUM</span><span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> Calefacción por radiadores</span>										</div>
+									</div>
+								                                        
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6105" class="img-link">
+                                        <img src="thumbs/220261008113646_1 (5).png" alt="9 DE JULIO 4900" width="270" />
+                                        <span class="thumbnail-price">
+                                            $850.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6105">9 DE JULIO 4900 - Santa Fe</a></h4>
+                                    <p>Departamento de 2 dormitorios con cochera.&nbsp;Departamento de&nbsp;2 dormitorios c/placares, amplia cocina-estar-comedor, ba&ntilde;o,  lavadero y cochera.-</p>
+                                                                            <small><strong>Impuestos</strong>: incluidos en expensas</small><br>                                        <small><strong>Expensas</strong>: $88000 aprox</small><br>                                                                                                            
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6104" class="img-link">
+                                        <img src="thumbs/220261008105818_1 (4).png" alt="OBISPO GELABERT 2800" width="270" />
+                                        <span class="thumbnail-price">
+                                            $700.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6104">OBISPO GELABERT 2800 - Santa Fe</a></h4>
+                                    <p>Zona Constituyentes: Cocina- estar-comedor,ba&ntilde;o, 1 dormitorio con placard y balcon.</p>
+                                                                                                                    <small><strong>Expensas</strong>: $87.000 aprox</small><br>                                                                                                            
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6103" class="img-link">
+                                        <img src="thumbs/220261105102210_1 (2) (1).png" alt="TUCUMAN 2800" width="270" />
+                                        <span class="thumbnail-price">
+                                            $1.100.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6103">TUCUMAN 2800 - Santa Fe</a></h4>
+                                    <p>Sembrando 4. Excelente departamento Frente a plaza San Mart&igrave;n: 2 dormitorios con cochera, estar-comedor, cocina, 2 ba&ntilde;os (1 en suite), balc&ograve;n al frente con vista a la plaza y cochera. La unidad cuenta con puerta de seguridad, calefacci&ograve;n por radiadores por caldera individual, agua caliente por energ&iacute;a solar y doble vidrio en ventanas.. Adem&aacute;s el edificio cuenta con piscina en terraza y sal&ograve;n de usos m&ugrave;ltiples totalmente equipado.</p>
+                                                                            <small><strong>Impuestos</strong>: $40.000 aprox</small><br>                                        <small><strong>Expensas</strong>: $205.000 aprox</small><br>                                                                        									<div style="margin: 20px 0;">
+										<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+											<span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> Cochera</span><span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> Pileta</span><span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> SUM</span><span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> Calefacción por radiadores</span>										</div>
+									</div>
+								                                        
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6096" class="img-link">
+                                        <img src="thumbs/220261006121904_20231003_105134.jpg" alt="Pasaje Bustamante 2215" width="270" />
+                                        <span class="thumbnail-price">
+                                            $500.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6096">Pasaje Bustamante 2215 - Santa Fe</a></h4>
+                                    <p>Microcentro- sobre Plaza del Soldado Argentino: monoambiente amplio al frente con ba&ntilde;o y balc&oacute;n con gran vista.-</p>
+                                                                            <small><strong>Impuestos</strong>: $35.000 aprox.-</small><br>                                        <small><strong>Expensas</strong>: $55.000 aprox.</small><br>                                                                                                            
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6094" class="img-link">
+                                        <img src="thumbs/220261006090820_1.jpg" alt="4 DE ENERO 2094" width="270" />
+                                        <span class="thumbnail-price">
+                                            $700.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6094">4 DE ENERO 2094 - Santa Fe</a></h4>
+                                    <p>Departamento C&eacute;ntrico: Living, cocina lavadero, 2 ba&ntilde;os, 2 dormitorios con placares</p>
+                                                                            <small><strong>Impuestos</strong>: $55.000 aprox</small><br>                                                                                                                                                    
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6083" class="img-link">
+                                        <img src="thumbs/220261001105034_1.png" alt="San Jeronimo 1770" width="270" />
+                                        <span class="thumbnail-price">
+                                            $650.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6083">San Jeronimo 1770 - Santa Fe</a></h4>
+                                    <p>&nbsp;Departamento de 1 domitorio muy amplio, cocina separada, ba&ntilde;o, patio y balc&oacute;n al contrafrente.&nbsp;</p>
+                                                                            <small><strong>Impuestos</strong>: $45.000 aprox</small><br>                                        <small><strong>Expensas</strong>: $85.000</small><br>                                                                                                            
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6079" class="img-link">
+                                        <img src="thumbs/220260924153243_a349e38c-3124-4474-bd8c-9bfb1f5df08c.jfif" alt="Puerto de Santa Fe" width="270" />
+                                        <span class="thumbnail-price">
+                                            $1.300.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6079">Puerto de Santa Fe - Santa Fe</a></h4>
+                                    <p>Garden Inn Residences- Puerto de Santa Fe: Impecable departamento al frente de 2 dormitorios con placares, estar-comedor, cocina, 2 ba&ntilde;os (1 en suite). Amplio balc&oacute;n con vista al r&iacute;o!!!. El edificio cuenta con 2 salones de usos m&uacute;ltiples con asadores, totalmente equipados y 2 piscinas con solarium. Seguridad las 24 horas.-</p>
+                                                                            <small><strong>Impuestos</strong>: No tiene</small><br>                                        <small><strong>Expensas</strong>: $400.000 aprox.-</small><br>                                                                        									<div style="margin: 20px 0;">
+										<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+											<span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> Pileta</span><span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> SUM</span>										</div>
+									</div>
+								                                        
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6070" class="img-link">
+                                        <img src="thumbs/220260915145606_1.jpg" alt="9 DE JULIO 2300" width="270" />
+                                        <span class="thumbnail-price">
+                                            $1.000.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6070">9 DE JULIO 2300 - Santa Fe</a></h4>
+                                    <p>Impecable departamento de 3 dormitorios: Hall de ingreso, gran living- comedor, cocina-comedor- lavadero, 3 dormitorios con placard, 2 ba&ntilde;os y balcon al contrafrente.</p>
+                                                                            <small><strong>Impuestos</strong>: $145000 aprox</small><br>                                        <small><strong>Expensas</strong>: $120000 aprox</small><br>                                                                                                            
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6068" class="img-link">
+                                        <img src="thumbs/220260915133947_1.jpg" alt="Bv. Galvez 1453" width="270" />
+                                        <span class="thumbnail-price">
+                                            $850.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6068">Bv. Galvez 1453 - Santa Fe</a></h4>
+                                    <p>Torre Sembrando 7. Excelente departamento de 1 dormitorio sobre Bv. G&aacute;lvez!! Living comedor, cocina 1 dormitorio con placard, ba&ntilde;o, cocina- comedor, balcon. El edificio cuenta con SUM totalmente equipado con asador y piscina con solarium. Adem&aacute;s el departamento cuenta con puerta de seguridad, calefacci&oacute;n por agua caliente, doble vidrio en ventanas, agua caliente por energ&iacute;a solar.</p>
+                                                                            <small><strong>Impuestos</strong>: $40.000 aprox</small><br>                                        <small><strong>Expensas</strong>: $140.000 aprox</small><br>                                                                        									<div style="margin: 20px 0;">
+										<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+											<span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> Pileta</span><span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> SUM</span><span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> Calefacción por radiadores</span>										</div>
+									</div>
+								                                        
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6064" class="img-link">
+                                        <img src="thumbs/220260911132742_62964947-84b9-45bf-a887-1d09e3389408.jpg" alt="Urquiza 2598" width="270" />
+                                        <span class="thumbnail-price">
+                                            $650.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6064">Urquiza 2598 - Santa Fe</a></h4>
+                                    <p>Centro: Departamento muy luminoso semiamoblado de 1 dormitorio con placard, cocina-estar-comedor, ba&ntilde;o, balc&oacute;n al frente y cochera cubierta.-</p>
+                                                                            <small><strong>Impuestos</strong>: $35.000 aprox.-</small><br>                                        <small><strong>Expensas</strong>: $100.000 aprox.</small><br>                                                                        									<div style="margin: 20px 0;">
+										<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+											<span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> Cochera</span>										</div>
+									</div>
+								                                        
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6058" class="img-link">
+                                        <img src="thumbs/220260909103909_1.jpg" alt="1º DE MAYO 2700" width="270" />
+                                        <span class="thumbnail-price">
+                                            $900.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6058">1º DE MAYO 2700 - Santa Fe</a></h4>
+                                    <p>Barrio Centro: Living- comedor, cocina, ba&ntilde;o, 2 dormitorios con placares, balcon amplio en primer piso y cochera.</p>
+                                                                            <small><strong>Impuestos</strong>: $70000 aprox</small><br>                                        <small><strong>Expensas</strong>: $140000 aprox</small><br>                                                                        									<div style="margin: 20px 0;">
+										<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+											<span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> Cochera</span>										</div>
+									</div>
+								                                        
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6055" class="img-link">
+                                        <img src="thumbs/220260908155025_DSC01038 (640x480).jpg" alt="MENDOZA 2800" width="270" />
+                                        <span class="thumbnail-price">
+                                            $450.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6055">MENDOZA 2800 - Santa Fe</a></h4>
+                                    <p>Monoambiente con cocina, ba&ntilde;o y balcon. Equipado con aire split, cocina y calefactor.&nbsp;</p>
+                                                                            <small><strong>Impuestos</strong>: $20000 aprox</small><br>                                        <small><strong>Expensas</strong>: $50000 aprox</small><br>                                                                                                            
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6054" class="img-link">
+                                        <img src="thumbs/220260908143057_1.jpg" alt="ALVEAR 3228" width="270" />
+                                        <span class="thumbnail-price">
+                                            $750.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6054">ALVEAR 3228 - Santa Fe</a></h4>
+                                    <p>Candioti Sur: Departamento de 1 dormitorio con cochera: Departamento de 1 dormitorio con placard, Cocina- comedor- living, ba&ntilde;o y cochera.</p>
+                                                                            <small><strong>Impuestos</strong>: $50.000 aprox</small><br>                                        <small><strong>Expensas</strong>: $80.000 aprox</small><br>                                                                        									<div style="margin: 20px 0;">
+										<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+											<span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> Cochera</span>										</div>
+									</div>
+								                                        
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6053" class="img-link">
+                                        <img src="thumbs/220260908114820_20240305_122322.jpg" alt="4 DE ENERO 2600" width="270" />
+                                        <span class="thumbnail-price">
+                                            $700.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6053">4 DE ENERO 2600 - Santa Fe</a></h4>
+                                    <p>Departamento de 2 dormitorios: Living- comedor, cocina, lavadero, 2 dormitorios con placard y balcon.</p>
+                                                                            <small><strong>Impuestos</strong>: $40.000 aprox</small><br>                                        <small><strong>Expensas</strong>: $85.000 aprox</small><br>                                                                                                            
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6047" class="img-link">
+                                        <img src="thumbs/220260907091200_1.jpg" alt="BV GALVEZ 1453" width="270" />
+                                        <span class="thumbnail-price">
+                                            $930.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6047">BV GALVEZ 1453 - Santa Fe</a></h4>
+                                    <p>Sobre Bv. Galvez: Excelente departamento de 1 dormitorio con placard, ba&ntilde;o, cocina- comedor, balcon y cochera.&nbsp;El  edificio cuenta con SUM totalmente equipado con asador y piscina con  solarium.&nbsp;</p>
+                                                                            <small><strong>Impuestos</strong>: $30.000 aprox</small><br>                                        <small><strong>Expensas</strong>: $190.000 aprox</small><br>                                                                        									<div style="margin: 20px 0;">
+										<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+											<span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> SUM</span><span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> Pileta</span><span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> Calefacción por radiadores</span>										</div>
+									</div>
+								                                        
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6044" class="img-link">
+                                        <img src="thumbs/220260904152133_1.jpg" alt="OBISPO GELABERT 3241" width="270" />
+                                        <span class="thumbnail-price">
+                                            $650.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6044">OBISPO GELABERT 3241 - Santa Fe</a></h4>
+                                    <p>Zona Constituyentes: Departamento de 1 dormitorio con cochera. Living- comedor, cocina, lavadero, 1 dormitorio con placard, balcon y cochera descubierta</p>
+                                                                                                                    <small><strong>Expensas</strong>: $120000 aprox</small><br>                                                                        									<div style="margin: 20px 0;">
+										<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+											<span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> Cochera</span>										</div>
+									</div>
+								                                        
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6042" class="img-link">
+                                        <img src="thumbs/220260904095344_1 (Copy).png" alt="SAN JERONIMO 1771" width="270" />
+                                        <span class="thumbnail-price">
+                                            $750.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6042">SAN JERONIMO 1771 - Santa Fe</a></h4>
+                                    <p>Sembrando IX: Cocina- Comedor, ba&ntilde;o, 1 dormitorio con placard, balcon al contrafrente, cochera y baulera.El edificio cuenta con puerta de seguridad en el ingreso a cada unidad, doble vidrios en ventanas, calefaccion por agua caliente por radiadores , SUM y pileta!!!!</p>
+                                                                            <small><strong>Impuestos</strong>: $30000 aprox</small><br>                                        <small><strong>Expensas</strong>: $200000 aprox</small><br>                                                                        									<div style="margin: 20px 0;">
+										<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+											<span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> Cochera</span><span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> Pileta</span><span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> SUM</span><span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> Calefacción por radiadores</span>										</div>
+									</div>
+								                                        
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6034" class="img-link">
+                                        <img src="thumbs/220260901135606_1.jpg" alt="San Martin 1655" width="270" />
+                                        <span class="thumbnail-price">
+                                            $550.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6034">San Martin 1655 - Santa Fe</a></h4>
+                                    <p>Cocina- comedor, ba&ntilde;o, dormitorio y patio. Todo en planta baja.</p>
+                                                                                                                    <small><strong>Expensas</strong>: $190.000 aprox</small><br>                                                                                                            
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6031" class="img-link">
+                                        <img src="thumbs/220260901110748_1.jpg" alt="25 DE MAYO 1698" width="270" />
+                                        <span class="thumbnail-price">
+                                            $700.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6031">25 DE MAYO 1698 - Santa Fe</a></h4>
+                                    <p>Barrio Centro- Sur: Departamento de 2 dormitorios con placard, ba&ntilde;o, living- comedor amplio, cocina- lavadero y balcon.</p>
+                                                                            <small><strong>Impuestos</strong>: $60.000 aprox</small><br>                                        <small><strong>Expensas</strong>: $75.000 aprox</small><br>                                                                                                            
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_6003" class="img-link">
+                                        <img src="thumbs/220260806094117_20241029_121215.jpg" alt="Amarras III- Puerto Santa Fe" width="270" />
+                                        <span class="thumbnail-price">
+                                            $750.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_6003">Amarras III- Puerto Santa Fe - Santa Fe</a></h4>
+                                    <p>Amarras III- Puerto de Santa Fe: 1 dormitorio con placard, cocina, estar-comedor y ba&ntilde;o. El edificio cuenta con seguridad las 24 hs. Sal&oacute;n de usos m&uacute;ltiples totalmente equipado con asador y piscina con solarium y gra vista al r&iacute;o!!!</p>
+                                                                            <small><strong>Impuestos</strong>: A confirmar</small><br>                                        <small><strong>Expensas</strong>: $220.000 aprox.</small><br>                                                                        									<div style="margin: 20px 0;">
+										<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+											<span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> Pileta</span><span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> SUM</span>										</div>
+									</div>
+								                                        
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_5999" class="img-link">
+                                        <img src="thumbs/220260805150542_20240626_122650.jpg" alt="9 de Julio 2049" width="270" />
+                                        <span class="thumbnail-price">
+                                            $980.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_5999">9 de Julio 2049 - Santa Fe</a></h4>
+                                    <p>Zona Centro: Departamento de 2 dormitorios (1 con placard), estar-comedor, cocina, ba&ntilde;o y balc&oacute;n.-</p>
+                                                                            <small><strong>Impuestos</strong>: $60.000 aprox.</small><br>                                        <small><strong>Expensas</strong>: $65.000 aprox.-</small><br>                                                                                                            
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_5997" class="img-link">
+                                        <img src="thumbs/220260805123720_fachada1 (1024x683).jpg" alt="Bv. Gàlvez 1453" width="270" />
+                                        <span class="thumbnail-price">
+                                            $850.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_5997">Bv. Gàlvez 1453 - Santa Fe</a></h4>
+                                    <p>Torre Sembrando 7. Excelente departamento de 1 dormitorio sobre Bv. G&aacute;lvez!! Living comedor, cocina 1 dormitorio con placard, ba&ntilde;o, cocina- comedor, balcon. El edificio cuenta con SUM totalmente equipado con asador y piscina con solarium. Adem&aacute;s el departamento cuenta con puerta de seguridad, calefacci&oacute;n por agua caliente, doble vidrio en ventanas, agua caliente por energ&iacute;a solar.</p>
+                                                                            <small><strong>Impuestos</strong>: $15.000 aprox.</small><br>                                        <small><strong>Expensas</strong>: $120.000 aprox</small><br>                                                                        									<div style="margin: 20px 0;">
+										<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+											<span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> Pileta</span><span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> SUM</span><span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> Calefacción por radiadores</span>										</div>
+									</div>
+								                                        
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_5995" class="img-link">
+                                        <img src="thumbs/220261009094450_1 (7).png" alt="FRANCIA 1200" width="270" />
+                                        <span class="thumbnail-price">
+                                            $580.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_5995">FRANCIA 1200 - Santa Fe</a></h4>
+                                    <p>Barrio Sur: Departamento de 1 dormitorio: Cocina- Comedor, ba&ntilde;o, 1 dormitorio con placard y balcon al frente.</p>
+                                                                                                                    <small><strong>Expensas</strong>: $90.000 aprox</small><br>                                                                                                            
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_5981" class="img-link">
+                                        <img src="thumbs/220260720124506_20260717_124730.jpg" alt="Saavedra 2345" width="270" />
+                                        <span class="thumbnail-price">
+                                            $700.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_5981">Saavedra 2345 - Santa Fe</a></h4>
+                                    <p>Casa en planta alta de 2 dormitorios, estar-comedor, cocina, ba&ntilde;o y balc&oacute;n al frente.-</p>
+                                                                            <small><strong>Impuestos</strong>: $65000 aprox</small><br>                                        <small><strong>Expensas</strong>: No tiene</small><br>                                                                                                            
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_5978" class="img-link">
+                                        <img src="thumbs/220260716154238_DSC00412cortada (602x1024).jpg" alt="Bv. Gàlvez 1453" width="270" />
+                                        <span class="thumbnail-price">
+                                            $850.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_5978">Bv. Gàlvez 1453 - Santa Fe</a></h4>
+                                    <p>Sobre Boulevard- Gran vista!!! Departamento de 1 dormitorio con placard, cocina-estar-comedor, ba&ntilde;o y amplio balc&oacute;n. El edificio cuenta con 2 salones de usos m&uacute;ltiples con asadores, totalmente equipados y gran piscina con solarium.-&nbsp;</p>
+                                                                            <small><strong>Impuestos</strong>: $15.000 aprox.</small><br>                                        <small><strong>Expensas</strong>: $110.000 aprox.</small><br>                                                                        									<div style="margin: 20px 0;">
+										<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+											<span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> Pileta</span><span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> SUM</span><span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> Calefacción por radiadores</span>										</div>
+									</div>
+								                                        
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_5976" class="img-link">
+                                        <img src="thumbs/220260715093933_1.jpg" alt="SAN JERONIMO 1700" width="270" />
+                                        <span class="thumbnail-price">
+                                            $700.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_5976">SAN JERONIMO 1700 - Santa Fe</a></h4>
+                                    <p>Torre Sembrando 9. Excelente departamento de 1 dormitorio con placard,  estar-comedor-cocina, ba&ntilde;o y balcon. Adem&aacute;s el departamento cuenta con  puerta de seguridad en el  ingreso a cada unidad, doble vidrios en  ventanas, calefaccion por agua  caliente por radiadores&nbsp; con  caldera individual. El edificio cuenta con 2 salones de usos m&uacute;ltiples  con asadores y totalmente equipados. Gran pileta con amplio solarium.-</p>
+                                                                                                                    <small><strong>Expensas</strong>: $175.000 aprox</small><br>                                                                        									<div style="margin: 20px 0;">
+										<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+											<span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> Pileta</span><span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> SUM</span><span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> Calefacción por radiadores</span>										</div>
+									</div>
+								                                        
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_5966" class="img-link">
+                                        <img src="thumbs/220260701151650_1.jfif" alt="MONSEÑOR ZAZPE 2500" width="270" />
+                                        <span class="thumbnail-price">
+                                            $750.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_5966">MONSEÑOR ZAZPE 2500 - Santa Fe</a></h4>
+                                    <p>Departamento de 2 dormitorios al frente con cochera: Living - comedor, cocina separada, 2 dormitorios con placard, ba&ntilde;o, balc&oacute;n al frente con vista al norte y cochera.</p>
+                                                                            <small><strong>Impuestos</strong>: $105.000 aprox</small><br>                                        <small><strong>Expensas</strong>: $220.000 aprox</small><br>                                                                        									<div style="margin: 20px 0;">
+										<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+											<span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> Cochera</span>										</div>
+									</div>
+								                                        
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_5962" class="img-link">
+                                        <img src="thumbs/220260630093958_1.jpg" alt="JUAN DE GARAY 3300" width="270" />
+                                        <span class="thumbnail-price">
+                                            $780.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_5962">JUAN DE GARAY 3300 - Santa Fe</a></h4>
+                                    <p>Departamento de 2 dormitorios con placares, ba&ntilde;o, cocina- lavadero, living-comedor, balcon con asador, cochera y baulera muy amplia!</p>
+                                                                            <small><strong>Impuestos</strong>: $80.000 aprox</small><br>                                        <small><strong>Expensas</strong>: $220.000 aprox</small><br>                                                                        									<div style="margin: 20px 0;">
+										<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+											<span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> Cochera</span>										</div>
+									</div>
+								                                        
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_5935" class="img-link">
+                                        <img src="thumbs/220260605122616_1.jpg" alt="1º DE MAYO 2300" width="270" />
+                                        <span class="thumbnail-price">
+                                            $850.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_5935">1º DE MAYO 2300 - Santa Fe</a></h4>
+                                    <p>A metros de plaza San Martin: 2 dormitorios con placares, living- comedor, cocina- lavadero, 2 ba&ntilde;os, balcon y cochera.</p>
+                                                                            <small><strong>Impuestos</strong>: $105000 aprox</small><br>                                        <small><strong>Expensas</strong>: $150000 aprox.</small><br>                                                                                                            
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_5920" class="img-link">
+                                        <img src="thumbs/220260601110446_1.jpg" alt="1º DE MAYO 3000" width="270" />
+                                        <span class="thumbnail-price">
+                                            $650.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_5920">1º DE MAYO 3000 - Santa Fe</a></h4>
+                                    <p>Zona Centro- Constituyentes: Departamento al frente con detalles de  calidad. Cocina- comedor, ba&ntilde;o, 1 dormitorio con placard,balcon al  frente y cochera. Calefacci&oacute;n por radiadores con caldera individual, doble vidrio  en ventanas, puerta de seguridad en el ingreso al departamento.</p>
+                                                                            <small><strong>Impuestos</strong>: $30000 aprox</small><br>                                        <small><strong>Expensas</strong>: $150.000 aprox</small><br>                                                                                                            
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_5912" class="img-link">
+                                        <img src="thumbs/220260527073003_1.jpg" alt="SAN JERONIMO 1771" width="270" />
+                                        <span class="thumbnail-price">
+                                            $700.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_5912">SAN JERONIMO 1771 - Santa Fe</a></h4>
+                                    <p>Torre Sembrando 9. Excelente departamento de 1 dormitorio con placard, estar-comedor-cocina, ba&ntilde;o y balcon. Adem&aacute;s el departamento cuenta con puerta de seguridad en el  ingreso a cada unidad, doble vidrios en ventanas, calefaccion por agua  caliente por radiadores con caldera individual. El edificio cuenta con 2 salones de usos m&uacute;ltiples con asadores y totalmente equipados. Gran pileta con amplio solarium.-</p>
+                                                                            <small><strong>Impuestos</strong>: $15.000 aprox.</small><br>                                        <small><strong>Expensas</strong>: $170.000 aprox</small><br>                                                                        									<div style="margin: 20px 0;">
+										<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+											<span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> Pileta</span><span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> SUM</span><span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> Calefacción por radiadores</span>										</div>
+									</div>
+								                                        
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_5854" class="img-link">
+                                        <img src="thumbs/220260409154757_20260409_124642.jpg" alt="AMARRAS CENTER-TORRE 3" width="270" />
+                                        <span class="thumbnail-price">
+                                            $820.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_5854">AMARRAS CENTER-TORRE 3 - Santa Fe</a></h4>
+                                    <p>ESPECTACULARES VISTAS AL R&Iacute;O !!! Departamento a estrenar: 1 dormitorio con vestidor, cocina-estar-comedor muy luminosa, ba&ntilde;o y balc&oacute;n. El edificio cuenta con piscina con amplio solarium y varios salones de usos m&uacute;ltiples con asadores y completamente equipados.-</p>
+                                                                            <small><strong>Impuestos</strong>: No tiene</small><br>                                        <small><strong>Expensas</strong>: $280.000 aprox.</small><br>                                                                        									<div style="margin: 20px 0;">
+										<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+											<span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> SUM</span><span style="background-color: #f8f8f8; border: 1px solid #e0e0e0; padding: 6px 14px; border-radius: 20px; font-size: 13px; color: #555;"><span style="color: #950101; font-weight: bold; margin-right: 4px;">&check;</span> Pileta</span>										</div>
+									</div>
+								                                        
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_5814" class="img-link">
+                                        <img src="thumbs/220260317152258_20260316_120322.jpg" alt="1° de Mayo 1633" width="270" />
+                                        <span class="thumbnail-price">
+                                            $550.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_5814">1° de Mayo 1633 - Santa Fe</a></h4>
+                                    <p>Barrio Sur- Zona Legislatura: 1 dormitorio con placard, amplio estar-comedor, cocina, ba&ntilde;o y balc&oacute;n.-&nbsp;</p>
+                                                                            <small><strong>Impuestos</strong>: A confirmar</small><br>                                        <small><strong>Expensas</strong>: $90.000 aprox.-</small><br>                                                                                                            
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_5592" class="img-link">
+                                        <img src="thumbs/220250808124806_20240814_135531.jpg" alt="General Lòpez 3681" width="270" />
+                                        <span class="thumbnail-price">
+                                            $550.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_5592">General Lòpez 3681 - Santa Fe</a></h4>
+                                    <p>Zona Sur: 2 dormitorios, estar-comedor, cocina-lavadero y ba&ntilde;o.-&nbsp;</p>
+                                                                            <small><strong>Impuestos</strong>: $28.000 aprox.</small><br>                                        <small><strong>Expensas</strong>: $75.000 aprox.</small><br>                                                                                                            
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="col-xs-12 col-sm-12">
+                            <div class="media thumbnail media-mod-2">
+                                <div class="media-left">
+                                    <a href="inmueble_4797" class="img-link">
+                                        <img src="thumbs/220230922164806_20230922_152120 (Copy).jpg" alt="Hipolito Irigoyen 2916" width="270" />
+                                        <span class="thumbnail-price">
+                                            $800.000                                        </span>
+                                    </a>
+                                </div>
+                                <div class="media-body caption">
+                                    <h4><a href="inmueble_4797">Hipolito Irigoyen 2916 - Santa Fe</a></h4>
+                                    <p>Centro - Zona Constituyentes: Impecable departamento de 1 dormitorio con placard, amplia cocina-comedor, ba&ntilde;o, balc&oacute;n y cochera. El edificio cuenta con Sal&oacute;n de Usos M&uacute;ltiples con asador y Piscina con amplio jard&iacute;n-solarium.</p>
+                                                                                                                    <small><strong>Expensas</strong>: $180.000 aprox.-</small><br>                                                                                                            
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Paginación -->
+                        <div class="col-xs-12 text-center text-sm-left">
+                            <ul class="pagination" style="display: none;">
+                                                                    <li class="active">
+                                        <a href="inmuebles_list_Alquiler_Departamentos_seleccione_0_seleccione_0">
+                                            1                                        </a>
+                                    </li>
+                                                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-xs-12 col-lg-4 offset-4">
+                    <div class="wraper"></div>
+                    
+                    <div class="sidebar-module d-flex align-items-center flex-wrap text-center" style="gap:8px;">
+                        <h4 class="mb-0 me-2" style="display:none;">Ordenar por:</h4>
+
+                        <div class="btn-group flex-nowrap" role="group" aria-label="Ordenar por" style="gap:6px; overflow-x:auto;">
+                            <button type="button" class="btn btn-outline-primary btn-sm ordenar active" data-order="inmueble_asc" title="Ordenar A-Z">
+                            <i class="bi bi-sort-alpha-down"></i> A-Z
+                            </button>
+                            <button type="button" class="btn btn-outline-primary btn-sm ordenar" data-order="inmueble_desc" title="Ordenar Z-A">
+                            <i class="bi bi-sort-alpha-up"></i> Z-A
+                            </button>
+                        </div>
+                        <br>
+                        <div class="btn-group flex-nowrap" role="group" aria-label="Ordenar por" style="gap:6px; overflow-x:auto;">
+                            <button type="button" class="btn btn-outline-primary btn-sm ordenar" data-order="precio_asc" title="Precio menor a mayor">
+                            <i class="bi bi-sort-numeric-down"></i> Precio <i class="bi bi-caret-up-fill"></i>
+                            </button>
+                            <button type="button" class="btn btn-outline-primary btn-sm ordenar" data-order="precio_desc" title="Precio mayor a menor">
+                            <i class="bi bi-sort-numeric-up"></i> Precio <i class="bi bi-caret-down-fill"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                                    <div class="row flow-offset-6 sidebar text-sm-center text-md-left">
+                  <div class="col-xs-12 col-sm-4 col-md-12">
+                    <dl class="contact-info">
+                      <dt><span class="h4">Tel&eacute;fono</span></dt>
+                      <dd><a href="callto:#">0342 4594008 - Santa Fe</a><br><a href="callto:#">0341 4405602 - Rosario</a></dd>
+                    </dl>
+                  </div>
+									
+                  <div class="col-xs-12 col-sm-4 col-md-12">
+                  <dl class="contact-info">
+                      <dt><span class="h4">WhatsApp</span></dt>
+                      <dd><a target="_blank" href="https://api.whatsapp.com/send?phone=543425086149&text=Consulta%3A%20"><img style=" width:40px" src="img/icon_whatsapp.png" /> +54 342 5086149 <small>(Alquileres)</small></a></dd>
+                      <dd><a target="_blank" href="https://api.whatsapp.com/send?phone=543426144789&text=Consulta%3A%20"><img style=" width:40px" src="img/icon_whatsapp.png" /> +54 342 6144789 <small>(Ventas)</small></a></a></dd>
+                    </dl>
+                  </div>
+                  
+                  <div class="col-xs-12 col-sm-4 col-md-12">
+                  <dl class="contact-info">
+                      <a href="#modal-vender-propiedad" data-toggle="modal" data-target="#modal-vender-propiedad"><img src="img/img_vender_propiedad.jpg" alt="¿Desea vender su propiedad?"></a>
+                    </dl>
+                  </div>
+
+                  <div class="modal fade" id="modal-vender-propiedad" tabindex="-1" role="dialog" aria-labelledby="modal-vender-propiedad-titulo" aria-hidden="true">
+                    <div class="modal-dialog" role="document">
+                      <div class="modal-content">
+                        <div class="modal-header">
+                          <button type="button" class="close" data-dismiss="modal" aria-label="Cerrar"><span aria-hidden="true">&times;</span></button>
+                          <h4 class="modal-title" id="modal-vender-propiedad-titulo">&iquest;DESEA VENDER SU PROPIEDAD?</h4>
+                        </div>
+                        <div class="modal-body">
+                          <p>Toda exitosa operaci&oacute;n inmobiliaria comienza con una tasaci&oacute;n seria y responsable de la propiedad, es decir, encontrar el valor real y actual que tiene en el mercado. De ah&iacute; es que le ofrecemos que nuestro equipo visite su inmueble para darle un asesoramiento integral; &iquest;qu&eacute; queremos decir con esto? Darle al cliente una opini&oacute;n profesional honesta sobre sus posibilidades y conveniencias o no, de realizar la transacci&oacute;n inmobiliaria.</p>
+                          <p>Si en su caso usted desea vender su propiedad para comprar otra, nosotros le posibilitamos hacer simult&aacute;neamente las dos operaciones y as&iacute; realizar una transacci&oacute;n segura, es decir, cuando le conseguimos un comprador para su inmueble inmediatamente buscamos la propiedad que usted necesita y una vez encontrada reci&eacute;n ah&iacute; organizamos las dos operaciones, para que tanto la venta de su propiedad como la compra de la nueva se realicen simult&aacute;neamente para su total seguridad.</p>
+                          <p>En conclusi&oacute;n, con nuestro equipo de experimentados vendedores y profesionales ponemos a su disposici&oacute;n nuestras herramientas en funci&oacute;n de que usted tenga la mejor experiencia inmobiliaria para poder recomendarnos y obviamente volver a trabajar con nosotros a lo largo de su vida.</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+									
+                  <div class="col-xs-12 col-sm-4 col-md-12">
+                    <dl class="contact-info">
+                      <dt><span class="h4">E-mail</span></dt>
+                      <dd>
+                        <a class="text-primary">alquileres@bottai.com.ar</a><br>
+                        <a class="text-primary">ventas@bottai.com.ar</a>
+                        <a class="text-primary">reparaciones@bottai.com.ar</a>
+                        <a class="text-primary">renovaciones@bottai.com.ar</a>
+                      </dd>
+                    </dl>
+                  </div>
+                  <div class="col-xs-12 col-sm-6 col-md-12">
+                    <address class="address"><span class="h4">Direcciones</span>
+                      <p><a class="link" target="_blank" href="https://www.google.com/maps/place/Bottai+Inmobiliaria/@-31.6523635,-60.7118513,16z/data=!4m19!1m13!4m12!1m4!2m2!1d-60.7098284!2d-31.6466387!4e1!1m6!1m2!1s0x95b5a9a7e0fe4f49:0xf9dac44ff4eecc25!2sbottai+google+maps!2m2!1d-60.709493!2d-31.655879!3m4!1s0x95b5a9a7e0fe4f49:0xf9dac44ff4eecc25!8m2!3d-31.655879!4d-60.709493">San Mart&iacute;n 1697, Santa Fe</a><br>
+                      <a target="_blank" class="link" href="https://www.google.com/maps/place/Montevideo+1889,+S2000BSK+Rosario,+Santa+Fe/@-32.9542234,-60.6514164,20z/data=!4m5!3m4!1s0x95b7ab12d9d49f09:0x5e4224da4e8adfe9!8m2!3d-32.9542783!4d-60.6515454">Montevideo 1889, Rosario</a></p>
+                    </address>
+                  </div>
+                  <div class="col-xs-12 col-sm-6 col-md-12">
+                    <h4>Horarios de atenci&oacute;n</h4>
+                    <p>
+                      <strong>Lunes a Viernes</strong><br>8:00 a 17:00hs<br>
+                    </p>
+                  </div>
+                  <div class="col-xs-12 col-sm-4 col-md-12">
+                    <h4>Seguinos</h4>
+                    <ul class="list-inline">
+                      <li><a title="Facebook" href="https://www.facebook.com/BottaiInmobiliaria/" target="_blank" class="fa-facebook"></a></li>
+                      <li><a title="Instagram" href="https://www.instagram.com/bottaiinmobiliaria/" target="_blank" class="fa-instagram"></a></li>
+              				<li><a title="WhatsApp" href="https://api.whatsapp.com/send?phone=543424594008&text=Consulta%3A%20" target="_blank" class="fa-phone"></a></li>
+                      <!--
+                      <li><a href="#" class="fa-twitter"></a></li>
+                      <li><a href="#" class="fa-pinterest-p"></a></li>
+                      <li><a href="#" class="fa-vimeo"></a></li>
+                      <li><a href="#" class="fa-google"></a></li>
+                      <li><a href="#" class="fa-rss"></a></li>
+                      -->
+                    </ul>
+                  </div>
+                  <div class="col-xs-12 col-sm-4 col-md-12">
+                      <img src="img/logos_cisfe_fira.png">
+                  </div>
+
+                </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<script>
+// Datos PHP
+var inmuebles = [{"id":"6210","lat":-31.6476048,"lng":-60.7053419,"titulo":"RIVADAVIA 2465","descripcion":"Espectacular departamento de 2 dormitorios y cochera con vista al puerto!!  Living- comedor, cocina- lavadero, 2 ba&ntilde;os ( 1 en suite), 2 dormitorios con  placares y amplio balc&oacute;n al frente con excelente vista al puerto y cochera.  Equipado con aire acondicionado y luminaria en todos los ambientes. Adem&aacute;s  cuenta con calefacci&oacute;n por radiadores, puerta de seguridad, doble vidrio en  ventanas, etc. El edificio cuenta con SUM, pileta y gimnasio.&nbsp;&nbsp;","imagen":"thumbs\/220261217105930_1.jpg","precio":"$1.200.000"},{"id":"6205","lat":-31.64343525161844,"lng":-60.698111165537775,"titulo":"RUPERTO PEREZ 1900 INTERNO","descripcion":"Duplex Interno de 2 dormitorios con patio y cochera: Living-comedor, cocina, 2 dormitorios con placard, patio y cochera.","imagen":"thumbs\/220261217091222_4.jpg","precio":"$1.150.000"},{"id":"6203","lat":-31.64698822190271,"lng":-60.711908364409084,"titulo":"4 de Enero y 1era Junta","descripcion":"Centro- Semipiso muy luminoso de 2 dormitorios con placares, amplia cocina-estar-comedor, ba&ntilde;o, balc&oacute;n al frente y contrafrente.-","imagen":"thumbs\/220261215093939_20230929_113016.jpg","precio":"$850.000"},{"id":"6197","lat":-31.644467362378,"lng":-60.714139958975,"titulo":"FRANCIA 2500","descripcion":"Departamento Interno semi-amoblado de 2 dormitorios con patio y terraza: Cocina- comedor, ba&ntilde;o, 2 dormitorios, patio, lavadero y terraza.","imagen":"thumbs\/220261210093304_5 (30).png","precio":"$700.000"},{"id":"6196","lat":-31.65017573263756,"lng":-60.69840164056809,"titulo":"AMARRAS 3 - PUERTO DE SANTA FE","descripcion":"Amarras 3- Puerto Amarras-&nbsp; Monoambiente sectorizado con placard, ba&ntilde;o y cocina separada.","imagen":"thumbs\/220261209134217_1.jpg","precio":"$700.000"},{"id":"6195","lat":-31.65542712367461,"lng":-60.70783143430208,"titulo":"25 DE MAYO 1700","descripcion":"A metros de la Facultad de Ciencias Economicas: Departamento de 1 dormitorio, Living-comedor, cocina, lavadero y balcon cerrado.","imagen":"thumbs\/220261204140436_1.jpg","precio":"$600.000"},{"id":"6194","lat":-31.645965272655342,"lng":-60.70984846579139,"titulo":"TUCUMAN 2880","descripcion":"Gran vista plaza San Martin: departamento de 1 dormitorio con placard, cocina, estar comedor, ante&nbsp; ba&ntilde;o, ba&ntilde;o y balcon. El edificio cuenta con salon de usos multiples y piscina con solarium.","imagen":"thumbs\/220261204113103_1.jpg","precio":"$700.000"},{"id":"6193","lat":-31.638512016971,"lng":-60.690620896605,"titulo":"BV. GALVEZ 1453","descripcion":"Sobre Boulevard G&aacute;lvez!! Sembrando 7 . Departamento de excelente calidad y con cochera!!! 2 dormitorios con placares, estar-comedor, cocina, 2 ba&ntilde;os (1 en suite), cochera cubierta y amplio balc&oacute;n al frente. Radiadores para calefacci&oacute;n por agua caliente en todos los ambientes, doble vidrio en ventanas, puerta de seguridad, agua caliente por energ&iacute;a solar. El edificio cuenta con 2 salones de usos m&uacute;ltiples totalmente equipados y gran piscina con amplio solarium.-","imagen":"thumbs\/220261204112140_1.jpg","precio":"$1.300.000"},{"id":"6183","lat":-31.65293450024142,"lng":-60.71004504565999,"titulo":"SAN JERONIMO 1900","descripcion":"Barrio Centro - Sur: 2 dormitorios con placard, living-comedor, cocina, lavadero sectorizado y ba&ntilde;o.","imagen":"thumbs\/220261127125146_1.jpg","precio":"$700.000"},{"id":"6181","lat":-31.6515178,"lng":-60.7107915,"titulo":"9 DE JULIO 2049","descripcion":"Centro: living- comedor, cocina- lavadero, 2 dormitorios con placard, ba&ntilde;o y balcon al frente.","imagen":"thumbs\/220261130164335_1.jpg","precio":"$850.000"},{"id":"6180","lat":-31.6600353,"lng":-60.7181741,"titulo":"Uruguay 3147","descripcion":"Barrio Sur: Departamento impecable de 2 dormitorios con placares, estar-comedor, cocina-lavadero, ba&ntilde;o y balc&oacute;n con asador.-","imagen":"thumbs\/220261120151459_20261120_105734.jpg","precio":"$700.000"},{"id":"6171","lat":-31.661965832322725,"lng":-60.71808813103757,"titulo":"URQUIZA 1000","descripcion":"Departamento al frente en Planta&nbsp; Baja en Barrio Sur: Living- comedor, cocina separada, 2 dormitorios con placares, ba&ntilde;o, lavadero y patio","imagen":"thumbs\/220261116162249_1.jpg","precio":"$800.000"},{"id":"6162","lat":-31.6440336,"lng":-60.7176844,"titulo":"Tucum\u00e1n 3492","descripcion":"Tucum&aacute;n esquina Avda. Freyre: semipiso de 2 dormitorios con placares, estar-comedor, cocina, ba&ntilde;o y balc&oacute;n al frente.-","imagen":"thumbs\/220261113081936_20220105_120826 (640x480).jpg","precio":"$700.000"},{"id":"6156","lat":-31.6468125,"lng":-60.7119615,"titulo":"4 DE ENERO 2398","descripcion":"Centro- a metros de Plaza San Mart&iacute;n: Semipiso al frente muy luminoso de 2 dormitorios con placares, cocina-estar-comedor, ba&ntilde;o y 2 balcones.-","imagen":"thumbs\/220261111140509_20261105_123924(0).jpg","precio":"$850.000"},{"id":"6153","lat":-31.6360496,"lng":-60.7049831,"titulo":"San Jer\u00f3nimo 3433","descripcion":"A metros de Facultad de Derecho: Departamento de 1 dormitorio con placard, estar-comedor, cocina, ba&ntilde;o y balc&oacute;n.-","imagen":"thumbs\/220261111084632_20261105_121923.jpg","precio":"$600.000"},{"id":"6152","lat":-31.6554441,"lng":-60.7122912,"titulo":"Monse\u00f1or Zazpe 2823","descripcion":"Barrio Sur: Departamento interno en planta alta de 2 dormitorios con placares, amplia cocina-estar-comedor, ba&ntilde;o, toilette y patio-terraza. Sin expensas!!!","imagen":"thumbs\/220261111083150_20230919_120117.jpg","precio":"$780.000"},{"id":"6151","lat":-31.6519342,"lng":-60.7082468,"titulo":"San Mart\u00edn 2053","descripcion":"Sobre Peatonal San Mart&iacute;n- frente a Teatro Municipal: departamento de 1 dormitorio con placard, estar-comedor, cocina y ba&ntilde;o.-","imagen":"thumbs\/220261111081111_20261029_083527.jpg","precio":"$500.000"},{"id":"6148","lat":-31.6545281,"lng":-60.7062119,"titulo":"Cruz Roja Argentina 1862","descripcion":"Centro- Sur: Departamento a metros de Facultad de Ciencias Econ&oacute;micas y Peatonal San Mart&iacute;n: 1 dormitorio con placard, estar-comedor-cocina, ba&ntilde;o y balc&oacute;n-lavadero.&nbsp;","imagen":"thumbs\/220261106111839_20241031_130957.jpg","precio":"$650.000"},{"id":"6136","lat":-31.646936,"lng":-60.7133786,"titulo":"Urquiza 2346","descripcion":"Departamento al frente de 2 dormitorios con placares, 2 ba&ntilde;os, estar-comedor, cocina-lavadero y balc&oacute;n.-&nbsp;","imagen":"thumbs\/220261030123821_20261027_131537.jpg","precio":"$800.000"},{"id":"6130","lat":-31.6440336,"lng":-60.7176844,"titulo":"TUCUMAN 3492","descripcion":"Semipiso al frente de 2 dormitorios con placares, estar-comedor, cocina, ba&ntilde;o y balc&oacute;n al frente. Bajas expensas.-","imagen":"thumbs\/220261028133049_1 (27).png","precio":"$700.000"},{"id":"6128","lat":-31.6563438,"lng":-60.7095622,"titulo":"SAN MARTIN 1655","descripcion":"Departamento en zona Sur de 2 dormitorios con cochera: Living- comedor, cocina, 2 ba&ntilde;os, lavadero, 2 dormitorios con placard, balcon al frente. Posibilidad de cochera.","imagen":"thumbs\/220261027110929_1.jpg","precio":"$600.000"},{"id":"6114","lat":-31.6387652,"lng":-60.7107401,"titulo":"Suipacha 3075","descripcion":"Constituyentes- a metros de Colegio Calvario: Impecable departamento de 2 dormitorios con placares, estar-comedor, cocina, ba&ntilde;o, toilette, balc&oacute;n al frente y cochera cubierta.-&nbsp;","imagen":"thumbs\/220261015153755_20240515_132752.jpg","precio":"$1.100.000"},{"id":"6109","lat":-31.6558026,"lng":-60.7099315,"titulo":"MONSE\u00d1OR ZAZPE 2645","descripcion":"Torre Monse&ntilde;or Zazpe:&nbsp; Inmejorable ubicaci&oacute;n, a media cuadra de calle San Mart&iacute;n y a 1 cuadra  de Plaza 25 de Mayo y Casa de Gobierno.&nbsp;Departamento a estrenar de 1 dormitorio con  terminaciones premium. living comedor, cocina, 1 dormitorio con placard,  ba&ntilde;o, amplio balc&oacute;n y luminaria completa. El edificio cuenta con SUM y  pileta en terraza, puerta de seguridad en el ingreso a la unidad, doble  vidrio en ventanas, calefaccion por agua caliente con caldera  individual y grupo electr&oacute;geno.","imagen":"thumbs\/220261009115153_1 (9).png","precio":"$750.000"},{"id":"6105","lat":-31.6223546,"lng":-60.7020865,"titulo":"9 DE JULIO 4900","descripcion":"Departamento de 2 dormitorios con cochera.&nbsp;Departamento de&nbsp;2 dormitorios c\/placares, amplia cocina-estar-comedor, ba&ntilde;o,  lavadero y cochera.-","imagen":"thumbs\/220261008113646_1 (5).png","precio":"$850.000"},{"id":"6104","lat":-31.6362212,"lng":-60.7060988,"titulo":"OBISPO GELABERT 2800","descripcion":"Zona Constituyentes: Cocina- estar-comedor,ba&ntilde;o, 1 dormitorio con placard y balcon.","imagen":"thumbs\/220261008105818_1 (4).png","precio":"$700.000"},{"id":"6103","lat":-31.646074874898815,"lng":-60.71006332963421,"titulo":"TUCUMAN 2800","descripcion":"Sembrando 4. Excelente departamento Frente a plaza San Mart&igrave;n: 2 dormitorios con cochera, estar-comedor, cocina, 2 ba&ntilde;os (1 en suite), balc&ograve;n al frente con vista a la plaza y cochera. La unidad cuenta con puerta de seguridad, calefacci&ograve;n por radiadores por caldera individual, agua caliente por energ&iacute;a solar y doble vidrio en ventanas.. Adem&aacute;s el edificio cuenta con piscina en terraza y sal&ograve;n de usos m&ugrave;ltiples totalmente equipado.","imagen":"thumbs\/220261105102210_1 (2) (1).png","precio":"$1.100.000"},{"id":"6096","lat":-31.6492103,"lng":-60.7094508,"titulo":"Pasaje Bustamante 2215","descripcion":"Microcentro- sobre Plaza del Soldado Argentino: monoambiente amplio al frente con ba&ntilde;o y balc&oacute;n con gran vista.-","imagen":"thumbs\/220261006121904_20231003_105134.jpg","precio":"$500.000"},{"id":"6094","lat":-31.6505954,"lng":-60.7130587,"titulo":"4 DE ENERO 2094","descripcion":"Departamento C&eacute;ntrico: Living, cocina lavadero, 2 ba&ntilde;os, 2 dormitorios con placares","imagen":"thumbs\/220261006090820_1.jpg","precio":"$700.000"},{"id":"6083","lat":-31.654952227471355,"lng":-60.710320501799146,"titulo":"San Jeronimo 1770","descripcion":"&nbsp;Departamento de 1 domitorio muy amplio, cocina separada, ba&ntilde;o, patio y balc&oacute;n al contrafrente.&nbsp;","imagen":"thumbs\/220261001105034_1.png","precio":"$650.000"},{"id":"6079","lat":-31.6522895,"lng":-60.6983627,"titulo":"Puerto de Santa Fe","descripcion":"Garden Inn Residences- Puerto de Santa Fe: Impecable departamento al frente de 2 dormitorios con placares, estar-comedor, cocina, 2 ba&ntilde;os (1 en suite). Amplio balc&oacute;n con vista al r&iacute;o!!!. El edificio cuenta con 2 salones de usos m&uacute;ltiples con asadores, totalmente equipados y 2 piscinas con solarium. Seguridad las 24 horas.-","imagen":"thumbs\/220260924153243_a349e38c-3124-4474-bd8c-9bfb1f5df08c.jfif","precio":"$1.300.000"},{"id":"6070","lat":-31.6485824,"lng":-60.7097892,"titulo":"9 DE JULIO 2300","descripcion":"Impecable departamento de 3 dormitorios: Hall de ingreso, gran living- comedor, cocina-comedor- lavadero, 3 dormitorios con placard, 2 ba&ntilde;os y balcon al contrafrente.","imagen":"thumbs\/220260915145606_1.jpg","precio":"$1.000.000"},{"id":"6068","lat":-31.63854855399526,"lng":-60.69075184606844,"titulo":"Bv. Galvez 1453","descripcion":"Torre Sembrando 7. Excelente departamento de 1 dormitorio sobre Bv. G&aacute;lvez!! Living comedor, cocina 1 dormitorio con placard, ba&ntilde;o, cocina- comedor, balcon. El edificio cuenta con SUM totalmente equipado con asador y piscina con solarium. Adem&aacute;s el departamento cuenta con puerta de seguridad, calefacci&oacute;n por agua caliente, doble vidrio en ventanas, agua caliente por energ&iacute;a solar.","imagen":"thumbs\/220260915133947_1.jpg","precio":"$850.000"},{"id":"6064","lat":-31.6442936,"lng":-60.7126056,"titulo":"Urquiza 2598","descripcion":"Centro: Departamento muy luminoso semiamoblado de 1 dormitorio con placard, cocina-estar-comedor, ba&ntilde;o, balc&oacute;n al frente y cochera cubierta.-","imagen":"thumbs\/220260911132742_62964947-84b9-45bf-a887-1d09e3389408.jpg","precio":"$650.000"},{"id":"6058","lat":-31.643334780048,"lng":-60.709635009819,"titulo":"1\u00ba DE MAYO 2700","descripcion":"Barrio Centro: Living- comedor, cocina, ba&ntilde;o, 2 dormitorios con placares, balcon amplio en primer piso y cochera.","imagen":"thumbs\/220260909103909_1.jpg","precio":"$900.000"},{"id":"6055","lat":-31.648499,"lng":-60.7096838,"titulo":"MENDOZA 2800","descripcion":"Monoambiente con cocina, ba&ntilde;o y balcon. Equipado con aire split, cocina y calefactor.&nbsp;","imagen":"thumbs\/220260908155025_DSC01038 (640x480).jpg","precio":"$450.000"},{"id":"6054","lat":-31.6395525,"lng":-60.6972158,"titulo":"ALVEAR 3228","descripcion":"Candioti Sur: Departamento de 1 dormitorio con cochera: Departamento de 1 dormitorio con placard, Cocina- comedor- living, ba&ntilde;o y cochera.","imagen":"thumbs\/220260908143057_1.jpg","precio":"$750.000"},{"id":"6053","lat":-31.64359052565068,"lng":-60.71122167867185,"titulo":"4 DE ENERO 2600","descripcion":"Departamento de 2 dormitorios: Living- comedor, cocina, lavadero, 2 dormitorios con placard y balcon.","imagen":"thumbs\/220260908114820_20240305_122322.jpg","precio":"$700.000"},{"id":"6047","lat":-31.63854855399526,"lng":-60.69066600453033,"titulo":"BV GALVEZ 1453","descripcion":"Sobre Bv. Galvez: Excelente departamento de 1 dormitorio con placard, ba&ntilde;o, cocina- comedor, balcon y cochera.&nbsp;El  edificio cuenta con SUM totalmente equipado con asador y piscina con  solarium.&nbsp;","imagen":"thumbs\/220260907091200_1.jpg","precio":"$930.000"},{"id":"6044","lat":-31.6350162,"lng":-60.7121009,"titulo":"OBISPO GELABERT 3241","descripcion":"Zona Constituyentes: Departamento de 1 dormitorio con cochera. Living- comedor, cocina, lavadero, 1 dormitorio con placard, balcon y cochera descubierta","imagen":"thumbs\/220260904152133_1.jpg","precio":"$650.000"},{"id":"6042","lat":-31.6548985,"lng":-60.7104606,"titulo":"SAN JERONIMO 1771","descripcion":"Sembrando IX: Cocina- Comedor, ba&ntilde;o, 1 dormitorio con placard, balcon al contrafrente, cochera y baulera.El edificio cuenta con puerta de seguridad en el ingreso a cada unidad, doble vidrios en ventanas, calefaccion por agua caliente por radiadores , SUM y pileta!!!!","imagen":"thumbs\/220260904095344_1 (Copy).png","precio":"$750.000"},{"id":"6034","lat":-31.6563438,"lng":-60.7095622,"titulo":"San Martin 1655","descripcion":"Cocina- comedor, ba&ntilde;o, dormitorio y patio. Todo en planta baja.","imagen":"thumbs\/220260901135606_1.jpg","precio":"$550.000"},{"id":"6031","lat":-31.6561597,"lng":-60.7080566,"titulo":"25 DE MAYO 1698","descripcion":"Barrio Centro- Sur: Departamento de 2 dormitorios con placard, ba&ntilde;o, living- comedor amplio, cocina- lavadero y balcon.","imagen":"thumbs\/220260901110748_1.jpg","precio":"$700.000"},{"id":"6003","lat":-31.652358520772143,"lng":-60.69920517098728,"titulo":"Amarras III- Puerto Santa Fe","descripcion":"Amarras III- Puerto de Santa Fe: 1 dormitorio con placard, cocina, estar-comedor y ba&ntilde;o. El edificio cuenta con seguridad las 24 hs. Sal&oacute;n de usos m&uacute;ltiples totalmente equipado con asador y piscina con solarium y gra vista al r&iacute;o!!!","imagen":"thumbs\/220260806094117_20241029_121215.jpg","precio":"$750.000"},{"id":"5999","lat":-31.6515178,"lng":-60.7107915,"titulo":"9 de Julio 2049","descripcion":"Zona Centro: Departamento de 2 dormitorios (1 con placard), estar-comedor, cocina, ba&ntilde;o y balc&oacute;n.-","imagen":"thumbs\/220260805150542_20240626_122650.jpg","precio":"$980.000"},{"id":"5997","lat":-31.63858509100513,"lng":-60.69075277654811,"titulo":"Bv. G\u00e0lvez 1453","descripcion":"Torre Sembrando 7. Excelente departamento de 1 dormitorio sobre Bv. G&aacute;lvez!! Living comedor, cocina 1 dormitorio con placard, ba&ntilde;o, cocina- comedor, balcon. El edificio cuenta con SUM totalmente equipado con asador y piscina con solarium. Adem&aacute;s el departamento cuenta con puerta de seguridad, calefacci&oacute;n por agua caliente, doble vidrio en ventanas, agua caliente por energ&iacute;a solar.","imagen":"thumbs\/220260805123720_fachada1 (1024x683).jpg","precio":"$850.000"},{"id":"5995","lat":-31.6599992,"lng":-60.7188157,"titulo":"FRANCIA 1200","descripcion":"Barrio Sur: Departamento de 1 dormitorio: Cocina- Comedor, ba&ntilde;o, 1 dormitorio con placard y balcon al frente.","imagen":"thumbs\/220261009094450_1 (7).png","precio":"$580.000"},{"id":"5981","lat":-31.6462761,"lng":-60.7160803,"titulo":"Saavedra 2345","descripcion":"Casa en planta alta de 2 dormitorios, estar-comedor, cocina, ba&ntilde;o y balc&oacute;n al frente.-","imagen":"thumbs\/220260720124506_20260717_124730.jpg","precio":"$700.000"},{"id":"5978","lat":-31.63858509100513,"lng":-60.69066692190466,"titulo":"Bv. G\u00e0lvez 1453","descripcion":"Sobre Boulevard- Gran vista!!! Departamento de 1 dormitorio con placard, cocina-estar-comedor, ba&ntilde;o y amplio balc&oacute;n. El edificio cuenta con 2 salones de usos m&uacute;ltiples con asadores, totalmente equipados y gran piscina con solarium.-&nbsp;","imagen":"thumbs\/220260716154238_DSC00412cortada (602x1024).jpg","precio":"$850.000"},{"id":"5976","lat":-31.655244471576,"lng":-60.71049211782,"titulo":"SAN JERONIMO 1700","descripcion":"Torre Sembrando 9. Excelente departamento de 1 dormitorio con placard,  estar-comedor-cocina, ba&ntilde;o y balcon. Adem&aacute;s el departamento cuenta con  puerta de seguridad en el  ingreso a cada unidad, doble vidrios en  ventanas, calefaccion por agua  caliente por radiadores&nbsp; con  caldera individual. El edificio cuenta con 2 salones de usos m&uacute;ltiples  con asadores y totalmente equipados. Gran pileta con amplio solarium.-","imagen":"thumbs\/220260715093933_1.jpg","precio":"$700.000"},{"id":"5966","lat":-31.6559916,"lng":-60.7081347,"titulo":"MONSE\u00d1OR ZAZPE 2500","descripcion":"Departamento de 2 dormitorios al frente con cochera: Living - comedor, cocina separada, 2 dormitorios con placard, ba&ntilde;o, balc&oacute;n al frente con vista al norte y cochera.","imagen":"thumbs\/220260701151650_1.jfif","precio":"$750.000"},{"id":"5962","lat":-31.6508758,"lng":-60.7172446,"titulo":"JUAN DE GARAY 3300","descripcion":"Departamento de 2 dormitorios con placares, ba&ntilde;o, cocina- lavadero, living-comedor, balcon con asador, cochera y baulera muy amplia!","imagen":"thumbs\/220260630093958_1.jpg","precio":"$780.000"},{"id":"5935","lat":-31.647463158798413,"lng":-60.71096555365992,"titulo":"1\u00ba DE MAYO 2300","descripcion":"A metros de plaza San Martin: 2 dormitorios con placares, living- comedor, cocina- lavadero, 2 ba&ntilde;os, balcon y cochera.","imagen":"thumbs\/220260605122616_1.jpg","precio":"$850.000"},{"id":"5920","lat":-31.639626389752,"lng":-60.708519067111,"titulo":"1\u00ba DE MAYO 3000","descripcion":"Zona Centro- Constituyentes: Departamento al frente con detalles de  calidad. Cocina- comedor, ba&ntilde;o, 1 dormitorio con placard,balcon al  frente y cochera. Calefacci&oacute;n por radiadores con caldera individual, doble vidrio  en ventanas, puerta de seguridad en el ingreso al departamento.","imagen":"thumbs\/220260601110446_1.jpg","precio":"$650.000"},{"id":"5912","lat":-31.655244471575934,"lng":-60.71053503858886,"titulo":"SAN JERONIMO 1771","descripcion":"Torre Sembrando 9. Excelente departamento de 1 dormitorio con placard, estar-comedor-cocina, ba&ntilde;o y balcon. Adem&aacute;s el departamento cuenta con puerta de seguridad en el  ingreso a cada unidad, doble vidrios en ventanas, calefaccion por agua  caliente por radiadores con caldera individual. El edificio cuenta con 2 salones de usos m&uacute;ltiples con asadores y totalmente equipados. Gran pileta con amplio solarium.-","imagen":"thumbs\/220260527073003_1.jpg","precio":"$700.000"},{"id":"5854","lat":-31.6523923,"lng":-60.6981027,"titulo":"AMARRAS CENTER-TORRE 3","descripcion":"ESPECTACULARES VISTAS AL R&Iacute;O !!! Departamento a estrenar: 1 dormitorio con vestidor, cocina-estar-comedor muy luminosa, ba&ntilde;o y balc&oacute;n. El edificio cuenta con piscina con amplio solarium y varios salones de usos m&uacute;ltiples con asadores y completamente equipados.-","imagen":"thumbs\/220260409154757_20260409_124642.jpg","precio":"$820.000"},{"id":"5814","lat":-31.6559589,"lng":-60.7134711,"titulo":"1\u00b0 de Mayo 1633","descripcion":"Barrio Sur- Zona Legislatura: 1 dormitorio con placard, amplio estar-comedor, cocina, ba&ntilde;o y balc&oacute;n.-&nbsp;","imagen":"thumbs\/220260317152258_20260316_120322.jpg","precio":"$550.000"},{"id":"5592","lat":-31.6549431,"lng":-60.7240263,"titulo":"General L\u00f2pez 3681","descripcion":"Zona Sur: 2 dormitorios, estar-comedor, cocina-lavadero y ba&ntilde;o.-&nbsp;","imagen":"thumbs\/220250808124806_20240814_135531.jpg","precio":"$550.000"},{"id":"4797","lat":-31.6418722,"lng":-60.7078327,"titulo":"Hipolito Irigoyen 2916","descripcion":"Centro - Zona Constituyentes: Impecable departamento de 1 dormitorio con placard, amplia cocina-comedor, ba&ntilde;o, balc&oacute;n y cochera. El edificio cuenta con Sal&oacute;n de Usos M&uacute;ltiples con asador y Piscina con amplio jard&iacute;n-solarium.","imagen":"thumbs\/220230922164806_20230922_152120 (Copy).jpg","precio":"$800.000"}];
+
+// Crear mapa centrado
+var map = L.map('mapa-inmuebles', {
+    scrollWheelZoom: false
+}).setView([-34.61, -58.38], 12);
+
+// Movimiento con CTRL (scroll con rueda)
+map.on('mousemove', function (e) {
+    if (e.originalEvent.ctrlKey) {
+        map.scrollWheelZoom.enable();
+    } else {
+        map.scrollWheelZoom.disable();
+    }
+});
+
+// Capa base
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: '&copy; OpenStreetMap contributors'
+}).addTo(map);
+
+// --- Ícono rojo ---
+var redIcon = L.icon({
+    iconUrl: 'https://raw.githubusercontent.com/pointhi/leaflet-color-markers/master/img/marker-icon-red.png',
+    shadowUrl: 'https://unpkg.com/leaflet@1.9.4/dist/images/marker-shadow.png',
+    iconSize: [25, 41],
+    iconAnchor: [12, 41],
+    popupAnchor: [1, -34],
+    shadowSize: [41, 41]
+});
+
+
+
+
+// Función para recortar texto
+function truncateText(text, maxLength) {
+    return text.length > maxLength ? text.substr(0, maxLength) + "..." : text;
+}
+
+// Crear marcadores
+var allMarkers = {};
+
+inmuebles.forEach(function (inm) {
+    if (!inm.lat || !inm.lng) return;
+
+    var marker = L.marker([inm.lat, inm.lng], { icon: redIcon });
+
+    // Popup con precio incluido
+    var popupContent = `
+        <div style="width:250px; flex-direction:column; font-family:Arial,sans-serif;">
+            
+            <img src="${inm.imagen}" style="margin:0 0 5px 0;width:100%; height:auto; border-radius:5px; margin-bottom:5px;">
+            <h4 style="margin:5px 0 5px 0; font-size:16px;">${inm.titulo}</h4>
+
+
+            <p style="font-size:13px; margin:0 0 5px 0;">${truncateText(inm.descripcion, 100)}</p>
+            <p style="font-size:14px; font-weight:bold; margin:0 0 5px 0;">Precio: ${inm.precio}</p>
+            <a href="inmueble_${inm.id}" style="font-size:13px; color:#950101;">Ver detalle</a>
+        </div>
+    `;
+
+
+    marker.bindPopup(popupContent);
+    marker.addTo(map);
+    allMarkers[inm.id] = marker;
+});
+
+// Ajustar vista a los marcadores
+var group = L.featureGroup(Object.values(allMarkers));
+if (Object.keys(allMarkers).length > 0) {
+    map.fitBounds(group.getBounds().pad(0.2));
+}
+
+// Ícono en la lista para centrar en el mapa
+document.querySelectorAll('.media.thumbnail').forEach(function (item) {
+    const idMatch = item.innerHTML.match(/inmueble_(\d+)/);
+    if (!idMatch) return;
+
+    const id = idMatch[1];
+    const dest = inmuebles.find(x => x.id == id);
+
+    if (dest && dest.lat && dest.lng) {
+        const link = document.createElement('a');
+        link.href = 'javascript:void(0)';
+        link.innerHTML = '📍';
+        link.title = 'Ver en mapa';
+        link.style.marginLeft = '8px';
+        link.style.fontSize = '18px';
+        link.onclick = function () {
+            // Subir hasta el mapa
+            document.getElementById('mapa-inmuebles').scrollIntoView({ behavior: 'smooth', block: 'start' });
+            // Centrar mapa y abrir popup
+            map.setView([dest.lat, dest.lng], 17);
+            allMarkers[id].openPopup();
+        };
+        const h4 = item.querySelector('h4');
+        if (h4) h4.appendChild(link);
+    }
+});
+</script>
+
+
+<script>
+// === FUNCIÓN PRINCIPAL PARA VER MÁS ===
+function aplicarVerMas(contenedor, visiblesInicial = 100, paso = 3) {
+  const items = Array.from(contenedor.querySelectorAll('.col-xs-12.col-sm-12'))
+    .filter(div => div.querySelector('.media.thumbnail'));
+
+  let visibles = visiblesInicial;
+
+  // Mostrar los primeros "visibles" items
+  items.forEach((item, i) => {
+    item.style.display = i < visibles ? '' : 'none';
+  });
+
+  // Eliminar botones previos de "ver más"
+  contenedor.querySelectorAll('.btn-ver-mas').forEach(b => b.remove());
+
+  // Crear botón si hay más elementos
+  if (items.length > visibles) {
+    const verMasBtn = document.createElement('button');
+    verMasBtn.textContent = 'Ver más';
+    verMasBtn.className = 'btn btn-primary btn-md btn-ver-mas';
+    verMasBtn.style.display = 'block';
+    verMasBtn.style.margin = '20px auto';
+    contenedor.appendChild(verMasBtn);
+
+    verMasBtn.addEventListener('click', () => {
+      visibles += paso;
+      items.forEach((item, i) => {
+        item.style.display = i < visibles ? '' : 'none';
+      });
+      if (visibles >= items.length) verMasBtn.remove();
+    });
+  }
+}
+
+// === ORDENAR RESULTADOS ===
+document.addEventListener('DOMContentLoaded', () => {
+  const contenedor = document.querySelector('.col-xs-12.col-lg-8 .row');
+  if (contenedor) aplicarVerMas(contenedor, 100, 3); // 🔹 ahora muestra 100 por defecto
+
+  const botones = document.querySelectorAll('.ordenar');
+  botones.forEach(btn => {
+    btn.addEventListener('click', () => {
+      // Cambiar estilos de botones
+      botones.forEach(b => {
+        b.classList.remove('btn-primary', 'active');
+        b.classList.add('btn-outline-primary');
+      });
+      btn.classList.remove('btn-outline-primary');
+      btn.classList.add('btn-primary', 'active');
+
+      // Ordenar elementos
+      const order = btn.dataset.order;
+      const items = Array.from(contenedor.querySelectorAll('.col-xs-12.col-sm-12'))
+        .filter(div => div.querySelector('.media.thumbnail'))
+        .map(div => ({
+          element: div,
+          titulo: div.querySelector('h4 a')?.textContent.trim().toLowerCase() || '',
+          precio: parseInt(div.querySelector('.thumbnail-price')?.textContent.replace(/[^\d]/g,'') || '0')
+        }));
+
+      if (order.includes('inmueble')) {
+        items.sort((a, b) => a.titulo.localeCompare(b.titulo) * (order.endsWith('desc') ? -1 : 1));
+      } else if (order.includes('precio')) {
+        items.sort((a, b) => (a.precio - b.precio) * (order.endsWith('desc') ? -1 : 1));
+      }
+
+      items.forEach(it => contenedor.appendChild(it.element));
+      aplicarVerMas(contenedor, 10, 3);
+    });
+  });
+
+  // 🔹 Ya no aplicamos el orden A-Z automáticamente
+  // (se respeta el orden SQL que viene del backend)
+});
+</script>
+
+<!-- Contenedor del botón flotante -->
+    <a href="https://wa.me/5493426140014?text=¡Hola! Quiero más información." target="_blank" class="whatsapp-float">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp Asistente">
+    </a>
+
+    <!-- Incluir jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+        $(document).ready(function() {
+    // Número de teléfono y mensaje predeterminado
+    var phoneNumber = "5493426140014"; // Reemplaza con tu número
+    var defaultMessage = "Hola, necesito ayuda"; // Mensaje predeterminado
+    
+    // Animación al pasar el mouse
+    $('#whatsappAssistant').hover(
+        function() {
+            $(this).find('.whatsapp-tooltip').css('opacity', '1');
+        },
+        function() {
+            $(this).find('.whatsapp-tooltip').css('opacity', '0');
+        }
+    );
+    
+    // Al hacer clic, redirige a WhatsApp
+    $('#whatsappAssistant').click(function() {
+        var url = "https://wa.me/" + phoneNumber + "?text=" + encodeURIComponent(defaultMessage);
+        window.open(url, '_blank');
+    });
+    
+    // Animación de aparición al cargar la página
+    $('#whatsappAssistant').css('transform', 'scale(0)');
+    setTimeout(function() {
+        $('#whatsappAssistant').css('transform', 'scale(1)');
+    }, 1000);
+    
+    // Control del scroll mejorado para evitar conflicto
+    var lastScrollTop = 0;
+    var isScrollingDown = false;
+    var scrollTimeout;
+    
+    $(window).scroll(function() {
+        var st = $(this).scrollTop();
+        
+        clearTimeout(scrollTimeout);
+        
+        // Determinar dirección del scroll
+        if (st > lastScrollTop && st > 100){
+            isScrollingDown = true;
+        } else if (st < lastScrollTop) {
+            isScrollingDown = false;
+        }
+        lastScrollTop = st;
+        
+        // Comportamiento diferente según dirección
+        if (isScrollingDown) {
+            $('#whatsappAssistant').css({
+                'transform': 'translateY(80px) scale(1)',
+                'transition': 'transform 0.3s ease-out'
+            });
+        } else {
+            $('#whatsappAssistant').css({
+                'transform': 'translateY(0) scale(1)',
+                'transition': 'transform 0.3s ease-out'
+            });
+        }
+        
+        // Si está en el top, asegurar que se muestre
+        if ($(window).scrollTop() === 0) {
+            $('#whatsappAssistant').css({
+                'transform': 'translateY(0) scale(1)',
+                'transition': 'transform 0.3s ease-out'
+            });
+        }
+        
+        // Pequeño retraso para evitar parpadeo
+        scrollTimeout = setTimeout(function() {
+            $('#whatsappAssistant').css('transition', 'transform 0.3s ease-out');
+        }, 100);
+    });
+});
+    </script>
+
+      <!-- Page Footer-->
+      <footer class="page-foot text-center text-md-left bg-red">
+        <div class="container-fluid">
+          <div class="footer-wrap">
+            <div class="rd-navbar-brand"><a href="index.php" class="brand-name"><br><span></span></a></div>
+            <ul class="list-inline">
+              <li><a title="Facebook" href="https://www.facebook.com/BottaiInmobiliaria/" target="_blank" class="fa-facebook"></a></li>
+              <li><a title="Instagram" href="https://www.instagram.com/bottaiinmobiliaria/" target="_blank" class="fa-instagram"></a></li>
+              <li><a title="WhatsApp" target="_blank" href="https://api.whatsapp.com/send?phone=543425086149&text=Consulta%3A%20"><img style=" width:30px" src="img/icon_whatsapp.png" /></a></li>
+              <li><a href="http://qr.afip.gob.ar/?qr=89YgNZpQgHw2KnirWnx-xw,," target="_F960AFIPInfo"><img src="https://www.afip.gob.ar/images/f960/DATAWEB.jpg" style="width: 50px; margin: 120px 0 0 16px;" border="0"></a></li>
+               <!--
+              <li><a title="WhatsApp" class="fa-phone link" target="_blank" href="https://api.whatsapp.com/send?phone=543424594008&text=Consulta%3A%20"></a></li>
+              <li><a href="#" class="fa-twitter"></a></li>
+              <li><a href="#" class="fa-pinterest-p"></a></li>
+              <li><a href="#" class="fa-vimeo"></a></li>
+              <li><a href="#" class="fa-google"></a></li>
+              <li><a href="#" class="fa-rss"></a></li>-->
+            </ul>
+              <div class="copyright">
+                <div class="contact-info">
+                  <p><a class="link" target="_blank" href="https://www.google.com/maps/place/Bottai+Inmobiliaria/@-31.6523635,-60.7118513,16z/data=!4m19!1m13!4m12!1m4!2m2!1d-60.7098284!2d-31.6466387!4e1!1m6!1m2!1s0x95b5a9a7e0fe4f49:0xf9dac44ff4eecc25!2sbottai+google+maps!2m2!1d-60.709493!2d-31.655879!3m4!1s0x95b5a9a7e0fe4f49:0xf9dac44ff4eecc25!8m2!3d-31.655879!4d-60.709493">San Mart&iacute;n 1697 (Santa Fe)</a>&nbsp;&nbsp;
+                  <span class="material-icons-local_phone"></span>(0342) 4594008<br>
+                  <a target="_blank" class="link" href="https://www.google.com/maps/place/Montevideo+1889,+S2000BSK+Rosario,+Santa+Fe/@-32.9542234,-60.6514164,20z/data=!4m5!3m4!1s0x95b7ab12d9d49f09:0x5e4224da4e8adfe9!8m2!3d-32.9542783!4d-60.6515454">Montevideo 1889 (Rosario)</a>&nbsp;&nbsp;
+                  <span class="material-icons-local_phone"></span> (0341) 4405602 <br>
+
+                  Lunes a Viernes de 8 a 17hs<!--<br>S&aacute;bados 8:30 a 12hs--></p>
+              <p>&#169;<span id="copyright-year"></span> Todos los derechos reservados</p> <!--<a href="terms.html">Terms of Use and Privacy Policy</a>-->
+              <p>
+                <img src="img/logos_cisfe_fira.png" width="355" height="88" style="width: 355px; height: 88px;" border="0">
+                <!--
+                -->
+              </p>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+
+
+    <!-- Java script-->
+    <script src="js/core.min.js"></script>
+    <script src="js/script.js"></script>
+    
+    
+
+
+
+        
+
+  </body>
+</html>

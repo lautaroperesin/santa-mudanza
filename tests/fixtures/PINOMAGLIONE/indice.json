@@ -1,0 +1,16 @@
+{
+ "GET https://www.pinomaglione.com.ar/Buscar?operation=2&o=2,2&1=1": {
+  "archivo": "3af51e282b61eda1.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=utf-8"
+  }
+ },
+ "GET https://www.pinomaglione.com.ar/Buscar?operation=2&o=2,2&1=1&p=2": {
+  "archivo": "db8b5dbbdd2b5149.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=utf-8"
+  }
+ }
+}

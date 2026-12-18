@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es-AR">
+<head profile="http://gmpg.org/xfn/11">
+
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+	<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+		   <meta name="robots" content="noindex, nofollow" />
+		<title>
+		   Has buscado  - Ureta Cortés - Ureta Cortés - Negocios Inmobiliarios	</title>
+	<!--[if IE]>
+	<link rel="stylesheet" href="https://uretacortes.com.ar/wp-content/themes/ureta/css/qs/ie.css" type="text/css" media="all">
+	<![endif]-->
+
+	<link rel="shortcut icon" href="https://uretacortes.com.ar/wp-content/themes/ureta/favicon.ico" type="image/x-icon" />
+	<link rel="pingback" href="https://uretacortes.com.ar/xmlrpc.php" />
+		<meta name='robots' content='noindex, follow' />
+
+	<!-- This site is optimized with the Yoast SEO plugin v17.8 - https://yoast.com/wordpress/plugins/seo/ -->
+	<meta property="og:locale" content="es_ES" />
+	<meta property="og:type" content="article" />
+	<meta property="og:title" content="Has buscado  - Ureta Cortés" />
+	<meta property="og:site_name" content="Ureta Cortés" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:title" content="Has buscado  - Ureta Cortés" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://uretacortes.com.ar/#website","url":"https://uretacortes.com.ar/","name":"Ureta Cort\u00e9s","description":"Negocios Inmobiliarios","potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://uretacortes.com.ar/?s={search_term_string}"},"query-input":"required name=search_term_string"}],"inLanguage":"es-AR"},{"@type":"CollectionPage","@id":"https://uretacortes.com.ar/operacion/alquiler/#webpage","url":"https://uretacortes.com.ar/operacion/alquiler/","name":"Has buscado - Ureta Cort\u00e9s","isPartOf":{"@id":"https://uretacortes.com.ar/#website"},"breadcrumb":{"@id":"https://uretacortes.com.ar/operacion/alquiler/#breadcrumb"},"inLanguage":"es-AR","potentialAction":[{"@type":"ReadAction","target":["https://uretacortes.com.ar/operacion/alquiler/"]}]},{"@type":"BreadcrumbList","@id":"https://uretacortes.com.ar/operacion/alquiler/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://uretacortes.com.ar/"},{"@type":"ListItem","position":2,"name":"Alquiler"}]}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel='dns-prefetch' href='//fonts.googleapis.com' />
+<link rel='dns-prefetch' href='//s.w.org' />
+<link rel='stylesheet' id='wp-block-library-css'  href='https://uretacortes.com.ar/wp-includes/css/dist/block-library/style.min.css?ver=5.8.20' type='text/css' media='all' />
+<link rel='stylesheet' id='qs-css'  href='https://uretacortes.com.ar/wp-content/themes/ureta/css/qs.min.css?ver=5.8.20' type='text/css' media='all' />
+<link rel='stylesheet' id='opensans-css'  href='//fonts.googleapis.com/css?family=Lato%3A300%2C300i%2C400%2C400i%2C700%2C700i&#038;ver=5.8.20' type='text/css' media='all' />
+<link rel='stylesheet' id='joinchat-css'  href='https://uretacortes.com.ar/wp-content/plugins/creame-whatsapp-me/public/css/joinchat.min.css?ver=4.1.15' type='text/css' media='all' />
+<style id='joinchat-inline-css' type='text/css'>
+.joinchat{ --red:37; --green:211; --blue:102; }
+</style>
+<link rel='stylesheet' id='popup-maker-site-css'  href='//uretacortes.com.ar/wp-content/uploads/pum/pum-site-styles.css?generated=1641564708&#038;ver=1.16.2' type='text/css' media='all' />
+<!--n2css--><script type='text/javascript' src='//code.jquery.com/jquery-1.9.1.min.js?ver=1.9.2' id='jquery-js'></script>
+<script type='text/javascript' src='https://uretacortes.com.ar/wp-content/themes/ureta/js/scripts.js?ver=5.8.20' id='scripts-js'></script>
+<link rel="https://api.w.org/" href="https://uretacortes.com.ar/wp-json/" /><meta name="facebook-domain-verification" content="qur1w1up7j374jgp82vdavr0bl38fv" />
+
+<!-- Facebook Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window,document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+ fbq('init', '966618244604834'); 
+fbq('track', 'PageView');
+</script>
+<noscript>
+ <img height="1" width="1" 
+src="https://www.facebook.com/tr?id=966618244604834&ev=PageView
+&noscript=1"/>
+</noscript>
+<!-- End Facebook Pixel Code -->		<style type="text/css" id="wp-custom-css">
+			#hero {
+  background: none !important;
+  height: 152px;
+}
+.title-block {
+  display: none;
+}
+.search-panel {
+  padding-bottom: 0;
+  margin-bottom: 0 !important;
+}
+.panel.form.search-form {
+  margin-bottom: 0 !important;
+}
+@media (max-width:767px) {
+	#hero {
+		min-height: 600px;
+	}
+}
+#menu-header > li > a {
+  font-size: 13px;
+}
+#menu-item-22958 > a,
+#menu-item-22958 > a:hover {
+  display: revert !important;
+  background-color: #1b293f !important;
+  color: #fff;
+  padding: 5px 15px !important;
+}		</style>
+		
+</head>
+
+<body class="archive search search-results tax-operacion term-alquiler term-10">
+			<div id="top-bar">
+		<div class="grid">
+			<div class="row">
+				<div class="bar first-bar">
+					Estamos para ayudarte
+				</div>
+								<div class="bar second-bar">
+					<ul class="flush">
+													<li><i class="icon icon-mail"></i>&nbsp;<a href="mailto:info@uretacortes.com.ar"><i class="icon icon-email"></i>&nbsp;info@uretacortes.com.ar</a>&nbsp;</li>
+																			<li><i class="icon icon-phone"></i>&nbsp;(0342) 4597931 / 4597932 / 4597934&nbsp;</li>
+											</ul>
+				</div>
+				
+								<div class="bar last-bar">
+					<ul class="flush">
+													<li><a href="https://www.facebook.com/uretacortesinmobiliaria/" target="_blank"><i class="icons icon-facebook"></i></a></li>
+																									<li><a href="https://www.instagram.com/uretacortes/" target="_blank"><i class="icons icon-instagram"></i></a></li>
+											</ul>
+				</div>
+							</div>
+		</div>
+	</div>
+		<div id="header">
+		<div class="grid clearfix relative">
+			<h1 class="float-left" id="logo">
+				<a href="https://uretacortes.com.ar/">
+					<img class="visible-md"   src="https://uretacortes.com.ar/wp-content/themes/ureta/img/logo.png" title="Ureta Cortés"     alt="Ureta Cortés" />
+					<img class="invisible-md" src="https://uretacortes.com.ar/wp-content/themes/ureta/img/logo-min.png" title="Ureta Cortés" alt="Ureta Cortés" />
+				</a>
+			</h1>
+						<div class="menu-mobile float-right"><ul class="flush menu"><li><ul id="menu-header" class="flush-md visible-md"><li id="menu-item-19" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-19"><a href="https://uretacortes.com.ar/">Inicio</a></li>
+<li id="menu-item-18" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-18"><a href="https://uretacortes.com.ar/la-empresa/">La Empresa</a></li>
+<li id="menu-item-87" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-87"><a href="http://uretacortes.com.ar/operacion/alquiler/">Alquiler</a></li>
+<li id="menu-item-88" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-88"><a href="http://uretacortes.com.ar/operacion/venta/">Venta</a></li>
+<li id="menu-item-26" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-26"><a href="https://uretacortes.com.ar/servicios/">Servicios</a></li>
+<li id="menu-item-23" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-23"><a href="https://uretacortes.com.ar/estudio-juridico/">E. Jurídico</a></li>
+<li id="menu-item-5470" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5470"><a href="https://uretacortes.com.ar/emprendimientos/torre-emilia/">Torre Emilia</a></li>
+<li id="menu-item-134" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-134"><a href="https://uretacortes.com.ar/contacto/">Contacto</a></li>
+<li id="menu-item-22958" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-22958"><a target="_blank" rel="noopener" href="https://autogestion.uretacortes.com.ar/login">Clientes</a></li>
+</ul><li class="invisible-md"><a href="#" class="menu-trigger"><i class="icon-hamburger"></i></a></li></ul></div>		</div>
+	</div>
+		<div id="page-wrap">
+
+	<div class="grid">
+    <h2 class="h2 title">
+        <b>68  Propiedades</b> encontradas  en <b>Alquiler</b>            </h2>
+    
+    <div class="row">
+        <div class="triad-2">
+                                <div class="post-list">
+                                    <div class="box post-24538 propiedad type-propiedad status-publish has-post-thumbnail hentry tipo-departamento operacion-alquiler location-candioti-sur location-santa-fe" id="post-24538">
+    <div class="media">
+        <div class="img relative">
+            <ul class="thumb-badges flush">
+                                                    <li>
+                        <a href="https://uretacortes.com.ar/operacion/alquiler/" class="badge badge-primary">
+                            Alquiler                        </a>
+                    </li>
+                                                        </ul>
+            <a href="https://uretacortes.com.ar/propiedad/mitre-3500-3/">
+                                    <img width="380" height="380" src="https://uretacortes.com.ar/wp-content/uploads/2026/12/Fachada-urbana-bajo-el-arbol-380x380.png" class="attachment-medium size-medium wp-post-image" alt="" loading="lazy" srcset="https://uretacortes.com.ar/wp-content/uploads/2026/12/Fachada-urbana-bajo-el-arbol-380x380.png 380w, https://uretacortes.com.ar/wp-content/uploads/2026/12/Fachada-urbana-bajo-el-arbol-150x150.png 150w" sizes="(max-width: 380px) 100vw, 380px" />                            </a>
+        </div>
+        <div class="bd list-bd">
+            <span class="title-container">
+                <span class="h3">
+                    <a href="https://uretacortes.com.ar/propiedad/mitre-3500-3/">
+                                                    Mitre 3500                                            </a>
+                </span>
+                <span class="h4 em">
+                    Santa Fe - Candioti Sur                </span>
+            </span>
+            <div class="post-info">
+                                    <h4 class="h4 h4-title">
+                        <a href="https://uretacortes.com.ar/tipo/departamento/">
+                            Departamento                        </a>
+                    </h4>
+                                <ul class="prop-list flush">
+                                        <li>
+                        <span title="Ambientes">
+                            <i class="icons-big icon-rooms"></i>
+                            &nbsp;
+                            4                        </span>
+                    </li>
+                                                            <li>
+                        <span title="Superficie">
+                            <i class="icons-big icon-sup"></i>
+                            &nbsp;
+                            80                            m<sup>2</sup>
+                        </span>
+                    </li>
+                                                            <li>
+                        <span title="Dormitorios">
+                            <i class="icons-big icon-bed"></i>
+                            &nbsp;
+                            2                        </span>
+                    </li>
+                                                            <li>
+                        <span title="Baños">
+                            <i class="icons-big icon-bath"></i>
+                            &nbsp;
+                            2                        </span>
+                    </li>
+                                                            <li>
+                        <span title="Cochera">
+                            <i class="icons-big icon-garage"></i>
+                            &nbsp;
+                            1                        </span>
+                    </li>
+                                                            <li>
+                        <span title="Antigüedad">
+                            <i class="icons-big icon-time"></i>
+                            &nbsp;
+                            20                        </span>
+                    </li>
+                                    </ul>
+            </div>
+            <div class="row list-foot">
+                <div class="quad-4 triad-2-lg">
+                    <div class="price-block">
+                                                                                    <strong>Alquiler: </strong>
+                                <strong class="highlight">$ 1.500.000</strong>                                                        						
+                                                                        </div>
+                </div>
+                <div class="quad-4 triad-1-lg">
+                    <a class="btn btn-secondary btn-block" href="https://uretacortes.com.ar/propiedad/mitre-3500-3/">
+                        Mas Info                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+                                    <div class="box post-24527 propiedad type-propiedad status-publish has-post-thumbnail hentry tipo-local-comercial operacion-alquiler location-centro location-santa-fe" id="post-24527">
+    <div class="media">
+        <div class="img relative">
+            <ul class="thumb-badges flush">
+                                                    <li>
+                        <a href="https://uretacortes.com.ar/operacion/alquiler/" class="badge badge-primary">
+                            Alquiler                        </a>
+                    </li>
+                                                        </ul>
+            <a href="https://uretacortes.com.ar/propiedad/25-de-mayo-2300-3/">
+                                    <img width="380" height="380" src="https://uretacortes.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-08.05.13-380x380.jpeg" class="attachment-medium size-medium wp-post-image" alt="" loading="lazy" srcset="https://uretacortes.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-08.05.13-380x380.jpeg 380w, https://uretacortes.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-08.05.13-1024x1024.jpeg 1024w, https://uretacortes.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-08.05.13-150x150.jpeg 150w, https://uretacortes.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-08.05.13-768x768.jpeg 768w, https://uretacortes.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-08.05.13.jpeg 1496w" sizes="(max-width: 380px) 100vw, 380px" />                            </a>
+        </div>
+        <div class="bd list-bd">
+            <span class="title-container">
+                <span class="h3">
+                    <a href="https://uretacortes.com.ar/propiedad/25-de-mayo-2300-3/">
+                                                    25 de Mayo 2300                                            </a>
+                </span>
+                <span class="h4 em">
+                    Santa Fe - Centro                </span>
+            </span>
+            <div class="post-info">
+                                    <h4 class="h4 h4-title">
+                        <a href="https://uretacortes.com.ar/tipo/local-comercial/">
+                            Local Comercial                        </a>
+                    </h4>
+                                <ul class="prop-list flush">
+                                        <li>
+                        <span title="Ambientes">
+                            <i class="icons-big icon-rooms"></i>
+                            &nbsp;
+                            4                        </span>
+                    </li>
+                                                            <li>
+                        <span title="Superficie">
+                            <i class="icons-big icon-sup"></i>
+                            &nbsp;
+                            150                            m<sup>2</sup>
+                        </span>
+                    </li>
+                                                                                <li>
+                        <span title="Baños">
+                            <i class="icons-big icon-bath"></i>
+                            &nbsp;
+                            4                        </span>
+                    </li>
+                                                                                <li>
+                        <span title="Antigüedad">
+                            <i class="icons-big icon-time"></i>
+                            &nbsp;
+                            35                        </span>
+                    </li>
+                                    </ul>
+            </div>
+            <div class="row list-foot">
+                <div class="quad-4 triad-2-lg">
+                    <div class="price-block">
+                                                                                    <strong>Alquiler: </strong>
+                                <strong class="highlight">$ 2.000.000</strong>                                                        						
+                                                                        </div>
+                </div>
+                <div class="quad-4 triad-1-lg">
+                    <a class="btn btn-secondary btn-block" href="https://uretacortes.com.ar/propiedad/25-de-mayo-2300-3/">
+                        Mas Info                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+                                    <div class="box post-24453 propiedad type-propiedad status-publish has-post-thumbnail hentry tipo-departamento operacion-alquiler location-guadalupe-oeste location-santa-fe" id="post-24453">
+    <div class="media">
+        <div class="img relative">
+            <ul class="thumb-badges flush">
+                                                    <li>
+                        <a href="https://uretacortes.com.ar/operacion/alquiler/" class="badge badge-primary">
+                            Alquiler                        </a>
+                    </li>
+                                                        </ul>
+            <a href="https://uretacortes.com.ar/propiedad/espora-1400-interno/">
+                                    <img width="380" height="380" src="https://uretacortes.com.ar/wp-content/uploads/2026/12/Fachada-residencial-con-arbol-frondoso-y-cartel-de-alquiler-380x380.png" class="attachment-medium size-medium wp-post-image" alt="" loading="lazy" srcset="https://uretacortes.com.ar/wp-content/uploads/2026/12/Fachada-residencial-con-arbol-frondoso-y-cartel-de-alquiler-380x380.png 380w, https://uretacortes.com.ar/wp-content/uploads/2026/12/Fachada-residencial-con-arbol-frondoso-y-cartel-de-alquiler-150x150.png 150w" sizes="(max-width: 380px) 100vw, 380px" />                            </a>
+        </div>
+        <div class="bd list-bd">
+            <span class="title-container">
+                <span class="h3">
+                    <a href="https://uretacortes.com.ar/propiedad/espora-1400-interno/">
+                                                    ESPORA 1400 &#8211; Interno                                            </a>
+                </span>
+                <span class="h4 em">
+                    Guadalupe - Guadalupe Oeste                </span>
+            </span>
+            <div class="post-info">
+                                    <h4 class="h4 h4-title">
+                        <a href="https://uretacortes.com.ar/tipo/departamento/">
+                            Departamento                        </a>
+                    </h4>
+                                <ul class="prop-list flush">
+                                        <li>
+                        <span title="Ambientes">
+                            <i class="icons-big icon-rooms"></i>
+                            &nbsp;
+                            2                        </span>
+                    </li>
+                                                            <li>
+                        <span title="Superficie">
+                            <i class="icons-big icon-sup"></i>
+                            &nbsp;
+                            50                            m<sup>2</sup>
+                        </span>
+                    </li>
+                                                            <li>
+                        <span title="Dormitorios">
+                            <i class="icons-big icon-bed"></i>
+                            &nbsp;
+                            1                        </span>
+                    </li>
+                                                            <li>
+                        <span title="Baños">
+                            <i class="icons-big icon-bath"></i>
+                            &nbsp;
+                            1                        </span>
+                    </li>
+                                                                                <li>
+                        <span title="Antigüedad">
+                            <i class="icons-big icon-time"></i>
+                            &nbsp;
+                            27                        </span>
+                    </li>
+                                    </ul>
+            </div>
+            <div class="row list-foot">
+                <div class="quad-4 triad-2-lg">
+                    <div class="price-block">
+                                                                                    <strong>Alquiler: </strong>
+                                <strong class="highlight">$ 450.000</strong>                                                        						
+                                                                        </div>
+                </div>
+                <div class="quad-4 triad-1-lg">
+                    <a class="btn btn-secondary btn-block" href="https://uretacortes.com.ar/propiedad/espora-1400-interno/">
+                        Mas Info                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+                                    <div class="box post-24387 propiedad type-propiedad status-publish has-post-thumbnail hentry operacion-alquiler location-santa-fe moneda-pesos" id="post-24387">
+    <div class="media">
+        <div class="img relative">
+            <ul class="thumb-badges flush">
+                                                    <li>
+                        <a href="https://uretacortes.com.ar/operacion/alquiler/" class="badge badge-primary">
+                            Alquiler                        </a>
+                    </li>
+                                                        </ul>
+            <a href="https://uretacortes.com.ar/propiedad/san-luis-3100/">
+                                    <img width="380" height="380" src="https://uretacortes.com.ar/wp-content/uploads/2026/11/WhatsApp-Image-2026-10-22-at-08.33.58-380x380.jpeg" class="attachment-medium size-medium wp-post-image" alt="" loading="lazy" srcset="https://uretacortes.com.ar/wp-content/uploads/2026/11/WhatsApp-Image-2026-10-22-at-08.33.58-380x380.jpeg 380w, https://uretacortes.com.ar/wp-content/uploads/2026/11/WhatsApp-Image-2026-10-22-at-08.33.58-150x150.jpeg 150w" sizes="(max-width: 380px) 100vw, 380px" />                            </a>
+        </div>
+        <div class="bd list-bd">
+            <span class="title-container">
+                <span class="h3">
+                    <a href="https://uretacortes.com.ar/propiedad/san-luis-3100/">
+                                                    San Luis 3100                            <span class="sub-title">
+                                                            </span>
+                                            </a>
+                </span>
+                <span class="h4 em">
+                    Santa Fe                </span>
+            </span>
+            <div class="post-info">
+                                <ul class="prop-list flush">
+                                        <li>
+                        <span title="Ambientes">
+                            <i class="icons-big icon-rooms"></i>
+                            &nbsp;
+                            1                        </span>
+                    </li>
+                                                                                <li>
+                        <span title="Dormitorios">
+                            <i class="icons-big icon-bed"></i>
+                            &nbsp;
+                            1                        </span>
+                    </li>
+                                                            <li>
+                        <span title="Baños">
+                            <i class="icons-big icon-bath"></i>
+                            &nbsp;
+                            1                        </span>
+                    </li>
+                                                                                <li>
+                        <span title="Antigüedad">
+                            <i class="icons-big icon-time"></i>
+                            &nbsp;
+                            40                        </span>
+                    </li>
+                                    </ul>
+            </div>
+            <div class="row list-foot">
+                <div class="quad-4 triad-2-lg">
+                    <div class="price-block">
+                                                                                    <strong>Alquiler: </strong>
+                                <strong class="highlight">$ 550.000</strong>                                                        						
+                                                                        </div>
+                </div>
+                <div class="quad-4 triad-1-lg">
+                    <a class="btn btn-secondary btn-block" href="https://uretacortes.com.ar/propiedad/san-luis-3100/">
+                        Mas Info                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+                                    <div class="box post-24286 propiedad type-propiedad status-publish has-post-thumbnail hentry tipo-local-comercial operacion-alquiler location-maria-selva location-santa-fe" id="post-24286">
+    <div class="media">
+        <div class="img relative">
+            <ul class="thumb-badges flush">
+                                                    <li>
+                        <a href="https://uretacortes.com.ar/operacion/alquiler/" class="badge badge-primary">
+                            Alquiler                        </a>
+                    </li>
+                                                        </ul>
+            <a href="https://uretacortes.com.ar/propiedad/av-galia-1500/">
+                                    <img width="380" height="380" src="https://uretacortes.com.ar/wp-content/uploads/2026/11/Fachada-con-cartel-de-alquiler-inmobiliario-380x380.png" class="attachment-medium size-medium wp-post-image" alt="" loading="lazy" srcset="https://uretacortes.com.ar/wp-content/uploads/2026/11/Fachada-con-cartel-de-alquiler-inmobiliario-380x380.png 380w, https://uretacortes.com.ar/wp-content/uploads/2026/11/Fachada-con-cartel-de-alquiler-inmobiliario-1024x1024.png 1024w, https://uretacortes.com.ar/wp-content/uploads/2026/11/Fachada-con-cartel-de-alquiler-inmobiliario-150x150.png 150w, https://uretacortes.com.ar/wp-content/uploads/2026/11/Fachada-con-cartel-de-alquiler-inmobiliario-768x768.png 768w, https://uretacortes.com.ar/wp-content/uploads/2026/11/Fachada-con-cartel-de-alquiler-inmobiliario.png 1254w" sizes="(max-width: 380px) 100vw, 380px" />                            </a>
+        </div>
+        <div class="bd list-bd">
+            <span class="title-container">
+                <span class="h3">
+                    <a href="https://uretacortes.com.ar/propiedad/av-galia-1500/">
+                                                    AV GALICIA 1500                                            </a>
+                </span>
+                <span class="h4 em">
+                    Santa Fe - María Selva                </span>
+            </span>
+            <div class="post-info">
+                                    <h4 class="h4 h4-title">
+                        <a href="https://uretacortes.com.ar/tipo/local-comercial/">
+                            Local Comercial                        </a>
+                    </h4>
+                                <ul class="prop-list flush">
+                                                                                                    <li>
+                        <span title="Baños">
+                            <i class="icons-big icon-bath"></i>
+                            &nbsp;
+                            1                        </span>
+                    </li>
+                                                                                <li>
+                        <span title="Antigüedad">
+                            <i class="icons-big icon-time"></i>
+                            &nbsp;
+                            20                        </span>
+                    </li>
+                                    </ul>
+            </div>
+            <div class="row list-foot">
+                <div class="quad-4 triad-2-lg">
+                    <div class="price-block">
+                                                                                    <strong>Alquiler: </strong>
+                                <strong class="highlight">$ 800.000</strong>                                                        						
+                                                                        </div>
+                </div>
+                <div class="quad-4 triad-1-lg">
+                    <a class="btn btn-secondary btn-block" href="https://uretacortes.com.ar/propiedad/av-galia-1500/">
+                        Mas Info                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+                                    <div class="box post-24287 propiedad type-propiedad status-publish has-post-thumbnail hentry tipo-local-comercial operacion-alquiler location-santa-fe moneda-pesos" id="post-24287">
+    <div class="media">
+        <div class="img relative">
+            <ul class="thumb-badges flush">
+                                                    <li>
+                        <a href="https://uretacortes.com.ar/operacion/alquiler/" class="badge badge-primary">
+                            Alquiler                        </a>
+                    </li>
+                                                        </ul>
+            <a href="https://uretacortes.com.ar/propiedad/ricardo-aldao-2400-2/">
+                                    <img width="380" height="380" src="https://uretacortes.com.ar/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-07.40.16-380x380.jpeg" class="attachment-medium size-medium wp-post-image" alt="" loading="lazy" srcset="https://uretacortes.com.ar/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-07.40.16-380x380.jpeg 380w, https://uretacortes.com.ar/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-07.40.16-150x150.jpeg 150w" sizes="(max-width: 380px) 100vw, 380px" />                            </a>
+        </div>
+        <div class="bd list-bd">
+            <span class="title-container">
+                <span class="h3">
+                    <a href="https://uretacortes.com.ar/propiedad/ricardo-aldao-2400-2/">
+                                                    Ricardo Aldao 2400                            <span class="sub-title">
+                                                            </span>
+                                            </a>
+                </span>
+                <span class="h4 em">
+                    Santa Fe                </span>
+            </span>
+            <div class="post-info">
+                                    <h4 class="h4 h4-title">
+                        <a href="https://uretacortes.com.ar/tipo/local-comercial/">
+                            Local Comercial                        </a>
+                    </h4>
+                                <ul class="prop-list flush">
+                                                                                                    <li>
+                        <span title="Baños">
+                            <i class="icons-big icon-bath"></i>
+                            &nbsp;
+                            1                        </span>
+                    </li>
+                                                                                <li>
+                        <span title="Antigüedad">
+                            <i class="icons-big icon-time"></i>
+                            &nbsp;
+                            15                        </span>
+                    </li>
+                                    </ul>
+            </div>
+            <div class="row list-foot">
+                <div class="quad-4 triad-2-lg">
+                    <div class="price-block">
+                                                                                    <strong>Alquiler: </strong>
+                                <strong class="highlight">$ 1.900.000</strong>                                                        						
+                                                                        </div>
+                </div>
+                <div class="quad-4 triad-1-lg">
+                    <a class="btn btn-secondary btn-block" href="https://uretacortes.com.ar/propiedad/ricardo-aldao-2400-2/">
+                        Mas Info                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+                            </div>
+                <span class="page-numbers btn btn-secondary current btn btn-disabled">1</span> <a class="page-numbers btn btn-secondary" href="https://uretacortes.com.ar/page/2/?s&#038;tipo&#038;operacion=alquiler&#038;location=santa-fe&#038;moneda&#038;price_low&#038;price_high" title="Page 2">2</a> <a class="page-numbers btn btn-secondary" href="https://uretacortes.com.ar/page/3/?s&#038;tipo&#038;operacion=alquiler&#038;location=santa-fe&#038;moneda&#038;price_low&#038;price_high" title="Page 3">3</a> <span class="btn btn-disabled">&hellip;</span> <a class="page-numbers btn btn-secondary" href="https://uretacortes.com.ar/page/12/?s&#038;tipo&#038;operacion=alquiler&#038;location=santa-fe&#038;moneda&#038;price_low&#038;price_high" title="Última">12</a> 
+        </div>
+        <div class="triad-1">
+            <div id="sidebar">
+    <form action="https://uretacortes.com.ar" id="searchform" method="get">
+        <div class="panel form search-form">
+                    <div class="panel-head">
+                <h2>Buscador de propiedades</h2>
+            </div>
+                <div class="panel-body">
+            <ul class="search-fields-list">
+                <li><div class="input"><label for="s">Buscar</label><input type="text" id="s" name="s" value="" placeholder="Buscar"/></div></li><li><div class="input"><label for="tipo">Tipo de propiedad</label><select id="tipo" name="tipo"><option value="">Todos</option><option name="terreno" value="terreno" >Terreno</option><option name="quinta" value="quinta" >Quinta</option><option name="propiedad-horizontal" value="propiedad-horizontal" >Propiedad Horizontal</option><option name="oficina" value="oficina" >Oficina</option><option name="loteo" value="loteo" >Loteo</option><option name="local-comercial" value="local-comercial" >Local Comercial</option><option name="local" value="local" >local</option><option name="galpon" value="galpon" >Galpón</option><option name="departamento-interno" value="departamento-interno" >Departamento Interno</option><option name="departamento" value="departamento" >Departamento</option><option name="cochera" value="cochera" >Cochera</option><option name="casa" value="casa" >Casa</option><option name="cabanas" value="cabanas" >Cabañas</option></select></div></li><li><div class="input"><label for="operacion">Tipo de operación</label><select id="operacion" name="operacion"><option value="">Todos</option><option name="venta" value="venta" >Venta</option><option name="alquiler" value="alquiler" selected>Alquiler</option></select></div></li><li><div class="input"><label for="location">Localidad</label><select id="location" name="location"><option value="">Todos</option><optgroup label="Localidad Santa Fe"><option name="santa-fe" value="santa-fe" selected>Ciudad de Santa Fe</option><option name="centro" value="centro" >Centro</option><option name="guadalupe" value="guadalupe" >Guadalupe</option><option name="norte" value="norte" >Norte</option><option name="roma" value="roma" >Roma</option><option name="sur-santafe" value="sur-santafe" >Sur</option></optgroup><optgroup label="Localidad Santo Tomé"><option name="santo-tome" value="santo-tome" >Ciudad de Santo Tomé</option><option name="centro-santo-tome" value="centro-santo-tome" >Centro</option><option name="candioti-sur" value="candioti-sur" >Candioti Sur</option></optgroup><optgroup label="Localidad Recreo"><option name="recreo" value="recreo" >Ciudad de Recreo</option></optgroup><optgroup label="Localidad Country"><option name="country" value="country" >Ciudad de Country</option><option name="maria-selva" value="maria-selva" >María Selva</option><option name="constituyentes" value="constituyentes" >Constituyentes</option><option name="mariano-comas" value="mariano-comas" >Mariano Comas</option><option name="fomento-9-de-julio" value="fomento-9-de-julio" >Fomento 9 de Julio</option><option name="guadalupe-oeste" value="guadalupe-oeste" >Guadalupe Oeste</option><option name="sargento-cabral" value="sargento-cabral" >Sargento Cabral</option><option name="transporte" value="transporte" >Transporte</option></optgroup><optgroup label="Localidad Colastiné"><option name="colastine" value="colastine" >Ciudad de Colastiné</option><option name="colastine-norte" value="colastine-norte" >Colastiné Norte</option><option name="hipodromo" value="hipodromo" >Hipódromo</option><option name="barrio-centenario" value="barrio-centenario" >Barrio Centenario</option><option name="el-pozo" value="el-pozo" >El Pozo</option><option name="costanera-santa-fe" value="costanera-santa-fe" >Costanera</option><option name="pompeya" value="pompeya" >Pompeya</option></optgroup><optgroup label="Localidad Villa California"><option name="villa-california" value="villa-california" >Ciudad de Villa California</option><option name="recoleta" value="recoleta" >Recoleta</option><option name="candioti-norte" value="candioti-norte" >Candioti Norte</option></optgroup><optgroup label="Localidad Sauce Viejo"><option name="sauce-viejo" value="sauce-viejo" >Ciudad de Sauce Viejo</option><option name="puerto" value="puerto" >Puerto</option></optgroup><optgroup label="Localidad Santo Tome"><option name="santo-tome-2" value="santo-tome-2" >Ciudad de Santo Tome</option></optgroup><optgroup label="Localidad Arroyo Leyes"><option name="arroyo-leyes" value="arroyo-leyes" >Ciudad de Arroyo Leyes</option><option name="aires-del-llano" value="aires-del-llano" >AIRES DEL LLANO</option></optgroup><optgroup label="Localidad NUEVOS AIRES"><option name="nuevos-aires" value="nuevos-aires" >Ciudad de NUEVOS AIRES</option></optgroup><optgroup label="Localidad SAN JOSE DEL RINCON"><option name="san-jose-del-rincon" value="san-jose-del-rincon" >Ciudad de SAN JOSE DEL RINCON</option><option name="monte-vera" value="monte-vera" >MONTE VERA</option><option name="santo-tome-aires-del-llano" value="santo-tome-aires-del-llano" >SANTO TOME</option><option name="altos-del-sauce" value="altos-del-sauce" >ALTOS DEL SAUCE</option></optgroup><optgroup label="Localidad DESVÍO ARIJON"><option name="desvio-arijon" value="desvio-arijon" >Ciudad de DESVÍO ARIJON</option><option name="club-de-campo-el-paso" value="club-de-campo-el-paso" >CLUB DE CAMPO EL PASO</option><option name="calchaqui" value="calchaqui" >CALCHAQUÍ</option><option name="san-jose-del-rincon-santa-fe" value="san-jose-del-rincon-santa-fe" >San José del Rincón</option></optgroup><optgroup label="Localidad PARANÁ"><option name="parana" value="parana" >Ciudad de PARANÁ</option><option name="entre-rios-parana" value="entre-rios-parana" >ENTRE RÍOS</option><option name="nuevos-aires-santo-tome-aires-del-llano" value="nuevos-aires-santo-tome-aires-del-llano" >NUEVOS AIRES</option></optgroup><optgroup label="Localidad CÓRDOBA"><option name="cordoba" value="cordoba" >Ciudad de CÓRDOBA</option><option name="la-cumbre" value="la-cumbre" >LA CUMBRE</option></optgroup><optgroup label="Localidad URUGUAY"><option name="uruguay" value="uruguay" >Ciudad de URUGUAY</option><option name="punta-del-este-uruguay" value="punta-del-este-uruguay" >PUNTA DEL ESTE</option></optgroup><optgroup label="Localidad SAN JAVIER"><option name="san-javier" value="san-javier" >Ciudad de SAN JAVIER</option><option name="solares-del-paucke-santo-tome-2" value="solares-del-paucke-santo-tome-2" >SOLARES DEL PAUCKE</option></optgroup><optgroup label="Localidad LA RESERVA"><option name="la-reserva" value="la-reserva" >Ciudad de LA RESERVA</option></optgroup><optgroup label="Localidad LAGUNA PAIVA"><option name="laguna-paiva" value="laguna-paiva" >Ciudad de LAGUNA PAIVA</option></select></div></li><li><div class="input"><label for="moneda">Moneda</label><select id="moneda" name="moneda"><option value="">Todos</option><option name="usd-dolares" value="usd-dolares" >USD - Dolares</option><option name="pesos" value="pesos" >$ - Pesos</option></select></div></li>                <li>
+                    <div class="input"><label>Precio Mínimo</label><input type="text" placeholder="Ej. 1100000" name="price_low"  value=""></div>
+                </li>
+                <li>
+                    <div class="input"><label>Precio Máximo</label><input type="text" placeholder="Ej. 2200000" name="price_high" value=""></div>
+                </li>
+            </ul>
+            <div class="clearfix">
+                <div class="float-left">
+                                        <ul class="search-menu flush">
+                                                                    <li>
+                            <a href="https://uretacortes.com.ar/operacion/venta/">
+                                Venta                            </a>
+                            <span class="center">|</span>                        </li>
+
+                                                                    <li>
+                            <a href="https://uretacortes.com.ar/operacion/alquiler/">
+                                Alquiler                            </a>
+                            <span class="center">|</span>                        </li>
+
+                                                                    <li>
+                            <a href="https://uretacortes.com.ar/tasaciones/">
+                                Tasaciones                            </a>
+                            <span class="center">|</span>                        </li>
+
+                                                                    <li>
+                            <a href="http://uretacortes.com.ar/?s=&search=advanced">
+                                Mapa de propiedades                            </a>
+                                                    </li>
+
+                                        </ul>
+                                    </div>
+                <div class="float-right">
+                                        <button type="button" class="btn btn-secondary resetButton">
+                        Limpiar                    </button>
+                    <button type="submit" id="searchsubmit" class="btn btn-secondary">
+                        Buscar                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</form>
+            	</div>
+        </div>
+    </div>
+</div>
+	</div>
+		<div id="footer">
+		<div class="grid">
+			<div class="row separation">
+				<div class="triad-1">
+					<ul id="menu-header-1" class="menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-19"><a href="https://uretacortes.com.ar/">Inicio</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-18"><a href="https://uretacortes.com.ar/la-empresa/">La Empresa</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-87"><a href="http://uretacortes.com.ar/operacion/alquiler/">Alquiler</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-88"><a href="http://uretacortes.com.ar/operacion/venta/">Venta</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-26"><a href="https://uretacortes.com.ar/servicios/">Servicios</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-23"><a href="https://uretacortes.com.ar/estudio-juridico/">E. Jurídico</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5470"><a href="https://uretacortes.com.ar/emprendimientos/torre-emilia/">Torre Emilia</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-134"><a href="https://uretacortes.com.ar/contacto/">Contacto</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-22958"><a target="_blank" rel="noopener" href="https://autogestion.uretacortes.com.ar/login">Clientes</a></li>
+</ul>				</div>
+				<div class="triad-1">
+					<a id="alt-logo" href="https://uretacortes.com.ar/">
+						<img src="https://uretacortes.com.ar/wp-content/themes/ureta/img/logo-alt.png" title="Ureta Cortés" alt="Ureta Cortés" />
+					</a>
+					<hr />
+					<ul>
+												<li>
+														<i class="icons icon-marker"></i> &nbsp;
+							Juan de Garay 2520 / 28						</li>
+																		<li>
+														<i class="icons icon-phone"></i> &nbsp;
+							(0342) 4597931 / 4597932 / 4597934						</li>
+																		<li>
+														<i class="icons icon-mail"></i> &nbsp;
+							info@uretacortes.com.ar						</li>
+											</ul>
+					<br />
+					<ul class="flush">
+													<li><a href="https://www.facebook.com/uretacortesinmobiliaria/" target="_blank"><i class="icons icon-facebook"></i></a></li>
+																									<li><a href="https://www.instagram.com/uretacortes/" target="_blank"><i class="icons icon-instagram"></i></a></li>
+											</ul>
+									</div>
+				<div class="triad-1">
+					<div id="simpleimage-2" class="widget widget_simpleimage">
+
+	<p class="simple-image">
+		<a href="http://www.torre-emilia.com.ar/" target="_blank"><img width="768" height="576" src="https://uretacortes.com.ar/wp-content/uploads/2018/05/emilia-768x576.jpg" class="attachment-medium_large size-medium_large" alt="" loading="lazy" srcset="https://uretacortes.com.ar/wp-content/uploads/2018/05/emilia-768x576.jpg 768w, https://uretacortes.com.ar/wp-content/uploads/2018/05/emilia.jpg 800w" sizes="(max-width: 768px) 100vw, 768px" /></a>	</p>
+
+
+</div>				</div>
+			</div>
+		</div>
+	</div>
+	<div id="bottom-bar">
+		<div class="grid">
+			<div class="row">
+				<div class="quad-3">
+					<a href="https://uretacortes.com.ar/">
+						<img src="https://uretacortes.com.ar/wp-content/themes/ureta/img/data-fiscal.png" title="Data Fiscal" alt="Data Fiscal" />
+					</a>
+					&nbsp;
+					&nbsp;
+					&nbsp;
+					<span class="meta">
+						Ureta Cortés Negocios Inmobiliarios - &copy; 2026					</span>
+				</div>
+				<div class="quad-1 align-right">
+					<a href="http://www.loungemedia.com.ar" target="_blank">
+						<img src="https://uretacortes.com.ar/wp-content/themes/ureta/img/loungemedia.png" title="LoungeMedia" alt="" />
+					</a>
+				</div>
+			</div>
+		</div>
+	</div>
+
+
+	<div id="pum-185" class="pum pum-overlay pum-theme-139 pum-theme-default-theme popmake-overlay click_open" data-popmake="{&quot;id&quot;:185,&quot;slug&quot;:&quot;imagen&quot;,&quot;theme_id&quot;:139,&quot;cookies&quot;:[],&quot;triggers&quot;:[{&quot;type&quot;:&quot;click_open&quot;,&quot;settings&quot;:{&quot;extra_selectors&quot;:&quot;&quot;,&quot;cookie_name&quot;:null}}],&quot;mobile_disabled&quot;:null,&quot;tablet_disabled&quot;:null,&quot;meta&quot;:{&quot;display&quot;:{&quot;stackable&quot;:false,&quot;overlay_disabled&quot;:false,&quot;scrollable_content&quot;:false,&quot;disable_reposition&quot;:false,&quot;size&quot;:&quot;auto&quot;,&quot;responsive_min_width&quot;:&quot;0%&quot;,&quot;responsive_min_width_unit&quot;:false,&quot;responsive_max_width&quot;:&quot;100%&quot;,&quot;responsive_max_width_unit&quot;:false,&quot;custom_width&quot;:&quot;640px&quot;,&quot;custom_width_unit&quot;:false,&quot;custom_height&quot;:&quot;380px&quot;,&quot;custom_height_unit&quot;:false,&quot;custom_height_auto&quot;:false,&quot;location&quot;:&quot;center top&quot;,&quot;position_from_trigger&quot;:false,&quot;position_top&quot;:&quot;100&quot;,&quot;position_left&quot;:&quot;0&quot;,&quot;position_bottom&quot;:&quot;0&quot;,&quot;position_right&quot;:&quot;0&quot;,&quot;position_fixed&quot;:false,&quot;animation_type&quot;:&quot;fade&quot;,&quot;animation_speed&quot;:&quot;350&quot;,&quot;animation_origin&quot;:&quot;center top&quot;,&quot;overlay_zindex&quot;:false,&quot;zindex&quot;:&quot;1999999999&quot;},&quot;close&quot;:{&quot;text&quot;:&quot;&quot;,&quot;button_delay&quot;:&quot;0&quot;,&quot;overlay_click&quot;:false,&quot;esc_press&quot;:false,&quot;f4_press&quot;:false},&quot;click_open&quot;:[]}}" role="dialog" aria-hidden="true" >
+
+	<div id="popmake-185" class="pum-container popmake theme-139">
+
+				
+
+				
+
+		
+
+				<div class="pum-content popmake-content" tabindex="0">
+			<p><img class="aligncenter" src="http://uretacortes.com.ar/wp-content/uploads/2018/05/emilia.jpg"/></p>
+		</div>
+
+
+				
+
+				            <button type="button" class="pum-close popmake-close" aria-label="Close">
+			×            </button>
+		
+	</div>
+
+</div>
+<div id="pum-179" class="pum pum-overlay pum-theme-139 pum-theme-default-theme popmake-overlay click_open" data-popmake="{&quot;id&quot;:179,&quot;slug&quot;:&quot;video&quot;,&quot;theme_id&quot;:139,&quot;cookies&quot;:[],&quot;triggers&quot;:[{&quot;type&quot;:&quot;click_open&quot;,&quot;settings&quot;:{&quot;extra_selectors&quot;:&quot;&quot;,&quot;cookie_name&quot;:null}}],&quot;mobile_disabled&quot;:null,&quot;tablet_disabled&quot;:null,&quot;meta&quot;:{&quot;display&quot;:{&quot;stackable&quot;:false,&quot;overlay_disabled&quot;:false,&quot;scrollable_content&quot;:false,&quot;disable_reposition&quot;:false,&quot;size&quot;:&quot;medium&quot;,&quot;responsive_min_width&quot;:&quot;0%&quot;,&quot;responsive_min_width_unit&quot;:false,&quot;responsive_max_width&quot;:&quot;100%&quot;,&quot;responsive_max_width_unit&quot;:false,&quot;custom_width&quot;:&quot;640px&quot;,&quot;custom_width_unit&quot;:false,&quot;custom_height&quot;:&quot;380px&quot;,&quot;custom_height_unit&quot;:false,&quot;custom_height_auto&quot;:false,&quot;location&quot;:&quot;center top&quot;,&quot;position_from_trigger&quot;:false,&quot;position_top&quot;:&quot;100&quot;,&quot;position_left&quot;:&quot;0&quot;,&quot;position_bottom&quot;:&quot;0&quot;,&quot;position_right&quot;:&quot;0&quot;,&quot;position_fixed&quot;:false,&quot;animation_type&quot;:&quot;fade&quot;,&quot;animation_speed&quot;:&quot;350&quot;,&quot;animation_origin&quot;:&quot;center top&quot;,&quot;overlay_zindex&quot;:false,&quot;zindex&quot;:&quot;1999999999&quot;},&quot;close&quot;:{&quot;text&quot;:&quot;&quot;,&quot;button_delay&quot;:&quot;0&quot;,&quot;overlay_click&quot;:false,&quot;esc_press&quot;:false,&quot;f4_press&quot;:false},&quot;click_open&quot;:[]}}" role="dialog" aria-hidden="true" >
+
+	<div id="popmake-179" class="pum-container popmake theme-139 pum-responsive pum-responsive-medium responsive size-medium">
+
+				
+
+				
+
+		
+
+				<div class="pum-content popmake-content" tabindex="0">
+			<p><iframe loading="lazy" src="https://www.youtube.com/embed/M9vIToUlMI0" width="100%" height="450" frameborder="0" allowfullscreen="allowfullscreen"><span style="display: inline-block; width: 0px; overflow: hidden; line-height: 0;" data-mce-type="bookmark" class="mce_SELRES_start">﻿</span></iframe></p>
+		</div>
+
+
+				
+
+				            <button type="button" class="pum-close popmake-close" aria-label="Close">
+			×            </button>
+		
+	</div>
+
+</div>
+
+<div class="joinchat joinchat--right" data-settings='{"telephone":"5493424211089","mobile_only":false,"button_delay":3,"whatsapp_web":true,"message_views":2,"message_delay":5,"message_badge":true,"message_send":"","message_hash":"302dcea4"}'>
+	<div class="joinchat__button">
+		<div class="joinchat__button__open"></div>
+										<svg class="joinchat__button__send" viewbox="0 0 400 400" stroke-linecap="round" stroke-width="33">
+				<path class="joinchat_svg__plain" d="M168.83 200.504H79.218L33.04 44.284a1 1 0 0 1 1.386-1.188L365.083 199.04a1 1 0 0 1 .003 1.808L34.432 357.903a1 1 0 0 1-1.388-1.187l29.42-99.427"/>
+				<path class="joinchat_svg__chat" d="M318.087 318.087c-52.982 52.982-132.708 62.922-195.725 29.82l-80.449 10.18 10.358-80.112C18.956 214.905 28.836 134.99 81.913 81.913c65.218-65.217 170.956-65.217 236.174 0 42.661 42.661 57.416 102.661 44.265 157.316"/>
+			</svg>
+							<div class="joinchat__badge">1</div>
+					</div>
+			<div class="joinchat__box">
+			<div class="joinchat__header">
+									<a class="joinchat__powered" href="https://join.chat/en/powered/?site=Ureta+Cort%C3%A9s&url=https%3A%2F%2Furetacortes.com.ar" rel="nofollow noopener" target="_blank">
+						Powered by <svg viewbox="0 0 1424 318"><title>Join.chat</title><path d="M171 7c1.3 0 3.2.6 5.5 1.8 2.3 1.1 3.5 2.3 3.5 3.4v1.2l-.3 3.6-.5 8a947.3 947.3 0 00-2 56v37.2l.2 15.9.2 23.7c.2 12.3.2 22.8.2 31.4 0 22-5.8 42.8-17.4 62.5-11.6 19.7-27.9 35.7-48.7 48S68 318 43.3 318c-14 0-24.6-2.7-32-8.2A27 27 0 010 286.6a27 27 0 017-18.7c4.7-5.2 11-7.8 18.8-7.8 6.9 0 13.1 2 18.7 6 5.4 3.8 9.7 7.9 12.8 12.4l.3.5A96.8 96.8 0 0068 291.9c3.7 4 7.2 5.9 10.3 5.9 4 0 7.1-2 9.6-6s4.5-11.8 6.2-23.3v-.6a363 363 0 002.5-47.5V104.2l.1-.1V76.3c0-1.6-.2-2.6-.6-3V73c-.5-.4-1.4-.8-3-1.2l-.5-.2-11.9-2c-1.9-.3-2.8-2.5-2.8-6.7 0-3.8 1-6 2.8-6.7 27-10.5 56.2-26.6 87.5-48.3a6 6 0 012.8-1zm1205 43c3.9 0 6 .8 6.1 2.5 1.3 9.6 2.1 21.8 2.5 36.6h.5a1888.3 1888.3 0 0033.7-.3h.8c1.7 0 2.8.7 3.4 2s1 4 1 8-.3 6.6-1 7.7c-.6 1.2-1.7 1.8-3.4 1.8h-1.9c-15.1 0-26-.2-32.8-.4v62c0 13.8 1.7 23.3 5.1 28.5 3.4 5.3 8.8 7.9 16 7.9 1.4 0 3-.3 4.6-1 1.7-.6 2.7-.9 3.1-.9 1.9 0 3.8 1 5.6 3 1.9 2 2.5 3.7 1.9 5.1a62.9 62.9 0 01-22 27.8 59.2 59.2 0 01-36.3 11.7c-16.1 0-28.4-4.9-36.9-14.6-3.3-3.8-6-8.1-8-13l-.4.4-.6.5c-17.4 17.1-33 25.7-46.7 25.7-18.7 0-31.7-13-39.2-39.2-5 12.3-12 22-21 28.9a49.2 49.2 0 01-30.7 10.3 37.6 37.6 0 01-29-12.5 44 44 0 01-11.4-30.7c0-9.5 1.6-17.2 5-23a41 41 0 0117-15.3c13.2-7 35.4-13.8 66.6-20.8l1-.2V138c0-10.8-1.7-19.3-5-25.5-3.3-6.4-7.9-9.6-13.7-9.6-2.8 0-4.4 1.6-5 4.7v.3l-2.1 14.8-.1.6a38.4 38.4 0 01-11.1 24c-6 5.4-13.5 8.1-22.4 8.1-5.2 0-9.6-1.5-13.1-4.6a16 16 0 01-5.3-12.7c0-10.7 8.8-21.7 26.3-33s37.5-17 60-17c41 0 61.7 15.2 62.1 45.7V192c0 4.6.3 8.4.7 11.4.4 3 1 5.4 1.7 7 .7 1.7 1.7 2.7 2.8 3.1 1.1.5 2.3.5 3.6 0a21 21 0 004.6-2.4l1.7-1c-.7-4-1-8.4-1-13v-85.8c0-1.5-.2-2.4-.6-2.8-.4-.5-1.4-.9-3-1.3l-11.2-1.6c-1.7-.2-2.5-2.3-2.5-6.2 0-4.4.8-6.7 2.5-7 15.9-3.7 29-8.6 39.3-14.6a144 144 0 0031-25.4c1.7-1.7 4-2.5 7.1-2.5zM290 88c27.5 0 49.7 7.2 66.6 21.6a73.1 73.1 0 0125.3 58.7c0 25.7-9 46-27 60.6S313.3 251 283.9 251c-27.5 0-49.7-7.2-66.6-21.6a73.1 73.1 0 01-25.3-58.7c0-25.7 9-46 27-60.6S260.8 88 290.1 88zm588.2 0c18.5 0 33.4 4.1 44.5 12.3 11.2 8.3 16.7 17.9 16.7 28.8 0 6.1-2.1 11.2-6.5 15.2s-9.9 6-16.7 6c-13 0-24-8.5-33-25.6-5.6-10.5-10-17.3-13-20.5s-6.1-4.8-9.7-4.8c-7.4 0-11 5.5-11 16.4 0 13.6 3 28.2 9.2 44a108 108 0 0023.2 37.5c8 8 16.5 12 25.4 12 7.6 0 15.3-3.3 23.2-9.9 1.4-1 3.5-.6 6.1 1.3 2.7 1.8 3.8 3.6 3.1 5.2a70.1 70.1 0 01-28.7 31.8 89 89 0 01-48.6 13.3 77.6 77.6 0 01-57.2-22.2 78.4 78.4 0 01-22.3-58c0-24.6 9-44.5 27-59.8 17.9-15.3 40.6-23 68.3-23zm-402.4-2.8c1.2 0 2.9.5 5 1.6 2 1 3 2 3 3.1l-.6 9.7a784.6 784.6 0 00-1.9 53.2v76.5c.1 2.2 1.3 3.6 3.5 4l.2.1 10.5 2.2.5.1h.4l10.5-2.2h.3c2.3-.5 3.4-2 3.4-4.4v-81.9c0-1.3-.2-2.1-.6-2.5-.4-.4-1.4-.8-3-1.3l-10.6-1.8h-.2c-1.5-.4-2.3-2.3-2.3-6 0-3.2.8-5.2 2.5-5.8a364 364 0 0074.3-42.9c.9-.6 1.7-.9 2.5-.9 1.3 0 3 .5 5 1.6s3 2 3 3v.1c0 .8-.1 4.9-.5 12a392.8 392.8 0 00-.7 21.8 64.5 64.5 0 0121.6-26 56.2 56.2 0 0134-10.6c16.2 0 29 4.6 38.5 14a52.6 52.6 0 0114 39v88.5c.2 2.3 1.4 3.7 3.8 4l10.5 2.3h.2c1.5.3 2.3 2.6 2.3 6.8 0 4.3-.8 6.5-2.5 6.5l-19-1c-11.7-.8-22-1.2-30.9-1.2s-18.8.4-29.9 1.1l-18 1.1c-1.7 0-2.6-2.2-2.6-6.5 0-4 .9-6.2 2.5-6.8l8.4-2.2.3-.1c1.5-.4 2.4-.8 2.8-1.3.4-.5.6-1.5.6-3v-61.9c0-14-2-24-6-29.7-4-5.8-11.2-8.7-21.6-8.7-3 0-5.3.4-6.8 1v99.6c0 1.3.2 2.2.6 2.7.4.5 1.5 1 3.1 1.4l8.4 2.1.1.1c1.6.7 2.4 3 2.4 6.8 0 4.3-.9 6.5-2.5 6.5l-18-1a454.5 454.5 0 00-60.7 0 868.8 868.8 0 01-20 1h-.2l-18.8-1c-11.6-.8-21.7-1.2-30.5-1.2s-19 .4-30.7 1.1l-19 1.1c-1.7 0-2.5-2.2-2.5-6.6 0-4.2.8-6.5 2.3-6.8h.2l10.4-2.2h.2c2.2-.5 3.4-1.9 3.5-4.1v-82.6c0-1.3-.3-2.1-.6-2.5-.4-.4-1.3-.8-2.8-1.2h-.3l-10.4-2h-.2c-1.5-.3-2.3-2.2-2.3-5.9 0-3.3.8-5.3 2.5-5.9a380 380 0 0077-43c1-.7 1.8-1 2.4-1zM1014.7 10c1.3 0 3 .5 5 1.5s3.1 2 3.1 3.1l-.6 9.5a758.2 758.2 0 00-1.9 54.5v42.7l.4-.6c5.1-8.8 12.2-16.1 21.3-22.1a56 56 0 0131.6-9.2c16.3 0 29.2 4.6 38.6 13.8a51.8 51.8 0 0114 38.8v87.6c.2 2.3 1.4 3.6 3.8 4l10.5 2.2h.2c1.5.3 2.3 2.6 2.3 6.7 0 4.3-.8 6.5-2.5 6.5l-19-1c-11.7-.8-22-1.2-30.9-1.2s-18.8.4-29.9 1.1l-18 1.1c-1.7 0-2.6-2.2-2.6-6.5 0-3.9.9-6.1 2.5-6.7l8.4-2.2h.3c1.5-.4 2.4-.9 2.8-1.4.4-.5.6-1.5.6-2.9V168c0-14-2-23.8-6-29.4-4-5.8-11.2-8.6-21.6-8.6-3 0-5.3.3-6.8.9v98.7c0 1.3.2 2.2.6 2.6.4.5 1.5 1 3.1 1.4l8.4 2.2h.1c1.6.7 2.4 3 2.4 6.7 0 4.3-.9 6.5-2.5 6.5l-18-1a459 459 0 00-60.7 0l-19.2 1c-1.7 0-2.5-2.2-2.5-6.5s.8-6.5 2.5-6.7l10.5-2.2h.3c2.3-.5 3.4-2 3.4-4.3V70.6c0-1.3-.2-2-.6-2.5-.4-.4-1.4-.8-3-1.2l-10.6-1.8h-.2c-1.5-.4-2.3-2.3-2.3-5.9 0-3.3.8-5.2 2.5-5.8 24-9.3 49.9-23.4 77.8-42.5 1-.6 1.8-.9 2.4-.9zm-743 90c-7.6 0-11.4 6.7-11.4 20.3 0 16.6 3.7 38.3 11.2 65.2 7.4 26.9 14.5 43.7 21.1 50.3 3.1 3 6.3 4.6 9.7 4.6 7.6 0 11.5-6.8 11.5-20.4 0-16.5-3.8-38.2-11.2-65.2-7.5-26.9-14.5-43.6-21.2-50.2-3.1-3.1-6.3-4.7-9.6-4.7zm939.2 64.9c-6 0-9.1 4.3-9.1 12.8 0 8.4 2.4 15.9 7 22.4 4.8 6.6 10 9.8 15.4 9.8 2.2 0 4-.6 5.4-2l.3-.1v-22.3a20.6 20.6 0 00-6.7-14.8c-4-3.9-8-5.8-12.3-5.8zM450.6 0a34 34 0 0125.5 10.3c6.7 6.9 10 15.4 10 25.7a35 35 0 01-35.5 36 34 34 0 01-25.5-10.4 35.3 35.3 0 01-10-25.6c0-10.3 3.3-18.8 10-25.7A34 34 0 01450.6 0zM748 249a31 31 0 0022-8.2c6-5.5 9-12.2 9-20.3s-3-14.8-8.9-20.3-13.2-8.2-22-8.2-16.3 2.7-22.2 8.2-8.9 12.2-8.9 20.3 3 14.8 8.9 20.3 13.3 8.2 22.1 8.2z"/></svg>
+					</a>
+								<div class="joinchat__close" aria-label="Close"></div>
+			</div>
+			<div class="joinchat__box__scroll">
+				<div class="joinchat__box__content">
+					<div class="joinchat__message">Hola, ¿en qué podemos ayudarlo?</div>				</div>
+			</div>
+		</div>
+		<svg height="0" width="0"><defs><clipPath id="joinchat__message__peak"><path d="M17 25V0C17 12.877 6.082 14.9 1.031 15.91c-1.559.31-1.179 2.272.004 2.272C9.609 18.182 17 18.088 17 25z"/></clipPath></defs></svg>
+</div>
+<script type='text/javascript' src='https://uretacortes.com.ar/wp-content/plugins/creame-whatsapp-me/public/js/joinchat.min.js?ver=4.1.15' id='joinchat-js'></script>
+<script type='text/javascript' src='https://uretacortes.com.ar/wp-includes/js/jquery/ui/core.min.js?ver=1.12.1' id='jquery-ui-core-js'></script>
+<script type='text/javascript' id='popup-maker-site-js-extra'>
+/* <![CDATA[ */
+var pum_vars = {"version":"1.16.2","pm_dir_url":"https:\/\/uretacortes.com.ar\/wp-content\/plugins\/popup-maker\/","ajaxurl":"https:\/\/uretacortes.com.ar\/wp-admin\/admin-ajax.php","restapi":"https:\/\/uretacortes.com.ar\/wp-json\/pum\/v1","rest_nonce":null,"default_theme":"139","debug_mode":"","disable_tracking":"","home_url":"\/","message_position":"top","core_sub_forms_enabled":"1","popups":[],"analytics_route":"analytics","analytics_api":"https:\/\/uretacortes.com.ar\/wp-json\/pum\/v1"};
+var pum_sub_vars = {"ajaxurl":"https:\/\/uretacortes.com.ar\/wp-admin\/admin-ajax.php","message_position":"top"};
+var pum_popups = {"pum-185":{"triggers":[],"cookies":[],"disable_on_mobile":false,"disable_on_tablet":false,"atc_promotion":null,"explain":null,"type_section":null,"theme_id":"139","size":"auto","responsive_min_width":"0%","responsive_max_width":"100%","custom_width":"640px","custom_height_auto":false,"custom_height":"380px","scrollable_content":false,"animation_type":"fade","animation_speed":"350","animation_origin":"center top","open_sound":"none","custom_sound":"","location":"center top","position_top":"100","position_bottom":"0","position_left":"0","position_right":"0","position_from_trigger":false,"position_fixed":false,"overlay_disabled":false,"stackable":false,"disable_reposition":false,"zindex":"1999999999","close_button_delay":"0","fi_promotion":null,"close_on_form_submission":false,"close_on_form_submission_delay":0,"close_on_overlay_click":false,"close_on_esc_press":false,"close_on_f4_press":false,"disable_form_reopen":false,"disable_accessibility":false,"theme_slug":"default-theme","id":185,"slug":"imagen"},"pum-179":{"triggers":[],"cookies":[],"disable_on_mobile":false,"disable_on_tablet":false,"atc_promotion":null,"explain":null,"type_section":null,"theme_id":"139","size":"medium","responsive_min_width":"0%","responsive_max_width":"100%","custom_width":"640px","custom_height_auto":false,"custom_height":"380px","scrollable_content":false,"animation_type":"fade","animation_speed":"350","animation_origin":"center top","open_sound":"none","custom_sound":"","location":"center top","position_top":"100","position_bottom":"0","position_left":"0","position_right":"0","position_from_trigger":false,"position_fixed":false,"overlay_disabled":false,"stackable":false,"disable_reposition":false,"zindex":"1999999999","close_button_delay":"0","fi_promotion":null,"close_on_form_submission":false,"close_on_form_submission_delay":0,"close_on_overlay_click":false,"close_on_esc_press":false,"close_on_f4_press":false,"disable_form_reopen":false,"disable_accessibility":false,"theme_slug":"default-theme","id":179,"slug":"video"}};
+/* ]]> */
+</script>
+<script type='text/javascript' src='//uretacortes.com.ar/wp-content/uploads/pum/pum-site-scripts.js?defer&#038;generated=1641564708&#038;ver=1.16.2' id='popup-maker-site-js'></script>
+<script type='text/javascript' src='https://uretacortes.com.ar/wp-includes/js/wp-embed.min.js?ver=5.8.20' id='wp-embed-js'></script>
+
+	<!-- Don't forget analytics -->
+
+</body>
+
+</html>
+
+<!-- Page uncached by LiteSpeed Cache 4.4.6 on 2026-12-18 17:07:33 -->

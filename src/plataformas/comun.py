@@ -1,0 +1,96 @@
+"""Utilidades compartidas por los scrapers de plataformas."""
+import re
+
+import requests
+
+HEADERS = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
+                         '(KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
+           'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8',
+           'Accept-Language': 'es-AR,es;q=0.9'}
+
+# Coordenadas de Santa Fe embebidas en HTML/JS: "-31.6449, -60.7134", lat: -31.6, etc.
+_COORDS = re.compile(r'(-31\.\d{3,})["\'\s,;:\]\)a-zA-Z_=]{1,40}?(-60\.\d{3,})')
+_PRECIO = re.compile(r'(U\$S|USD|US\$|\$)\s*([\d.]{3,})')
+
+
+def get(url, **kwargs):
+    kwargs.setdefault('timeout', 20)
+    return requests.get(url, headers=HEADERS, **kwargs)
+
+
+def coordenadas_en_html(texto: str):
+    m = _COORDS.search(texto or '')
+    return (float(m.group(1)), float(m.group(2))) if m else (None, None)
+
+
+def precio_en_texto(texto: str):
+    m = _PRECIO.search(texto or '')
+    if not m:
+        return 'Consultar'
+    simbolo = 'USD' if m.group(1) != '$' else '$'
+    return f"{simbolo} {m.group(2).strip('.')}"
+
+
+def entero(patron: str, texto: str):
+    m = re.search(patron, texto or '', flags=re.I)
+    if not m:
+        return None
+    grupo = next((g for g in m.groups() if g is not None), None)
+    return int(grupo) if grupo is not None else None
+
+
+def objetos_json_next(html: str, claves_requeridas=('id',)):
+    """Objetos JSON del payload RSC de Next.js (self.__next_f.push) que tengan ciertas claves."""
+    import json
+    trozos = re.findall(r'self\.__next_f\.push\(\[1,("(?:[^"\\]|\\.)*")\]\)', html or '')
+    datos = ''.join(json.loads(t) for t in trozos)
+    decoder = json.JSONDecoder()
+    objetos, vistos = [], set()
+    for m in re.finditer(r'\{"' + re.escape(claves_requeridas[0]) + r'"', datos):
+        try:
+            obj, _ = decoder.raw_decode(datos, m.start())
+        except ValueError:
+            continue
+        if all(k in obj for k in claves_requeridas) and obj[claves_requeridas[0]] not in vistos:
+            vistos.add(obj[claves_requeridas[0]])
+            objetos.append(obj)
+    return objetos
+
+
+def json_ld_geo(html: str):
+    """Coordenadas de un bloque JSON-LD con "geo": {"latitude", "longitude"}."""
+    m = re.search(r'"latitude"\s*:\s*(-?\d+\.\d+)\s*,\s*"longitude"\s*:\s*(-?\d+\.\d+)', html or '')
+    return (float(m.group(1)), float(m.group(2))) if m else (None, None)
+
+
+def recorrer_paginas(portal, peticion, parsear, tipos=(None,), max_paginas=15):
+    """Pagina hasta que una página no traiga avisos nuevos.
+
+    peticion(tipo, pagina) -> (metodo, url, data) | None (None = no hay paginación: solo la 1)
+    parsear(html, tipo) -> [avisos]
+    Errores de red o HTTP en la primera página se informan; en las siguientes cortan en silencio.
+    """
+    resultados, vistos = [], set()
+    for tipo in tipos:
+        for pagina in range(1, max_paginas + 1):
+            pet = peticion(tipo, pagina)
+            if pet is None:
+                break
+            metodo, url, data = pet
+            try:
+                r = requests.request(metodo, url, data=data, headers=HEADERS, timeout=20) if metodo == 'POST' \
+                    else get(url)
+            except requests.RequestException as e:
+                print(f"Error scrapeando {portal}: {e}")
+                break
+            if r.status_code != 200:
+                if pagina == 1:
+                    print(f"Error {r.status_code} al conectar con {portal}")
+                break
+            nuevos = [p for p in parsear(r.text, tipo) if p['id'] not in vistos]
+            if not nuevos:
+                break
+            for p in nuevos:
+                vistos.add(p['id'])
+                resultados.append(p)
+    return resultados

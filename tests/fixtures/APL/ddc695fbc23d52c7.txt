@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-token" content="euHOvMEGgZ9fqGQemb8I62qWh4Z3cBFtaQtpID8R">
+
+    <meta name="description" content="    Alquilar Departamento interno en Santa Fe.
+">
+    <meta name="msapplication-TileColor" content="#009540">
+    <meta name="theme-color" content="#fbf9f0">
+    
+    <title>
+        APL Inmobiliaria |     Alquilar Departamento interno en Santa Fe.
+    </title>
+
+    <link rel="manifest" href="/site.webmanifest">
+    <link rel="icon" type="image/png" sizes="16x16" href="/img/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png">
+    <link rel="mask-icon" href="/img/safari-pinned-tab.svg" color="#009540">
+
+    <link rel="preload" as="style" href="https://www.aplinmobiliaria.com/build/assets/styles-jbQuKnx_.css" /><link rel="stylesheet" href="https://www.aplinmobiliaria.com/build/assets/styles-jbQuKnx_.css" />    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8.4.4/swiper-bundle.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-select@1.14.0-beta3/dist/css/bootstrap-select.min.css">
+
+    </head>
+
+
+<!-- Cabecera -->
+<header class="nav sticky-top"
+        x-data="{ atTop: window.scrollY === 0 }"
+        @scroll.window.passive="atTop = window.scrollY === 0"
+        :class="{ 'at-top': atTop }">
+    <div class="navsocial bg-primary">
+    <div class="container">
+        <a href="https://wa.me/5493425665740" class="social-link" target="_blank">
+            <i class="icon-whatsapp" aria-label="Whatsapp"></i> 342 566-5740
+        </a>
+        <div class="social-accounts">
+            <a href="https://www.facebook.com/InmobiliariaAPL/" class="social-link" aria-label="APL Inmobiliaria en Facebook (se abre en otra pestaña)" target="_blank" rel="noopener">
+                <i class="icon-facebook-official" aria-hidden="true"></i>
+            </a>
+            <a href="https://www.instagram.com/apl.inmobiliaria/" class="social-link" aria-label="APL Inmobiliaria en Instagram (se abre en otra pestaña)" target="_blank" rel="noopener">
+                <i class="icon-instagram" aria-hidden="true"></i>
+            </a>
+        </div>
+    </div>
+</div>
+
+<nav class="navbar navbar-expand-lg bg-light">
+    <div class="container">
+        <a class="navbar-brand" href="https://www.aplinmobiliaria.com">
+            <img src="https://www.aplinmobiliaria.com/img/logos/logo.svg?v=1797438307" alt="APL Inmobiliaria" width="110px">
+        </a>
+
+        <a href="https://wa.me/5493425665740" class="social-link" target="_blank">
+            <i class="icon-whatsapp" aria-label="Whatsapp"></i> 342 566-5740
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                <li class="nav-item my-1 my-lg-0 mx-lg-2">
+                    <a class="nav-link"
+                        href="https://www.aplinmobiliaria.com/propiedades?operacion=58f554cebf61939961ee734c" title="Comprar">
+                        Comprar
+                    </a>
+                </li>
+                <li class="nav-item my-1 my-lg-0 mx-lg-2">
+                    <a class="nav-link btn btn-primary text-white"
+                        href="https://www.aplinmobiliaria.com/propiedades?operacion=58f554bf615347788ff291d2" title="Alquilar">
+                        Alquilar
+                    </a>
+                </li>
+                <li class="nav-item my-1 my-lg-0 mx-lg-2">
+                    <a class="nav-link"
+                       href="https://www.aplinmobiliaria.com/proyectos">
+                        Proyectos
+                    </a>
+                </li>
+                <li class="nav-item my-1 my-lg-0 mx-lg-2">
+                    <a class="nav-link"
+                       href="https://www.aplinmobiliaria.com/franquicias">
+                        Red de Inmobiliarias APL
+                    </a>
+                </li>
+                <li class="nav-item my-1 my-lg-0 mx-lg-2">
+                    <a class="nav-link"
+                       href="https://www.aplinmobiliaria.com/contacto">
+                        Contacto
+                    </a>
+                </li>
+                <li class="nav-item my-1 my-lg-0 mx-lg-2">
+                    <a class="nav-link"
+                       href="https://www.aplinmobiliaria.com/novedades">
+                        Novedades
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+</header>
+
+<!-- Contenido -->
+<main>
+    
+    <!-- Contenido -->
+    <div class="space d-none d-md-block"></div>
+
+    <div class="container-grid container">
+        <div class="row">
+
+            <div class="properties-search col-lg-4 col-xl-3">
+    <button type="button" data-bs-toggle="collapse" data-bs-target="#searchFilters" aria-expanded="false"
+            aria-controls="searchFilters" aria-label="Filters toggle"
+            class="search-toggle collapsed d-md-none">Filtros de búsqueda <i class="icon-flecha-abajo"></i>
+    </button>
+    <div id="searchFilters" class="search collapse">
+        <div class="search-header">
+            <h1 class="h5 m-0">Búsqueda</h1>
+        </div>
+
+        <form action="https://www.aplinmobiliaria.com/propiedades" method="GET" class="search-fields">
+
+            <div class="check-group">
+                <input type="radio" name="operacion" value="58f554cebf61939961ee734c"  class='btn-check' id='58f554cebf61939961ee734c'      />
+    <label class="btn btn-primary" for="58f554cebf61939961ee734c">
+        Comprar
+    </label>
+    <input type="radio" name="operacion" value="58f554bf615347788ff291d2"  class='btn-check' id='58f554bf615347788ff291d2' checked     />
+    <label class="btn btn-primary" for="58f554bf615347788ff291d2">
+        Alquilar
+    </label>
+            </div>
+
+            <div class="input-group input-group--franchise d-flex">
+                <span class="input-group-text align-self-start"><i class="icon-franchise"></i></span>
+                <div class="row d-inline p-2 flex-fill">
+        <div class="form-check">
+        <input checked class="form-check-input" type="radio" name="franquicia" id="franquicia" value="">
+        <label class="form-check-label" for="franquicia">
+            Toda la Red APL
+        </label>
+    </div>
+        <div class="form-check">
+        <input  class="form-check-input" type="radio" name="franquicia" id="franquicia58bac1d3c2138539ce7f82d0" value="58bac1d3c2138539ce7f82d0">
+        <label class="form-check-label" for="franquicia58bac1d3c2138539ce7f82d0">
+            APL
+        </label>
+    </div>
+        <div class="form-check">
+        <input  class="form-check-input" type="radio" name="franquicia" id="franquicia62c8949df416912120c98ce6" value="62c8949df416912120c98ce6">
+        <label class="form-check-label" for="franquicia62c8949df416912120c98ce6">
+            APL Gattas
+        </label>
+    </div>
+    </div>
+            </div>
+
+            <label for="propertyLocation" class="visually-hidden">Ubicación</label>
+            <div class="input-group input-group--location">
+                <span class="input-group-text"><i class="icon-location"></i></span>
+                <select name="ciudad[]"  id='propertyLocation'       data-none-selected-text="Ubicación" data-allow-clear="1" data-live-search="1" data-style="" data-style-base="form-select" data-none-results-text="No se encontraron resultados" data-size="5"><option value="5e72263d54258368a7a883d6"   >Aldea Santa María</option><option value="5ebc50d080c60a7abde8da3c"   >Alejandra</option><option value="5a9311f78984d06f865a5c89"   >Arroyo Aguiar</option><option value="58bac0b35a9f803452303244"   >Arroyo Leyes</option><option value="6456767c14da812c8b098092"   >Asunción</option><option value="5ff88df61dcd9a0738f9d4b7"   >Bombinhas</option><option value="58bac0b35a9f803452303240"   >Caima</option><option value="626d38f5205b227a22b00373"   >Campo Andino</option><option value="68e6693e3506c30011b69780"   >Capivara</option><option value="652edeb0f945104cd5a0beb5"   >Carmelo</option><option value="58bac0b35a9f80345230323e"   >Cayastá</option><option value="64bdbaadcb85f612a80cd371"   >Cholila</option><option value="58bac0b35a9f803452303247"   >Ciudad Autónoma de Buenos Aires</option><option value="60817a1e98d5d47bb7710a75"   >Colastine </option><option value="58bac0b35a9f803452303228"   >Colastine Norte</option><option value="58bac0b35a9f80345230323f"   >Colonia San Jose</option><option value="5af2eba3eb0a5a382616156a"   >Coronda</option><option value="68b1c9c3ba93530011717225"   >Corrientes</option><option value="69c5882e52d3de3570468d26"   >DESVÍO ARIJÓN</option><option value="62e140fc37c2dc3e386f300b"   >Dina Huapi</option><option value="5e6f870e193f7f68ac2ca07e"   >El Marquesado</option><option value="632cfa7637c2dc3e386f3231"   >El hoyo</option><option value="6a2c4bcf5d16165c2ebd505f"   >Emilia</option><option value="58bac0b35a9f803452303229"   >Esperanza</option><option value="6a6bd99d41d1070ae514a633"   >Estación Matilde</option><option value="58bac0b35a9f803452303231"   >Estación Matilde</option><option value="5e601082193f7f68ac2ca03f"   >Franck</option><option value="5af2e9a0eb0a5a3826161568"   >Galvez</option><option value="5c9e1edcdf7ea766c5df2709"   >Gobernador Candioti</option><option value="5f5644c1e5492b239d391a1b"   >Gobernador Crespo</option><option value="5ed93643c69ffc06fb64030e"   >Grutly</option><option value="58bac0b35a9f803452303249"   >Helvecia</option><option value="5d797a4aa99f386974ed7aa5"   >Hipatia </option><option value="5b0dd9083ef4d12887a55786"   >Humboldt</option><option value="68b1c8daba9353001171721f"   >Ituzaingó (Corrientes)</option><option value="654c1dda7af105747ff162f5"   >Junín de los andes </option><option value="6408ea971bb44b3128e8a41b"   >La Lipela</option><option value="62274b49205b227a22b00236"   >La Pelada</option><option value="592c596b7a6ed036ae897976"   >La unión, Empalme San Carlos</option><option value="64bdba6a65e05712dc5991a0"   >Lago Puelo</option><option value="58bac0b35a9f80345230324b"   >Laguna Paiva</option><option value="659f1f997af105747ff165c6"   >Las Grutas</option><option value="5f29910a7c126c0402f78103"   >Los Zapallos</option><option value="6667086ba8e7f200152ce5d7"   >Lujan de Cuyo</option><option value="5f9c1cdce41c933db205624f"   >María Luisa</option><option value="67f51c5b8c1fdf001183fbc5"   >Miramar (BA)</option><option value="58bac0b35a9f803452303243"   >Monte Vera</option><option value="5bb683d5f467b34832a566c2"   >Necochea</option><option value="58bac0b35a9f803452303233"   >Nelson</option><option value="58bac0b35a9f80345230322c"   >Paraná</option><option value="5d7975e3a99f386974ed7aa4"   >Pilar</option><option value="65023ecd7a83503c9388d791"   >Progreso</option><option value="5b048b7130bed415d42ae50e"   >Rafaela</option><option value="58bac0b35a9f80345230324a"   >Recreo</option><option value="58bac0b35a9f80345230323c"   >Rosario</option><option value="59aebb19cc6aa51ccff817e4"   >Salta</option><option value="58bac0b35a9f803452303236"   >San Agustín</option><option value="5a4eae674cb1697f8c268cf5"   >San Carlos Centro</option><option value="5b0aebbd6c7d7715d38b37df"   >San Carlos Sur</option><option value="5ed79835c69ffc06fb6402fd"   >San Carlos de Bariloche</option><option value="68b1c955ba93530011717221"   >San Cosme</option><option value="58bac0b35a9f80345230323b"   >San Cristobal</option><option value="5e39764ff20f0806e49dd212"   >San Javier</option><option value="58bac0b35a9f803452303237"   >San Jerónimo Norte</option><option value="58bac0b35a9f80345230323d"   >San José del Rincon</option><option value="636126915473cc1f082751b8"   >San Justo</option><option value="67ffea9417fefb00107d75bf"   >San Mariano</option><option value="654c1e437af105747ff162f6"   >San Martin de los Andes</option><option value="68b1c9f9ba93530011717228"   >San Martín</option><option value="5def7ef2d9109b7cf03d6838"   >Santa Clara de Buena Vista</option><option value="58bac0b35a9f803452303225" selected  >Santa Fe</option><option value="5af2ea28eb0a5a3826161569"   >Santa Rosa de Calchines</option><option value="6734ea0309d2b10011d8c5bb"   >Santo Domingo</option><option value="5a8f39a95842a2580cb7e432"   >Santo Tome</option><option value="68b1c9dfba93530011717227"   >Santo Tomé (Corrientes)</option><option value="58bac0b35a9f803452303227"   >Sauce Viejo</option><option value="5afadec10b2b8035d948d798"   >Sunchales</option><option value="592c59927a6ed036ae89802c"   >Vera</option><option value="5e385c1b1dff1306e3ab57b1"   >Victoria</option><option value="64cbbb3765e05712dc5991d5"   >Videla</option><option value="5fc59a4a8cecba6ae3f00054"   >Villa Langostura</option><option value="697b5ad084e3af00104ac059"   >Villa Olivari</option></select>
+
+
+            </div>
+
+            <label for="propertyType" class="visually-hidden">Tipo de propiedad</label>
+            <div class="input-group input-group--type">
+                <span class="input-group-text"><i class="icon-propiedad"></i></span>
+
+                <select name="tipo_propiedad[]"  id='propertyType'    multiple   data-allow-clear="1" data-selected-text-format="count &gt; 3" data-none-selected-text="Tipo" data-live-search="1" data-none-results-text="No se encontraron resultados" data-style-base="form-select" data-size="5"><option value="58f5563e2a90f5cb1104b49c"   >Casa</option><option value="58f5563d988e744fda7edae3"   >Departamento</option><option value="58f556414bba38d0cd9517bb"   >Terreno</option><option value="591f68af698093989ee6fabc"   >Quinta</option><option value="58f5563fd2a7bce5f60abddf"   >Local comercial</option><option value="58f5563dda8d12daca32dd9c"   >Cochera</option><option value="58f5563f6b04928d3c65e951"   >Galpón</option><option value="58f556425b211eb0cbeb41af"   >Campo</option><option value="624d9510ec26865f17d09e1a" selected  >Departamento interno</option><option value="5a03854e4f363a3c4c1357fe"   >Duplex</option><option value="624d9528ec26865f17d09e1b"   >Casa interna</option><option value="59fb5447785c9c533ce97827"   >Monoambiente</option><option value="58f5564067aea09e9d69ff08"   >Oficina</option><option value="59a181f443744cee62945950"   >Cabaña</option><option value="58f5564123aa9cbbd85729c0"   >Salón</option><option value="591f68c8d78119f0a5bf86bd"   >Fondo de Comercio</option><option value="69433e6eee56e3c3bb790bcb"   >Departamento en proyecto</option><option value="5a0381b44f363a3c4c1357fd"   >Hotel</option><option value="6a7f5208ebef237a86902d8a"   >Cama Náutica</option><option value="624d954cec26865f17d09e1c"   >Terreno interno</option><option value="6ac934aa87caa62f93c19689"   >Complejo Deportivo</option></select>
+            </div>
+
+            <div class="input-group input-group--dorm">
+                <span class="input-group-text">
+                    <i class="icon-dormitorio"></i> Dormitorios
+                </span>
+                <div class="input-group-qty">
+                    <button type="button" class="input-button input-button--minus" aria-label="Menos dormitorios">
+                        <i class="icon-menos" aria-hidden="true"></i>
+                    </button>
+                    <input type="number" name="dormitorios" aria-label="Cantidad de dormitorios"
+                           class="input-qty form-control" value="" placeholder="?"
+                           min="0" max="99">
+                    <button type="button" class="input-button input-button--plus" aria-label="Más dormitorios">
+                        <i class="icon-mas" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="container-fluid input-group input-group--price">
+                <div class="row g-1">
+                    <div class="col-3 form-floating ps-0">
+                        <label for="moneda" class="visually-hidden">Moneda</label>
+                        <select name="moneda" class='form-select p-0' id='moneda'      ><option value="$" selected  >$</option><option value="USD"   >USD</option></select>
+
+                    </div>
+                    <div class="col">
+                        <div class="row g-1">
+                            <div class="col-6">
+                                <div class="form-floating">
+                                    <input type="number" aria-label="Desde" id="min" class="form-control" name="min"
+                                           placeholder="desde" value="">
+                                    <label for="min">Desde</label>
+                                </div>
+
+                            </div>
+                            <div class="col-6">
+                                <div class="form-floating">
+                                    <input type="number" aria-label="Hasta" id="max" class="form-control" name="max"
+                                           placeholder="hasta" value="">
+                                    <label for="max">Hasta</label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <button type="submit" class="form-submit btn btn-primary w-100">
+                Actualizar búsqueda
+            </button>
+        </form>
+
+        <div class="search-footer">
+            <button type="button" class="alert alert-light d-flex align-items-center text-start"
+                    aria-label="Generar alerta" role="alert" data-bs-toggle="modal" data-bs-target="#alerta-modal-box">
+                <i class="icon-bell flex-shrink-0 me-2"></i>
+                <span class="text-primary">
+                    Generar una alerta a partir de esta búsqueda
+                  </span>
+            </button>
+        </div>
+
+    </div>
+</div>
+
+
+<!-- Modal -->
+<div class="modal fade" tabindex="-1" aria-hidden="true" id="alerta-modal-box">
+
+    <form action="https://www.aplinmobiliaria.com/alertas" class="alertas-modal-form" method="post">
+        <input type="hidden" name="_token" value="euHOvMEGgZ9fqGQemb8I62qWh4Z3cBFtaQtpID8R" autocomplete="off">        <input type="hidden" name="recaptcha_response" id="recaptchaResponse">
+
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title h5" id="staticBackdropLabel">Registrar una alerta</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+
+
+                <div class="modal-body">
+                    <div class="mb-3">
+                        <label for="alerta-nombre" class="visually-hidden">Nombre</label>
+                        <input type="text" class="form-control border" id="alerta-nombre" name="nombre" placeholder="Nombre" required/>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="alerta-apellido" class="visually-hidden">Apellido</label>
+                        <input type="text" class="form-control border" id="alerta-apellido" name="apellido" placeholder="Apellido" required/>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="alerta-email" class="visually-hidden">E-mail</label>
+                        <input type="email" class="form-control border" id="alerta-email" name="email" placeholder="E-mail" required/>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="alerta-telefono" class="visually-hidden">Celular</label>
+                        <input type="tel" class="form-control border" id="alerta-telefono" name="telefono" placeholder="Celular" required/>
+                    </div>
+
+                    <div class="errores" role="alert" tabindex="-1">
+                    </div>
+
+                    <input type="hidden" name="operacion" value="58f554bf615347788ff291d2"/>
+
+                                            <input type="hidden" name="tipo_propiedad[]" value="624d9510ec26865f17d09e1a"/>
+                    
+                                            <input type="hidden" name="ciudad[]" value="58bac0b35a9f803452303225"/>
+                    
+                    
+                    
+                    
+                </div>
+
+                <div class="modal-footer">
+                    <button type="submit" class="btn btn-primary">Registrar alerta</button>
+                </div>
+            </div>
+        </div>
+
+    </form>
+</div>
+
+
+            <div class="properties-grid col-lg-8 col-xl-9">
+    <h2 class="visually-hidden">Resultados</h2>
+
+    <div class="row mt-1 mb-4 gy-4 row-cols-1 row-cols-md-2 row-cols-xl-3" id="search-result">
+            </div>
+
+            <div class="text-center border border-secondary rounded w-100">
+    No existen más propiedades para los criterios seleccionados <a href="#" data-bs-toggle="modal" data-bs-target="#alerta-modal-box">¿Querés generar una alerta?</a>
+</div>
+    </div>
+
+        </div>
+    </div>
+
+</main>
+
+<!-- Footer -->
+<footer class="footer bg-primary">
+    <div class="container py-5">
+        <div class="row">
+            <div class="col-12 col-lg-3">
+                <a href="https://www.aplinmobiliaria.com">
+                    <img src="https://www.aplinmobiliaria.com/img/logos/logo-white.svg?v=1797438307" alt="APL Inmobiliaria" height="48px">
+                </a>
+            </div>
+            <div class="col-12 col-lg-9">
+                <ul class="footer-nav row">
+                    <li class="footer-item col-12 col-md-4">
+                        <h2 class="text-light my-3 text-uppercase h6">Explorar</h2>
+                        <ul class="footer-subnav">
+                            <li class="footer-item">
+                                <a href="/propiedades" class="footer-link">Catálogo de propiedades</a>
+                            </li>
+                            <li class="footer-item">
+                                <a href="https://wa.me/5493424851025?text=Hola,%20quisiera%20mas%20informaci%C3%B3n%20sobre%20inversiones" target="_blank" class="footer-link"><i class="icon-whatsapp me-1"></i>Quiero hacer una inversión</a>
+                            </li>
+                            <li class="footer-item">
+                                <a href="https://wa.me/5493425840685?text=Hola,%20me%20gustar%C3%ADa%20trabajar%20con%20APL" target="_blank" class="footer-link"><i class="icon-whatsapp me-1"></i>Quiero trabajar con APL</a>
+                            </li>
+                        </ul>
+                    </li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <!-- <li class="footer-item col-12 col-md-4"> -->
+                        <!-- <h4 class="text-light my-3 text-uppercase h6">Nosotros</h4> -->
+                        <!-- <ul class="footer-subnav"> -->
+                            <!-- <li class="footer-item">
+                                <a href="#" class="footer-link">Misión, visión y valores</a>
+                            </li> -->
+                            <!-- <li class="footer-item">
+                                <a href="/franquicias" class="footer-link">Red de Inmobiliarias APL</a>
+                            </li> -->
+                        <!-- </ul> -->
+                    <!-- </li> -->
+                    <li class="footer-item col-12 col-md-8">
+                        <h2 class="text-light my-3 text-uppercase h6">Oficinas</h2>
+                        <ul class="footer-subnav">
+                                                            <li class="footer-item">
+                                    <a href="https://maps.app.goo.gl/o7bHxCsSCLkb9Ry8A" class="footer-link" target="_blank">
+                                        APL Matriz: Bv Galvez y Mitre, Santa Fe, Santa Fe
+                                    </a>
+
+
+
+                                </li>
+                                                            <li class="footer-item">
+                                    <a href="https://maps.app.goo.gl/fsTCPYXij9Ff5C378" class="footer-link" target="_blank">
+                                        APL Gattas: Av. San Martín 541, San Carlos de Bariloche, Río Negro
+                                    </a>
+
+
+
+                                </li>
+                                                            <li class="footer-item">
+                                    <a href="https://goo.gl/maps/WAhR1XXB3AMnjMeq9" class="footer-link" target="_blank">
+                                        APL Iriondo: Iriondo 2087, Santo Tomé, Santa Fe
+                                    </a>
+
+
+
+                                </li>
+                                                            <li class="footer-item">
+                                    <a href="https://goo.gl/maps/xgfe1ZLJK51G7ZNe9" class="footer-link" target="_blank">
+                                        APL Luciano Molinas: Luciano Molinas 1347, Santa Fe, Santa Fe
+                                    </a>
+
+
+
+                                </li>
+                                                            <li class="footer-item">
+                                    <a href="https://www.google.com/maps/search/?api=1&amp;query=Av.+San+Mart%C3%ADn+5885%2C+Monte+Vera%2C+Santa+Fe" class="footer-link" target="_blank">
+                                        APL Monte Vera: Av. San Martín 5885, Monte Vera, Santa Fe
+                                    </a>
+
+
+
+                                </li>
+                                                    </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="https://www.google.com/recaptcha/api.js?render=6Lf8znwqAAAAACYS0rjx8qsNkUCPKLOdWJlHdWYs"/></script>
+
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.5.0/dist/jquery.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
+        crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap-select@1.14.0-beta3/dist/js/bootstrap-select.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@8.4.4/swiper-bundle.min.js"></script>
+<link rel="modulepreload" as="script" href="https://www.aplinmobiliaria.com/build/assets/scripts-B3Cvh-_z.js" /><script type="module" src="https://www.aplinmobiliaria.com/build/assets/scripts-B3Cvh-_z.js"></script><link rel="modulepreload" as="script" href="https://www.aplinmobiliaria.com/build/assets/app-xkB50-Z3.js" /><script type="module" src="https://www.aplinmobiliaria.com/build/assets/app-xkB50-Z3.js"></script>
+
+    <script type="module">
+
+        $('form.alertas-modal-form').modalForm({
+            events: {
+                store: 'alertas.store'
+            }
+        });
+
+        $(document).on('alertas.store', function (event, response) {
+            $('div.search-footer').prepend(`<div class="alert alert-success">${response.data}</div>`)
+
+        })
+
+        function getReCaptcha(){
+            grecaptcha.ready(function () {
+                grecaptcha.execute('6Lf8znwqAAAAACYS0rjx8qsNkUCPKLOdWJlHdWYs', {action: 'alerta'}).then(function (token) {
+                    document.getElementById('recaptchaResponse').value = token;
+                });
+            });
+        }
+
+        getReCaptcha();
+        setInterval(function () {
+            // avoid recaptcha expiration
+            getReCaptcha();
+        }, 110000);
+
+
+
+    </script>
+
+    <script id="chatbot" src="https://www.aplinmobiliaria.com/build/assets/chatbot-B0oJt1jv.js" type="text/javascript" data="Hola, estoy buscando Alquilar Departamento interno en Santa Fe."></script>
+</html>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6c0cb30af84e0ef',t:'MTc5NzYyNDQ0NQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6c0cb30af84e0ef',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script>

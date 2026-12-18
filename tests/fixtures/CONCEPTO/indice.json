@@ -1,0 +1,23 @@
+{
+ "GET https://www.conceptonegociosinmobiliarios.com.ar/Buscar?operation=2&o=2,2&1=1": {
+  "archivo": "a34b874323e27243.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=utf-8"
+  }
+ },
+ "GET https://www.conceptonegociosinmobiliarios.com.ar/Buscar?operation=2&o=2,2&1=1&p=2": {
+  "archivo": "82e42dbb68f9f534.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=utf-8"
+  }
+ },
+ "GET https://www.conceptonegociosinmobiliarios.com.ar/p/7842509-Departamento-en-Alquiler-en-Centro-25-de-Mayo-2059": {
+  "archivo": "d0f59f89451420a8.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=utf-8"
+  }
+ }
+}

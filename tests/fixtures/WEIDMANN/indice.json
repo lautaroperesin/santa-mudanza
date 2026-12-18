@@ -1,0 +1,23 @@
+{
+ "GET https://inmobiliariaweidmann.com.ar/listing?state=21&city=12432&purpose=rent&type=&beds=&q=&user_id=416&shortBy=null&min_price=&max_price=": {
+  "archivo": "dbda76eb53042c11.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=utf-8"
+  }
+ },
+ "GET https://inmobiliariaweidmann.com.ar/listing?state=21&city=12432&purpose=rent&type=&beds=&q=&user_id=416&shortBy=null&min_price=&max_price=&page=2": {
+  "archivo": "1e1d9b661bdb0764.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=utf-8"
+  }
+ },
+ "GET https://inmobiliariaweidmann.com.ar/ad/departamento-1-dormitorio-con-cochera-en-alquiler-sobre-bv-pellegrini-santa-fe": {
+  "archivo": "76fea3e4376832ee.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=utf-8"
+  }
+ }
+}

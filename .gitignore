@@ -9,3 +9,5 @@ __pycache__/
 # 3. Archivos del sistema operativo (basura)
 .DS_Store
 Thumbs.db
+# 4. Tests
+.pytest_cache/

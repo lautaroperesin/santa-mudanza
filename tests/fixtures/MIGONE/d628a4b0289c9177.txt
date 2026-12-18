@@ -1,0 +1,505 @@
+﻿<!DOCTYPE html>
+<html lang="ES">
+<head>
+<meta charset="UTF-8"/>
+<meta name="title" content="Departamentos en Alquiler  en Santa Fe | Migone Inmobiliaria"/>
+<meta name="description" content="Migone Inmobiliaria | Propiedades - Compra - Venta - Alquiler de propiedades"/>
+<meta name="keywords" content="inmobiliarias,inmobiliaria,departamentos,casas,chacras,campos,locales,terrenos,proyectos,santa fe"/>
+<meta property="og:image" content="http://migoneinmobiliaria.com.ar/img/logo.png"/>
+<meta property="og:image:url" content="http://migoneinmobiliaria.com.ar/img/logo.png"/>
+<meta property="og:image:secure_url" content="http://migoneinmobiliaria.com.ar/img/logo.png"/>
+<title>Departamentos en Alquiler  en Santa Fe - Migone Inmobiliaria</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon"/>
+<link type="text/css" rel="stylesheet" href="http://fonts.googleapis.com/css?family=Roboto:300,400,500,700,900"/>
+<link type="text/css" rel="stylesheet" href="http://fonts.googleapis.com/css?family=Montserrat:400,700"/>
+<link type="text/css" rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css"/>
+<link type="text/css" rel="stylesheet" href="css/flaticon.css"/>
+<link type="text/css" rel="stylesheet" href="css/bootstrap.min.css"/>
+<link type="text/css" rel="stylesheet" href="css/animate.css"/>
+<link type="text/css" rel="stylesheet" href="css/slick.css"/>
+<link type="text/css" rel="stylesheet" href="css/index.css"/>
+<style type="text/css">
+.hotels-layout .image-wrapper .link:before,.tours-layout .image-wrapper .link:before{display:none}
+.hotels-layout .image-wrapper .title-wrapper .title,.tours-layout .image-wrapper .title-wrapper .title{text-shadow:0 0 5px rgba(0,0,0,.9)}
+@media all and (max-width: 768px){
+.page-title-wrapper{height:220px}
+.page-banner{height:250px}
+.servicios .col-sm-4:nth-child(2),.servicios .col-sm-4:nth-child(3){margin-top:25px}
+.find-widget.find-cruises-widget.widget{margin-top:-60px}
+.find-widget .ffw-radio-selection span.ffw-radio-btn-wrapper{width:100%;margin:12px 0;display:inline-block}
+.buscador .col-xs-12{padding:0}
+.find-widget.find-cruises-widget.widget form.content-widget{background:#fff;box-shadow:0 0 0 20px;-moz-box-shadow:0 0 0 20px;-o-box-shadow:0 0 0 20px;-webkit-box-shadow:0 0 0 20px;-ms-box-shadow:0 0 0 20px;padding:20px}
+.buscador{margin:0!important;padding:0!important}
+.find-widget .ffw-radio-selection span.ffw-radio-btn-wrapper .ffw-radio-label,.find-widget .text-box-wrapper .tb-label{color:#175838!important}
+.tab-search-default .text-input{padding-top:20px}
+.tab-search-default .find-widget{padding:30px 0 0 0}
+.sbSelector:link,.sbSelector:visited,.sbSelector:hover,.find-widget .text-box-wrapper .tb-input{border:solid 1px rgba(0,0,0,.2)}
+}
+</style>
+</head>
+<body>
+<div id="fb-root"></div>
+<script>(function(d, s, id) {
+  var js, fjs = d.getElementsByTagName(s)[0];
+  if (d.getElementById(id)) return;
+  js = d.createElement(s); js.id = id;
+  js.src = "//connect.facebook.net/es_LA/sdk.js#xfbml=1&version=v2.6&appId=119316064930414";
+  fjs.parentNode.insertBefore(js, fjs);
+}(document, 'script', 'facebook-jssdk'));</script>
+  <div class="body-wrapper">
+    <div class="wrapper-mobile-nav">
+      <div class="header-main">
+        <div class="menu-mobile">
+          <ul class="nav-links nav navbar-nav">
+            <li><a href="index" class="main-menu"><span class="text">Inicio</span></a></li>
+            <li><a href="la-empresa" class="main-menu"><span class="text">La empresa</span></a></li>
+            <li><a href="servicios" class="main-menu"><span class="text">Servicios</span></a></li>
+            <li><a href="contacto" class="main-menu"><span class="text">Contacto</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="wrapper-content">
+      <header>
+        <div class="bg-transparent header-01">
+          <div class="header-topbar">
+            <div class="container">
+              <ul class="topbar-left list-unstyled list-inline pull-left">
+                <li><a href="javascript:void(0)" class="country dropdown-text"><i class="topbar-icon icons-dropdown fa fa-phone"></i> <span>(0342) 4526317</span></a></li>
+                <li><a href="javascript:void(0)" class="language dropdown-text"><span>(0342) 4536857</span></a></li>
+              </ul>
+              <ul class="topbar-right pull-right list-unstyled list-inline login-widget">
+                <li><a target="_blank" class="item" href="https://www.facebook.com/migone.inmobiliaria/"><i class="fa fa-facebook"></i> Facebook</a></li>
+                <li><a target="_blank" class="item" href="https://twitter.com/migoneinmobilia"><i class="fa fa-twitter"></i> Twitter</a></li>
+                <li><a target="_blank" class="item" href="https://plus.google.com/108567701849535950314/about"><i class="fa fa-google-plus"></i> Google+</a></li>
+                <li><a target="_blank" class="item" href="https://www.youtube.com/channel/UC1l3Gmvz5hm8QpZEsofkqEg"><i class="fa fa-youtube-play"></i> YouTube</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="header-main">
+            <div class="container">
+              <div class="header-main-wrapper">
+                <div class="hamburger-menu">
+                  <div class="hamburger-menu-wrapper">
+                    <div class="icons"></div>
+                  </div>
+                </div>
+                <div class="navbar-header">
+                  <div class="logo"><a href="index" class="header-logo"><img src="img/logo.png" alt=""/></a></div>
+                </div>
+                <nav class="navigation">
+                  <ul class="nav-links nav navbar-nav">
+                    <li><a href="index" class="main-menu"><span class="text">Inicio</span></a></li>
+                    <li><a href="la-empresa" class="main-menu"><span class="text">La empresa</span></a></li>
+                    <li><a href="servicios" class="main-menu"><span class="text">Servicios</span></a></li>
+                    <li class="dropdown"><a href="propiedades?p=0&b=All&ope=V&tipo=All&a1=All&cod=" class="main-menu"><span class="text">Ventas</span><span class="icons-dropdown"><i class="fa fa-angle-down"></i></span></a>
+                      <ul class="dropdown-menu dropdown-menu-1">
+                        <li><a href="propiedades?p=0&b=All&ope=V&tipo=C&a1=All&cod=" class="link-page">Casas en venta</a></li>
+                        <li><a href="propiedades?p=0&b=All&ope=V&tipo=D&a1=All&cod=" class="link-page">Departamentos en venta</a></li>
+                        <li><a href="propiedades?p=0&b=All&ope=V&tipo=G&a1=All&cod=" class="link-page">Galpones en venta</a></li>
+                        <li><a href="propiedades?p=0&b=All&ope=V&tipo=H&a1=All&cod=" class="link-page">Cocheras en venta</a></li>
+                        <li><a href="propiedades?p=0&b=All&ope=V&tipo=L&a1=All&cod=" class="link-page">Locales en venta</a></li>
+                        <li><a href="propiedades?p=0&b=All&ope=V&tipo=O&a1=All&cod=" class="link-page">Oficinas en venta</a></li>
+                        <li><a href="propiedades?p=0&b=All&ope=V&tipo=Q&a1=All&cod=" class="link-page">Quintas en venta</a></li>
+                        <li><a href="propiedades?p=0&b=All&ope=V&tipo=T&a1=All&cod=" class="link-page">Lotes en venta</a></li>
+                      </ul>
+                    </li>
+                    <li class="dropdown active"><a href="propiedades?p=0&b=All&ope=A&tipo=All&a1=All&cod=" class="main-menu"><span class="text">Alquileres</span><span class="icons-dropdown"><i class="fa fa-angle-down"></i></span></a>
+                      <ul class="dropdown-menu dropdown-menu-1">
+                        <li><a href="propiedades?p=0&b=All&ope=A&tipo=C&a1=All&cod=" class="link-page">Casas en alquiler</a></li>
+                        <li><a href="propiedades?p=0&b=All&ope=A&tipo=D&a1=All&cod=" class="link-page">Departamentos en alquiler</a></li>
+                        <li><a href="propiedades?p=0&b=All&ope=A&tipo=G&a1=All&cod=" class="link-page">Galpones en alquiler</a></li>
+                        <li><a href="propiedades?p=0&b=All&ope=A&tipo=H&a1=All&cod=" class="link-page">Cocheras en alquiler</a></li>
+                        <li><a href="propiedades?p=0&b=All&ope=A&tipo=L&a1=All&cod=" class="link-page">Locales en alquiler</a></li>
+                        <li><a href="propiedades?p=0&b=All&ope=A&tipo=O&a1=All&cod=" class="link-page">Oficinas en alquiler</a></li>
+                        <li><a href="propiedades?p=0&b=All&ope=A&tipo=Q&a1=All&cod=" class="link-page">Quintas en alquiler</a></li>
+                        <li><a href="propiedades?p=0&b=All&ope=A&tipo=T&a1=All&cod=" class="link-page">Lotes en alquiler</a></li>
+                      </ul>
+                    </li>
+                    <!--<li><a href="index" class="main-menu"><span class="text">Emprendimientos</span></a></li>-->
+                    <li><a href="index" class="main-menu"><span class="text">Blog</span></a></li>
+                    <li><a href="index#tasaciones" class="main-menu"><span class="text">Tasaciones</span></a></li>
+                    <li><a href="contacto" class="main-menu"><span class="text">Contacto</span></a></li>
+                  </ul>
+                  <div class="nav-search hide">
+                    <form><input type="text" placeholder="Search" class="searchbox" />
+                      <button type="submit" class="searchbutton fa fa-search"></button>
+                    </form>
+                  </div>
+                </nav>
+                <div class="clearfix"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header><div id="wrapper-content">
+	<div class="main-content">
+		<section class="page-banner hotel-result">
+			<div class="container">
+				<div class="page-title-wrapper">
+					<div class="page-title-content">
+	<ol class="breadcrumb">
+				<li class="active"><a href="#" class="link">Alquiler de departamentos</a></li>
+	</ol>
+	<div class="clearfix"></div>
+	<h2 class="captions">departamentos en alquiler en Santa Fe</h2>
+					</div>
+				</div>
+			</div>
+		</section>
+		<div class="page-main">
+			<div class="trip-info">
+				<div class="container">
+					<div class="row">
+						<div class="col-md-6">
+							<div class="label-route-widget"><span class="departure"><span class="city">Alquileres en Santa Fe</span></div>
+						</div>
+						<div class="col-md-6">
+							<div class="label-time-widget"><span class="departure">Encontramos 80 departamentos</span></div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="clearfix"></div>
+			<div class="hotel-result-main padding-bottom">
+				<div class="container">
+					<div class="result-body">
+						<div class="row">
+							<div class="col-md-8 main-right">
+								<div class="hotel-list">
+									<div class="row">
+										<div class="col-sm-12">
+											<div class="hotels-layout">
+												<div class="image-wrapper">
+													<a href="departamento-en-alquiler-ficha-mig5418" class="link"><img src="https://cdn-images.xintelweb.com/upload/faf4532571c4a53e1bca13b270f84b13.jpg?223084" alt="Departamento en alquiler 1 ambientes" class="img-responsive" style="width:100%;height:265px;object-fit:cover"></a>
+													<div class="label-sale">
+														<p class="text">Alquiler</p>
+														<p class="number"><strong>MIG</strong>5418</p>
+													</div>
+													<div class="title-wrapper"><a href="departamento-en-alquiler-ficha-mig5418" class="title">Ciudad De Santa Fe</a></div>
+												</div>
+												<div class="content-wrapper">
+													<div class="content">
+														<div class="title">
+															<div class="price"><span class="number" style="font-size:25px;font-weight:500">Departamento en </span></div>
+														</div>
+														<p class="text">ALQUILER DE DEPARTAMENTO DE 1 DORMITORIO, SANTA FE.
+            
+            
+        
+CONSTA DE 1 DORMITORIO, PLACAR CON INTERIORES, LIVING-COMEDOR, COCINA, BAÑO Y  BALCON.Comercializa:Migone Inmobiliaria srl - …</p>
+														<div class="group-btn-tours"><a href="departamento-en-alquiler-ficha-mig5418" class="left-btn">Ver más</a></div>
+													</div>
+												</div>
+											</div>
+										</div>
+										<div class="col-sm-12">
+											<div class="hotels-layout">
+												<div class="image-wrapper">
+													<a href="departamento-en-alquiler-ficha-mig5434" class="link"><img src="https://cdn-images.xintelweb.com/upload/78918285c57c75c014a4fcb3625e1e90.jpg?1794486715" alt="Departamento en alquiler 3 ambientes" class="img-responsive" style="width:100%;height:265px;object-fit:cover"></a>
+													<div class="label-sale">
+														<p class="text">Alquiler</p>
+														<p class="number"><strong>MIG</strong>5434</p>
+													</div>
+													<div class="title-wrapper"><a href="departamento-en-alquiler-ficha-mig5434" class="title">Santa Fe</a></div>
+												</div>
+												<div class="content-wrapper">
+													<div class="content">
+														<div class="title">
+															<div class="price"><span class="number" style="font-size:25px;font-weight:500">Departamento en </span></div>
+														</div>
+														<p class="text">Alquiler de Departamento de 3 Dormitorios y cochera, Santa Fe            
+            
+        Consta de Living-comedor, cocina, lavadero,  3 dormitorios uno en suite y vestidor, 1 baño social, 1 baño completo,…</p>
+														<div class="group-btn-tours"><a href="departamento-en-alquiler-ficha-mig5434" class="left-btn">Ver más</a></div>
+													</div>
+												</div>
+											</div>
+										</div>
+										<div class="col-sm-12">
+											<div class="hotels-layout">
+												<div class="image-wrapper">
+													<a href="departamento-en-alquiler-en-constituyentes-ficha-mig5455" class="link"><img src="https://cdn-images.xintelweb.com/upload/8d699a0758508ebd0609ddadc8d97868.jpg?118170" alt="Departamento en alquiler Constituyentes 2 ambientes" class="img-responsive" style="width:100%;height:265px;object-fit:cover"></a>
+													<div class="label-sale">
+														<p class="text">Alquiler</p>
+														<p class="number"><strong>MIG</strong>5455</p>
+													</div>
+													<div class="title-wrapper"><a href="departamento-en-alquiler-en-constituyentes-ficha-mig5455" class="title">Santa Fe</a></div>
+												</div>
+												<div class="content-wrapper">
+													<div class="content">
+														<div class="title">
+															<div class="price"><span class="number" style="font-size:25px;font-weight:500">Departamento en CONSTITUYENTES</span></div>
+														</div>
+														<p class="text">Alquiler de Departamento 2 DORMITORIOS en barrio CONSTITUYENTES, Santa Fe.Torre Fénix, frente al rectorado de la UNL. Excelente departamento de categoria, consta de living - Cocina - Comedor integrados, dos dormi…</p>
+														<div class="group-btn-tours"><a href="departamento-en-alquiler-en-constituyentes-ficha-mig5455" class="left-btn">Ver más</a></div>
+													</div>
+												</div>
+											</div>
+										</div>
+										<div class="col-sm-12">
+											<div class="hotels-layout">
+												<div class="image-wrapper">
+													<a href="departamento-en-alquiler-ficha-mig4864" class="link"><img src="https://cdn-images.xintelweb.com/upload/741c80db4a5489a77ddc0c673912bd25.jpg?146352" alt="Departamento en alquiler 3 ambientes" class="img-responsive" style="width:100%;height:265px;object-fit:cover"></a>
+													<div class="label-sale">
+														<p class="text">Alquiler</p>
+														<p class="number"><strong>MIG</strong>4864</p>
+													</div>
+													<div class="title-wrapper"><a href="departamento-en-alquiler-ficha-mig4864" class="title">Santa Fe</a></div>
+												</div>
+												<div class="content-wrapper">
+													<div class="content">
+														<div class="title">
+															<div class="price"><span class="number" style="font-size:25px;font-weight:500">Departamento en </span></div>
+														</div>
+														<p class="text">Alquiler de Departamento 3 Dormitorios en CENTRO, Santa Fe            
+            
+        Piso en el Microcentro de la ciudad, consta de amplio living comedor, cocina equipada, escritorio/biclioteca/sala de TV c…</p>
+														<div class="group-btn-tours"><a href="departamento-en-alquiler-ficha-mig4864" class="left-btn">Ver más</a></div>
+													</div>
+												</div>
+											</div>
+										</div>
+										<div class="col-sm-12">
+											<div class="hotels-layout">
+												<div class="image-wrapper">
+													<a href="departamento-en-alquiler-ficha-mig5275" class="link"><img src="https://cdn-images.xintelweb.com/upload/01606b9fcfe3ac84772546ad292ec485.jpg?31406" alt="Departamento en alquiler 2 ambientes" class="img-responsive" style="width:100%;height:265px;object-fit:cover"></a>
+													<div class="label-sale">
+														<p class="text">Alquiler</p>
+														<p class="number"><strong>MIG</strong>5275</p>
+													</div>
+													<div class="title-wrapper"><a href="departamento-en-alquiler-ficha-mig5275" class="title">Santa Fe</a></div>
+												</div>
+												<div class="content-wrapper">
+													<div class="content">
+														<div class="title">
+															<div class="price"><span class="number" style="font-size:25px;font-weight:500">Departamento en </span></div>
+														</div>
+														<p class="text">Alquiler de Departamento 2 DORMITORIOS Y COCHERA , AMARRAS CENTER II, PUERTO DE SANTA FE.Consta de: Living-comedor-cocina, con horno, anafe, mesada alacenas, barra desayunador, dos dormitorios (uno con baño en su…</p>
+														<div class="group-btn-tours"><a href="departamento-en-alquiler-ficha-mig5275" class="left-btn">Ver más</a></div>
+													</div>
+												</div>
+											</div>
+										</div>
+										<div class="col-sm-12">
+											<div class="hotels-layout">
+												<div class="image-wrapper">
+													<a href="departamento-en-alquiler-en-garden-inn-i-puerto-santa-fe-ficha-mig5317" class="link"><img src="https://cdn-images.xintelweb.com/upload/0b172eac1dfa10c23dee1ebc6a1f4f0d.jpg?147317" alt="Departamento en alquiler Garden Inn I Puerto Santa Fe 2 ambientes" class="img-responsive" style="width:100%;height:265px;object-fit:cover"></a>
+													<div class="label-sale">
+														<p class="text">Alquiler</p>
+														<p class="number"><strong>MIG</strong>5317</p>
+													</div>
+													<div class="title-wrapper"><a href="departamento-en-alquiler-en-garden-inn-i-puerto-santa-fe-ficha-mig5317" class="title">Santa Fe</a></div>
+												</div>
+												<div class="content-wrapper">
+													<div class="content">
+														<div class="title">
+															<div class="price"><span class="number" style="font-size:25px;font-weight:500">Departamento en GARDEN INN I PUERTO SANTA FE</span></div>
+														</div>
+														<p class="text">Alquiler de Departamento de 2 DORMITORIOS en PUERTO SANTA FE, Santa Fe.Excelente departamento. Consta de Living comedor, cocina lavadero,   dos dormitorios con placares (1 en suite), dos baños completos y balcó…</p>
+														<div class="group-btn-tours"><a href="departamento-en-alquiler-en-garden-inn-i-puerto-santa-fe-ficha-mig5317" class="left-btn">Ver más</a></div>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+								<nav class="pagination-list margin-top70">
+									<ul class="pagination">
+										<li><a href="#" class="btn-pagination active">0</a></li><li><a href="propiedades?p=1&b=All&ope=A&tipo=D&a1=All&cod=" class="btn-pagination">1</a></li><li><a href="propiedades?p=2&b=All&ope=A&tipo=D&a1=All&cod=" class="btn-pagination">2</a></li><li><a href="propiedades?p=3&b=All&ope=A&tipo=D&a1=All&cod=" class="btn-pagination">3</a></li><li><a href="propiedades?p=4&b=All&ope=A&tipo=D&a1=All&cod=" class="btn-pagination">4</a></li><li><a href="propiedades?p=5&b=All&ope=A&tipo=D&a1=All&cod=" class="btn-pagination">5</a></li><li><a href="propiedades?p=6&b=All&ope=A&tipo=D&a1=All&cod=" class="btn-pagination">6</a></li><li><a href="propiedades?p=7&b=All&ope=A&tipo=D&a1=All&cod=" class="btn-pagination">7</a></li><li><a href="propiedades?p=8&b=All&ope=A&tipo=D&a1=All&cod=" class="btn-pagination">8</a></li><li><a href="propiedades?p=9&b=All&ope=A&tipo=D&a1=All&cod=" class="btn-pagination">9</a></li><li><a href="propiedades?p=10&b=All&ope=A&tipo=D&a1=All&cod=" class="btn-pagination">10</a></li><li><a href="propiedades?p=11&b=All&ope=A&tipo=D&a1=All&cod=" class="btn-pagination">11</a></li><li><a href="propiedades?p=12&b=All&ope=A&tipo=D&a1=All&cod=" class="btn-pagination">12</a></li><li><a href="propiedades?p=13&b=All&ope=A&tipo=D&a1=All&cod=" class="btn-pagination">13</a></li><li><a href="propiedades?p=1&b=All&ope=A&tipo=D&a1=All&cod=" aria-label="Siguiente" class="btn-pagination next"><span aria-hidden="true" class="fa fa-angle-right"></span></a></li>									</ul>
+								</nav>
+							</div>
+<style type="text/css">
+.find-widget .ffw-radio-selection span.ffw-radio-btn-wrapper .ffw-radio-label{font-size:15px;text-align:center}
+.ffw-radio-btn-wrapper{width:calc(100%/3);float:left}
+.find-widget .text-box-wrapper .tb-input{width:100%!important}
+label.tb-label{color:#fff}
+</style>
+							<div class="col-md-4 sidebar-widget">
+								<div class="col-2">
+									<div class="find-widget find-flight-widget widget">
+										<!-- BÚSQUEDA -->
+										<h4 class="title-widgets">Búsqueda de propiedades</h4>
+										<!--<h3>Reciba por correo las novedades que ingresen con estas características</h3>-->
+										<form class="content-widget" action="propiedades" method="GET">
+											
+    <input type="hidden" name="p" value="0"/>
+    <input type="hidden" name="b" value="All"/>
+    											<div class="ffw-radio-selection">
+												<span class="ffw-radio-btn-wrapper"><input type="radio" name="ope" value="V" id="cruises-type-1" checked="checked" class="ffw-radio-btn"><label for="cruises-type-1" class="ffw-radio-label">Venta</label></span>
+												<span class="ffw-radio-btn-wrapper"><input type="radio" name="ope" value="A" id="cruises-type-2" class="ffw-radio-btn"><label for="cruises-type-2" class="ffw-radio-label">Alquiler</label></span>
+												<span class="ffw-radio-btn-wrapper"><input type="radio" name="ope" value="T" id="cruises-type-3" class="ffw-radio-btn"><label for="cruises-type-3" class="ffw-radio-label">Alquiler temporario</label></span>
+												<div class="stretch">&nbsp;</div>
+											</div>
+											<div class="text-input small-margin-top">
+												<div class="count time-count text-box-wrapper"><label class="tb-label">Tipo de propiedad</label>
+													<div class="select-wrapper">
+													<select class="form-control custom-select selectbox" name="tipo">
+										                <option value="All">Tipo</option><option value="C">Casa</option><option value="D">Departamento</option><option value="G">Galpon</option><option value="H">Cochera</option><option value="L">Local</option><option value="O">Oficina</option><option value="P">Campo</option><option value="Q">Quinta</option><option value="T">Lote</option>										            </select>
+										            </div>
+												</div>
+												<div class="count time-count text-box-wrapper"><label class="tb-label">Cantidad de dormitorios</label>
+													<div class="select-wrapper">
+													<select class="form-control custom-select selectbox" name="a1">
+														<option value="All">Ambientes</option><option value="0D">Monoambiente</option><option value="1">1 Dormitorios</option><option value="2">2 Dormitorios</option><option value="3">3 Dormitorios</option><option value="4">4 Dormitorios</option><option value="5">5 Dormitorios</option><option value="6">6 Dormitorios</option><option value="21">21 Dormitorios</option>										            </select>
+										            </div>
+												</div>
+												<div class="place text-box-wrapper">
+													<label class="tb-label">Código de ficha</label>
+													<div class="input-group" style="margin-bottom:25px;max-width:none"><input type="text" placeholder="Código de ficha" class="tb-input" name="cod"></div>
+												</div>
+												<button type="submit" data-hover="Buscar ahora" class="btn btn-slide"><span class="text">Buscar ahora</span><span class="icons fa fa-long-arrow-right"></span></button>
+											</div>
+										</form>
+									</div>
+									<!-- NEWSLETTER -->
+									<div class="find-widget find-flight-widget widget">
+										<h4 class="title-widgets">¿No encontró lo que buscaba?</h4>
+										<h3>Reciba por correo las novedades que ingresen con estas características</h3>
+										<form class="content-widget">
+											<div class="text-input small-margin-top">
+												<div class="text-box-wrapper"><label class="tb-label">Nombre</label>
+													<div class="input-group"><input type="text" placeholder="¿Cuál es tu nombre?" class="tb-input"></div>
+												</div>
+												<div class="text-box-wrapper"><label class="tb-label">E-mail</label>
+													<div class="input-group"><input type="text" placeholder="¿Cuál es tu e-mail?" class="tb-input"></div>
+												</div>
+											</div>
+											<button type="submit" data-hover="Suscribirme" class="btn btn-slide small-margin-top"><span class="text">Suscribirme</span><span class="icons fa fa-long-arrow-right"></span></button>
+											<br/>
+											<small>* La suscripción a las novedades estará vigente en caso de ALQUILERES por 60 días y en caso de VENTAS por 150 días</small>
+										</form>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div id="back-top"><a href="#top" class="link"><i class="fa fa-angle-double-up"></i></a></div>
+</div>
+      <footer>
+        <div class="footer-main padding-top padding-bottom">
+          <div class="container">
+            <div class="footer-main-wrapper">
+              <a href="index" class="logo-footer"><img src="img/logo.png" alt="" class="img-responsive" /></a>
+              <div class="row">
+                <div class="col-2">
+                  <div class="col-md-3 col-xs-5">
+                    <div class="contact-us-widget widget">
+                      <div class="title-widget">Contáctenos</div>
+                      <div class="content-widget">
+                        <div class="info-list">
+                          <ul class="list-unstyled">
+                            <li><i class="icons fa fa-map-marker"></i><a href="#" class="link">1ro de Mayo 2539. <strong>Santa Fe</strong> - Argentina</a></li>
+                            <li><i class="icons fa fa-phone"></i><a href="#" class="link">(0342) 4526317 / 4536857</a></li>
+                            <li><i class="icons fa fa-envelope-o"></i><a href="mailto:ventas@migoneinmobiliaria.com.ar" class="link">ventas@migoneinmobiliaria.com.ar</a></li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-2 col-xs-3">
+                    <div class="top-deals-widget widget">
+                      <div class="title-widget">Ventas</div>
+                      <div class="content-widget">
+                        <ul class="list-unstyled">
+                        <li><a href="propiedades?p=0&b=All&ope=V&tipo=C&a1=All&cod=" class="link">Casas en venta</a></li>
+                        <li><a href="propiedades?p=0&b=All&ope=V&tipo=D&a1=All&cod=" class="link">Departamentos en venta</a></li>
+                        <li><a href="propiedades?p=0&b=All&ope=V&tipo=G&a1=All&cod=" class="link">Galpones en venta</a></li>
+                        <li><a href="propiedades?p=0&b=All&ope=V&tipo=H&a1=All&cod=" class="link">Cocheras en venta</a></li>
+                        <li><a href="propiedades?p=0&b=All&ope=V&tipo=L&a1=All&cod=" class="link">Locales en venta</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-2 col-xs-4">
+                    <div class="explore-widget widget">
+                      <div class="title-widget">Alquileres</div>
+                      <div class="content-widget">
+                        <ul class="list-unstyled">
+                        <li><a href="propiedades?p=0&b=All&ope=A&tipo=C&a1=All&cod=" class="link">Casas en alquiler</a></li>
+                        <li><a href="propiedades?p=0&b=All&ope=A&tipo=D&a1=All&cod=" class="link">Departamentos en alquiler</a></li>
+                        <li><a href="propiedades?p=0&b=All&ope=A&tipo=G&a1=All&cod=" class="link">Galpones en alquiler</a></li>
+                        <li><a href="propiedades?p=0&b=All&ope=A&tipo=H&a1=All&cod=" class="link">Cocheras en alquiler</a></li>
+                        <li><a href="propiedades?p=0&b=All&ope=A&tipo=L&a1=All&cod=" class="link">Locales en alquiler</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-2">
+                  <div class="col-md-2 col-xs-6">
+                    <div class="top-deals-widget widget">
+                      <div class="title-widget">Redes sociales</div>
+                      <div class="content-widget">
+                        <ul class="list-unstyled">
+                          <li><a target="_blank" class="link" href="https://www.facebook.com/migone.inmobiliaria/"><i class="fa fa-facebook"></i> Facebook</a></li>
+                          <li><a target="_blank" class="link" href="https://twitter.com/migoneinmobilia"><i class="fa fa-twitter"></i> Twitter</a></li>
+                          <li><a target="_blank" class="link" href="https://plus.google.com/108567701849535950314/about"><i class="fa fa-google-plus"></i> Google+</a></li>
+                          <li><a target="_blank" class="link" href="https://www.youtube.com/channel/UC1l3Gmvz5hm8QpZEsofkqEg"><i class="fa fa-youtube-play"></i> YouTube</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-3 col-xs-6">
+                    <div class="top-deals-widget widget">
+                      <div class="title-widget">Suscríbase</div>
+                      <div class="content-widget">
+                        <div class="form-email">
+                          <p class="text">Reciba las últimas ofertas</p>
+                          <form action="index">
+                            <div class="input-group">
+                              <input type="text" placeholder="Tu e-mail" class="form-control form-email-widget"/>
+                              <span class="input-group-btn"><button type="submit" class="btn-email">&#10004;</button></span>
+                            </div>
+                          </form>
+                        </div>
+                      </div>
+                    </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="hyperlink">
+          <div class="container">
+            <div class="name-company">
+              <span>
+                Provisto por <a href="http://xintel.com.ar" rel="nofollow">Xintel</a>
+                <small>Perteneciente a <a href="http://amaira.com.ar" rel="nofollow">Amaira</a></small>
+              </span>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+    <script src="js/jquery-2.2.3.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/browser.js"></script>
+  <script src="js/jquery-smoothscroll.js"></script>
+  <script src="js/wow.min.js"></script>
+  <script src="js/slick.min.js"></script>
+    <script src="js/jquery.selectbox-0.2.js"></script>
+  <!--<script src="js/please-wait.min.js"></script>-->
+  <!--script(src="assets/libs/parallax/jquery.data-parallax.min.js")--><!-- MAIN JS-->
+    <script src="js/main.js"></script>
+  <script src="js/home-page.js"></script>
+  <script src="js/bootstrap-datepicker.min.js"></script>
+    <script type="text/javascript">
+  $('a').click(function(){
+    $('html, body').animate({
+        scrollTop: $( $(this).attr('href') ).offset().top
+    }, 1550);
+    return false;
+  });
+  </script>
+  </body> 
+</html>

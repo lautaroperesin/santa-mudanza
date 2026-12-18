@@ -1,0 +1,37 @@
+{
+ "GET https://www.santafe-propiedades.com.ar/propiedades?operacion=alquiler&tipo=departamento&pagina=1": {
+  "archivo": "98d20e9fe0894506.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=UTF-8"
+  }
+ },
+ "GET https://www.santafe-propiedades.com.ar/propiedades?operacion=alquiler&tipo=departamento&pagina=2": {
+  "archivo": "4494a91444e9e989.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=UTF-8"
+  }
+ },
+ "GET https://www.santafe-propiedades.com.ar/propiedades?operacion=alquiler&tipo=casa&pagina=1": {
+  "archivo": "d2c4df0d54f20e33.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=UTF-8"
+  }
+ },
+ "GET https://www.santafe-propiedades.com.ar/propiedades?operacion=alquiler&tipo=casa&pagina=2": {
+  "archivo": "3dc6c9aa2ca8bdcc.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=UTF-8"
+  }
+ },
+ "GET https://www.santafe-propiedades.com.ar/propiedad/dpto-1-dorm-zona-utn": {
+  "archivo": "58ebd35be8132ce5.txt",
+  "status": 200,
+  "headers": {
+   "Content-Type": "text/html; charset=UTF-8"
+  }
+ }
+}

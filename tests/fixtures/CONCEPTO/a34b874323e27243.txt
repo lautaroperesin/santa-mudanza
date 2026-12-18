@@ -1,0 +1,2462 @@
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es-ar">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><script type="text/javascript">window.NREUM||(NREUM={});NREUM.info={"beacon":"bam.nr-data.net","errorBeacon":"bam.nr-data.net","licenseKey":"62718d2ad0","applicationID":"1026144548","transactionName":"M1wBZUVVXxJQAkBcWQoWJURZV0UIXg8bVlkWXE1HXlFGEgsSUVREB1E=","queueTime":0,"applicationTime":611,"agent":""};
+(window.NREUM||(NREUM={})).init={"ajax":{"deny_list":["bam.nr-data.net"]},"feature_flags":["rum_v2"]};(window.NREUM||(NREUM={})).loader_config={"licenseKey":"62718d2ad0","applicationID":"1026144548","browserID":"1103530204"};;/*! For license information please see nr-loader-rum-1.324.1.min.js.LICENSE.txt */
+(()=>{var e={8122(e,t,r){"use strict";r.d(t,{a:()=>i});var n=r(944);function i(e,t){try{if(!e||"object"!=typeof e)return(0,n.R)(3);if(!t||"object"!=typeof t)return(0,n.R)(4);const r=Object.create(Object.getPrototypeOf(t),Object.getOwnPropertyDescriptors(t)),a=0===Object.keys(r).length?e:r;for(let s in a)if(void 0!==e[s])try{if(null===e[s]){r[s]=null;continue}Array.isArray(e[s])&&Array.isArray(t[s])?r[s]=Array.from(new Set([...e[s],...t[s]])):e[s]instanceof Map||e[s]instanceof Set||e[s]instanceof Date||e[s]instanceof RegExp?r[s]=e[s]:"object"==typeof e[s]&&null!==t[s]&&"object"==typeof t[s]?r[s]=i(e[s],t[s]):r[s]=e[s]}catch(e){r[s]||(0,n.R)(1,e)}return r}catch(e){(0,n.R)(2,e)}}},2555(e,t,r){"use strict";r.d(t,{f:()=>s});var n=r(384),i=r(8122);const a={beacon:n.NT.beacon,errorBeacon:n.NT.errorBeacon,licenseKey:void 0,applicationID:void 0,sa:void 0,queueTime:void 0,applicationTime:void 0,ttGuid:void 0,user:void 0,account:void 0,product:void 0,extra:void 0,jsAttributes:{},userAttributes:void 0,atts:void 0,transactionName:void 0,tNamePlain:void 0};function s(e){try{return!!e.licenseKey&&!!e.errorBeacon&&!!e.applicationID}catch(e){return!1}}r.d(t,["D",0,e=>(0,i.a)(e,a)])},7699(e,t,r){"use strict";var n=r(860);const i=1e6,a={[n.K7.logging]:!0,[n.K7.genericEvents]:!0,[n.K7.jserrors]:!0,[n.K7.ajax]:!0};r.d(t,["It",0,i,"KC",0,a,"qh",0,"SESSION_ERROR","zd",0,5e5])},9324(e,t,r){"use strict";r.d(t,["xv",0,"1.324.1"])},981(e,t,r){"use strict";r.d(t,["R",0,{AJAX:"AjaxRequest",PA:"PageAction",UA:"UserAction",BP:"BrowserPerformance",WS:"WebSocket",SPV:"SecurityPolicyViolation",JSE:"JavaScriptError",LOG:"Log",PVE:"PageView",PVT:"PageViewTiming",SR:"SessionReplay",ST:"SessionTrace",BI:"BrowserInteraction"}])},6154(e,t,r){"use strict";var n=r(1863);const i="undefined"!=typeof window&&!!window.document,a="undefined"!=typeof WorkerGlobalScope&&("undefined"!=typeof self&&self instanceof WorkerGlobalScope&&self.navigator instanceof WorkerNavigator||"undefined"!=typeof globalThis&&globalThis instanceof WorkerGlobalScope&&globalThis.navigator instanceof WorkerNavigator),s=i?window:"undefined"!=typeof WorkerGlobalScope&&("undefined"!=typeof self&&self instanceof WorkerGlobalScope&&self||"undefined"!=typeof globalThis&&globalThis instanceof WorkerGlobalScope&&globalThis),o=Boolean("hidden"===s?.document?.visibilityState),c=""+s?.location,u=/iPad|iPhone|iPod/.test(s.navigator?.userAgent),d=u&&"undefined"==typeof SharedWorker,l=((()=>{const e=s.navigator?.userAgent?.match(/Firefox[/\s](\d+\.\d+)/);Array.isArray(e)&&e.length>=2&&e[1]})(),Date.now()-(0,n.t)());r.d(t,["OF",0,u,"RI",0,i,"WN",0,l,"bv",0,a,"gm",0,s,"m",0,c,"mw",0,o,"sb",0,d,"zk",0,()=>{const e=s?.performance?.getEntriesByType?.("navigation")?.[0];if(e&&e.responseStart>0&&e.responseStart<s.performance.now())return e}])},3241(e,t,r){"use strict";r.d(t,{W:()=>i});var n=r(6154);function i(e={}){try{n.gm.dispatchEvent(new CustomEvent("newrelic",{detail:e}))}catch(e){}}},1687(e,t,r){"use strict";r.d(t,{Ak:()=>o,Ze:()=>u,x3:()=>c});var n=r(3241),i=r(3606),a=r(860),s=r(2646);function o(e,t){if(!e)return;const r={staged:!1,priority:a.P3[t]||0};e.runtime.drainRegistry.get(t)||e.runtime.drainRegistry.set(t,r)}function c(e,t){if(!e)return;const r=e.runtime.drainRegistry;r&&(r.get(t)&&r.delete(t),l(e,t,!1),r.size&&d(e))}function u(e,t="feature",r=!1){if(e){if(!e.runtime.drainRegistry.get(t)||r)return l(e,t);e.runtime.drainRegistry.get(t).staged=!0,d(e)}}function d(e){if(!e)return;const t=Array.from(e.runtime.drainRegistry);t.every(([e,t])=>t.staged)&&(t.sort((e,t)=>e[1].priority-t[1].priority),t.forEach(([t])=>{e.runtime.drainRegistry.delete(t),l(e,t)}))}function l(e,t,r=!0){if(!e)return;const a=e.ee,o=i.i.handlers;if(a&&!a.aborted&&a.backlog&&o){if((0,n.W)({type:"lifecycle",name:"drain",feature:t}),r){const e=a.backlog[t],r=o[t];if(r){for(let t=0;e&&t<e.length;++t)f(e[t],r);Object.entries(r).forEach(([e,t])=>{Object.values(t||{}).forEach(t=>{t[0]?.on&&t[0].context()instanceof s.y&&!t[0].listeners(e).includes(t[1])&&t[0].on(e,t[1])})})}}a.isolatedBacklog||delete o[t],a.backlog[t]=null,a.emit("drain-"+t,[])}}function f(e,t){var r=e[1];Object.values(t[r]||{}).forEach(t=>{var r=e[0];if(t[0]===r){var n=t[1],i=e[3],a=e[2];n.apply(i,a)}})}},7836(e,t,r){"use strict";var n=r(384),i=r(8990),a=r(2646),s=r(5607);const o="nr@context:".concat(s.W),c=function e(t,r){var n={},s={},d={},l=!1;try{l=16===r.length&&u.initializedAgents?.[r]?.runtime.isolatedBacklog}catch(e){}var f={on:p,addEventListener:p,removeEventListener:function(e,t){var r=n[e];if(!r)return;for(var i=0;i<r.length;i++)r[i]===t&&r.splice(i,1)},emit:function(e,r,n,i,a){!1!==a&&(a=!0);if(c.aborted&&!i)return;t&&a&&t.emit(e,r,n);var o=g(n);m(e).forEach(e=>{e.apply(o,r)});var u=v()[s[e]];u&&u.push([f,e,r,o]);return o},get:h,listeners:m,context:g,buffer:function(e,t){const r=v();if(t=t||"feature",f.aborted)return;Object.entries(e||{}).forEach(([e,n])=>{s[n]=t,t in r||(r[t]=[])})},abort:function(){f._aborted=!0,Object.keys(f.backlog).forEach(e=>{delete f.backlog[e]})},isBuffering:function(e){return!!v()[s[e]]},debugId:r,backlog:l?{}:t&&"object"==typeof t.backlog?t.backlog:{},isolatedBacklog:l};return Object.defineProperty(f,"aborted",{get:()=>{let e=f._aborted||!1;return e||(t&&(e=t.aborted),e)}}),f;function g(e){return e&&e instanceof a.y?e:e?(0,i.I)(e,o,()=>new a.y(o)):new a.y(o)}function p(e,t){n[e]=m(e).concat(t)}function m(e){return n[e]||[]}function h(t){return d[t]=d[t]||e(f,t)}function v(){return f.backlog}}(void 0,"globalEE"),u=(0,n.Zm)();u.ee||(u.ee=c),r.d(t,["P",0,o,"ee",0,c])},2646(e,t,r){"use strict";r.d(t,{y:()=>n});class n{constructor(e){this.contextId=e}}},9908(e,t,r){"use strict";r.d(t,{d:()=>n,p:()=>i});var n=r(7836).ee.get("handle");function i(e,t,r,i,a){a?(a.buffer([e],i),a.emit(e,t,r)):(n.buffer([e],i),n.emit(e,t,r))}},3606(e,t,r){"use strict";r.d(t,{i:()=>a});var n=r(9908);a.on=s;var i=a.handlers={};function a(e,t,r,a){s(a||n.d,i,e,t,r)}function s(e,t,r,i,a){a||(a="feature"),e||(e=n.d);var s=t[a]=t[a]||{};(s[r]=s[r]||[]).push([e,i])}},3878(e,t,r){"use strict";function n(e,t){return{capture:e,passive:!1,signal:t}}function i(e,t,r=!1,i){window.addEventListener(e,t,n(r,i))}function a(e,t,r=!1,i){document.addEventListener(e,t,n(r,i))}r.d(t,{DD:()=>a,jT:()=>n,sp:()=>i})},5607(e,t,r){"use strict";const n=(0,r(9566).bz)();r.d(t,["W",0,n])},9566(e,t,r){"use strict";r.d(t,{LA:()=>s,bz:()=>a});var n=r(6154);function i(e,t){return e?15&e[t]:16*Math.random()|0}function a(){const e=n.gm?.crypto||n.gm?.msCrypto;let t,r=0;return e&&e.getRandomValues&&(t=e.getRandomValues(new Uint8Array(30))),"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".split("").map(e=>"x"===e?i(t,r++).toString(16):"y"===e?(3&i()|8).toString(16):e).join("")}function s(e){const t=n.gm?.crypto||n.gm?.msCrypto;let r,a=0;t&&t.getRandomValues&&(r=t.getRandomValues(new Uint8Array(e)));const s=[];for(var o=0;o<e;o++)s.push(i(r,a++).toString(16));return s.join("")}},2614(e,t,r){"use strict";r.d(t,["BB",0,18e5,"Wt",0,"NRBA_SESSION::","iL",0,{SAME_TAB:"same-tab",CROSS_TAB:"cross-tab"},"tS",0,{STARTED:"session-started",PAUSE:"session-pause",RESET:"session-reset",RESUME:"session-resume",UPDATE:"session-update"},"wk",0,144e5])},1863(e,t,r){"use strict";function n(){return Math.floor(performance.now())}r.d(t,{t:()=>n})},944(e,t,r){"use strict";r.d(t,{R:()=>i});var n=r(3241);function i(e,t){"function"==typeof console.debug&&(console.debug("New Relic Warning: https://github.com/newrelic/newrelic-browser-agent/blob/main/docs/warning-codes.md#".concat(e),t),(0,n.W)({drained:null,type:"data",name:"warn",feature:"warn",data:{code:e,secondary:t}}))}},8990(e,t,r){"use strict";r.d(t,{I:()=>i});var n=Object.prototype.hasOwnProperty;function i(e,t,r){if(n.call(e,t))return e[t];var i=r();if(Object.defineProperty&&Object.keys)try{return Object.defineProperty(e,t,{value:i,writable:!0,enumerable:!1}),i}catch(e){}return e[t]=i,i}},6389(e,t,r){"use strict";function n(e,t=500,r={}){const n=r?.leading||!1;let i;return(...r)=>{n&&void 0===i&&(e.apply(this,r),i=setTimeout(()=>{i=clearTimeout(i)},t)),n||(clearTimeout(i),i=setTimeout(()=>{e.apply(this,r)},t))}}function i(e){let t=!1;return(...r)=>{t||(t=!0,e.apply(this,r))}}r.d(t,{J:()=>i,s:()=>n})},1910(e,t,r){"use strict";r.d(t,{i:()=>a});var n=r(944);const i=new Map;function a(...e){return e.every(e=>{if(i.has(e))return i.get(e);const t="function"==typeof e?e.toString():"",r=t.includes("[native code]"),a=t.includes("nrWrapper");return r||a||(0,n.R)(64,e?.name||t),i.set(e,r),r})}},5289(e,t,r){"use strict";r.d(t,{GG:()=>s,Qr:()=>c,sB:()=>o});var n=r(3878),i=r(6389);function a(){return"undefined"==typeof document||"complete"===document.readyState}function s(e,t){if(a())return e();const r=(0,i.J)(e),s=setInterval(()=>{a()&&(clearInterval(s),r())},500);(0,n.sp)("load",r,t)}function o(e){if(a())return e();(0,n.DD)("DOMContentLoaded",e)}function c(e){if(a())return e();(0,n.sp)("popstate",e)}},384(e,t,r){"use strict";r.d(t,{Zm:()=>c,bQ:()=>d,dV:()=>u,pV:()=>l});var n=r(6154),i=r(1863),a=r(944),s=r(1910);const o={beacon:"bam.nr-data.net",errorBeacon:"bam.nr-data.net"};function c(){return n.gm.NREUM||(n.gm.NREUM={}),void 0===n.gm.newrelic&&(n.gm.newrelic=n.gm.NREUM),n.gm.NREUM}function u(){let e=c();return e.o||(e.o={ST:n.gm.setTimeout,SI:n.gm.setImmediate||n.gm.setInterval,CT:n.gm.clearTimeout,XHR:n.gm.XMLHttpRequest,REQ:n.gm.Request,EV:n.gm.Event,PR:n.gm.Promise,MO:n.gm.MutationObserver,FETCH:n.gm.fetch,WS:n.gm.WebSocket},(0,s.i)(...Object.values(e.o))),e}function d(e,t){let r=c();r.initializedAgents??={},t.initializedAt={ms:(0,i.t)(),date:new Date},r.initializedAgents[e]=t,2===Object.keys(r.initializedAgents).length&&(0,a.R)(69)}function l(){return function(){let e=c();const t=e.info||{};e.info={beacon:o.beacon,errorBeacon:o.errorBeacon,...t}}(),function(){let e=c();const t=e.init||{};e.init={...t}}(),u(),function(){let e=c();const t=e.loader_config||{};e.loader_config={...t}}(),c()}r.d(t,["NT",0,o])},2843(e,t,r){"use strict";r.d(t,{G:()=>a,u:()=>i});var n=r(3878);function i(e,t=!1,r,i){(0,n.DD)("visibilitychange",function(){if(t)return void("hidden"===document.visibilityState&&e());e(document.visibilityState)},r,i)}function a(e,t,r){(0,n.sp)("pagehide",e,t,r)}},9300(e,t,r){"use strict";r(860).K7.ajax;r.d(t,["mo",0,{NONE:"none",FAILURES:"failures",ALL:"all"}])},3969(e,t,r){"use strict";const n=r(860).K7.metrics;r.d(t,["TZ",0,n,"XG",0,"storeEventMetrics","xV",0,"storeSupportabilityMetrics"])},6630(e,t,r){"use strict";const n=r(860).K7.pageViewEvent;r.d(t,["T",0,n])},782(e,t,r){"use strict";const n=r(860).K7.pageViewTiming;r.d(t,["T",0,n])},4234(e,t,r){"use strict";r.d(t,{W:()=>i});var n=r(1687);class i{constructor(e,t){this.agentRef=e,this.ee=e?.ee,this.featureName=t,this.blocked=!1}deregisterDrain(){(0,n.x3)(this.agentRef,this.featureName)}}},7767(e,t,r){"use strict";var n=r(6154);r.d(t,["V",0,e=>n.RI&&!0===e?.privacy.cookies_enabled])},8362(e,t,r){"use strict";r.d(t,{d:()=>a});var n=r(9566),i=r(1741);class a extends i.W{agentIdentifier=(0,n.LA)(16)}},1741(e,t,r){"use strict";r.d(t,{W:()=>a});var n=r(944),i=r(4261);class a{#e(e,...t){if(this[e]!==a.prototype[e])return this[e](...t);(0,n.R)(35,e)}addPageAction(e,t){return this.#e(i.hG,e,t)}register(e){return this.#e(i.eY,e)}recordCustomEvent(e,t){return this.#e(i.fF,e,t)}setPageViewName(e,t){return this.#e(i.Fw,e,t)}setCustomAttribute(e,t,r){return this.#e(i.cD,e,t,r)}noticeError(e,t){return this.#e(i.o5,e,t)}setUserId(e,t=!1){return this.#e(i.Dl,e,t)}setApplicationVersion(e){return this.#e(i.nb,e)}setErrorHandler(e){return this.#e(i.bt,e)}addRelease(e,t){return this.#e(i.k6,e,t)}log(e,t){return this.#e("log",e,t)}start(){return this.#e("start")}finished(e){return this.#e(i.BL,e)}recordReplay(){return this.#e(i.CH)}pauseReplay(){return this.#e(i.Tb)}addToTrace(e){return this.#e(i.U2,e)}setCurrentRouteName(e){return this.#e(i.PA,e)}interaction(e){return this.#e(i.dT,e)}wrapLogger(e,t,r){return this.#e(i.Wb,e,t,r)}measure(e,t){return this.#e(i.V1,e,t)}consent(e){return this.#e(i.Pv,e)}}},4261(e,t,r){"use strict";r.d(t,["BL",0,"finished","CH",0,"recordReplay","Dl",0,"setUserId","Fw",0,"setPageViewName","PA",0,"setCurrentRouteName","Pv",0,"consent","Tb",0,"pauseReplay","U2",0,"addToTrace","V1",0,"measure","Wb",0,"wrapLogger","bt",0,"setErrorHandler","cD",0,"setCustomAttribute","dT",0,"interaction","eY",0,"register","fF",0,"recordCustomEvent","hG",0,"addPageAction","k6",0,"addRelease","nb",0,"setApplicationVersion","o5",0,"noticeError"])},1738(e,t,r){"use strict";r.d(t,{U:()=>l,Y:()=>d});var n=r(3241),i=r(9908),a=r(1863),s=r(944),o=r(3969),c=r(8362),u=r(860);function d(e,t,r,a){const d=a||r;!d||d[e]&&d[e]!==c.d.prototype[e]||(d[e]=function(){(0,i.p)(o.xV,["API/"+e+"/called"],void 0,u.K7.metrics,r.ee),(0,n.W)({drained:!!r.runtime?.activatedFeatures,type:"data",name:"api",feature:"api-"+e,data:{}});try{return t.apply(this,arguments)}catch(e){(0,s.R)(23,e)}})}function l(e,t,r,n,s){const o=e.info;null===r?delete o.jsAttributes[t]:o.jsAttributes[t]=r,(s||null===r)&&(0,i.p)("api-"+n,[(0,a.t)(),t,r],void 0,"session",e.ee)}},8374(e,t,r){r.nc=(()=>{try{return document?.currentScript?.nonce}catch(e){}return""})()},860(e,t,r){"use strict";const n="events",i="jserrors",a="browser/blobs",s="browser/logs",o={ajax:"ajax",genericEvents:"generic_events",jserrors:i,logging:"logging",metrics:"metrics",pageAction:"page_action",pageViewEvent:"page_view_event",pageViewTiming:"page_view_timing",sessionReplay:"session_replay",sessionTrace:"session_trace",softNav:"soft_navigations"},c={[o.pageViewEvent]:1,[o.pageViewTiming]:2,[o.metrics]:3,[o.jserrors]:4,[o.softNav]:5,[o.ajax]:6,[o.sessionTrace]:7,[o.sessionReplay]:8,[o.logging]:9,[o.genericEvents]:10},u={[o.pageViewEvent]:"rum",[o.pageViewTiming]:n,[o.ajax]:n,[o.softNav]:n,[o.metrics]:i,[o.jserrors]:i,[o.sessionTrace]:a,[o.sessionReplay]:a,[o.logging]:s,[o.genericEvents]:"ins"};r.d(t,["$J",0,u,"K7",0,o,"P3",0,c,"XX",0,i,"Yy",0,s,"df",0,a,"hg",0,"connect"])}};const t={};function r(n){const i=t[n];if(void 0!==i)return i.exports;const a=t[n]={exports:{}};return e[n](a,a.exports,r),a.exports}r.m=e,r.d=(e,t)=>{if(Array.isArray(t))for(var n=0;n<t.length;){var i=t[n++],a=t[n++];r.o(e,i)?0===a&&n++:0===a?Object.defineProperty(e,i,{enumerable:!0,value:t[n++]}):Object.defineProperty(e,i,{enumerable:!0,get:a})}else for(var i in t)r.o(t,i)&&!r.o(e,i)&&Object.defineProperty(e,i,{enumerable:!0,get:t[i]})},r.f={},r.e=e=>Promise.all(Object.keys(r.f).reduce((t,n)=>(r.f[n](e,t),t),[])),r.u=e=>"nr-rum-1.324.1.min.js",r.o=(e,t)=>Object.prototype.hasOwnProperty.call(e,t),(()=>{const e={},t="NRBA-1.324.1.PROD:";r.l=(n,i,a,s)=>{if(e[n])return void e[n].push(i);let o,c;if(void 0!==a){const e=document.getElementsByTagName("script");for(var u=0;u<e.length;u++){const r=e[u];if(r.getAttribute("src")==n||r.getAttribute("data-webpack")==t+a){o=r;break}}}if(!o){c=!0;var d={296:"sha512-zuv39xzZ8AH/HwpVrtkixvcBuOFo2ydcFzMtXjx+3Iwr5g++inX+6YDH7J/8fOCAtBetz8aDyaYCRkGy2nnG/w=="};o=document.createElement("script"),o.charset="utf-8",r.nc&&o.setAttribute("nonce",r.nc),o.setAttribute("data-webpack",t+a),o.src=n,0!==o.src.indexOf(window.location.origin+"/")&&(o.crossOrigin="anonymous"),d[s]&&(o.integrity=d[s])}e[n]=[i];const l=(t,r)=>{o.onerror=o.onload=null,clearTimeout(f);const i=e[n];if(delete e[n],o.parentNode?.removeChild(o),i?.forEach(e=>e(r)),t)return t(r)},f=setTimeout(l.bind(null,void 0,{type:"timeout",target:o}),12e4);o.onerror=l.bind(null,o.onerror),o.onload=l.bind(null,o.onload),c&&document.head.appendChild(o)}})(),r.r=e=>{Symbol.toStringTag&&Object.defineProperty(e,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(e,"__esModule",{value:!0})},r.p="https://js-agent.newrelic.com/",(()=>{const e={374:0,840:0};r.f.j=(t,n)=>{let i=r.o(e,t)?e[t]:void 0;if(0!==i)if(i)n.push(i[2]);else{const a=new Promise((r,n)=>i=e[t]=[r,n]);n.push(i[2]=a);const s=r.p+r.u(t),o=new Error,c=n=>{if(r.o(e,t)&&(i=e[t],0!==i&&(e[t]=void 0),i)){const e=n&&("load"===n.type?"missing":n.type),r=n&&n.target&&n.target.src;o.message="Loading chunk "+t+" failed: ("+e+": "+r+")",o.name="ChunkLoadError",o.type=e,o.request=r,i[1](o)}};r.l(s,c,"chunk-"+t,t)}};const t=(t,n)=>{let[i,a,s]=n;var o,c,u=0;if(i.some(t=>0!==e[t])){for(o in a)r.o(a,o)&&(r.m[o]=a[o]);if(s)s(r)}for(t&&t(n);u<i.length;u++)c=i[u],r.o(e,c)&&e[c]&&e[c][0](),e[c]=0},n=self["webpackChunk:NRBA-1.324.1.PROD"]=self["webpackChunk:NRBA-1.324.1.PROD"]||[];n.forEach(t.bind(null,0)),n.push=t.bind(null,n.push.bind(n))})(),(()=>{"use strict";r(8374);var e=r(8362),t=r(860);const n=Object.values(t.K7);var i=r(384),a=r(1741);var s=r(2555),o=r(981);t.K7.genericEvents,o.R.PA,o.R.UA,o.R.BP;const c={RESOURCES:"experimental.resources",REGISTER:"register"};var u=r(9300);const d=e=>{if(!e||"string"!=typeof e)return!1;try{document.createDocumentFragment().querySelector(e)}catch{return!1}return!0};var l=r(2614),f=r(944),g=r(8122);const p="[data-nr-mask]",m=e=>(0,g.a)(e,(()=>{const e={feature_flags:[],experimental:{register:!1,resources:!1,iframe_bridge:!1,iframe_domains:[]},mask_selector:"*",block_selector:"[data-nr-block]",mask_input_options:{color:!1,date:!1,"datetime-local":!1,email:!1,month:!1,number:!1,range:!1,search:!1,tel:!1,text:!1,time:!1,url:!1,week:!1,textarea:!1,select:!1,password:!0}};return{ajax:{deny_list:void 0,block_internal:!0,enabled:!0,autoStart:!0,capture_payloads:u.mo.NONE},api:{register:{get enabled(){return e.feature_flags.includes(c.REGISTER)||e.experimental.register},set enabled(t){e.experimental.register=t},duplicate_data_to_container:!1,get allow_iframe_bridge(){return e.feature_flags.includes(c.IFRAME_BRIDGE)||e.experimental.iframe_bridge},set allow_iframe_bridge(t){e.experimental.iframe_bridge=t},get iframe_domains(){return e.experimental.iframe_domains},set iframe_domains(t){Array.isArray(t)?e.experimental.iframe_domains=t:(0,f.R)(1,t)}}},browser_consent_mode:{enabled:!1},distributed_tracing:{enabled:void 0,exclude_newrelic_header:void 0,cors_use_newrelic_header:void 0,cors_use_tracecontext_headers:void 0,allowed_origins:void 0},get feature_flags(){return e.feature_flags},set feature_flags(t){e.feature_flags=t},generic_events:{enabled:!0,autoStart:!0},harvest:{interval:30},jserrors:{enabled:!0,autoStart:!0},logging:{enabled:!0,autoStart:!0},metrics:{enabled:!0,autoStart:!0},obfuscate:void 0,page_action:{enabled:!0},page_view_event:{enabled:!0,autoStart:!0},page_view_timing:{enabled:!0,autoStart:!0},performance:{capture_marks:!1,capture_measures:!1,capture_detail:!0,resources:{get enabled(){return e.feature_flags.includes(c.RESOURCES)||e.experimental.resources},set enabled(t){e.experimental.resources=t},asset_types:[],first_party_domains:[],ignore_newrelic:!0}},privacy:{cookies_enabled:!0},proxy:{assets:void 0,beacon:void 0},session:{expiresMs:l.wk,inactiveMs:l.BB},session_replay:{autoStart:!0,enabled:!1,preload:!1,collect_fonts:!1,inline_images:!1,fix_stylesheets:!0,mask_all_inputs:!0,get mask_text_selector(){return e.mask_selector},set mask_text_selector(t){d(t)?e.mask_selector="".concat(t,",").concat(p):""===t||null===t?e.mask_selector=p:(0,f.R)(5,t)},get block_class(){return"nr-block"},get ignore_class(){return"nr-ignore"},get mask_text_class(){return"nr-mask"},get block_selector(){return e.block_selector},set block_selector(t){d(t)?e.block_selector+=",".concat(t):""!==t&&(0,f.R)(6,t)},get mask_input_options(){return e.mask_input_options},set mask_input_options(t){t&&"object"==typeof t?e.mask_input_options={...t,password:!0}:(0,f.R)(7,t)}},session_trace:{enabled:!0,autoStart:!0},soft_navigations:{enabled:!0,autoStart:!0},ssl:void 0,user_actions:{enabled:!0,elementAttributes:["id","className","tagName","type"]},web_sockets:{enabled:!1}}})());var h=r(6154),v=r(9324);let b=0;const y={buildEnv:"PROD",distMethod:"CDN",version:v.xv,originTime:h.WN},_={consented:!1},w={activatedFeatures:void 0,appMetadata:{},configured:!1,get consented(){return this.session?.state?.consent||_.consented},set consented(e){_.consented=e},customTransaction:void 0,denyList:[],disabled:!1,drainRegistry:new Map,connector:void 0,harvester:void 0,v2Target:void 0,isolatedBacklog:!1,isRecording:!1,loaderType:void 0,maxBytes:3e4,obfuscator:void 0,onerror:void 0,ptid:void 0,releaseIds:{},session:void 0,timeKeeper:void 0,registeredEntities:[],jsAttributesMetadata:{bytes:0},get harvestCount(){return++b},listeningForIframeMessages:!1},R="BA";var A=r(7836),x=r(3241);const E={accountID:void 0,trustKey:void 0,agentID:void 0,licenseKey:void 0,applicationID:void 0,xpid:void 0};var S=r(9908);const k="newrelic-iframe-";function T(e,t={},n,o){let{init:c,info:u,loader_config:d,runtime:l={},exposed:f=!0}=t;if(!u){const e=(0,i.pV)();c=e.init,u=e.info,d=e.loader_config}var p;e.init=m(c||{}),e.loader_config=(p=d||{},(0,g.a)(p,E)),u.jsAttributes??={},h.bv&&(u.jsAttributes.isWorker=!0),e.info=(0,s.D)(u);const v=e.init;e.runtime??=(e=>{const t=(0,g.a)(e,w),r=Object.keys(y).reduce((e,t)=>(e[t]={value:y[t],writable:!1,configurable:!0,enumerable:!0},e),{});return Object.defineProperties(t,r)})(l),e.runtime.v2Target??={type:R,instance:e.agentIdentifier,get id(){return e.runtime.appMetadata?.agents?.[0]?.entityGuid},get attributes(){return{"entity.guid":this.id,appId:e.info.applicationID}}},v.proxy.assets&&(e=>{const t=e.startsWith("http");e+="/",r.p=t?e:"https://"+e})(v.proxy.assets),e.runtime.configured||(Object.defineProperty(e,"beacons",{get:()=>[e.info.beacon,e.info.errorBeacon,e.init.proxy.assets,e.init.proxy.beacon].filter(Boolean)}),Object.defineProperty(e.runtime,"denyList",{get:()=>[...e.init.ajax.deny_list||[],...e.init.ajax.block_internal?e.beacons:[]]}),e.runtime.ptid=e.agentIdentifier,function(e){const t=(0,i.pV)();Object.getOwnPropertyNames(a.W.prototype).forEach(r=>{const n=a.W.prototype[r];if("function"!=typeof n||"constructor"===n)return;let i=t[r];e[r]&&!1!==e.exposed&&"micro-agent"!==e.runtime?.loaderType&&(t[r]=(...t)=>{const n=e[r](...t);return i?i(...t):n})})}(e),e.runtime.loaderType=n,e.ee=A.ee.get(e.agentIdentifier),e.exposed=f,(0,x.W)({drained:!!e.runtime.activatedFeatures,type:"lifecycle",name:"initialize",feature:void 0,data:e.config}),e.init.api.register.allow_iframe_bridge&&h.gm.addEventListener("message",t=>{"string"==typeof t.data?.type&&t.data.type.startsWith(k)&&(0,S.p)("iframe-message",[t],void 0,"IFRAME",e.ee)}),e.runtime.configured=!0)}var j=r(1863),P=r(4261),N=r(1738);var O=r(1687),M=r(4234),I=r(5289),D=r(7767);function V(e){return!!(0,i.dV)().o.MO&&(0,D.V)(e)&&!0===e?.session_trace.enabled}var W=r(6389),B=r(7699);const C=new WeakSet,K=new WeakMap;class U extends M.W{constructor(e,t){super(e,t),this.abortHandler=void 0,this.featAggregate=void 0,this.loadedSuccessfully=void 0,this.onAggregateImported=new Promise(e=>{this.loadedSuccessfully=e}),this.deferred=Promise.resolve(),!1===e.init[this.featureName].autoStart?this.deferred=new Promise((t,r)=>{this.ee.on("manual-start-all",(0,W.J)(()=>{(0,O.Ak)(e,this.featureName),t()}))}):(0,O.Ak)(e,t)}importAggregator(e,t,n={}){if(this.featAggregate)return;const i=async()=>{if(await this.deferred,this.#t(e),!(0,s.f)(e.info))return(0,f.R)(43),e.ee.abort(),void this.loadedSuccessfully(!1);try{await async function(e,t,n){if(K.has(e))return K.get(e);const i=(async()=>{if((0,D.V)(e.init))try{const{setupAgentSession:t}=await r.e(296).then(r.bind(r,1768));t(e)}catch(e){(0,f.R)(20,e),t.emit("internal-error",[e]),(0,S.p)(B.qh,[e],void 0,n,t)}if(e.init.api.register.allow_iframe_bridge)try{const{setupIframeMFEMessageListener:t}=await Promise.resolve().then(function(){const e=new Error("Cannot find module '../../loaders/configure/iframe-message-handler'");throw e.code="MODULE_NOT_FOUND",e});t(e)}catch(e){(0,f.R)(23,e)}const[{Connector:i},{Harvester:a}]=await Promise.all([r.e(296).then(r.bind(r,6589)),r.e(296).then(r.bind(r,5237))]);e.runtime.connector=new i(e),e.runtime.harvester=new a(e);const s=Object.values(e.features).filter(t=>e.runtime.drainRegistry.has(t.featureName));Promise.all(s.map(e=>e.onAggregateImported)).then(()=>e.runtime.harvester.startTimer())})();K.set(e,i),await i}(e,this.ee,this.featureName)}catch(e){return(0,f.R)(79,e),this.ee.abort(),void this.loadedSuccessfully(!1)}try{if(!this.#r(this.featureName,e.runtime.session,e.init))return this.abortHandler?.(),(0,O.Ze)(this.agentRef,this.featureName),void this.loadedSuccessfully(!1);const{Aggregate:r}=await t();this.featAggregate=new r(e,n),e.runtime.harvester.initializedAggregates.push(this.featAggregate),this.loadedSuccessfully(!0)}catch(e){(0,f.R)(34,e),this.abortHandler?.(),(0,O.Ze)(this.agentRef,this.featureName,!0),this.loadedSuccessfully(!1)}};h.RI?(0,I.GG)(()=>i(),!0):i()}#r(e,r,n){if(this.blocked)return!1;switch(e){case t.K7.sessionReplay:return V(n)&&!!r;case t.K7.sessionTrace:return!!r;default:return!0}}#t(e){if(!C.has(e)&&(C.add(e),!(0,s.f)(e.info))){const t=(0,i.pV)();let r={...t.info?.jsAttributes};try{r={...r,...e.info?.jsAttributes}}catch(e){}T(e,{...t,info:{...t.info,jsAttributes:r},runtime:e.runtime},e.runtime.loaderType)}}}var L=r(6630);class F extends U{static featureName=L.T;constructor(e){var t;super(e,L.T),this.setupInspectionEvents(),t=e,(0,N.Y)(P.Fw,function(e,r){"string"==typeof e&&("/"!==e.charAt(0)&&(e="/"+e),t.runtime.customTransaction=(r||"http://custom.transaction")+e,(0,S.p)("api-"+P.Fw,[(0,j.t)()],void 0,void 0,t.ee))},t),this.importAggregator(e,()=>e.init.feature_flags.includes("rum_v2")?r.e(296).then(r.bind(r,908)):r.e(296).then(r.bind(r,7927)))}setupInspectionEvents(){const e=(e,t)=>{e&&(0,x.W)({timeStamp:e.timeStamp,loaded:"complete"===e.target.readyState,type:"window",name:t,data:e.target.location+""})};(0,I.sB)(t=>{e(t,"DOMContentLoaded")}),(0,I.GG)(t=>{e(t,"load")}),(0,I.Qr)(t=>{e(t,"navigate")}),this.ee.on(l.tS.UPDATE,(e,t)=>{(0,x.W)({type:"lifecycle",name:"session",data:t})})}}class G extends e.d{constructor(e){var t;(super(),h.gm)?(this.features={},(0,i.bQ)(this.agentIdentifier,this),this.desiredFeatures=new Set(e.features||[]),this.desiredFeatures.add(F),T(this,e,e.loaderType||"agent"),t=this,(0,N.Y)(P.cD,function(e,r,n=!1){if("string"==typeof e){if(["string","number","boolean"].includes(typeof r)||null===r)return(0,N.U)(t,e,r,P.cD,n);(0,f.R)(40,typeof r)}else(0,f.R)(39,typeof e)},t),function(e){(0,N.Y)(P.Dl,function(t,r=!1){if("string"!=typeof t&&null!==t)return void(0,f.R)(41,typeof t);const n=e.info.jsAttributes["enduser.id"];r&&null!=n&&n!==t?(0,S.p)("api-setUserIdAndResetSession",[t],void 0,"session",e.ee):(0,N.U)(e,"enduser.id",t,P.Dl,!0)},e)}(this),function(e){(0,N.Y)(P.nb,function(t){if("string"==typeof t||null===t)return(0,N.U)(e,"application.version",t,P.nb,!1);(0,f.R)(42,typeof t)},e)}(this),function(e){(0,N.Y)("start",function(){e.ee.emit("manual-start-all")},e)}(this),function(e){(0,N.Y)(P.Pv,function(t=!0){if("boolean"==typeof t){if((0,S.p)("api-"+P.Pv,[t],void 0,"session",e.ee),e.runtime.consented=t,t){const t=e.features.page_view_event;t.onAggregateImported.then(e=>{const r=t.featAggregate;e&&!r.sentRum&&r.sendRum?.()})}}else(0,f.R)(65,typeof t)},e)}(this),this.run()):(0,f.R)(21)}get config(){return{info:this.info,init:this.init,loader_config:this.loader_config,runtime:this.runtime}}get api(){return this}run(){try{const e=function(e){const t={};return n.forEach(r=>{t[r]=!!e[r]?.enabled}),t}(this.init),r=[...this.desiredFeatures],i=this.init.feature_flags.includes("rum_v2");r.sort((e,r)=>t.P3[e.featureName]-t.P3[r.featureName]),r.forEach(r=>{if(!e[r.featureName]&&(i||r.featureName!==t.K7.pageViewEvent))return;const n=function(e){switch(e){case t.K7.ajax:return[t.K7.jserrors];case t.K7.sessionTrace:return[t.K7.ajax,t.K7.pageViewEvent];case t.K7.sessionReplay:return[t.K7.sessionTrace];case t.K7.pageViewTiming:return[t.K7.pageViewEvent];default:return[]}}(r.featureName).filter(e=>!(e in this.features));n.length>0&&(0,f.R)(36,{targetFeature:r.featureName,missingDependencies:n}),this.features[r.featureName]=new r(this)})}catch(e){(0,f.R)(22,e);for(const e in this.features)this.features[e].abortHandler?.();const t=(0,i.Zm)();delete t.initializedAgents[this.agentIdentifier]?.features,delete this.sharedAggregator;return t.ee.get(this.agentIdentifier).abort(),!1}}}var H=r(2843),z=r(782);class Y extends U{static featureName=z.T;constructor(e){super(e,z.T),h.RI&&((0,H.u)(()=>(0,S.p)("docHidden",[(0,j.t)()],void 0,z.T,this.ee),!0),(0,H.G)(()=>(0,S.p)("winPagehide",[(0,j.t)()],void 0,z.T,this.ee)),this.importAggregator(e,()=>r.e(296).then(r.bind(r,9981))))}}var Z=r(3969);class q extends U{static featureName=Z.TZ;constructor(e){super(e,Z.TZ),this.importAggregator(e,()=>r.e(296).then(r.bind(r,9623)))}}new G({features:[F,Y,q],loaderType:"lite"})})()})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0"/> <!--320-->
+<meta content="all" name="robots" />
+<meta content="global" name="distribution" />
+<meta content="7 days" name="Revisit" />
+<meta name="AUTHOR" content="Tokko Broker">
+<script nonce="TSD4gKdvIUa9Gk_FLVIG0w" type="text/javascript" src="https://static.tokkobroker.com/tfw/js/utils.eb8929bff3ac.js"></script>
+<script nonce="TSD4gKdvIUa9Gk_FLVIG0w">
+
+var is_home = false
+var is_listado = false
+
+</script>
+
+
+
+
+
+<!-- Google tag (gtag.js) -->
+<script nonce="TSD4gKdvIUa9Gk_FLVIG0w" async src="https://www.googletagmanager.com/gtag/js?id=G-17PZHDHJZ9"></script>
+<script nonce="TSD4gKdvIUa9Gk_FLVIG0w">
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  
+</script>
+
+
+
+
+
+<meta property="og:locale" content="es_ar" />
+
+
+  <meta property="og:title" content="Concepto Negocios Inmobiliarios – Venta y Alquiler de Propiedades - Inmobiliaria"/>
+  <meta property="og:image" content="https://static.tokkobroker.com/tfw_images/766_Concepto%20Negocios%20Inmobiliarios/Screenshot_12.jpg">
+  
+    <meta property="og:description" content="Concepto Negocios Inmobiliarios – Venta y Alquiler de Propiedades - Inmobiliaria"/>
+  
+
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="Concepto Negocios Inmobiliarios – Venta y Alquiler de Propiedades - Inmobiliaria"/>
+  
+    <meta name="twitter:description" content="Concepto Negocios Inmobiliarios – Venta y Alquiler de Propiedades - Inmobiliaria"/>
+  
+
+  <meta name="twitter:image" content="https://static.tokkobroker.com/tfw_images/766_Concepto%20Negocios%20Inmobiliarios/Screenshot_12.jpg"/>
+
+
+
+  <meta name="title" content="Propiedades en alquiler en Concepto Negocios Inmobiliarios" />
+  <meta name="description" content="En Concepto Negocios Inmobiliarios podemos ofrecerte Propiedades en alquiler. Encuentre la propiedad más adecuada para usted y consúltenos." />
+
+
+<meta name="keywords" content="Propiedades en Venta y Alquiler" />
+
+
+
+<link href="https://fonts.googleapis.com/css?family=Montserrat:400,700|PT+Sans" rel="stylesheet">
+
+<title>Concepto Negocios Inmobiliarios - Resultados de búsqueda </title>
+<link href="https://static.tokkobroker.com/tfw/css/normalize.7caceed67722.css" rel="stylesheet" />
+
+<link href="https://static.tokkobroker.com/tfw/css/estilo.bb94cb6be3a2.css" rel="stylesheet" />
+<link href="https://static.tokkobroker.com/tfw/css/animate.404020c62cd1.css" rel="stylesheet" />
+<link href="https://static.tokkobroker.com/tfw/css/print.1a52917c062b.css" rel="stylesheet" />
+
+
+
+
+
+
+
+<style nonce="TSD4gKdvIUa9Gk_FLVIG0w">.footerB-tel a { font-size:19px; }
+.footerB-address { font-size:13px }</style>
+
+
+<link rel="icon" type="image/png" href="/favicon.ico"/>
+<link rel="stylesheet" href="https://static.tokkobroker.com/tfw/css/font-awesome.min.bf0c425cdb73.css">
+<link rel="stylesheet" href="https://static.tokkobroker.com/tfw/css/tokko-icons.982773fa9f2d.css">
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,wght@0,200;0,300;0,400;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link href='https://fonts.googleapis.com/css?family=Yanone+Kaffeesatz:400,300' rel='stylesheet' type='text/css'>
+<link href='https://fonts.googleapis.com/css?family=Open+Sans:400,300,700' rel='stylesheet' type='text/css'>
+<link href="https://static.tokkobroker.com/tfw/css/jquery.bxslider.dd2e67415640.css" rel="stylesheet" />
+<link href="https://static.tokkobroker.com/tfw/css/jquery-ui-1.11.14.201a8b5fc41b.css" />
+<script nonce="TSD4gKdvIUa9Gk_FLVIG0w" src="https://static.tokkobroker.com/tfw/js/jquery-1.10.1.min.4b5f62f5d972.js"></script>
+<script nonce="TSD4gKdvIUa9Gk_FLVIG0w" src="https://static.tokkobroker.com/tfw/js/jquery-ui-1.11.14.42fbc7043183.js"></script>
+<script nonce="TSD4gKdvIUa9Gk_FLVIG0w" type="text/javascript" src="https://static.tokkobroker.com/tfw/js/jquery.sticky.112dbba9abde.js"></script>
+<script nonce="TSD4gKdvIUa9Gk_FLVIG0w" type="text/javascript">var switchTo5x=true;</script>
+
+
+<script nonce="TSD4gKdvIUa9Gk_FLVIG0w" type="text/javascript" src="https://static.tokkobroker.com/tfw/js/jquery.youtubebackground.80e8f9c0ae6c.js"></script>
+
+<script src="https://ss.sharethis.com/loader.js"></script>
+<script src="https://ws.sharethis.com/button/buttons.js"></script>
+
+<script nonce="TSD4gKdvIUa9Gk_FLVIG0w">
+  function fh_star_unstar_prop(evt, prop_id ){
+    evt.preventDefault();
+    star_unstar_prop(prop_id);
+  }
+
+  function star_unstar_prop(id){
+    if ($('.star-'+id).is(":visible")){
+        star_remove_prop(id)
+    }else{
+        star_prop(id)
+    }
+  }
+
+  function star_prop(id){
+    /**
+     * Marca una propiedad como Favorita.
+     * Agrega 1 al contador de Propiedades Favoritas de la página.
+     * En los templates viejos, muestra el contador, si no era visible.
+     * En los templates nuevos, cambia el valor también para el contador del menu mobile.
+    */
+    $('.star-'+id).show();
+    var jqxhr = $.ajax('/add_star/'+id)
+    .done(function(result){
+        let old_value = parseInt($('#favcounter').html())
+        let new_value = old_value + 1
+        $('#favcounter').html(new_value)
+
+        //si hay menu mobile (nuevos templates)
+        if($('#m-favcounter').length > 0){
+            $('#m-favcounter').html(`(${new_value})`)
+        }else{
+            $('#fav-btn').show();
+        }
+    })
+}
+
+function star_remove_prop(id){
+    /**
+     * Desmarca una propiedad como Favorita.
+     * Resta 1 al contador de Propiedades Favoritas de la página.
+     * En los templates viejos, oculta el contador, si se llegó a 0 favoritas.
+     * En los templates nuevos, cambia el valor también para el contador del menu mobile.
+    */
+    $('.star-'+id).hide();
+    var jqxhr = $.ajax('/remove_star/'+id)
+    .done(function(result){
+        let old_value = parseInt($('#favcounter').html())
+        let new_value = old_value - 1
+        $('#favcounter').html(new_value)
+        if($('#m-favcounter').length > 0){
+            if(new_value == 0){
+                $('#m-favcounter').html('')
+            }else{
+                $('#m-favcounter').html(`(${new_value})`)
+            }
+        }else{
+            if (new_value < 1){ $('#fav-btn').hide();}
+        }
+        if($('#favprop_'+id).length > 0)
+          $('#favprop_'+id).remove()
+        if(new_value == 0){
+          $('#no-favourites-message').show();
+        }
+    })
+}
+
+</script>
+
+</head>
+
+<style nonce="TSD4gKdvIUa9Gk_FLVIG0w">
+  :root {
+  --color-background-b: #ffffff;
+  --color-opposite-b: #000000;
+}
+.bgcolorB {background-color: var(--color-background-b) !important; }
+.colorOppositeB{color: var(--color-opposite-b) !important;}
+.bgcolorA {background-color: #0000ff !important; }
+.bgcolorC {background-color: #ff8000 !important; border-color: #ff8000 !important; }
+.bgcolorCwithText {background-color: #ff8000 !important; color: #000000!important;}
+.textColorC{color: #ff8000!important;}
+.textColorCopositte{color: #000000!important;}
+.detalleColor { background-color: #ff8000 !important ; color: #000000 !important ;}
+.colorDetalleAfter::after { color: #ff8000 !important ; }
+.detalleColorText { color: #ff8000 !important ; }
+#buscador02 .selectbox .selected {
+  background-color: #ff8000 !important ;
+  color: #000000 !important ;
+}
+.detallefocus option:selected,
+.detallefocus option:active,
+.detallefocus option:focus,
+.detallefocus option:checked  {
+  background-color: #ff8000 !important ;
+  color: #000000 !important ;
+}
+
+.multiple_selected {
+   background-color: #ff8000 !important ;
+   color: #000000 !important ;
+}
+.btn.stroke-btn{
+  color:  #ff8000 !important;
+  border: 2px solid #ff8000 !important;
+}
+
+.btn.stroke-opposite-btn{
+  color:  #000000 !important;
+  border: 2px solid #000000 !important;
+}
+
+.detalleColor a { color: #000000 !important; }
+.detalleColorC { color: #ff8000 !important; }
+
+
+button, input[type="button"] {
+  background-color: #ff8000 !important;
+  color: #000000 !important ;
+}
+
+#map-canvas button, #map-canvas input[type="button"] { background-color: inherit !important ; color: inherit !important; }
+.home_adv_srch_opt .nav-pills li.nav-item a.nav-link.active:before{
+  background-color: #ff8000;
+}
+</style>
+<body class="
+  
+    bgcolorA
+    
+      header-lateral
+     
+    
+      header-whatsapp
+    
+  
+  show-wa-widget
+  ">
+  
+
+
+
+
+  
+  
+      
+
+
+
+<div id="datahead_box" class="bgcolorC">
+    <div id="datahead" class="invert" style="color: #000000">
+    	 <a href="tel:Oficina: 4525534 - Cel: 3426335999" style="color: #000000"><i class="fa fa-phone" style="font-size:16px;"></i> <div style="filter: none;">Oficina: 4525534 - Cel: 3426335999</div></a> 
+         <div>|</div> 
+         <div id="email"><a style="color: #000000" href="mailto:concepto@conceptonegociosinmobiliarios.com.ar" rel="nofollow">concepto@conceptonegociosinmobiliarios.com.ar</a></div> 
+        
+            <div id="tel2">
+                <a href="https://api.whatsapp.com/send?phone=5493426335999&text=Me%20gustar%C3%ADa%20contactar" target="_blank" style="color: #000000">
+                    <div id="whatsapp2" style="zoom:0.85"></div>
+                    <span>+5493426335999</span>
+                </a>
+            </div>
+        
+
+        
+        <a href="https://www.facebook.com/conceptonegociosinmobiliarios" target="_blank" rel="nofollow"><div id="fb2"></div></a>
+        
+        
+        
+        
+        <a href="https://www.instagram.com/conceptoinmobiliariastafe/" target="_blank" class="redes" rel="nofollow"><div id="ig2"></div></a>
+        
+    </div>
+</div>
+
+
+
+<header id="header_box" class="bgcolorB borderColorC">
+	<div id="header">
+    	<div id="logo"><a href="/"><img src="https://static.tokkobroker.com/tfw_images/766_Concepto%20Negocios%20Inmobiliarios/Screenshot_12.jpg" /></a></div>
+        <div id="mobile_menu" class="noprint">
+	        
+        		<a href="tel:Oficina: 4525534 - Cel: 3426335999">
+                    <span class="fa-stack fa-lg">
+                      <i class="fa fa-circle fa-stack-2x"></i>
+                      <i class="fa fa-phone fa-stack-1x fa-inverse"></i>
+                    </span>
+        		</a>
+			
+        	<span class="fa-stack fa-lg" id="openmenu">
+	          <i class="fa fa-circle fa-stack-2x"></i>
+	          <i class="fa fa-bars fa-stack-1x fa-inverse"></i>
+	        </span>
+        </div>
+	    <div id="mobile-menu-mini" style="color: #000000">MENÚ</div>
+        <nav id="menu_lateral" class="show_on_menu">
+            <ul id="menu">
+		        
+                    <li class="mobile-mini-item">
+                        <a href="tel:Oficina: 4525534 - Cel: 3426335999" style="color: #000000">
+                            LLAMAR
+                        </a>
+                    </li> 
+                
+                
+                    <li>
+                        <a href="/s/La-Empresa" style="color: #000000">
+                            La Empresa
+                        </a>
+                    </li>
+                
+                    <li>
+                        <a href="/Venta" style="color: #000000">
+                            Venta
+                        </a>
+                    </li>
+                
+                    <li>
+                        <a href="/Alquiler" style="color: #000000">
+                            Alquiler
+                        </a>
+                    </li>
+                
+                    <li>
+                        <a href="/Alquiler-temporario" style="color: #000000">
+                            Alquiler temporario
+                        </a>
+                    </li>
+                
+                    <li>
+                        <a href="/Propiedades" style="color: #000000">
+                            Propiedades
+                        </a>
+                    </li>
+                
+                    <li>
+                        <a href="/Contacto" style="color: #000000">
+                            Contacto
+                        </a>
+                    </li>
+                
+                    <li>
+                        <a href="/s/VENDA-ALQUILE-AQUI-" style="color: #000000">
+                            VENDA/ALQUILE AQUÍ 
+                        </a>
+                    </li>
+                
+                    <li>
+                        <a href="/s/SERVICIOS" style="color: #000000">
+                            SERVICIOS
+                        </a>
+                    </li>
+                
+                
+
+            </ul>
+        </nav>
+
+    </div>
+</header>
+
+  
+
+
+
+
+
+
+<script nonce="TSD4gKdvIUa9Gk_FLVIG0w">
+const TFW_SEARCH_PATH = "/Buscar";
+const TFW_CREDIT_ELIGIBLE_NOT_SPECIFIED = 0;
+const TFW_SEARCH_PARAM_ORDER = [
+  'q', 'currency', 'min-price', 'max-price',
+  'min-roofed', 'max-roofed', 'min-surface', 'max-surface',
+  'min-total_surface', 'max-total_surface',
+  'min-front_measure', 'max-front_measure',
+  'min-depth_measure', 'max-depth_measure',
+  'min-age', 'max-age', 'age', 'rooms', 'suites',
+  'credit_eligible', 'is_exclusive', 'reference_code',
+  'tags', 'operation', 'ptypes', 'locations', 'location_type',
+  'o', 'limit', 'p'
+];
+
+// Commas are legal in a query string and separate every id list of the
+// contract, so they are kept readable instead of percent-encoded.
+function tfwRenderQuery(params) {
+  return params.toString().replace(/%2C/g, ',');
+}
+
+function tfwBuildSearchUrl(basePath, values) {
+  const params = new URLSearchParams();
+
+  TFW_SEARCH_PARAM_ORDER.forEach(function(key) {
+    let value = values[key];
+    if (value === null || value === undefined || value === '') {
+      return;
+    }
+    if (key === 'is_exclusive' || key === 'reference_code') {
+      if (!value) {
+        return;
+      }
+      value = 'true';
+    } else if (Array.isArray(value)) {
+      if (value.length === 0) {
+        return;
+      }
+      value = value.join(',');
+    }
+    params.set(key, String(value));
+  });
+
+  const query = tfwRenderQuery(params);
+  return query ? basePath + '?' + query : basePath;
+}
+
+function tfwListingUrl(searchQuery, values) {
+  const params = new URLSearchParams(searchQuery);
+  Object.keys(values).forEach(function(key) {
+    params.set(key, String(values[key]));
+  });
+  return '?' + tfwRenderQuery(params);
+}
+
+function tfwSelectedOptionIds($root, containerSelector) {
+  const ids = [];
+  $root.find(containerSelector + ' .filter-selected-option').each(function() {
+    ids.push($(this).data().id);
+  });
+  return ids;
+}
+
+function tfwCollectPremiumSearchParams(rootSelector, options) {
+  options = options || {};
+  const prefix = options.idPrefix || '';
+  const $root = $(rootSelector);
+  const params = {};
+
+  function byId(name) {
+    return '#' + prefix + name;
+  }
+
+  const operations = tfwSelectedOptionIds($root, byId('operation-type-cont'));
+  if (operations.length > 0) {
+    params.operation = operations;
+  }
+
+  const ptypes = tfwSelectedOptionIds($root, byId('property-type-cont'));
+  if (ptypes.length > 0) {
+    params.ptypes = ptypes;
+  }
+
+  const locations = [];
+  $root.find('.treeselect-input__tags-element').each(function() {
+    locations.push($(this).attr('tag-id').replace(/,$/, ''));
+  });
+  if (locations.length > 0) {
+    params.locations = locations;
+  }
+
+  const tags = [];
+  let hasExclusive = false;
+  $root.find(byId('features-cont') + ' .filter-selected-option').each(function() {
+    const featureId = $(this).data().id;
+    if (featureId == 'exclusive') {
+      hasExclusive = true;
+    } else {
+      tags.push(featureId);
+    }
+  });
+  if (tags.length > 0) {
+    params.tags = tags;
+  }
+  if (hasExclusive) {
+    params.is_exclusive = true;
+  }
+
+  function selectedValue(containerName) {
+    return $root.find(byId(containerName) + ' select').val();
+  }
+
+  const rooms = selectedValue('rooms-q-cont');
+  if (rooms != null) {
+    params.rooms = rooms;
+  }
+  const age = selectedValue('age-cont');
+  if (age != null) {
+    params.age = age;
+  }
+  const suites = selectedValue('suites-q-cont');
+  if (suites != null) {
+    params.suites = suites;
+  }
+
+  const creditEligible = selectedValue('credit-eligible-cont');
+  if (creditEligible != null) {
+    const creditValue = Array.isArray(creditEligible) ? creditEligible[0] : creditEligible;
+    if (String(creditValue) != String(TFW_CREDIT_ELIGIBLE_NOT_SPECIFIED)) {
+      params.credit_eligible = creditEligible;
+    }
+  }
+
+  function setRange(containerName, minKey, maxKey) {
+    const selected = selectedValue(containerName);
+    if (selected == null) {
+      return;
+    }
+    const bounds = (Array.isArray(selected) ? selected[0] : selected).split(':');
+    if (bounds[0]) {
+      params[minKey] = bounds[0];
+    }
+    if (bounds[1]) {
+      params[maxKey] = bounds[1];
+    }
+  }
+
+  setRange('roofed-surf-cont', 'min-roofed', 'max-roofed');
+  setRange('surface-cont', 'min-surface', 'max-surface');
+  setRange('total-surf-cont', 'min-total_surface', 'max-total_surface');
+  setRange('front-m-cont', 'min-front_measure', 'max-front_measure');
+  setRange('depth-m-cont', 'min-depth_measure', 'max-depth_measure');
+
+  if ($('#prices-filter').length > 0) {
+    const priceFrom = $root.find(byId('input_price_from')).val();
+    const priceTo = $root.find(byId('input_price_to')).val();
+    const currencyName = prefix ? 'm_radio_price_currency' : 'radio_price_currency';
+    const currencyVal = $root.find('input[name=' + currencyName + ']:checked').val();
+    if (!(priceFrom == '' && priceTo == '') && currencyVal != undefined) {
+      if (priceFrom) {
+        params['min-price'] = priceFrom;
+      }
+      if (priceTo) {
+        params['max-price'] = priceTo;
+      }
+      if (currencyVal != undefined && (priceFrom || priceTo)) {
+        params.currency = currencyVal;
+      }
+    }
+  }
+
+  const $refcode = $(byId('refcode_li'));
+  if ($refcode.length > 0) {
+    params.reference_code = true;
+    params.q = $refcode.find('.refcode_q')[0].innerText;
+  }
+
+  return params;
+}
+
+function tfwNavigateToSearch(params) {
+  must_get_next_page = false;
+  $('#propiedades').remove();
+  $('.pagination').css('float', 'right');
+  $('.pagination').css('width', '79%');
+  window.location = tfwBuildSearchUrl(TFW_SEARCH_PATH, params);
+  window.scrollTo({
+    top: 0,
+    behavior: 'smooth',
+  });
+}
+</script>
+
+
+<div id="propertylist_wrapper" class="content_wrapper">
+
+    <div id="propertylist_content">
+    
+    
+    
+    
+    
+        
+            
+
+
+
+
+
+<section id="resultados_wrapper" class="listado content_wrapper">
+<script nonce="TSD4gKdvIUa9Gk_FLVIG0w" type="text/javascript" src="https://maps.googleapis.com/maps/api/js?key="></script>
+<script nonce="TSD4gKdvIUa9Gk_FLVIG0w">
+var markers = {};
+var open_window = null;
+var current_id = null;
+var map = null;
+var bounds = new google.maps.LatLngBounds();
+is_home = false
+is_listado = true
+
+var pinShadow = new google.maps.MarkerImage("https://chart.apis.google.com/chart?chst=d_map_pin_shadow",
+        new google.maps.Size(40, 37),
+        new google.maps.Point(0, 0),
+        new google.maps.Point(12, 35));
+
+var pinImage_red = new google.maps.MarkerImage("https://static.tokkobroker.com/tfw/img/marker.3f8a5ce13ebb.png",
+        new google.maps.Size(34, 34),
+        new google.maps.Point(0,0),
+        new google.maps.Point(10, 34));
+
+
+function vermapa() {
+        is_map = true;
+	$(".resultados-vista-box div").removeClass("selected");
+	$("#resultados-vista-mapa").addClass("selected");
+        $('#resultados-vista-grilla').removeClass("selected");
+	$('#map-canvas-sticky-wrapper').css('display', 'inline-block');
+  $("#map-canvas").show()
+        $(".resultados-list").hide();
+        if (map == null){
+            var mapOptions = {
+              center: new google.maps.LatLng(-34.59, -58.44),
+              zoom: 12,
+	    	  scrollwheel: false,
+	    	  styles: [{"stylers":[{"saturation":-100},{"gamma":1}]},{"elementType":"labels.text.stroke","stylers":[{"visibility":"off"}]},{"featureType":"poi.business","elementType":"labels.text","stylers":[{"visibility":"off"}]},{"featureType":"poi.business","elementType":"labels.icon","stylers":[{"visibility":"off"}]},{"featureType":"poi.place_of_worship","elementType":"labels.text","stylers":[{"visibility":"off"}]},{"featureType":"poi.place_of_worship","elementType":"labels.icon","stylers":[{"visibility":"off"}]},{"featureType":"road","elementType":"geometry","stylers":[{"visibility":"simplified"}]},{"featureType":"water","stylers":[{"visibility":"on"},{"saturation":50},{"gamma":0},{"hue":"#50a5d1"}]},{"featureType":"administrative.neighborhood","elementType":"labels.text.fill","stylers":[{"color":"#333333"}]},{"featureType":"road.local","elementType":"labels.text","stylers":[{"weight":0.5},{"color":"#333333"}]},{"featureType":"transit.station","elementType":"labels.icon","stylers":[{"gamma":1},{"saturation":50}]}]
+            };
+            map = new google.maps.Map(document.getElementById("map-canvas"), mapOptions);
+            load_markers();
+            map.fitBounds(bounds);
+        }
+}
+
+function add_new_marker(id, lat,lng){
+    var latLng = new google.maps.LatLng(lat, lng);
+    marker = new google.maps.Marker({
+                position: latLng,
+                animation: google.maps.Animation.DROP,
+                shadow: pinShadow,
+                icon: pinImage_red,
+                map: map,
+                draggable: false,
+                visible: true
+            })
+     bounds.extend(marker.position);
+
+     markers[id] = {'marker': marker, 'info': null};
+
+     google.maps.event.addListener(markers[id].marker, 'click', function() {
+
+        if (open_window) { open_window.close();}
+        if (!markers[id].info) {
+                    infoWindow = new google.maps.InfoWindow({
+                        content:"<div id='prop_tooltip_"+id+"' ><span>Cargando...</span></div>",
+                        maxWidth:400
+                    });
+
+            var jqxhr = $.ajax('/infowindow_full/'+id)
+                .done(function(result) {
+                    $("#prop_tooltip_"+id).html(result);
+                    markers[id]['info'] = new google.maps.InfoWindow({
+                            content:"<div id='prop_tooltip_"+id+"'>"+result+"</div>"
+                            });
+                    });
+            markers[id]['info'] = infoWindow;
+        }
+        markers[id].info.open(map,markers[id].marker);
+        open_window = markers[id].info;
+     });
+}
+
+function call_infoclick(id){
+   	google.maps.event.trigger( markers[id].marker, 'click' );
+}
+
+
+
+function load_markers(){
+
+  
+add_new_marker('2311189', -31.645332243358467, -60.69794384285279);
+  
+
+  
+add_new_marker('7842509', -31.65211283230692, -60.70701679140167);
+  
+
+  
+add_new_marker('14423834', -31.4291095235, -60.6707068455);
+  
+
+}
+
+
+
+function vergrilla() {
+	is_map = false;
+	$("#resultados-vista-mapa").removeClass("selected");
+	$("#resultados-vista-grilla").addClass("selected");
+	$(".resultados-list").show();
+	$("#map-canvas-sticky-wrapper").hide();
+}
+
+</script>
+
+
+<section id="prop-box">
+	<div id="prop-list">
+    	<div class="resultadosB-titulo" style="color: #FFFFFF !important;">
+	        <div id="resultadosB-subtitulo">3 Resultados de búsqueda</div>
+			    <h1 class="resultadosB-destacados-titulo">PROPIEDADES EN ALQUILER</h1>
+		  </div>
+
+      <div id="resultadosB-head" style="color: #FFFFFF !important;">
+          <div id="resultadosB-ruta"><a href="/" style="color: #FFFFFF !important;">Inicio</a> &gt; <a href="/Alquiler" style="color: #FFFFFF !important;">Alquiler</a> &gt;  Resultados</div>
+          
+
+              
+                  <div id="resultadosB-visualiza" style="display:none !important"> |&nbsp;&nbsp;&nbsp;&nbsp; Ver como <div class="resultadosB-visualiza-btn selected" id="resultados-vista-grilla"><i onClick="vergrilla()" class="fa fa-th"></i></div> <div class="resultadosB-visualiza-btn" id="resultados-vista-mapa"><i onClick="vermapa()" class="fa fa-map-marker"></i></div></div>
+              
+
+          
+
+          <div id="resultadosB-ordenar">
+              Ordenar por 
+              <select id="order_by_select_tag" onchange="window.location=tfwListingUrl('operation\u003D2', {o: $(this).val()})">
+                  <option value="1,1" >Precio más bajo</option>
+                  <option value="1,2" >Precio más alto</option>
+                  <option value="3,1" >Ambientes Ascendente</option>
+                  <option value="3,2" >Ambientes Descendente</option>
+                  <option value="4,1" >Zona</option>
+                  <option value="2,2" selected>Última actualización</option>
+                  <option value="5,2" >Destacadas primero</option>
+              </select>
+          </div>
+      </div>
+
+
+<div id="filtro" class="col-sm-3">
+  <button id="openFiltersBtn" class="detalleColor">
+    <div>
+      <i class="icon-filtros"></i>
+      <span>Filtrar</span>
+      <span>(1)</span>
+    </div>    
+  </button>
+	<div id="contFiltro" class="hide-for-mobile mobile-width-collapsed bgcolorA">
+    <div class="filters-cont-title-close">
+      <div>
+        <i class="icon-filtros" style="color: #FFFFFF;"></i>
+        <span style="color: #FFFFFF;">Filtrar</span>
+        <span id="selectedFiltersCount" data-val="1" style="color: #FFFFFF;">(1)</span>
+      </div>  
+      <i class="icon-cerrar" onclick="check_if_reload()" style="color: #FFFFFF;"></i>
+    </div>
+    <div class="filtros-activos bgcolorC" style="color: #000000 !important;">
+        Filtros Activos
+    </div>
+		<div class="filtros-activos-box bgcolorC">
+        <ul id="filtros-activos-ul">
+            
+                <li onClick="removeMe('operation_type-2')" class="detalleColor filtroActivo operation_type" id="operation_type-2" data-val="2">Alquiler <i class="fa fa-times-circle"></i></li>
+            
+        </ul>
+		</div>
+<script nonce="TSD4gKdvIUa9Gk_FLVIG0w">
+
+let mobile_filter = screen.width <= 959;
+let startFiltersSet = new Set();
+let map_display = "";
+let filterCounterElem = document.querySelector('#selectedFiltersCount')
+let filterCounterVal = Number(filterCounterElem.dataset.val);
+
+function changeFilterCount(val){  
+  filterCounterVal += val;
+  filterCounterElem.innerText = `(${filterCounterVal})`
+}  
+
+function removeMe(id){
+    $('#'+id).remove();
+    if ( !mobile_filter ){
+      reload_search();
+    }else{
+      changeFilterCount(-1);
+    }
+}
+
+
+
+function add_pt_filter(id, name){
+    let elem_id = "property_type-"+id;
+    let already_present = $(".property_type.filtroActivo").length > 0
+    $(".property_type.filtroActivo").remove();
+
+    $('#filtros-activos-ul').append('<li class="detalleColor filtroActivo property_type" id="'+elem_id+'" data-val="'+id+'" onClick="removeMe(`'+elem_id+'`)">'+name+' <i class="fa fa-times-circle"></i></li>');
+    if ( !mobile_filter ){
+      reload_search();
+    }else{
+      if ( !already_present ) changeFilterCount(1)
+    }
+}
+
+function appendLocationActiveFilter(id, name){
+  //prevent append twice
+  let elem_id = "location-"+id;
+  if(document.getElementById(elem_id) == null){
+    $('#filtros-activos-ul').append('<li class="detalleColor filtroActivo location" id="'+elem_id+'" data-val="'+id+'" onClick="removeMe(`'+elem_id+'`)">'+name+' <i class="fa fa-times-circle"></i></li>');
+  
+    if ( !mobile_filter ){
+      reload_search();
+    }else{
+      changeFilterCount(1)
+    }
+  }
+}
+
+function add_location_filter(id, name, parent_id, is_state_child=false){
+  if(is_state_child && !mobile_filter && document.getElementById("location-"+id) != null){
+    document.querySelectorAll(`.filtroActivo.location:not(#location-${id})`).forEach(el => {
+      removeMe(el.id)      
+    })
+    reload_search();
+  }else{
+    if(parent_id == null){
+      //try to remove parent
+      const parent_response = $.getJSON(`https://www.tokkobroker.com/api/v1/location/${id}/?format=json`,
+        function (data) {
+          if(data.parent_division != null){
+            let new_parent_id = data.parent_division.split('/').slice(-2, -1)[0]
+            if(document.getElementById(`location-${new_parent_id}`) != null){
+                removeMe("location-"+new_parent_id)
+            }
+          }
+          appendLocationActiveFilter(id, name)
+       });
+    }else{
+      if(document.getElementById(`location-${parent_id}`) != null){
+        removeMe("location-"+parent_id)
+      }
+      appendLocationActiveFilter(id, name)
+    }
+  }
+}
+
+function toggle_location(loc_id){
+  $(`.${loc_id}-child`).toggle();
+  $(`#${loc_id}-state .fa-angle-down`).toggle();
+  $(`#${loc_id}-state .fa-angle-up`).toggle();
+}
+
+function add_tag_filter(id, name){
+    let elem_id = "tag-"+id;
+    $('#filtros-activos-ul').append('<li class="detalleColor filtroActivo tag" id="'+elem_id+'" data-val="'+id+'" onClick="removeMe(`'+elem_id+'`)">'+name+' <i class="fa fa-times-circle"></i></li>');
+    if ( !mobile_filter ){
+      reload_search();
+    }else{
+      changeFilterCount(1)
+    }
+}
+
+function add_exclusive_filter(){
+    let elem_id = "exclusive-1";
+    let already_present = $(".exclusive.filtroActivo").length > 0
+    $(".exclusive.filtroActivo").remove();
+    $('#filtros-activos-ul').append('<li class="detalleColor filtroActivo exclusive" id="'+elem_id+'" data-val="true" onClick="removeMe(`'+elem_id+'`)">Exclusividad <i class="fa fa-times-circle"></i></li>');
+    if ( !mobile_filter ){
+      reload_search();
+    }else{
+      if ( !already_present ) changeFilterCount(1)
+    }
+}
+
+
+function add_roofed_surface_filter(id, name){
+    let _id = id.replace(':','t')
+    let already_present = $(".roofed_surface.filtroActivo").length > 0
+    $(".roofed_surface.filtroActivo").remove();
+
+    let elem_id = "roofed_surface-"+_id;
+    $('#filtros-activos-ul').append('<li class="detalleColor filtroActivo roofed_surface" id="'+elem_id+'" data-val="'+id+'" onClick="removeMe(`'+elem_id+'`)">'+name+' <i class="fa fa-times-circle"></i></li>');
+    if ( !mobile_filter ){
+      reload_search();
+    }else{
+      if ( !already_present ) changeFilterCount(1)
+    }
+}
+function add_front_measure_filter(id, name){
+    let _id = id.replace(':','t')
+    let already_present = $(".front_measure.filtroActivo").length > 0
+    $(".front_measure.filtroActivo").remove();
+
+    let elem_id = "front_measure-"+_id;
+    $('#filtros-activos-ul').append('<li class="detalleColor filtroActivo front_measure" id="'+elem_id+'" data-val="'+id+'" onClick="removeMe(`'+elem_id+'`)">'+name+' <i class="fa fa-times-circle"></i></li>');
+    if ( !mobile_filter ){
+      reload_search();
+    }else{
+      if ( !already_present ) changeFilterCount(1)
+    }
+}
+function add_depth_measure_filter(id, name){
+    let _id = id.replace(':','t')
+    let already_present = $(".depth_measure.filtroActivo").length > 0
+    $(".depth_measure.filtroActivo").remove();
+
+    let elem_id = "depth_measure-"+_id;
+    $('#filtros-activos-ul').append('<li class="detalleColor filtroActivo depth_measure" id="'+elem_id+'" data-val="'+id+'" onClick="removeMe(`'+elem_id+'`)">'+name+' <i class="fa fa-times-circle"></i></li>');
+    if ( !mobile_filter ){
+      reload_search();
+    }else{
+      if ( !already_present ) changeFilterCount(1)
+    }
+}
+
+function add_surface_filter(id, name){
+    let _id = id.replace(':','t')
+    let already_present = $(".surface.filtroActivo").length > 0
+    $(".surface.filtroActivo").remove();
+
+    let elem_id = "surface-"+_id;
+    $('#filtros-activos-ul').append('<li class="detalleColor filtroActivo surface" id="'+elem_id+'" data-val="'+id+'" onClick="removeMe(`'+elem_id+'`)">'+name+' <i class="fa fa-times-circle"></i></li>');
+    if ( !mobile_filter ){
+      reload_search();
+    }else{
+      if ( !already_present ) changeFilterCount(1)
+    }
+}
+
+function add_total_surface_filter(id, name){
+    let _id = id.replace(':','t')
+    let already_present = $(".total_surface.filtroActivo").length > 0
+    $(".total_surface.filtroActivo").remove();
+
+    let elem_id = "total_surface-"+_id;
+    $('#filtros-activos-ul').append('<li class="detalleColor filtroActivo total_surface" id="'+elem_id+'" data-val="'+id+'" onClick="removeMe(`'+elem_id+'`)">'+name+' <i class="fa fa-times-circle"></i></li>');
+    if ( !mobile_filter ){
+      reload_search();
+    }else{
+      if ( !already_present ) changeFilterCount(1)
+    }
+}
+
+function leave_only_location(id, name){
+    let already_present = $(".location.filtroActivo").length > 0
+    $(".location.filtroActivo").remove();
+
+    let elem_id = "location-"+id;
+    $('#filtros-activos-ul').append('<li class="detalleColor filtroActivo location" id="'+elem_id+'" data-val="'+id+'" onClick="removeMe(`'+elem_id+'`)">'+name+' <i class="fa fa-times-circle"></i></li>');
+    if ( !mobile_filter ){
+      reload_search();
+    }else{
+      if ( !already_present ) changeFilterCount(1)
+    }
+}
+
+$(document).on("click", ".js-leave-only-location", function(event) {
+    event.preventDefault();
+    leave_only_location(
+        $(this).data("location-id"),
+        $(this).data("location-name")
+    );
+});
+
+function add_room_filter(id){
+    let elem_id = "room-"+id;
+    let already_present = $(".room.filtroActivo").length > 0
+    $(".room.filtroActivo").remove();
+    
+    $('#filtros-activos-ul').append('<li class="detalleColor filtroActivo room" id="'+elem_id+'" data-val="'+id+'" onClick="removeMe(`'+elem_id+'`)">'+ id +' Ambientes<i class="fa fa-times-circle"></i></li>');
+    if ( !mobile_filter ){
+      reload_search();
+    }else{
+      if ( !already_present ) changeFilterCount(1)
+    }
+}
+
+function add_suite_filter(id){
+    let elem_id = "suite-"+id;
+    let already_present = $(".suite.filtroActivo").length > 0
+    $(".suite.filtroActivo").remove();
+    $('#filtros-activos-ul').append('<li class="detalleColor filtroActivo suite" id="'+elem_id+'" data-val="'+id+'" onClick="removeMe(`'+elem_id+'`)">'+ id +' Dormitorios<i class="fa fa-times-circle"></i></li>');
+    if ( !mobile_filter ){
+      reload_search();
+    }else{
+      if ( !already_present ) changeFilterCount(1)
+    }
+}
+
+function add_age_filter(id, name){
+    let elem_id = "age-"+id;
+    let already_present = $(".age.filtroActivo").length > 0
+    $(".age.filtroActivo").remove();
+    $('#filtros-activos-ul').append('<li class="detalleColor filtroActivo age" id="'+elem_id+'" data-val="'+id+'" onClick="removeMe(`'+elem_id+'`)">'+name+' <i class="fa fa-times-circle"></i></li>');
+    if ( !mobile_filter ){
+      reload_search();
+    }else{
+      if ( !already_present ) changeFilterCount(1)
+    }
+}
+
+function add_credit_eligible_filter(id, name){
+    let elem_id = "credit_eligible-"+id;
+    let already_present = $(".credit_eligible.filtroActivo").length > 0
+    $(".credit_eligible.filtroActivo").remove();
+    $('#filtros-activos-ul').append('<li class="detalleColor filtroActivo credit_eligible" id="'+elem_id+'" data-val="'+id+'" onClick="removeMe(`'+elem_id+'`)">'+name+' <i class="fa fa-times-circle"></i></li>');
+    if ( !mobile_filter ){
+      reload_search();
+    }else{
+      if ( !already_present ) changeFilterCount(1)
+    }
+}
+
+function add_price_filter(){
+
+  selected_currency = $("#price-filter-currencies input[name='currency']:checked").val()
+
+  var currencies_dict = {
+    "USD":"USD",
+    "ARS":"$",
+    "PYG":"Gs.",
+    "UYU":"$",
+    "CLP":"$",
+    "MXN":"MXN",
+    "PEN":"S/",
+    "BRL":"R$",
+  }
+
+  function get_currency_format(currencies_dict, selected_currency) {
+    if (currencies_dict.hasOwnProperty(selected_currency))
+      return currencies_dict[selected_currency];
+    // Without this a code missing from the dict (e.g. ECS) returned undefined
+    // and the chip read "From undefined1.000".
+    return selected_currency || "";
+  }
+
+  var formatted_currency = get_currency_format(currencies_dict, selected_currency)
+
+  function get_safe_value(val){
+    var value = val
+    var safe_value = value.replace(/\D/g, '')
+
+    return safe_value
+  }
+
+  min_val = $("#filter-min-price").val()
+  max_val = $("#filter-max-price").val()
+
+  safe_min_val = get_safe_value(min_val)
+  safe_max_val = get_safe_value(max_val)
+
+  var formatted_min_val = parseInt(safe_min_val).toLocaleString("es-AR")
+  var formatted_max_val = parseInt(safe_max_val).toLocaleString("es-AR")
+
+  price_filter_text = ""
+
+  if(safe_min_val > 0 || safe_min_val != ""){
+    var from_str = "Desde"
+    var price_from = from_str +" "+ formatted_currency + formatted_min_val +" "
+    price_filter_text = price_from
+  }
+
+  if(safe_max_val != ""){
+    var to_str = "Hasta"
+    var price_to = to_str +" "+ formatted_currency + formatted_max_val
+    price_filter_text += price_to
+  }
+
+  if(price_filter_text != ""){
+    let elem_id = 'price-1'
+    let already_present = $("#price-1").length > 0
+    $("#price-1").remove()
+    $('#filtros-activos-ul')
+    .append(
+      '<li id="'+elem_id+'" class="detalleColor filtroActivo price" onClick="removeMe(`'+elem_id+'`)" data-val="'+selected_currency+'-'+(safe_min_val !== '' ? safe_min_val+'-' : '0-')+(safe_max_val !== '' ? safe_max_val : '0')+'">'+price_filter_text+'<i class="fa fa-times-circle"></i></li>'
+    );
+    if ( !mobile_filter ){
+      reload_search()
+    }else{
+      if ( !already_present ) changeFilterCount(1)
+    }
+  }
+}
+
+function check_if_reload(){
+  let filters_applied = Array.from(document.querySelectorAll('.filtroActivo'))
+  let new_filters_applied = filters_applied.filter(el => !startFiltersSet.has(el.id))
+
+  if (new_filters_applied.length > 0 || filters_applied.length < startFiltersSet.size) {
+    reload_search()
+  }else{
+    close_filters()
+  }
+}
+
+function reload_search(){
+    window.stop();
+    let params = {};
+
+    let operations = [];
+    $(".operation_type.filtroActivo").each(function(index){
+        operations.push($(this).data("val"))
+    })
+    if (operations.length > 0){params.operation = operations}
+
+    let ptypes = [];
+    $(".property_type.filtroActivo").each(function(index){
+        ptypes.push($(this).data("val"))
+    })
+    if (ptypes.length > 0){params.ptypes = ptypes}
+
+    let locations = [];
+    $(".location.filtroActivo").each(function(index){
+        locations.push($(this).data("val"))
+    })
+    if (locations.length > 0){params.locations = locations}
+
+    let tags = [];
+    $(".tag.filtroActivo").each(function(index){
+        tags.push($(this).data("val"))
+    })
+    if (tags.length > 0){params.tags = tags}
+
+    let exclusive = $(".exclusive.filtroActivo").data("val")
+    if (exclusive != null){
+        params.is_exclusive = true;
+    }
+
+    let rooms = $(".room.filtroActivo").data("val")
+    if (rooms > 0){
+        params.rooms = rooms;
+    }
+
+    let age = $(".age.filtroActivo").data("val")
+    if (age != null){
+        params.age = age;
+    }
+
+    let suites = $(".suite.filtroActivo").data("val")
+    if (suites > 0){
+        params.suites = suites;
+    }
+
+    let credit_eligible = $(".credit_eligible.filtroActivo").data("val")
+    if (credit_eligible != null && credit_eligible != 0){
+        params.credit_eligible = credit_eligible;
+    }
+
+    let roofed = $(".roofed_surface.filtroActivo").data("val")
+    if (roofed){
+        let _bounds = roofed.split(":")
+        if (_bounds[0]){
+             params["min-roofed"] = _bounds[0];
+        }
+        if (_bounds[1]){
+             params["max-roofed"] = _bounds[1];
+        }
+    }
+
+    let surface = $(".surface.filtroActivo").data("val")
+    if (surface){
+        let _bounds = surface.split(":")
+        if (_bounds[0]){
+             params["min-surface"] = _bounds[0];
+        }
+        if (_bounds[1]){
+             params["max-surface"] = _bounds[1];
+        }
+    }
+
+    let total_surface = $(".total_surface.filtroActivo").data("val")
+    if (total_surface){
+        let _bounds = total_surface.split(":")
+        if (_bounds[0]){
+             params["min-total_surface"] = _bounds[0];
+        }
+        if (_bounds[1]){
+             params["max-total_surface"] = _bounds[1];
+        }
+    }
+    let front_measure = $(".front_measure.filtroActivo").data("val")
+    if (front_measure){
+        let _bounds = front_measure.split(":")
+        if (_bounds[0]){
+             params["min-front_measure"] = _bounds[0];
+        }
+        if (_bounds[1]){
+             params["max-front_measure"] = _bounds[1];
+        }
+    }
+    let depth_measure = $(".depth_measure.filtroActivo").data("val")
+    if (depth_measure){
+        let _bounds = depth_measure.split(":")
+        if (_bounds[0]){
+             params["min-depth_measure"] = _bounds[0];
+        }
+        if (_bounds[1]){
+             params["max-depth_measure"] = _bounds[1];
+        }
+    }
+
+    let price = $(".price.filtroActivo").data("val")
+    if(price){
+      let _price = price.split("-")
+      let selected_currency = _price[0]
+      let url = new URL(window.location.href);
+      let min_price = url.searchParams.get("min-price") || "";
+      let max_price = url.searchParams.get("max-price") || "";
+      let min_val;
+      let max_val;
+      if(_price.length > 2 || !min_price && !max_price){
+        min_val = _price[1] !== "0" ? _price[1] : ""
+        max_val = _price[2] !== "0" ? _price[2] : ""
+      }else{
+        min_val = min_price
+        max_val = max_price
+      }
+      if(min_val){
+        params["min-price"] = min_val
+      }
+
+      if(max_val){
+        params["max-price"] = max_val
+      }
+
+      if(selected_currency && min_val || max_val){
+        params.currency = selected_currency
+      }
+    }
+
+
+    must_get_next_page = false;
+    $('#propiedades').remove();
+    $("#loading").show();
+    $('.pagination').css('float', 'right');
+    $('.pagination').css('width', '79%');
+
+    var order_by_selected = $('#order_by_select_tag').val()
+    params.o = order_by_selected
+    window.location = tfwBuildSearchUrl("/Buscar", params)
+}
+
+// $(".tipodeFiltro").click(function(){
+//   console.log(this)
+// })
+
+function close_filters(){
+    document.getElementById('footerB-box').style.display = 'block'
+    document.getElementById('propiedades').classList.remove('m-hide')
+    document.getElementById('map-canvas-sticky-wrapper').style.display = map_display   
+    document.getElementById('contFiltro').classList.remove('show-filters')
+    document.getElementById('contFiltro').classList.add('mobile-width-collapsed')
+}
+
+
+$(document).ready(function(){
+  $(".filtro-titulo").click(function() {
+    var next_item = $(this).next()
+    $(this).next().toggleClass("collapsible")
+    if ($(this).find("i").hasClass("fa-angle-down")) {
+      $(this).find("i").removeClass("fa-angle-down").addClass("fa-angle-up")
+    } else {
+      $(this).find("i").removeClass("fa-angle-up").addClass("fa-angle-down")
+    }
+    if ($(this).next().hasClass("collapsible")) {
+      $(this).next().slideToggle();
+    } else {
+      $(this).next().slideToggle();
+    }
+  })
+
+  let video_container_elem = document.getElementById('video-container')
+  let lateral_menu = document.getElementById('header_box')
+  if(video_container_elem != null && lateral_menu != null){
+    document.getElementById('contFiltro').style.top= "-100px"
+  }
+
+  document.getElementById('openFiltersBtn').addEventListener('click', function(){
+    map_display = window.getComputedStyle(document.getElementById('map-canvas-sticky-wrapper')).display;
+    document.getElementById('contFiltro').classList.remove("mobile-width-collapsed")
+    document.getElementById('contFiltro').classList.add('show-filters')
+    document.getElementById('footerB-box').style.display = 'none'
+    document.getElementById('propiedades').classList.add('m-hide')
+    document.getElementById('map-canvas-sticky-wrapper').style.display = 'none'   
+
+    startFiltersSet = new Set(Array.from(document.querySelectorAll('.filtroActivo')).map(el => el.id))
+  })
+  
+})
+</script>
+
+  <div class="tipodeFiltro" style="color: #FFFFFF !important;">
+    <div id="results-price-filter">
+      <div class="filtro-titulo">
+              <div class="filtro-nombre" style="color: #FFFFFF !important;">Precios</div><i class='fa fa-angle-up' aria-hidden="true"></i>
+            </div>
+              <div class="collapsible">
+                
+                <div id="price-filter-currencies">
+                  <label>
+                      <input checked type="radio" name="currency" value="USD" data-currency-text="USD">
+                        <span class="currency-radio-check-container">
+                          <span class="currency-radio-check detalleColor"></span>
+                        </span>
+                        <span class="filter-currency-text">USD</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="currency" value="ARS" data-currency-text="$">
+                        <span class="currency-radio-check-container">
+                          <span class="currency-radio-check detalleColor"></span>
+                        </span>
+                        <span class="filter-currency-text">ARS</span>
+                    </label>
+                </div>  
+                
+                <div id="min-max-price-container">
+                    <input placeholder="Desde USD" type="number" name="min-price" id="filter-min-price" min="0" value="" step="1000" onkeypress="return event.charCode >= 48 && event.charCode <= 57">
+                    <input placeholder="Hasta USD" type="number" name="max-price" id="filter-max-price" min="0" value="" step="1000" onkeypress="return event.charCode >= 48 && event.charCode <= 57">
+                </div>
+                <button class="detalleColor" id="add_price_filter" onclick="add_price_filter()">Aplicar</button>
+              </div>
+          </div>
+  </div>
+
+
+<div class="tipodeFiltro" style="color: #FFFFFF !important;">
+  <div class="filtro-titulo">
+    <div class="filtro-nombre" style="color: #FFFFFF !important;">Apto crédito</div><i class='fa fa-angle-down' aria-hidden="true"></i>
+  </div>
+  <ul class="collapsible" style="display:none">
+    <li onClick="add_credit_eligible_filter(0, 'No especificado');"><a href="#" style="color: #FFFFFF !important; opacity:0.8">No especificado</a></li>
+    <li onClick="add_credit_eligible_filter(1, 'Apto crédito');"><a href="#" style="color: #FFFFFF !important; opacity:0.8">Apto crédito</a></li>
+    <li onClick="add_credit_eligible_filter(2, 'No apto crédito');"><a href="#" style="color: #FFFFFF !important; opacity:0.8">No apto crédito</a></li>
+  </ul>
+  </div>
+
+<!-- tipodeFiltro -->
+
+    
+		<div class="tipodeFiltro">
+    <div class="filtro-titulo" style="color: #FFFFFF !important;">
+      <div class="filtro-nombre">Tipo de Propiedad</div><i class='fa fa-angle-up' aria-hidden="true"></i>
+      </div>
+			<ul class="collapsible" style="color: #FFFFFF !important;">
+        
+          <li onClick="add_pt_filter(2, 'Departamento')"><a href="#" style="color: #FFFFFF !important; opacity:0.8">Departamento (2)</a></li>
+        
+          <li onClick="add_pt_filter(3, 'Casa')"><a href="#" style="color: #FFFFFF !important; opacity:0.8">Casa (1)</a></li>
+        
+			</ul>
+		</div>
+    
+
+
+    
+        <div class="tipodeFiltro" id="barrios_content">
+          <div class="filtro-titulo" style="color: #FFFFFF !important;">
+          <div class="filtro-nombre">Ubicación</div><i class='fa fa-angle-down' aria-hidden="true"></i>
+          </div>
+            <ul class="collapsible" style="display:none" id="barrio_ul">
+            </ul>
+        </div>
+    
+
+
+    
+        <div class="tipodeFiltro">
+        <div class="filtro-titulo" style="color: #FFFFFF !important;">
+        <div class="filtro-nombre">Cantidad de Ambientes</div><i class='fa fa-angle-down' aria-hidden="true"></i>
+        </div>
+        <ul class="collapsible" style="display:none">
+        
+        
+            <li onClick="add_room_filter(2);"><a href="#" style="color: #FFFFFF !important; opacity:0.8">2 Ambientes (1)</a></li>
+            
+        
+        
+            <li onClick="add_room_filter(3);"><a href="#" style="color: #FFFFFF !important; opacity:0.8">3 Ambientes (1)</a></li>
+            
+        
+        
+            <li onClick="add_room_filter(4);"><a href="#" style="color: #FFFFFF !important; opacity:0.8">4 Ambientes (1)</a></li>
+            
+        
+        </ul>
+        </div>
+    
+
+
+    
+      <div class="tipodeFiltro">
+        <div class="filtro-titulo" style="color: #FFFFFF !important;">
+              <div class="filtro-nombre">Dormitorios</div><i class='fa fa-angle-down' aria-hidden="true"></i>
+        </div>
+              <ul class="collapsible" style="display:none">
+      
+          <li onClick="add_suite_filter(1);"><a href="#" style="color: #FFFFFF !important; opacity:0.8">1 Dormitorio (1)</a></li>
+      
+          <li onClick="add_suite_filter(2);"><a href="#" style="color: #FFFFFF !important; opacity:0.8">2 Dormitorio (2)</a></li>
+      
+              </ul>
+      </div>
+    
+
+
+    
+    <div class="tipodeFiltro">
+      <div class="filtro-titulo" style="color: #FFFFFF !important;">
+        <div class="filtro-nombre">Antigüedad</div><i class='fa fa-angle-down' aria-hidden="true"></i>
+      </div>
+        <ul class="collapsible" style="display:none">
+            
+                
+                
+                
+                
+                    <li onClick="add_age_filter('15', '15 Años');"><a href="#" style="color: #FFFFFF !important; opacity:0.8">15 Años (1)</a></li>
+                
+            
+                
+                
+                
+                
+                    <li onClick="add_age_filter('35', '35 Años');"><a href="#" style="color: #FFFFFF !important; opacity:0.8">35 Años (2)</a></li>
+                
+            
+        </ul>
+    </div>
+    
+
+
+  
+    <div class="tipodeFiltro">
+    <div class="filtro-titulo" style="color: #FFFFFF !important;">
+    <div class="filtro-nombre">Superficie Cubierta</div><i class='fa fa-angle-down' aria-hidden="true"></i> </div>
+    <ul class="collapsible" style="display:none">
+    
+        <li onClick="add_roofed_surface_filter('50:70', 'Desde 50m² hasta 70m²');"><a href="#" style="color: #FFFFFF !important; opacity:0.8">Desde 50m² hasta 70m² (2)</a></li>
+    
+        <li onClick="add_roofed_surface_filter('90:120', 'Desde 90m² hasta 120m²');"><a href="#" style="color: #FFFFFF !important; opacity:0.8">Desde 90m² hasta 120m² (1)</a></li>
+    
+    </ul>
+    </div>
+  
+
+
+  
+
+
+  
+
+
+    
+
+
+    
+        <div class="tipodeFiltro">
+          <div class="filtro-titulo" style="color: #FFFFFF !important;">
+                <div class="filtro-nombre">Superficie Total</div><i class='fa fa-angle-down' aria-hidden="true"></i>
+          </div>
+                <ul class="collapsible" style="display:none">
+        
+            <li onClick="add_total_surface_filter('50:70', 'Desde 50m² hasta 70m²');"><a href="#" style="color: #FFFFFF !important; opacity:0.8">Desde 50m² hasta 70m² (2)</a></li>
+        
+            <li onClick="add_total_surface_filter('90:120', 'Desde 90m² hasta 120m²');"><a href="#" style="color: #FFFFFF !important; opacity:0.8">Desde 90m² hasta 120m² (1)</a></li>
+        
+        </ul>
+        </div>
+    
+
+
+  
+    <div class="tipodeFiltro" id="tags_content">
+      <div class="filtro-titulo" style="color: #FFFFFF !important;">
+        <div class="filtro-nombre">Características</div><i class='fa fa-angle-down' aria-hidden="true"></i>
+      </div>
+      <ul class="collapsible" style="display:none">
+                
+                    
+                    <li onClick="add_tag_filter('1', 'Agua Corriente');"><a href="#" style="color: #FFFFFF !important; opacity:0.8">Agua Corriente (2)</a></li>
+                    
+                
+                    
+                    <li onClick="add_tag_filter('2', 'Cloaca');"><a href="#" style="color: #FFFFFF !important; opacity:0.8">Cloaca (3)</a></li>
+                    
+                
+                    
+                    <li onClick="add_tag_filter('3', 'Gas Natural');"><a href="#" style="color: #FFFFFF !important; opacity:0.8">Gas Natural (2)</a></li>
+                    
+                
+                    
+                    <li onClick="add_tag_filter('5', 'Electricidad');"><a href="#" style="color: #FFFFFF !important; opacity:0.8">Electricidad (3)</a></li>
+                    
+                
+                    
+                    <li onClick="add_tag_filter('6', 'Pavimento');"><a href="#" style="color: #FFFFFF !important; opacity:0.8">Pavimento (2)</a></li>
+                    
+                
+                    
+                
+                    
+                
+                    
+                
+                    
+                
+                    
+                
+                    
+                
+                    
+                    <li onClick="add_tag_filter('28', 'Aire Acondicionado individual');"><a href="#" style="color: #FFFFFF !important; opacity:0.8">Aire Acondicionado individual (1)</a></li>
+                    
+                
+                    
+                    <li onClick="add_tag_filter('35', 'Parrilla');"><a href="#" style="color: #FFFFFF !important; opacity:0.8">Parrilla (1)</a></li>
+                    
+                
+                    
+                    <li onClick="add_tag_filter('36', 'Quincho');"><a href="#" style="color: #FFFFFF !important; opacity:0.8">Quincho (1)</a></li>
+                    
+                
+                    
+                    <li onClick="add_tag_filter('51', 'Pileta');"><a href="#" style="color: #FFFFFF !important; opacity:0.8">Pileta (1)</a></li>
+                    
+                
+                    
+                
+                    
+                    <li onClick="add_tag_filter('1390', 'Luminoso');"><a href="#" style="color: #FFFFFF !important; opacity:0.8">Luminoso (2)</a></li>
+                    
+                
+                    
+                    <li onClick="add_tag_filter('1505', 'Laundry');"><a href="#" style="color: #FFFFFF !important; opacity:0.8">Laundry (1)</a></li>
+                    
+                
+                    
+                    <li onClick="add_tag_filter('1512', 'Calefacción individual');"><a href="#" style="color: #FFFFFF !important; opacity:0.8">Calefacción individual (1)</a></li>
+                    
+                
+                    
+                    <li onClick="add_tag_filter('1544', 'Cochera fija');"><a href="#" style="color: #FFFFFF !important; opacity:0.8">Cochera fija (1)</a></li>
+                    
+                
+                    
+                    <li onClick="add_tag_filter('1547', 'Ascensor');"><a href="#" style="color: #FFFFFF !important; opacity:0.8">Ascensor (2)</a></li>
+                    
+                
+                    
+                    <li onClick="add_tag_filter('1657', 'Parrilla techada');"><a href="#" style="color: #FFFFFF !important; opacity:0.8">Parrilla techada (2)</a></li>
+                    
+                
+                
+      </ul>
+    </div>
+  
+
+
+
+	</div>
+</div>
+
+        <div id="map-canvas" class="mapabusqueda" style="display:none;height:600px;"></div>
+        <ul id="propiedades" class="resultados-list">
+
+
+       <li prop-id="14423834">
+              <a href="/p/14423834-Casa-en-Alquiler-en-Arroyo-Aguiar-Rosario--50">
+                <div class="prop-img">
+                
+                <div class="detalleColor resultadosB-favoritaSi animated bounceIn star-14423834" ><i class="fa fa-star" ></i></div>
+                <div class="resultadosB-favoritaNo animated fadeInUp"><i class="fa fa-star-o"></i></div>
+                <div class="prop-data"><div>100 m²</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/suptotalconst.6dc67aaa9732.png"></div><div class="prop-data2"><div>2</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/dormitorios.37b1923375d9.png"></div>
+              	<div class="prop-img-bg animated fadeIn "><div class="ver-ficha-box animated fadeInUp">MÁS DETALLES</div></div><img class="dest-img" src="https://static.tokkobroker.com/w_pics/14423834_87829472856438830513398121885082263539991725403948140760009255401014120880114.jpg" alt="Foto Casa en Alquiler en Arroyo Aguiar, La Capital Rosario  50" title="Foto Casa en Alquiler en Arroyo Aguiar, La Capital Rosario  50"/></div>
+
+                <div class="prop-desc">
+                    <div class="prop-desc-tipo-ub">Casa en Alquiler   en Arroyo Aguiar, La Capital</div>
+                    <div class="prop-desc-dir">Rosario  50</div>
+                </div>
+</a>
+				<div class="prop-valor-nro" style="cursor:pointer" onClick="star_unstar_prop(14423834)">          
+            $620.000
+          <div class='codref detalleColorText'>CHO14423834</div>
+          <div class="detalleColor resultadosB-interesa animated fadeInUp">
+            <i class="fa fa-star"></i> +/- Favorito
+          </div>
+        </div>
+            </li>
+  
+       <li prop-id="7842509">
+              <a href="/p/7842509-Departamento-en-Alquiler-en-Centro-25-de-Mayo-2059">
+                <div class="prop-img">
+                
+                <div class="detalleColor resultadosB-favoritaSi animated bounceIn star-7842509" ><i class="fa fa-star" ></i></div>
+                <div class="resultadosB-favoritaNo animated fadeInUp"><i class="fa fa-star-o"></i></div>
+                <div class="prop-data"><div>50 m²</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/suptotalconst.6dc67aaa9732.png"></div><div class="prop-data2"><div>2</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/ambientes.293a107dbbca.png"></div>
+              	<div class="prop-img-bg animated fadeIn "><div class="ver-ficha-box animated fadeInUp">MÁS DETALLES</div></div><img class="dest-img" src="https://static.tokkobroker.com/w_pics/7842509_104183989128156270568083159992400079848867372190841134293486454528123702828291.jpg" alt="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059" title="Foto Departamento en Alquiler en Centro, Santa Fe 25 de Mayo 2059"/></div>
+
+                <div class="prop-desc">
+                    <div class="prop-desc-tipo-ub">Departamento en Alquiler   en Centro, Santa Fe</div>
+                    <div class="prop-desc-dir">25 de Mayo 2059</div>
+                </div>
+</a>
+				<div class="prop-valor-nro" style="cursor:pointer" onClick="star_unstar_prop(7842509)">          
+            Consulte el precio
+          <div class='codref detalleColorText'>CAP7842509</div>
+          <div class="detalleColor resultadosB-interesa animated fadeInUp">
+            <i class="fa fa-star"></i> +/- Favorito
+          </div>
+        </div>
+            </li>
+  
+       <li prop-id="2311189">
+              <a href="/p/2311189-Departamento-en-Alquiler-en-Candioti-Sur-Marcial-Candioti-2700">
+                <div class="prop-img">
+                
+                <div class="detalleColor resultadosB-favoritaSi animated bounceIn star-2311189" ><i class="fa fa-star" ></i></div>
+                <div class="resultadosB-favoritaNo animated fadeInUp"><i class="fa fa-star-o"></i></div>
+                <div class="prop-data"><div>60 m²</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/suptotalconst.6dc67aaa9732.png"></div><div class="prop-data2"><div>3</div><img src="https://static.tokkobroker.com/tfw/img/prop-icons/ambientes.293a107dbbca.png"></div>
+              	<div class="prop-img-bg animated fadeIn "><div class="ver-ficha-box animated fadeInUp">MÁS DETALLES</div></div><img class="dest-img" src="https://static.tokkobroker.com/w_pics/2311189_18494004867266294665503761993128410078734873818954515589557830807766792362111.jpg" alt="Foto Departamento en Alquiler en Candioti Sur, Santa Fe Marcial Candioti 2700" title="Foto Departamento en Alquiler en Candioti Sur, Santa Fe Marcial Candioti 2700"/></div>
+
+                <div class="prop-desc">
+                    <div class="prop-desc-tipo-ub">Departamento en Alquiler   en Candioti Sur, Santa Fe</div>
+                    <div class="prop-desc-dir">Marcial Candioti 2700</div>
+                </div>
+</a>
+				<div class="prop-valor-nro" style="cursor:pointer" onClick="star_unstar_prop(2311189)">          
+            $690.000
+          <div class='codref detalleColorText'>CAP2311189</div>
+          <div class="detalleColor resultadosB-interesa animated fadeInUp">
+            <i class="fa fa-star"></i> +/- Favorito
+          </div>
+        </div>
+            </li>
+  
+        </ul>
+            <div class="pagination">
+                <div id="loading" class="loader" style="display:none"></div>
+            </div>
+            
+
+    </div>
+
+<script nonce="TSD4gKdvIUa9Gk_FLVIG0w">
+
+	$(".resultados-list li").hover( $(".resultadosB-interesa").slideUp() );
+
+	$(".resultadosB-combinar").click(function() {
+		$("#resultadosB-combinar").show();
+	});
+	$(".resultadosB-combinar-close").click(function() {
+		$("#resultadosB-combinar").fadeOut();
+	});
+
+	$(document).ready(function(){
+		var propheight = 375 / 500 * $("#prop-list ul.resultados-list li").width();
+		$('.prop-img').height( propheight );
+
+
+		var bottomSpace = $("#contacto-forms").height() + $("#footerB-box").height() + 70;
+		var newH = (600/800) * $(".resultados-list li").width();
+		$(".prop-img").height( newH );
+
+	    $("#map-canvas").sticky({topSpacing:0, bottomSpacing: bottomSpace, });
+
+      load_summary_locations()
+	});
+
+	$(window).resize(function(){
+
+		var imgheight = 510 / 1349 * ($(window).width() * 0.85 );
+		if ( imgheight < 450 ) {
+			imgheight= 450;
+		}
+		$("#banner-box").height( imgheight );
+		$('.banner-img').height( imgheight );
+		$('.banner-img-vert img').height(imgheight);
+		$('.banner-img-hor').height(imgheight);
+		$('.banner-img-hor1').height(imgheight/2);
+		$('.banner-img-hor2').height(imgheight/2);
+
+
+		var propheight = 375 / 500 * $("#prop-list ul.resultados-list li").width();
+		$('.prop-img').height( propheight );
+	});
+
+function load_summary_locations(location_filter){
+  
+    var locations_response = [{"count": 1, "location_id": 45629, "location_name": "Arroyo Aguiar", "parent_id": 45625, "parent_name": "La Capital", "state_id": 170, "state_name": "Santa Fe"}, {"count": 1, "location_id": 80769, "location_name": "Candioti Sur", "parent_id": 45679, "parent_name": "Santa Fe", "state_id": 170, "state_name": "Santa Fe"}, {"count": 1, "location_id": 80770, "location_name": "Centro", "parent_id": 45679, "parent_name": "Santa Fe", "state_id": 170, "state_name": "Santa Fe"}]
+  
+
+  if(locations_response != undefined && locations_response.length > 0){
+    var sortedTree = createTree(locations_response);
+
+    
+      var active_filter = undefined
+    
+
+    if(active_filter == undefined){
+      var locations = Object.values(sortedTree)
+      render_summary_locations(locations)
+    }
+
+  }else{
+    return false
+  }
+}
+
+function render_summary_locations(locations){
+
+    var locationsByName = locations.sort(function (a, b) {
+      if (a.name > b.name) {
+        return 1;
+      }
+      if (a.name < b.name) {
+        return -1;
+      }
+    return 0;
+    });
+
+
+    locationsByName.forEach(function(location){
+      var item;
+
+      if(!location.hasOwnProperty('children')){
+      item = `
+        <li onClick='add_location_filter(${location.location_id}, "${location.name}" , ${location.parent_id});'>
+          <a href='#' style='color: #FFFFFF !important; opacity:0.8'>
+            ${location.name} (${location.count})
+          </a>
+        </li>`
+
+      }else{
+        
+      item = `
+        <li id="${location.location_id}-state" class="state_node" onClick='toggle_location(${location.location_id});'>
+          <a class="state_node_name" style='color: #FFFFFF !important; opacity:0.8'>
+            ${location.name} (${location.count})
+          </a>
+          <i class='fa fa-angle-down' aria-hidden="true"></i>
+          <i class='fa fa-angle-up' aria-hidden="true"></i>
+        </li>`
+
+        let child_nodes = location["children"]
+        for(let node_key in child_nodes){
+          let child_node_dict = child_nodes[node_key]
+          let child_elem = `
+            <li class="state_child_node ${location.location_id}-child" onClick='add_location_filter(${child_node_dict.location_id}, "${child_node_dict.name}" , ${child_node_dict.parent_id}, true);'>
+              <a href='#' style='color: #FFFFFF !important; opacity:0.8'>
+                ${child_node_dict.name} (${child_node_dict.count})
+              </a>
+            </li>`
+            item += child_elem
+        }
+      }
+
+      $('#barrio_ul').append(item)
+    })
+}
+
+
+var filterByParent = function(tree, filter){
+    var filtered = tree.getNodeById(filter)
+    return filtered.getResults();
+}
+
+var Node = function (prop) {
+
+  this.prop = prop;
+  this.parent = null;
+  this.children = {};
+
+  this.getId = function () {
+    return this.prop.location_id;
+  }
+
+  this.getParentId = function () {
+    return this.prop.parent_id;
+  }
+
+  this.addChild = function (node) {
+    node.parent = this;
+    this.children[node.getId()] = node;
+  }
+
+  this.getChildrenAsArray = function () {
+    return Object.values(this.children);
+  }
+
+  this.changeParent = function (parent) {
+    this.parent.removeChild(this);
+    parent.addChild(this);
+  }
+
+  this.removeChild = function (node) {
+    delete this.children[node.getId()];
+  }
+
+  this.getNodeById = function (id) {
+    if (this.children[id]) {
+      return this.children[id];
+    }
+
+    var childrenArray = this.getChildrenAsArray();
+    for (var i = 0; i < childrenArray.length; i++) {
+      var node = childrenArray[i].getNodeById(id);
+      if (node) {
+        return node;
+      }
+    }
+  }
+
+
+  this.getAllChildNodes = function (parentId) {
+    return this.getChildrenAsArray().filter(function (node) {
+      return node.getParentId() === parentId;
+    });
+  }
+
+  this.getCount = function () {
+    return this.prop.count;
+  }
+
+  this.getTotalCount = function () {
+
+    var sum = 0;
+
+    Object.values(this.children).forEach(function (node) {
+      sum += node.getTotalCount();
+
+    });
+
+    var count = this.getCount();
+
+    return count + sum;
+  }
+
+  this.getResults = function () {
+    return this.getChildrenAsArray().reduce(function (result, node) {
+      result[node.prop.location_name] = {
+        name: node.prop.location_name,
+        count: node.getTotalCount(),
+        location_id: node.prop.location_id,
+        parent_id: node.prop.parent_id
+      };
+
+      if(node.prop.location_id < 10000){ //= state node        
+        result[node.prop.location_name]["children"] = []
+        for(let child_node_id in node.children){
+          let child_node = node.children[child_node_id]
+          result[node.prop.location_name]["children"][child_node.prop.location_name] = {
+              name: child_node.prop.location_name,
+              count: child_node.getTotalCount(),
+              location_id: child_node.prop.location_id,
+              parent_id: child_node.prop.parent_id
+            }
+        }
+      }
+      return result;
+    }, {});
+  }
+}
+
+
+var createTree = function (props) {
+
+  var tree = new Node();
+
+  props.forEach(function (p) {
+    var actualNode = new Node(p);
+    var parentNode = tree.getNodeById(actualNode.getParentId());
+
+    if (parentNode) {
+      parentNode.addChild(actualNode);
+    } else {
+      tree.addChild(actualNode);
+    }
+
+    var childs = tree.getAllChildNodes(actualNode.getId());
+    childs.forEach(function (c) {
+      c.changeParent(actualNode);
+    });
+  });
+  
+  no_parent_in_list(tree);
+  
+    var locations_filter = undefined
+  
+
+  if(locations_filter != undefined && locations_filter.length > 0){
+
+    locations_filter.forEach(function(filter){
+      if(filter > 10000){ //es una division o un state ?
+        var filter_active = filterByParent(tree, filter)
+        render_summary_locations(Object.values(filter_active))
+      }
+    })
+
+    function render_parents_no_filters(parent){
+      var excluded_parents = []
+      excluded_parents.push(parent)
+      render_summary_locations(excluded_parents)
+    }
+
+    var parents_as_array = Object.values(tree.getResults())
+
+    parents_as_array.forEach(function(parent){
+      if ( locations_filter.includes(parent.location_id) ){
+        return false
+      }else{
+        render_parents_no_filters(parent)
+      }
+    })
+  }
+
+  return tree.getResults();
+};
+
+
+function no_parent_in_list(tree) {
+  var all_parentds_id = tree.getChildrenAsArray()
+    .filter(function (node) {return node.prop.parent_id})
+    .map(function (node) {return node.prop.parent_id});
+
+  getDuplicatedValues(all_parentds_id).forEach(function (parentId) {
+    var nodes = tree.getAllChildNodes(parentId);
+
+    var locationName = nodes[0].prop.parent_name;
+    var parentProp = {
+      count: 0,
+      parent_name: null,
+      parent_id: null,
+      location_id: parentId,
+      location_name: locationName,
+    };
+
+    var parentNode = new Node(parentProp);
+
+    tree.addChild(parentNode);
+    nodes.forEach(function (node) {
+      node.changeParent(parentNode);
+    });
+  });
+}
+
+function getDuplicatedValues(array) {
+  var counts = {};
+
+  array.forEach(function (parentId) {
+    if (counts[parentId]) {
+      counts[parentId] = counts[parentId] + 1;
+    } else {
+      counts[parentId] = 1
+    }
+  });
+
+  return Object.keys(counts)
+    .filter(function (parentId) {
+      return counts[parentId] > 1;
+    })
+    .map(function (parentId) {
+      return parseInt(parentId);
+    });
+}
+
+$("#price-filter-currencies label input[name='currency']").click(function(){
+  var val = $("#price-filter-currencies label input[name='currency']:checked").data('currency-text')
+  $("#filter-min-price").attr('placeholder', "Desde" + " " + val)
+  $("#filter-max-price").attr('placeholder', "Hasta" + " " + val)
+})
+
+</script>
+</section>
+
+
+</div> <!-- wrapper -->
+
+        
+    
+
+    </div>
+
+</div>
+
+<script nonce="TSD4gKdvIUa9Gk_FLVIG0w">
+//Save operations searched by, to use in property_detail contact form
+let operations_searched_by = [2];
+let original_price_from = ""
+let original_price_to = "";
+
+let jsonObject = JSON.stringify(operations_searched_by);
+sessionStorage.setItem('operations_searched_by', jsonObject);
+
+jsonObject = JSON.stringify(original_price_from)
+sessionStorage.setItem('filter_price_from', jsonObject);
+jsonObject = JSON.stringify(original_price_to)
+sessionStorage.setItem('filter_price_to', jsonObject);
+
+let loaded_props_ids 
+
+
+must_get_next_page = true;
+loaded_props_ids = new Set(JSON.parse("[14423834, 7842509, 2311189]"))
+
+
+is_loading = false;
+var current_page = 2;
+
+function get_next_page(){
+    if (must_get_next_page && !is_loading){
+        $("#loading").show();
+        is_loading = true;
+
+        var jqxhr = $.ajax(tfwListingUrl('operation\u003D2', {o: '2,2', p: current_page}))
+        .done(function(result){
+            if(result.indexOf("--NoMoreProperties--") != -1){
+                $("#loading").hide();
+                must_get_next_page = false;
+            }else{
+                if (must_get_next_page){
+                    $("#propiedades").append(result);
+                    $("#loading").hide();
+                    current_page = current_page+1;
+                    var newH = (600/800) * $(".resultados-list li").width();
+                    $(".prop-img").height( newH );
+                }
+            }
+            is_loading = false;
+        })
+    }
+}
+
+$(window).scroll(function(){
+       if($(this).scrollTop()+$(this).height()+800 >= $(document).height() && must_get_next_page && is_loading == false){
+           get_next_page();
+       }
+   });
+get_next_page();
+</script>
+
+
+
+
+  
+    
+
+
+
+
+
+
+    <div style="display:block" onclick="window.location='/Favoritos'" id="fav-btn" class="animated bounceIn detalleColor" rel="nofollow"><i class="fa fa-star"></i><span id="favcounter">0</span></div>
+
+
+<footer id="footerB-box" class="noprint">
+        <div id="footerB">
+            <div class="footerB-col logo">
+                <div class="footerB-logo"><img src="https://static.tokkobroker.com/tfw_images/766_Concepto%20Negocios%20Inmobiliarios/Screenshot_12.jpg" width="200"></div>
+                
+                    <br>Encontranos en
+                    <div class="footerB-tel"><a href="tel:Oficina: 4525534 - Cel: 3426335999"><img src="https://static.tokkobroker.com/tfw/img/phone.604342640ae9.png">Oficina: 4525534 - Cel: 3426335999</a></div>
+                
+                
+                    <div class="footerB-address">La Rioja 2841- Santa Fe Capital</div>
+                
+            </div>
+
+        <div class="footerB-col footerB-col-txt">
+          <div class="footerB-txt">
+            
+            <p>Servicio personalizado de excelencia. Nuestro compromiso es cumplir con los mas altos estándares de calidad en atención al cliente.&nbsp; CCI Santa Fe Matricula N°474</p><p><br></p><p><img src="data:image/jpeg;base64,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" data-filename="descarga.jpg" style="width: 212px;"><br></p><p><style>
+.footerB-col.logo {
+    filter: inherit;
+}
+
+footer#footerB-box {
+    background-color: #0045b7;
+}
+#headerfull_box #menu a {
+    font-weight: 500;
+}
+
+#headerfull_box #logo img {
+    max-height: 100px;
+}
+</style></p>
+            
+            
+           </div>
+        </div>
+
+        <div class="footerB-col footerB-col-redes">
+        
+            <b>Seguinos en</b><br>
+            <div class="footerB-redes">
+                
+                <a href="https://www.facebook.com/conceptonegociosinmobiliarios" target="_blank"><img src="https://static.tokkobroker.com/tfw/img/r-facebook.956838008eb8.svg" width="40" height="40"></a>
+                
+                
+                
+                <a href="https://www.instagram.com/conceptoinmobiliariastafe/" target="_blank"><img src="https://static.tokkobroker.com/tfw/img/r-instagram.a5a5678e02c4.svg" width="40" height="40"></a>
+                
+                
+                
+                
+                
+            </div>
+        
+                                
+            <b>Asociados con</b><br>                
+            <div class="asociaciones">                
+                
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                
+                    
+                        
+                    
+                
+                    
+                        
+                    
+                
+                    
+                        
+                    
+                        
+                    
+                
+                    
+                        
+                    
+                
+                    
+                        
+                    
+                        
+                    
+                
+            </div>              
+        
+        </div>
+        <div class="footerB-col qr footerB-col-nav">            
+            
+                <b>¿Qué estás buscando?</b><br><br>
+                    
+
+
+  
+      · <a href="/Terrenos">Terrenos</a></br>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+      · <a href="/Departamentos">Departamentos</a></br>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+  
+  
+      · <a href="/Casas">Casas</a></br>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+  
+  
+  
+      · <a href="/Oficinas">Oficinas</a></br>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+      · <a href="/locales">Locales</a></br>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+            
+                <br>
+            
+            
+        </div>
+
+        <div class="footerB-full aclaracion">
+            Todas las medidas enunciadas son meramente orientativas, las medidas exactas serán las que se expresen en el respectivo título de propiedad de cada inmueble. Todas las fotos, imagenes y videos son meramente ilustrativos y no contractuales. Los precios enunciados son meramente orientativos y no contractuales.
+        </div>
+        <div class="footerB-full bottom">
+            <div class="footerB-copyright" style="display: inline-block;">© 2026 Concepto Negocios Inmobiliarios.</div>
+            
+            <div class="footerB-powered"><a href="https://www.tokkobroker.com/crm-sistema-inmobiliario?n=Concepto Negocios Inmobiliarios" target="_blank" alt="Software Inmobiliario Tokko Broker">Software inmobiliario - Tokko Broker</a></div>
+        </div>
+    </div>
+</footer>
+<script nonce="TSD4gKdvIUa9Gk_FLVIG0w">
+
+    $('#openmenu').click( function() { $('#menu_lateral').slideToggle() })
+    $('#mobile-menu-mini').click( function() { $('#menu_lateral').slideToggle() })
+
+</script>
+
+
+
+
+  <a href="https://api.whatsapp.com/send?phone=5493426335999&text=Me%20gustar%C3%ADa%20contactar" class="whatsapp-widget" target="_blank">
+    <i class="fa fa-whatsapp whatsapp-icon"></i>
+  </a>
+
+
+
+
+  
+
+
+
+
+
+
+</body>
+</html>

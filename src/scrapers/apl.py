@@ -1,83 +1,68 @@
-import requests
+"""APL Inmobiliaria: /propiedades con IDs de catálogo (operación, ciudad, tipo) en la URL.
+La tarjeta trae dirección, dormitorios y baños; precio y coordenadas salen de la ficha."""
+import re
+from urllib.parse import urlencode
+
 from bs4 import BeautifulSoup
+
+from src.plataformas.comun import coordenadas_en_html, get, recorrer_paginas
 from .base_scraper import BaseScraper
 
+URL = "https://www.aplinmobiliaria.com/propiedades"
+ALQUILER = '58f554bf615347788ff291d2'
+CIUDAD_SANTA_FE = '58bac0b35a9f803452303225'
+TIPOS = {  # ids del formulario de búsqueda
+    '58f5563d988e744fda7edae3': 'departamento', '624d9510ec26865f17d09e1a': 'departamento',  # depto / depto interno
+    '59fb5447785c9c533ce97827': 'departamento',                                              # monoambiente
+    '58f5563e2a90f5cb1104b49c': 'casa', '624d9528ec26865f17d09e1b': 'casa',                  # casa / casa interna
+    '5a03854e4f363a3c4c1357fe': 'casa',                                                      # dúplex
+}
+
+
 class AplScraper(BaseScraper):
+    def __init__(self, url_base=URL):
+        super().__init__(url_base)
+
     def scrapear(self):
         print(f"Buscando en APL Inmobiliaria ({self.url_base})...")
-        resultados_normalizados = []
-        
-        try:
-            # APL likely uses cookies or specific headers, but let's try standard first
-            headers = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'}
-            
-            response = requests.get(self.url_base, headers=headers)
-            
-            if response.status_code != 200:
-                print(f"Error {response.status_code} al conectar con APL")
-                return []
+        return recorrer_paginas(
+            'APL Inmobiliaria',
+            lambda tipo, pag: ('GET', f"{self.url_base}?" + urlencode(
+                {'operacion': ALQUILER, 'ciudad[]': CIUDAD_SANTA_FE, 'tipo_propiedad[]': tipo, 'page': pag}), None),
+            self._parsear, tipos=list(TIPOS), max_paginas=10)
 
-            soup = BeautifulSoup(response.text, 'html.parser')
-            
-            # Select relevant cards. Based on inspection:
-            # Often .card or .property-item. Let's select all cards that have a link to 'propiedades'
-            # to be safe about the structure.
-            cards = soup.select('.card')
+    def _parsear(self, html, id_tipo):
+        avisos = []
+        for card in BeautifulSoup(html, 'html.parser').select('.card-property'):
+            a = card.select_one('.card-title a[href]')
+            if not a or '/propiedades/' not in a['href']:
+                continue
+            oculto = a.select_one('.visually-hidden')
+            if oculto:
+                oculto.extract()
+            direccion = a.get_text(' ', strip=True)
+            rasgo = lambda t: next((s.get_text(strip=True) for s in card.select('.property-detail')
+                                    if s.get('title') == t), None)
+            avisos.append({
+                'id': f"APL_{a['href'].rstrip('/').split('/')[-1].split('_')[-1]}",
+                'titulo': f"{TIPOS[id_tipo].capitalize()} en {direccion}",
+                'precio': 'Consultar',
+                'descripcion': direccion,
+                'direccion': re.split(r'\s+-\s+', direccion)[0],  # "Avellaneda 4027 - Piso 1 - Depto B"
+                'tipo': TIPOS[id_tipo],
+                'dormitorios': rasgo('Dormitorios'),
+                'link': a['href'],
+                'portal': 'APL Inmobiliaria',
+            })
+        return avisos
 
-            for card in cards:
-                try:
-                    # Title (usually h5 in card-body)
-                    title_tag = card.select_one('.card-body h5')
-                    if not title_tag:
-                         # Fallback
-                         title_tag = card.select_one('h5')
-                    
-                    if not title_tag:
-                         continue
-
-                    titulo = title_tag.text.strip()
-                    
-                    # Link
-                    link_tag = card.select_one('a')
-                    link = self.url_base
-                    if link_tag and link_tag.get('href'):
-                         link = link_tag['href']
-                         if not link.startswith('http'):
-                              link = f"https://www.aplinmobiliaria.com{link}"
-                    
-                    # Price
-                    # Usually in card-footer or a separate price div
-                    price_tag = card.select_one('.price')
-                    if not price_tag:
-                        price_tag = card.select_one('.card-footer')
-                    
-                    precio = price_tag.text.strip() if price_tag else "Consultar"
-
-                    # ID - Extract from URL
-                    # /propiedades/LAS-HERAS-66471669988915307
-                    try:
-                        id_publicacion = link.split('/')[-1]
-                    except:
-                        id_publicacion = link[-20:]
-
-                    # Description
-                    # Often the title is the description, or there is an address line
-                    descripcion = titulo 
-
-                    resultados_normalizados.append({
-                        'id': f"APL_{id_publicacion}",
-                        'titulo': titulo,
-                        'precio': precio,
-                        'descripcion': descripcion,
-                        'link': link,
-                        'portal': 'APL Inmobiliaria'
-                    })
-
-                except Exception as e:
-                    print(f"Error parseando tarjeta APL: {e}")
-                    continue
-
-        except Exception as e:
-            print(f"Error scrapeando APL: {e}")
-
-        return resultados_normalizados
+    def enriquecer(self, prop):
+        r = get(prop['link'])
+        if r.status_code != 200:
+            return prop
+        prop['lat'], prop['lng'] = coordenadas_en_html(r.text)
+        texto = ' '.join(BeautifulSoup(r.text, 'html.parser').get_text(' ', strip=True).split())
+        m = re.search(r'((?:U\$S|USD|\$)\s*[\d.,]{4,})', texto)
+        if m:
+            prop['precio'] = m.group(1)
+        return prop

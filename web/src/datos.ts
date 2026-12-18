@@ -122,3 +122,10 @@ export const horasDesde = (iso: string | null) => (iso ? (Date.now() - new Date(
 export const esNuevo = (a: Aviso) => horasDesde(a.primera_vez) < 48
 
 export const portales = (a: Aviso) => [...new Set(a.enlaces.map(e => e.portal))]
+
+/** Cuántos avisos del mapa publica cada inmobiliaria o portal (un aviso en varios sitios cuenta para cada uno). */
+export function avisosPorPortal(avisos: Aviso[]): [string, number][] {
+  const n = new Map<string, number>()
+  for (const a of avisos) for (const p of new Set(a.enlaces.map(e => e.portal))) n.set(p, (n.get(p) ?? 0) + 1)
+  return [...n].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'es'))
+}

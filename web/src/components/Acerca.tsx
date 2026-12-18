@@ -1,19 +1,18 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { X } from 'lucide-react'
-import { type Estado, cargarEstado, hace } from '../datos'
+import { type Aviso, type Estado, avisosPorPortal, cargarEstado, hace } from '../datos'
 
-export default function Acerca({ onCerrar }: { onCerrar: () => void }) {
+export default function Acerca({ avisos, onCerrar }: { avisos: Aviso[]; onCerrar: () => void }) {
   const [estado, setEstado] = useState<Estado | null>(null)
-  const [error, setError] = useState(false)
 
   useEffect(() => {
-    cargarEstado().then(setEstado).catch(() => setError(true))
+    cargarEstado().then(setEstado).catch(() => {})
     const esc = (e: KeyboardEvent) => { if (e.key === 'Escape') onCerrar() }
     addEventListener('keydown', esc)
     return () => removeEventListener('keydown', esc)
   }, [onCerrar])
 
-  const fuentes = estado ? Object.entries(estado.portales).sort((a, b) => b[1].avisos - a[1].avisos) : []
+  const fuentes = useMemo(() => avisosPorPortal(avisos), [avisos])
 
   return (
     <div className="fixed inset-0 z-50 flex items-end justify-center bg-zinc-950/40 sm:items-center sm:p-6 animate-[aparecer_.15s]"
@@ -38,23 +37,24 @@ export default function Acerca({ onCerrar }: { onCerrar: () => void }) {
         </div>
 
         <h3 className="mt-7 text-sm font-semibold tracking-wide text-zinc-500 uppercase">Fuentes</h3>
-        {error && <p className="mt-2 text-sm text-zinc-500">No se pudo cargar el estado de las fuentes.</p>}
-        {!estado && !error && <div className="mt-3 h-24 animate-pulse rounded-xl bg-zinc-100" />}
+        <p className="mt-2 text-sm text-zinc-500">
+          De dónde salen los {avisos.length.toLocaleString('es-AR')} avisos del mapa: {fuentes.length} inmobiliarias y
+          portales, con la cantidad de avisos de cada una.
+        </p>
+        {!avisos.length && <div className="mt-3 h-24 animate-pulse rounded-xl bg-zinc-100" />}
+        <ul className="mt-3 grid grid-cols-1 gap-x-6 sm:grid-cols-2">
+          {fuentes.map(([nombre, n]) => (
+            <li key={nombre} className="flex items-center justify-between border-b border-zinc-100 py-2 text-sm">
+              <span className="text-zinc-700">{nombre}</span>
+              <span className="tabular-nums text-zinc-500" title={`${n} avisos en el mapa`}>{n}</span>
+            </li>
+          ))}
+        </ul>
         {estado && (
-          <>
-            <ul className="mt-3 grid grid-cols-1 gap-x-6 sm:grid-cols-2">
-              {fuentes.map(([nombre, e]) => (
-                <li key={nombre} className="flex items-center justify-between border-b border-zinc-100 py-2 text-sm">
-                  <span className={e.avisos ? 'text-zinc-700' : 'text-zinc-400'}>{nombre}</span>
-                  <span className="tabular-nums text-zinc-500">{e.avisos}</span>
-                </li>
-              ))}
-            </ul>
-            <p className="mt-3 text-xs text-zinc-500">
-              Última actualización {hace(estado.actualizado)} · {estado.avisos_activos.toLocaleString('es-AR')} avisos activos,
-              {' '}{estado.pines.toLocaleString('es-AR')} ubicados en el mapa.
-            </p>
-          </>
+          <p className="mt-3 text-xs text-zinc-500">
+            Última actualización {hace(estado.actualizado)}. Un mismo inmueble publicado en varios sitios cuenta para cada
+            uno. Los avisos sin dirección ni barrio no se muestran en el mapa.
+          </p>
         )}
 
         <h3 className="mt-7 text-sm font-semibold tracking-wide text-zinc-500 uppercase">¿Sos una inmobiliaria?</h3>

@@ -68,8 +68,9 @@ class GestorDatos:
         # debe borrar el precio que se obtuvo de la ficha
         if prop.get('precio_num') is not None or 'precio' not in reg:
             reg['precio'], reg['precio_num'], reg['moneda'] = prop.get('precio'), prop.get('precio_num'), prop.get('moneda')
-        if prop.get('lat') is not None and reg.get('lat') is None:
-            reg['precision'] = 'exacta'  # coordenadas del portal: no hace falta geocodificar
+        if prop.get('lat') is not None and (reg.get('lat') is None or reg.get('precision') in ('barrio', 'sin_ubicacion')):
+            # las coordenadas del portal mandan sobre el centroide de barrio que se puso a falta de dirección
+            reg['lat'], reg['lng'], reg['precision'] = prop['lat'], prop['lng'], 'exacta'
         for campo in CAMPOS_ESTABLES:
             if reg.get(campo) is None and prop.get(campo) is not None:
                 reg[campo] = prop[campo]

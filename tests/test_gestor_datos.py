@@ -64,3 +64,12 @@ def test_purga_de_inactivos_viejos(tmp_path):
     g.registrar(_aviso('A_2'))
     assert g.purgar_inactivos() == 1
     assert set(g.propiedades) == {'A_2'}
+
+
+def test_coordenadas_del_portal_reemplazan_centroide_de_barrio(tmp_path):
+    g = _gestor(tmp_path)
+    g.registrar({'id': 'X_1', 'titulo': 't', 'precio': '$ 1', 'link': 'l', 'portal': 'X'})
+    reg = g.propiedades['X_1']
+    reg['lat'], reg['lng'], reg['precision'] = -31.6, -60.7, 'barrio'
+    g.registrar({'id': 'X_1', 'titulo': 't', 'precio': '$ 1', 'link': 'l', 'portal': 'X', 'lat': -31.64, 'lng': -60.71})
+    assert (reg['lat'], reg['lng'], reg['precision']) == (-31.64, -60.71, 'exacta')

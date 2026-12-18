@@ -11788,18 +11788,18 @@
   "dormitorios": 3,
   "enriquecido": true,
   "id": "MIGONE_mig4813",
-  "lat": -31.650116,
+  "lat": -31.6463705,
   "link": "https://www.migoneinmobiliaria.com.ar/departamento-en-alquiler-en-centro-ficha-mig4813",
-  "lng": -60.711013,
+  "lng": -60.708575800000006,
   "moneda": "ARS",
   "portal": "Migone",
   "precio": "$ 950.000",
   "precio_num": 950000,
-  "precision": "barrio",
+  "precision": "exacta",
   "primera_vez": "2026-12-18T20:11:54Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler · Tucuman 2759",
-  "ultima_vez": "2026-12-18T23:07:23Z"
+  "ultima_vez": "2026-12-18T23:40:12Z"
  },
  "MIGONE_mig4830": {
   "activo": false,
@@ -11880,7 +11880,7 @@
   "primera_vez": "2026-12-18T20:11:54Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler · 4 De Enero 3449",
-  "ultima_vez": "2026-12-18T23:07:30Z"
+  "ultima_vez": "2026-12-18T23:40:16Z"
  },
  "MIGONE_mig4868": {
   "activo": false,
@@ -11920,18 +11920,18 @@
   "dormitorios": 2,
   "enriquecido": true,
   "id": "MIGONE_mig4999",
-  "lat": -31.650116,
+  "lat": -31.6456865,
   "link": "https://www.migoneinmobiliaria.com.ar/departamento-en-alquiler-en-centro-ficha-mig4999",
-  "lng": -60.711013,
+  "lng": -60.7187232,
   "moneda": "ARS",
   "portal": "Migone",
   "precio": "$ 600.000",
   "precio_num": 600000,
-  "precision": "barrio",
+  "precision": "exacta",
   "primera_vez": "2026-12-18T20:03:40Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler · Av. Freyre 2345",
-  "ultima_vez": "2026-12-18T23:07:33Z"
+  "ultima_vez": "2026-12-18T23:40:20Z"
  },
  "MIGONE_mig5002": {
   "activo": false,
@@ -11989,18 +11989,18 @@
   "dormitorios": 2,
   "enriquecido": true,
   "id": "MIGONE_mig5117",
-  "lat": -31.632228,
+  "lat": -31.6314472,
   "link": "https://www.migoneinmobiliaria.com.ar/departamento-en-alquiler-en-siete-jefes-ficha-mig5117",
-  "lng": -60.680835,
+  "lng": -60.68102440000001,
   "moneda": "ARS",
   "portal": "Migone",
   "precio": "$ 600.000",
   "precio_num": 600000,
-  "precision": "barrio",
+  "precision": "exacta",
   "primera_vez": "2026-12-18T20:11:55Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler · Pedro Zenteno 796",
-  "ultima_vez": "2026-12-18T23:07:43Z"
+  "ultima_vez": "2026-12-18T23:40:24Z"
  },
  "MIGONE_mig5119": {
   "activo": true,
@@ -12018,7 +12018,7 @@
   "primera_vez": "2026-12-18T20:11:55Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler · San Martin 1961",
-  "ultima_vez": "2026-12-18T23:07:47Z"
+  "ultima_vez": "2026-12-18T23:40:27Z"
  },
  "MIGONE_mig5132": {
   "activo": true,
@@ -12081,7 +12081,7 @@
   "primera_vez": "2026-12-18T20:11:54Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler · Juan De Garay 3347",
-  "ultima_vez": "2026-12-18T23:07:57Z"
+  "ultima_vez": "2026-12-18T23:40:31Z"
  },
  "MIGONE_mig5149": {
   "activo": true,
@@ -12120,7 +12120,7 @@
   "primera_vez": "2026-12-18T20:11:55Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler · Chacabuco 2091",
-  "ultima_vez": "2026-12-18T23:08:04Z"
+  "ultima_vez": "2026-12-18T23:40:34Z"
  },
  "MIGONE_mig5178": {
   "activo": true,
@@ -12130,18 +12130,18 @@
   "dormitorios": 3,
   "enriquecido": true,
   "id": "MIGONE_mig5178",
-  "lat": -31.642912,
+  "lat": -31.63742960111639,
   "link": "https://www.migoneinmobiliaria.com.ar/departamento-en-alquiler-en-roma-ficha-mig5178",
-  "lng": -60.725542,
+  "lng": -60.72405338287354,
   "moneda": "ARS",
   "portal": "Migone",
   "precio": "$ 400.000",
   "precio_num": 400000,
-  "precision": "barrio",
+  "precision": "exacta",
   "primera_vez": "2026-12-18T20:11:55Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler · Pasaje Alfonso 3041",
-  "ultima_vez": "2026-12-18T23:08:08Z"
+  "ultima_vez": "2026-12-18T23:40:37Z"
  },
  "MIGONE_mig5184": {
   "activo": true,
@@ -12162,7 +12162,7 @@
   "primera_vez": "2026-12-18T20:11:55Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler · Mendoza 2907",
-  "ultima_vez": "2026-12-18T23:08:11Z"
+  "ultima_vez": "2026-12-18T23:40:41Z"
  },
  "MIGONE_mig5232": {
   "activo": true,
@@ -12193,18 +12193,18 @@
   "dormitorios": 0,
   "enriquecido": true,
   "id": "MIGONE_mig5235",
-  "lat": -31.650116,
+  "lat": -31.6573127,
   "link": "https://www.migoneinmobiliaria.com.ar/departamento-en-alquiler-en-sur-ficha-mig5235",
-  "lng": -60.711013,
+  "lng": -60.7069341,
   "moneda": "ARS",
   "portal": "Migone",
   "precio": "$ 400.000",
   "precio_num": 400000,
-  "precision": "barrio",
+  "precision": "exacta",
   "primera_vez": "2026-12-18T20:11:55Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler · Gral Lopez 2394",
-  "ultima_vez": "2026-12-18T23:08:18Z"
+  "ultima_vez": "2026-12-18T23:40:46Z"
  },
  "MIGONE_mig5247": {
   "activo": true,
@@ -12243,7 +12243,7 @@
   "primera_vez": "2026-12-18T20:11:55Z",
   "tipo": "casa",
   "titulo": "Casa en alquiler · Santa Rosa 3622",
-  "ultima_vez": "2026-12-18T23:08:24Z"
+  "ultima_vez": "2026-12-18T23:40:49Z"
  },
  "MIGONE_mig5261": {
   "activo": true,
@@ -12295,18 +12295,18 @@
   "dormitorios": 0,
   "enriquecido": true,
   "id": "MIGONE_mig5265",
-  "lat": -31.650116,
+  "lat": -31.6471837,
   "link": "https://www.migoneinmobiliaria.com.ar/departamento-en-alquiler-en-centro-ficha-mig5265",
-  "lng": -60.711013,
+  "lng": -60.71216579999999,
   "moneda": "ARS",
   "portal": "Migone",
   "precio": "$ 380.000",
   "precio_num": 380000,
-  "precision": "barrio",
+  "precision": "exacta",
   "primera_vez": "2026-12-18T20:11:55Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler · 4 De Enero 2357",
-  "ultima_vez": "2026-12-18T23:08:35Z"
+  "ultima_vez": "2026-12-18T23:40:53Z"
  },
  "MIGONE_mig5266": {
   "activo": true,
@@ -12316,18 +12316,18 @@
   "dormitorios": 1,
   "enriquecido": true,
   "id": "MIGONE_mig5266",
-  "lat": -31.650116,
+  "lat": -31.6106578,
   "link": "https://www.migoneinmobiliaria.com.ar/departamento-en-alquiler-en-centro-ficha-mig5266",
-  "lng": -60.711013,
+  "lng": -60.697294,
   "moneda": "ARS",
   "portal": "Migone",
   "precio": "$ 600.000",
   "precio_num": 600000,
-  "precision": "barrio",
+  "precision": "exacta",
   "primera_vez": "2026-12-18T20:11:55Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler · Rivadavia 2671",
-  "ultima_vez": "2026-12-18T23:08:39Z"
+  "ultima_vez": "2026-12-18T23:40:56Z"
  },
  "MIGONE_mig5268": {
   "activo": true,
@@ -12345,7 +12345,7 @@
   "primera_vez": "2026-12-18T20:11:54Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler · Amenabar 3332",
-  "ultima_vez": "2026-12-18T23:08:42Z"
+  "ultima_vez": "2026-12-18T23:41:00Z"
  },
  "MIGONE_mig5271": {
   "activo": true,
@@ -12387,7 +12387,7 @@
   "primera_vez": "2026-12-18T20:11:54Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler · Eva Peron 2920",
-  "ultima_vez": "2026-12-18T23:08:50Z"
+  "ultima_vez": "2026-12-18T23:41:05Z"
  },
  "MIGONE_mig5275": {
   "activo": true,
@@ -12447,7 +12447,7 @@
   "primera_vez": "2026-12-18T20:11:55Z",
   "tipo": "casa",
   "titulo": "Casa en alquiler · Santa Rosa S/N",
-  "ultima_vez": "2026-12-18T23:09:02Z"
+  "ultima_vez": "2026-12-18T23:41:09Z"
  },
  "MIGONE_mig5289": {
   "activo": true,
@@ -12465,7 +12465,7 @@
   "primera_vez": "2026-12-18T20:11:55Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler · Cruz Roja 1556",
-  "ultima_vez": "2026-12-18T23:09:06Z"
+  "ultima_vez": "2026-12-18T23:41:12Z"
  },
  "MIGONE_mig5290": {
   "activo": true,
@@ -12504,7 +12504,7 @@
   "primera_vez": "2026-12-18T20:11:55Z",
   "tipo": "casa",
   "titulo": "Casa en alquiler · Saavedra 3012",
-  "ultima_vez": "2026-12-18T23:09:12Z"
+  "ultima_vez": "2026-12-18T23:41:16Z"
  },
  "MIGONE_mig5301": {
   "activo": true,
@@ -12535,18 +12535,18 @@
   "dormitorios": 2,
   "enriquecido": true,
   "id": "MIGONE_mig5304",
-  "lat": -31.650116,
+  "lat": -31.6541833,
   "link": "https://www.migoneinmobiliaria.com.ar/departamento-en-alquiler-en-centro-sur-ficha-mig5304",
-  "lng": -60.711013,
+  "lng": -60.7158599,
   "moneda": "ARS",
   "portal": "Migone",
   "precio": "$ 750.000",
   "precio_num": 750000,
-  "precision": "barrio",
+  "precision": "exacta",
   "primera_vez": "2026-12-18T20:11:55Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler · Urquiza 1757",
-  "ultima_vez": "2026-12-18T23:09:20Z"
+  "ultima_vez": "2026-12-18T23:41:21Z"
  },
  "MIGONE_mig5313": {
   "activo": true,
@@ -12567,7 +12567,7 @@
   "primera_vez": "2026-12-18T20:11:55Z",
   "tipo": "casa",
   "titulo": "Casa en alquiler · 25 De Mayo 3144",
-  "ultima_vez": "2026-12-18T23:09:23Z"
+  "ultima_vez": "2026-12-18T23:41:24Z"
  },
  "MIGONE_mig5317": {
   "activo": true,
@@ -12609,7 +12609,7 @@
   "primera_vez": "2026-12-18T20:11:55Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler · San Jeronimo 1963",
-  "ultima_vez": "2026-12-18T23:09:30Z"
+  "ultima_vez": "2026-12-18T23:41:28Z"
  },
  "MIGONE_mig5326": {
   "activo": true,
@@ -12630,7 +12630,7 @@
   "primera_vez": "2026-12-18T20:11:55Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler · Urquiza 2039",
-  "ultima_vez": "2026-12-18T23:09:34Z"
+  "ultima_vez": "2026-12-18T23:41:34Z"
  },
  "MIGONE_mig5331": {
   "activo": true,
@@ -12714,7 +12714,7 @@
   "primera_vez": "2026-12-18T20:11:54Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler · San Jeronimo 1771",
-  "ultima_vez": "2026-12-18T23:09:48Z"
+  "ultima_vez": "2026-12-18T23:41:38Z"
  },
  "MIGONE_mig5349": {
   "activo": true,
@@ -12732,7 +12732,7 @@
   "primera_vez": "2026-12-18T20:11:54Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler · Obispo Gelabert 2562",
-  "ultima_vez": "2026-12-18T23:09:52Z"
+  "ultima_vez": "2026-12-18T23:41:42Z"
  },
  "MIGONE_mig5352": {
   "activo": true,
@@ -12753,7 +12753,7 @@
   "primera_vez": "2026-12-18T20:11:54Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler · Saavedra 2233",
-  "ultima_vez": "2026-12-18T23:09:56Z"
+  "ultima_vez": "2026-12-18T23:41:46Z"
  },
  "MIGONE_mig5354": {
   "activo": true,
@@ -12763,18 +12763,18 @@
   "dormitorios": 2,
   "enriquecido": true,
   "id": "MIGONE_mig5354",
-  "lat": -31.632393,
+  "lat": -31.6299142,
   "link": "https://www.migoneinmobiliaria.com.ar/departamento-en-alquiler-en-mariano-comas-ficha-mig5354",
-  "lng": -60.709015,
+  "lng": -60.7067563,
   "moneda": "ARS",
   "portal": "Migone",
   "precio": "$ 750.000",
   "precio_num": 750000,
-  "precision": "barrio",
+  "precision": "exacta",
   "primera_vez": "2026-12-18T20:11:55Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler · Domingo Silva 2958",
-  "ultima_vez": "2026-12-18T23:09:59Z"
+  "ultima_vez": "2026-12-18T23:41:51Z"
  },
  "MIGONE_mig5357": {
   "activo": true,
@@ -12784,18 +12784,18 @@
   "dormitorios": 2,
   "enriquecido": true,
   "id": "MIGONE_mig5357",
-  "lat": -31.650116,
+  "lat": -31.653947,
   "link": "https://www.migoneinmobiliaria.com.ar/departamento-en-alquiler-en-centro-ficha-mig5357",
-  "lng": -60.711013,
+  "lng": -60.708684000000005,
   "moneda": "ARS",
   "portal": "Migone",
   "precio": "$ 800.000",
   "precio_num": 800000,
-  "precision": "barrio",
+  "precision": "exacta",
   "primera_vez": "2026-12-18T20:11:54Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler · San Martin 1878",
-  "ultima_vez": "2026-12-18T23:10:03Z"
+  "ultima_vez": "2026-12-18T23:41:55Z"
  },
  "MIGONE_mig5363": {
   "activo": true,
@@ -12826,18 +12826,18 @@
   "dormitorios": 3,
   "enriquecido": true,
   "id": "MIGONE_mig5364",
-  "lat": -31.650116,
+  "lat": -31.6396395,
   "link": "https://www.migoneinmobiliaria.com.ar/departamento-en-alquiler-en-centro-ficha-mig5364",
-  "lng": -60.711013,
+  "lng": -60.7071937,
   "moneda": "ARS",
   "portal": "Migone",
   "precio": "$ 1.100.000",
   "precio_num": 1100000,
-  "precision": "barrio",
+  "precision": "exacta",
   "primera_vez": "2026-12-18T20:11:54Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler · Suipacha 2631",
-  "ultima_vez": "2026-12-18T23:10:10Z"
+  "ultima_vez": "2026-12-18T23:41:59Z"
  },
  "MIGONE_mig5365": {
   "activo": true,
@@ -12855,7 +12855,7 @@
   "primera_vez": "2026-12-18T20:11:55Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler · Juan Diaz De Solis 3020",
-  "ultima_vez": "2026-12-18T23:10:14Z"
+  "ultima_vez": "2026-12-18T23:42:02Z"
  },
  "MIGONE_mig5366": {
   "activo": true,
@@ -12873,7 +12873,7 @@
   "primera_vez": "2026-12-18T20:11:54Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler · Francia 2215/17",
-  "ultima_vez": "2026-12-18T23:10:17Z"
+  "ultima_vez": "2026-12-18T23:42:06Z"
  },
  "MIGONE_mig5373": {
   "activo": true,
@@ -12883,18 +12883,18 @@
   "dormitorios": 1,
   "enriquecido": true,
   "id": "MIGONE_mig5373",
-  "lat": -31.632813,
+  "lat": -31.6262788,
   "link": "https://www.migoneinmobiliaria.com.ar/departamento-en-alquiler-en-mariano-comas-ficha-mig5373",
-  "lng": -60.691575,
+  "lng": -60.69798420000001,
   "moneda": "ARS",
   "portal": "Migone",
   "precio": "$ 580.000",
   "precio_num": 580000,
-  "precision": "barrio",
+  "precision": "exacta",
   "primera_vez": "2026-12-18T20:11:55Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler · Pedro Diaz Colodrero 2404",
-  "ultima_vez": "2026-12-18T23:10:20Z"
+  "ultima_vez": "2026-12-18T23:42:10Z"
  },
  "MIGONE_mig5374": {
   "activo": true,
@@ -12904,18 +12904,18 @@
   "dormitorios": 2,
   "enriquecido": true,
   "id": "MIGONE_mig5374",
-  "lat": -31.632393,
+  "lat": -31.6311089,
   "link": "https://www.migoneinmobiliaria.com.ar/casa-en-alquiler-en-mariano-comas-ficha-mig5374",
-  "lng": -60.709015,
+  "lng": -60.70628619999999,
   "moneda": "ARS",
   "portal": "Migone",
   "precio": "$ 900.000",
   "precio_num": 900000,
-  "precision": "barrio",
+  "precision": "exacta",
   "primera_vez": "2026-12-18T20:11:55Z",
   "tipo": "casa",
   "titulo": "Casa en alquiler · Pje. Irala 2921",
-  "ultima_vez": "2026-12-18T23:10:24Z"
+  "ultima_vez": "2026-12-18T23:42:15Z"
  },
  "MIGONE_mig5375": {
   "activo": true,
@@ -12925,18 +12925,18 @@
   "dormitorios": 3,
   "enriquecido": true,
   "id": "MIGONE_mig5375",
-  "lat": -31.650116,
+  "lat": -31.6525282,
   "link": "https://www.migoneinmobiliaria.com.ar/casa-en-alquiler-ficha-mig5375",
-  "lng": -60.711013,
+  "lng": -60.71491169999999,
   "moneda": "ARS",
   "portal": "Migone",
   "precio": "$ 1.480.000",
   "precio_num": 1480000,
-  "precision": "barrio",
+  "precision": "exacta",
   "primera_vez": "2026-12-18T20:11:55Z",
   "tipo": "casa",
   "titulo": "Casa en alquiler · Corrientes 3090",
-  "ultima_vez": "2026-12-18T23:10:27Z"
+  "ultima_vez": "2026-12-18T23:42:20Z"
  },
  "MIGONE_mig5376": {
   "activo": true,
@@ -13041,7 +13041,7 @@
   "primera_vez": "2026-12-18T20:11:54Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler · 9 De Julio 1637",
-  "ultima_vez": "2026-12-18T23:10:47Z"
+  "ultima_vez": "2026-12-18T23:42:25Z"
  },
  "MIGONE_mig5395": {
   "activo": true,
@@ -13062,7 +13062,7 @@
   "primera_vez": "2026-12-18T20:11:55Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler · Juan De Garay 3077",
-  "ultima_vez": "2026-12-18T23:10:51Z"
+  "ultima_vez": "2026-12-18T23:42:28Z"
  },
  "MIGONE_mig5402": {
   "activo": true,
@@ -13125,7 +13125,7 @@
   "primera_vez": "2026-12-18T20:11:55Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler · Belgrano 3295",
-  "ultima_vez": "2026-12-18T23:11:00Z"
+  "ultima_vez": "2026-12-18T23:42:32Z"
  },
  "MIGONE_mig5410": {
   "activo": true,
@@ -13135,18 +13135,18 @@
   "dormitorios": 1,
   "enriquecido": true,
   "id": "MIGONE_mig5410",
-  "lat": -31.650116,
+  "lat": -31.6496672,
   "link": "https://www.migoneinmobiliaria.com.ar/departamento-en-alquiler-en-centro-ficha-mig5410",
-  "lng": -60.711013,
+  "lng": -60.7114547,
   "moneda": "ARS",
   "portal": "Migone",
   "precio": "$ 800.000",
   "precio_num": 800000,
-  "precision": "barrio",
+  "precision": "exacta",
   "primera_vez": "2026-12-18T20:11:54Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler · 1 De Mayo 2182",
-  "ultima_vez": "2026-12-18T23:11:04Z"
+  "ultima_vez": "2026-12-18T23:42:36Z"
  },
  "MIGONE_mig5411": {
   "activo": true,
@@ -13261,18 +13261,18 @@
   "dormitorios": 1,
   "enriquecido": true,
   "id": "MIGONE_mig5421",
-  "lat": -31.641786,
+  "lat": -31.6414794,
   "link": "https://www.migoneinmobiliaria.com.ar/departamento-en-alquiler-en-candioti-sur-ficha-mig5421",
-  "lng": -60.693849,
+  "lng": -60.69547090000003,
   "moneda": "ARS",
   "portal": "Migone",
   "precio": "$ 620.000",
   "precio_num": 620000,
-  "precision": "barrio",
+  "precision": "exacta",
   "primera_vez": "2026-12-18T20:11:55Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler · Necochea 3072",
-  "ultima_vez": "2026-12-18T23:11:25Z"
+  "ultima_vez": "2026-12-18T23:42:39Z"
  },
  "MIGONE_mig5426": {
   "activo": true,
@@ -13374,7 +13374,7 @@
   "primera_vez": "2026-12-18T20:11:54Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler · Rivadavia 2447",
-  "ultima_vez": "2026-12-18T23:11:43Z"
+  "ultima_vez": "2026-12-18T23:42:42Z"
  },
  "MIGONE_mig5437": {
   "activo": true,
@@ -13426,18 +13426,18 @@
   "dormitorios": 3,
   "enriquecido": true,
   "id": "MIGONE_mig5439",
-  "lat": -31.650116,
+  "lat": -31.6463705,
   "link": "https://www.migoneinmobiliaria.com.ar/departamento-en-alquiler-en-centro-ficha-mig5439",
-  "lng": -60.711013,
+  "lng": -60.708575800000006,
   "moneda": "ARS",
   "portal": "Migone",
   "precio": "$ 950.000",
   "precio_num": 950000,
-  "precision": "barrio",
+  "precision": "exacta",
   "primera_vez": "2026-12-18T20:11:54Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler · Tucuman 2759",
-  "ultima_vez": "2026-12-18T23:11:53Z"
+  "ultima_vez": "2026-12-18T23:42:46Z"
  },
  "MIGONE_mig5440": {
   "activo": true,
@@ -13447,18 +13447,18 @@
   "dormitorios": 1,
   "enriquecido": true,
   "id": "MIGONE_mig5440",
-  "lat": -31.642912,
+  "lat": -31.6461347,
   "link": "https://www.migoneinmobiliaria.com.ar/departamento-en-alquiler-en-roma-ficha-mig5440",
-  "lng": -60.725542,
+  "lng": -60.72006550000003,
   "moneda": "ARS",
   "portal": "Migone",
   "precio": "$ 500.000",
   "precio_num": 500000,
-  "precision": "barrio",
+  "precision": "exacta",
   "primera_vez": "2026-12-18T20:11:55Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler · Dr Zavalla 2290",
-  "ultima_vez": "2026-12-18T23:11:57Z"
+  "ultima_vez": "2026-12-18T23:42:51Z"
  },
  "MIGONE_mig5443": {
   "activo": true,
@@ -13489,18 +13489,18 @@
   "dormitorios": 1,
   "enriquecido": true,
   "id": "MIGONE_mig5447",
-  "lat": -31.642912,
+  "lat": -31.6461347,
   "link": "https://www.migoneinmobiliaria.com.ar/departamento-en-alquiler-en-roma-ficha-mig5447",
-  "lng": -60.725542,
+  "lng": -60.72006550000003,
   "moneda": "ARS",
   "portal": "Migone",
   "precio": "$ 500.000",
   "precio_num": 500000,
-  "precision": "barrio",
+  "precision": "exacta",
   "primera_vez": "2026-12-18T20:11:55Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler · Dr Zavalla 2290",
-  "ultima_vez": "2026-12-18T23:12:03Z"
+  "ultima_vez": "2026-12-18T23:42:55Z"
  },
  "MIGONE_mig5450": {
   "activo": true,
@@ -13521,7 +13521,7 @@
   "primera_vez": "2026-12-18T20:11:54Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler · Juan De Garay 3347",
-  "ultima_vez": "2026-12-18T23:12:06Z"
+  "ultima_vez": "2026-12-18T23:42:59Z"
  },
  "MIGONE_mig5455": {
   "activo": true,
@@ -13563,7 +13563,7 @@
   "primera_vez": "2026-12-18T20:11:54Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler · Francia 2560",
-  "ultima_vez": "2026-12-18T23:12:14Z"
+  "ultima_vez": "2026-12-18T23:43:04Z"
  },
  "MIGONE_mig5457": {
   "activo": true,
@@ -13573,18 +13573,18 @@
   "dormitorios": 1,
   "enriquecido": true,
   "id": "MIGONE_mig5457",
-  "lat": -31.650116,
+  "lat": -31.6431636,
   "link": "https://www.migoneinmobiliaria.com.ar/departamento-en-alquiler-en-centro-ficha-mig5457",
-  "lng": -60.711013,
+  "lng": -60.706339000000014,
   "moneda": "ARS",
   "portal": "Migone",
   "precio": "$ 800.000",
   "precio_num": 800000,
-  "precision": "barrio",
+  "precision": "exacta",
   "primera_vez": "2026-12-18T20:11:54Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler · Irigoyen Freyre 2654",
-  "ultima_vez": "2026-12-18T23:12:17Z"
+  "ultima_vez": "2026-12-18T23:43:08Z"
  },
  "MIGONE_mig5460": {
   "activo": true,
@@ -13657,18 +13657,18 @@
   "dormitorios": 2,
   "enriquecido": true,
   "id": "MIGONE_mig5466",
-  "lat": -31.650116,
+  "lat": -31.652713,
   "link": "https://www.migoneinmobiliaria.com.ar/departamento-en-alquiler-en-centro-ficha-mig5466",
-  "lng": -60.711013,
+  "lng": -60.70990740000002,
   "moneda": "ARS",
   "portal": "Migone",
   "precio": "$ 750.000",
   "precio_num": 750000,
-  "precision": "barrio",
+  "precision": "exacta",
   "primera_vez": "2026-12-18T20:11:54Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler · San Jeronimo 1963",
-  "ultima_vez": "2026-12-18T23:12:31Z"
+  "ultima_vez": "2026-12-18T23:43:12Z"
  },
  "MIGONE_mig5471": {
   "activo": true,
@@ -13678,18 +13678,18 @@
   "dormitorios": 1,
   "enriquecido": true,
   "id": "MIGONE_mig5471",
-  "lat": -31.632813,
+  "lat": -31.632429,
   "link": "https://www.migoneinmobiliaria.com.ar/departamento-en-alquiler-en-candioti-norte-ficha-mig5471",
-  "lng": -60.691575,
+  "lng": -60.69915430000003,
   "moneda": "ARS",
   "portal": "Migone",
   "precio": "$ 470.000",
   "precio_num": 470000,
-  "precision": "barrio",
+  "precision": "exacta",
   "primera_vez": "2026-12-18T22:02:27Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler · Luciano Molinas 2334",
-  "ultima_vez": "2026-12-18T23:12:34Z"
+  "ultima_vez": "2026-12-18T23:43:16Z"
  },
  "MIGONE_mig5472": {
   "activo": true,

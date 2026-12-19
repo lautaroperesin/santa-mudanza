@@ -1,5 +1,6 @@
 """Utilidades compartidas por los scrapers de plataformas."""
 import re
+import time
 
 import requests
 
@@ -13,9 +14,34 @@ _COORDS = re.compile(r'(-31\.\d{3,})["\'\s,;:\]\)a-zA-Z_=]{1,40}?(-60\.\d{3,})')
 _PRECIO = re.compile(r'(U\$S|USD|US\$|\$)\s*([\d.]{3,})')
 
 
+# (conexión, lectura): un servidor que no acepta la conexión no debe colgar 20 s por intento
+TIMEOUT = (8, 25)
+REINTENTOS = 2
+REINTENTAR_STATUS = {429, 502, 503, 504}
+
+
+def pedir(metodo, url, **kwargs):
+    """requests.request con reintentos ante límites de pedidos (429), caídas momentáneas (5xx)
+    y conexiones que no responden. Respeta Retry-After (hasta 20 s)."""
+    kwargs.setdefault('timeout', TIMEOUT)
+    kwargs.setdefault('headers', HEADERS)
+    for intento in range(REINTENTOS + 1):
+        try:
+            r = requests.request(metodo, url, **kwargs)
+        except (requests.ConnectionError, requests.Timeout):
+            if intento == REINTENTOS:
+                raise
+            time.sleep(3 * 2 ** intento)
+            continue
+        if r.status_code not in REINTENTAR_STATUS or intento == REINTENTOS:
+            return r
+        espera = r.headers.get('Retry-After', '')
+        time.sleep(min(int(espera), 20) if espera.isdigit() else 3 * 2 ** intento)
+    return r
+
+
 def get(url, **kwargs):
-    kwargs.setdefault('timeout', 20)
-    return requests.get(url, headers=HEADERS, **kwargs)
+    return pedir('GET', url, **kwargs)
 
 
 def coordenadas_en_html(texto: str):
@@ -78,8 +104,7 @@ def recorrer_paginas(portal, peticion, parsear, tipos=(None,), max_paginas=15):
                 break
             metodo, url, data = pet
             try:
-                r = requests.request(metodo, url, data=data, headers=HEADERS, timeout=20) if metodo == 'POST' \
-                    else get(url)
+                r = pedir(metodo, url, data=data) if metodo == 'POST' else get(url)
             except requests.RequestException as e:
                 print(f"Error scrapeando {portal}: {e}")
                 break

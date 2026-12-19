@@ -17,6 +17,7 @@ python -m herramientas.diagnostico remax tokko    # solo algunos (por nombre/pre
 python -m herramientas.diagnostico --grabar       # regenera tests/fixtures/ (primeras 5 respuestas + 1 ficha por portal)
 python main.py --inicial --sin-telegram           # corrida completa sin notificar
 python main.py --solo benuzzi guastavino --sin-telegram  # solo algunos scrapers (no olvida a los demás en salud)
+python -m herramientas.corrida_local              # portales que bloquean a GitHub, desde esta PC: publica data/externos/ y pushea
 python -m http.server -d docs                     # ver el mapa en http://localhost:8000
 python -m herramientas.generar_barrios            # regenera data/barrios.json desde OpenStreetMap (a mano, rara vez)
 python -m herramientas.generar_imagenes           # regenera web/public/og.png e íconos (requiere pillow)
@@ -49,6 +50,8 @@ Agrupados por plataforma en `src/plataformas/` (una clase configurable por plata
 El resto son scrapers propios en `src/scrapers/`, casi todos sobre `recorrer_paginas`.
 
 **Los prefijos de ID (`ARGENPROP_`, `CHRISTEN_`, `SFPROP_`...) no se cambian**: la base histórica depende de ellos y un cambio re-notifica todo el catálogo. `BaseScraper.nombre` es el prefijo y sirve de clave en salud, diagnóstico y fixtures.
+
+**IPs de GitHub Actions**: algunos sitios bloquean los rangos de Azure (cada corrida cae en otra IP, así que unos fallan de forma intermitente y otros siempre). Las peticiones pasan por `comun.pedir` (reintentos ante 429/5xx/timeouts). Los que fallan siempre (`config.PORTALES_LOCALES`: Benuzzi y Guastavino con 429, la plataforma listing con timeouts) se corren desde una PC en Argentina con `herramientas/corrida_local.py` (Programador de tareas de Windows, tarea "Santa Mudanza - corrida local"), que solo escribe `data/externos/<NOMBRE>.json`; si en CI el portal devuelve 0, `main.py:avisos_externos` usa esos avisos mientras tengan menos de `HORAS_AVISOS_EXTERNOS`.
 
 Conocido (dic. 2026): Lenarduzzi está detrás de Cloudflare y le responde 520 a clientes que no son navegadores (no se intenta evadirlo); Remax devuelve 202/403 fuera de GitHub Actions; Argenprop bloquea las fichas (solo se usa el listado); Migone carga la ficha por JS desde `xintelapi.com.ar` y el scraper consulta esa API con la clave pública que trae la página. Menzella y Pino Maglione se dieron de baja (sitios caídos).
 

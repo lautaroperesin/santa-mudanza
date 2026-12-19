@@ -87,13 +87,28 @@ class _Copia(io.TextIOBase):
         return ' | '.join(dict.fromkeys(self.lineas))[:500] or None
 
 
+def avisos_externos(nombre, carpeta='data/externos', ahora=None):
+    """Avisos que publicó la corrida local (herramientas/corrida_local.py) para un portal que
+    bloquea a GitHub Actions; None si no hay o son más viejos que config.HORAS_AVISOS_EXTERNOS."""
+    try:
+        with open(os.path.join(carpeta, f'{nombre}.json'), encoding='utf-8') as f:
+            datos = json.load(f)
+        generado = datetime.fromisoformat(datos['generado'])
+    except (IOError, ValueError, KeyError):
+        return None
+    horas = ((ahora or datetime.now(timezone.utc)) - generado).total_seconds() / 3600
+    if horas > config.HORAS_AVISOS_EXTERNOS or not datos.get('avisos'):
+        return None
+    return datos['avisos'], horas
+
+
 def enriquecer(scraper, props, gestor, presupuesto):
     """Visita la ficha de los avisos que todavía no la tienen, hasta agotar el presupuesto."""
     if type(scraper).enriquecer is BaseScraper.enriquecer:
         return [dict(p, enriquecido=True) for p in props]  # este portal no tiene nada que completar
     salida = []
     for p in props:
-        if presupuesto[0] > 0 and gestor.necesita_ficha(p['id']):
+        if not p.get('enriquecido') and presupuesto[0] > 0 and gestor.necesita_ficha(p['id']):
             presupuesto[0] -= 1
             try:
                 p = dict(scraper.enriquecer(dict(p)), enriquecido=True)
@@ -195,9 +210,14 @@ def main():
             except Exception as e:  # los scrapers capturan sus errores, pero por las dudas
                 print(f"Error inesperado en {scraper.nombre}: {type(e).__name__}: {e}")
                 props = []
+        error = salida.errores() or (None if props else http.resumen())
+        externos = None if props else avisos_externos(scraper.nombre)
+        if externos:  # el portal bloquea a GitHub: se usan los avisos de la corrida local
+            props, horas = externos
+            error = f"Sin respuesta desde GitHub; avisos de la corrida local de hace {horas:.0f} h ({error})"
+            print(f"{scraper.nombre}: {len(props)} avisos de la corrida local (hace {horas:.0f} h)")
         props = enriquecer(scraper, props, gestor, presupuesto_fichas)
-        salud.registrar(scraper.nombre, props[0]['portal'] if props else scraper.nombre, props,
-                        error=salida.errores() or (None if props else http.resumen()))
+        salud.registrar(scraper.nombre, props[0]['portal'] if props else scraper.nombre, props, error=error)
         ids_por_scraper[scraper.nombre] = {p['id'] for p in props}
         for p in props:
             if gestor.es_nuevo(p['id']):

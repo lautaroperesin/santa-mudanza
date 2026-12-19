@@ -1,0 +1,19 @@
+{
+ "generado": "2026-12-19T04:09:33+00:00",
+ "avisos": [
+  {
+   "id": "WEIDMANN_156341",
+   "titulo": "Departamento 1 dormitorio con cochera en alquiler, sobre Bv. Pellegrini, Santa Fe",
+   "precio": "$ 850.000",
+   "descripcion": "Departamento 1 dormitorio con cochera en alquiler, sobre Bv. Pellegrini",
+   "direccion": "Departamento 1 dormitorio con cochera en alquiler, sobre Bv. Pellegrini",
+   "tipo": "departamento",
+   "dormitorios": 1,
+   "link": "https://inmobiliariaweidmann.com.ar/ad/departamento-1-dormitorio-con-cochera-en-alquiler-sobre-bv-pellegrini-santa-fe",
+   "portal": "Weidmann Inmobiliaria",
+   "lat": -31.6347658,
+   "lng": -60.7082173,
+   "enriquecido": true
+  }
+ ]
+}

@@ -6,9 +6,8 @@ precio, coordenadas), mucho más estables que los selectores CSS del listado.
 import html
 import re
 
-import requests
-
 from src.normalizador import precio_numerico
+from src.plataformas.comun import get
 from src.scrapers.base_scraper import BaseScraper
 
 HEADERS = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
@@ -75,8 +74,7 @@ class WordPressApiScraper(BaseScraper):
         self.max_paginas, self.ruta = max_paginas, ruta
 
     def _get(self, ruta, **params):
-        return requests.get(f"{self.url_base}/wp-json/wp/v2/{ruta}", params=params,
-                            headers=HEADERS, timeout=20)
+        return get(f"{self.url_base}/wp-json/wp/v2/{ruta}", params=params, headers=HEADERS)
 
     def _terminos(self, taxonomia):
         r = self._get(taxonomia, per_page=100)

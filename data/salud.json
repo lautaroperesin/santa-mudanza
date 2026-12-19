@@ -41,20 +41,6 @@
   "ultima_corrida": "2026-12-19T14:07:30Z",
   "ultimo_ok": "2026-12-19T01:00:53Z"
  },
- "BENUZZI": {
-  "avisos": 0,
-  "ceros_seguidos": 1,
-  "cobertura": {
-   "dormitorios": 0.91,
-   "lat": 1.0,
-   "precio_num": 0.83,
-   "tipo": 1.0
-  },
-  "error": "Error scrapeando Benuzzi: 429 Client Error: Too Many Requests for url: https://benuzzi.com/wp-json/wp/v2/ciudades-propiedad?per_page=100",
-  "portal": "Benuzzi",
-  "ultima_corrida": "2026-12-19T14:03:55Z",
-  "ultimo_ok": "2026-12-19T13:51:22Z"
- },
  "BOTTAI": {
   "avisos": 68,
   "ceros_seguidos": 0,
@@ -124,20 +110,6 @@
   "portal": "Esquivel Inmobiliaria",
   "ultima_corrida": "2026-12-19T14:07:32Z",
   "ultimo_ok": "2026-12-19T14:07:32Z"
- },
- "GUASTAVINO": {
-  "avisos": 0,
-  "ceros_seguidos": 1,
-  "cobertura": {
-   "dormitorios": 0.98,
-   "lat": 0.94,
-   "precio_num": 1.0,
-   "tipo": 1.0
-  },
-  "error": "Error scrapeando Guastavino: 429 Client Error: Too Many Requests for url: https://guastavinoeimbert.com.ar/wp-json/wp/v2/ciudades-propiedad?per_page=100",
-  "portal": "Guastavino",
-  "ultima_corrida": "2026-12-19T14:06:30Z",
-  "ultimo_ok": "2026-12-19T13:52:06Z"
  },
  "LENARDUZZI": {
   "avisos": 0,

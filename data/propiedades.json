@@ -5386,7 +5386,7 @@
   "ultima_vez": "2026-12-18T20:03:40Z"
  },
  "BENUZZI_1102": {
-  "activo": true,
+  "activo": false,
   "barrio": "Candioti Sud",
   "descripcion": "Av. Gral. López 3046, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "Av. Gral. López 3046, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -5407,7 +5407,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_1230": {
-  "activo": true,
+  "activo": false,
   "barrio": "Candioti Sud",
   "descripcion": "E. Gral, Av. Gral. López 2546, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "E. Gral, Av. Gral. López 2546, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -5428,7 +5428,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_1534": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "2515, San Martín, Ex-Plaza España, Santa Fe, Santa Fe Capital, Departamento La Capital, Santa Fe, S3000, Argentina",
   "direccion": "2515, San Martín, Ex-Plaza España, Santa Fe, Santa Fe Capital, Departamento La Capital, Santa Fe, S3000, Argentina",
@@ -5449,7 +5449,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_1710": {
-  "activo": true,
+  "activo": false,
   "barrio": "Candioti Sud",
   "descripcion": "Blvd. Gálvez 2045, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "Blvd. Gálvez 2045, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -5469,7 +5469,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_1729": {
-  "activo": true,
+  "activo": false,
   "barrio": "Mariano Comas",
   "descripcion": "San Martín 3518, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "San Martín 3518, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -5496,7 +5496,7 @@
   "ultima_vez": "2026-12-18T20:03:40Z"
  },
  "BENUZZI_6218": {
-  "activo": true,
+  "activo": false,
   "barrio": "Fomento 9 de Julio",
   "descripcion": "San Jerónimo 4347, S3002 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "San Jerónimo 4347, S3002 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -5529,7 +5529,7 @@
   "ultima_vez": "2026-12-18T20:03:40Z"
  },
  "BENUZZI_6308": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "Monseñor Zazpe 3268, S3000 CXS, Santa Fe, Argentina",
   "direccion": "Monseñor Zazpe 3268, S3000 CXS, Santa Fe, Argentina",
@@ -5550,7 +5550,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_6386": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "9 de Julio 2136, S3000FMU S3000FMU, Santa Fe, Argentina",
   "direccion": "9 de Julio 2136, S3000FMU S3000FMU, Santa Fe, Argentina",
@@ -5571,7 +5571,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_6496": {
-  "activo": true,
+  "activo": false,
   "barrio": "Villa Setúbal",
   "descripcion": "Pje. Iriarte 721, S3004 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "Pje. Iriarte 721, S3004 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -5592,7 +5592,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_6514": {
-  "activo": true,
+  "activo": false,
   "barrio": "Mariano Comas",
   "descripcion": "Bv. Pellegrini 2974, S3002 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "Bv. Pellegrini 2974, S3002 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -5619,7 +5619,7 @@
   "ultima_vez": "2026-12-18T20:03:40Z"
  },
  "BENUZZI_6580": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "Rivadavia 3377, S3000FWO Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "Rivadavia 3377, S3000FWO Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -5640,7 +5640,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_6812": {
-  "activo": true,
+  "activo": false,
   "barrio": "Mariano Comas",
   "descripcion": "Domingo Silva 2725, S3002 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "Domingo Silva 2725, S3002 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -5667,7 +5667,7 @@
   "ultima_vez": "2026-12-18T20:03:40Z"
  },
  "BENUZZI_6852": {
-  "activo": true,
+  "activo": false,
   "barrio": "Mariano Comas",
   "descripcion": "Urquiza 3424, S3000FGC Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "Urquiza 3424, S3000FGC Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -5706,7 +5706,7 @@
   "ultima_vez": "2026-12-18T20:03:40Z"
  },
  "BENUZZI_7037": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "9 de Julio 2032, S3000 FMS, Santa Fe, Argentina",
   "direccion": "9 de Julio 2032, S3000 FMS, Santa Fe, Argentina",
@@ -5727,7 +5727,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_7121": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "Suipacha 3185, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "Suipacha 3185, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -5748,7 +5748,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_7206": {
-  "activo": true,
+  "activo": false,
   "barrio": "Candioti Sud",
   "descripcion": "Blvd. Gálvez 1362, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "Blvd. Gálvez 1362, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -5769,7 +5769,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_7213": {
-  "activo": true,
+  "activo": false,
   "barrio": "Candioti Sud",
   "descripcion": "Blvd. Gálvez 1362, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "Blvd. Gálvez 1362, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -5790,7 +5790,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_7358": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "Tucumán 3148, S3000CAS Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "Tucumán 3148, S3000CAS Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -5811,7 +5811,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_7482": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "San Jerónimo 1776, S3000FPM Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "San Jerónimo 1776, S3000FPM Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -5832,7 +5832,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_7495": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "San Jerónimo 1776, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "San Jerónimo 1776, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -5853,7 +5853,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_7516": {
-  "activo": true,
+  "activo": false,
   "barrio": "Ex-Plaza España",
   "descripcion": "San Luis 3448, Santa Fe",
   "direccion": "San Luis 3448, Santa Fe",
@@ -5874,7 +5874,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_7532": {
-  "activo": true,
+  "activo": false,
   "barrio": "Fomento 9 de Julio",
   "descripcion": "Av. Aristóbulo del Valle 5185, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "Av. Aristóbulo del Valle 5185, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -5895,7 +5895,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_7594": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "Corrientes 3537, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "Corrientes 3537, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -5915,7 +5915,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_7633": {
-  "activo": true,
+  "activo": false,
   "barrio": "Candioti Sud",
   "descripcion": "Blvd. Gálvez 1852, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "Blvd. Gálvez 1852, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -5936,7 +5936,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_7668": {
-  "activo": true,
+  "activo": false,
   "barrio": "Alberdi",
   "descripcion": "Av. Gral. Paz 6021, S3004 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "Av. Gral. Paz 6021, S3004 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -5956,7 +5956,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_7674": {
-  "activo": true,
+  "activo": false,
   "barrio": "Ex-Plaza España",
   "descripcion": "4 de Enero 3212, S3000FIU Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "4 de Enero 3212, S3000FIU Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -5977,7 +5977,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_7724": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "C. 1º de Enero 65, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "C. 1º de Enero 65, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -5998,7 +5998,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_7745": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "Monseñor Zazpe 2870, S3000CXK Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "Monseñor Zazpe 2870, S3000CXK Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -6019,7 +6019,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_7791": {
-  "activo": true,
+  "activo": false,
   "barrio": "Candioti Sud",
   "descripcion": "Balcarce 1164, S3000AIE Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "Balcarce 1164, S3000AIE Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -6040,7 +6040,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_7801": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "Monseñor Zazpe 3207, S3000 CXT, Santa Fe, Argentina",
   "direccion": "Monseñor Zazpe 3207, S3000 CXT, Santa Fe, Argentina",
@@ -6061,7 +6061,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_7836": {
-  "activo": true,
+  "activo": false,
   "barrio": "Guadalupe Oeste",
   "descripcion": "Regimiento 12 de Infantería 270, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "Regimiento 12 de Infantería 270, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -6081,7 +6081,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_7851": {
-  "activo": true,
+  "activo": false,
   "barrio": "Candioti Sud",
   "descripcion": "25 de Mayo 1641, S3000FTC Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "25 de Mayo 1641, S3000FTC Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -6102,7 +6102,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_7945": {
-  "activo": true,
+  "activo": false,
   "barrio": "Candioti Sud",
   "descripcion": "Güemes 3148, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "Güemes 3148, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -6123,7 +6123,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_7951": {
-  "activo": true,
+  "activo": false,
   "barrio": "Guadalupe Noreste",
   "descripcion": "Regimiento 12 de Infantería 270, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "Regimiento 12 de Infantería 270, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -6144,7 +6144,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_7960": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "Salvador Caputto 3185, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "Salvador Caputto 3185, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -6165,7 +6165,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_7985": {
-  "activo": true,
+  "activo": false,
   "barrio": "Candioti Sud",
   "descripcion": "Sara Pinasco de Julierac 1720, S3000, Santa Fe, Argentina",
   "direccion": "Sara Pinasco de Julierac 1720, S3000, Santa Fe, Argentina",
@@ -6186,7 +6186,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_8016": {
-  "activo": true,
+  "activo": false,
   "barrio": "Ex-Plaza España",
   "descripcion": "Bv. Pellegrini 2430, S3000ADA Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "Bv. Pellegrini 2430, S3000ADA Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -6207,7 +6207,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_8040": {
-  "activo": true,
+  "activo": false,
   "barrio": "Mariano Comas",
   "descripcion": "Saavedra 3395, S3000EYX Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "Saavedra 3395, S3000EYX Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -6228,7 +6228,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_8091": {
-  "activo": true,
+  "activo": false,
   "barrio": "Fomento 9 de Julio",
   "descripcion": "Pje. Venialbo 4032, S3002 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "Pje. Venialbo 4032, S3002 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -6249,7 +6249,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_8095": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "25 de Mayo 2820, S3000 FUA, Santa Fe, Argentina",
   "direccion": "25 de Mayo 2820, S3000 FUA, Santa Fe, Argentina",
@@ -6270,7 +6270,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_8108": {
-  "activo": true,
+  "activo": false,
   "barrio": "Unión y Trabajo",
   "descripcion": "Rivadavia 5950, S3004 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "Rivadavia 5950, S3004 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -6291,7 +6291,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_8145": {
-  "activo": true,
+  "activo": false,
   "barrio": "República del Oeste",
   "descripcion": "Catamarca 3175, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "Catamarca 3175, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -6312,7 +6312,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_8155": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "1º de Mayo 1943, S3000FJV Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "1º de Mayo 1943, S3000FJV Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -6339,7 +6339,7 @@
   "ultima_vez": "2026-12-18T20:03:40Z"
  },
  "BENUZZI_8233": {
-  "activo": true,
+  "activo": false,
   "barrio": "Candioti Sud",
   "descripcion": "Amarras center torre II, Sara Pinasco de Julierac 1760, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "Amarras center torre II, Sara Pinasco de Julierac 1760, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -6360,7 +6360,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_8258": {
-  "activo": true,
+  "activo": false,
   "barrio": "Candioti Sud",
   "descripcion": "Av. Leandro N. Alem 3239, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "Av. Leandro N. Alem 3239, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -6381,7 +6381,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_8281": {
-  "activo": true,
+  "activo": false,
   "barrio": "Mariano Comas",
   "descripcion": "Bv. Pellegrini 2735, S3000ADQ S3000ADD, Santa Fe, Argentina",
   "direccion": "Bv. Pellegrini 2735, S3000ADQ S3000ADD, Santa Fe, Argentina",
@@ -6402,7 +6402,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_8376": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "Hipólito Irigoyen 2916, S3000BLP Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "Hipólito Irigoyen 2916, S3000BLP Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -6423,7 +6423,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_8389": {
-  "activo": true,
+  "activo": false,
   "barrio": "Guadalupe Oeste",
   "descripcion": "Laprida 5059, S3002 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "Laprida 5059, S3002 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -6444,7 +6444,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_8399": {
-  "activo": true,
+  "activo": false,
   "barrio": "Candioti Sud",
   "descripcion": "1991, Ituzaingó, Candioti Sud, Santa Fe, Santa Fe Capital, Departamento La Capital, Santa Fe, S3000, Argentina",
   "direccion": "1991, Ituzaingó, Candioti Sud, Santa Fe, Santa Fe Capital, Departamento La Capital, Santa Fe, S3000, Argentina",
@@ -6471,7 +6471,7 @@
   "ultima_vez": "2026-12-18T20:03:40Z"
  },
  "BENUZZI_8409": {
-  "activo": true,
+  "activo": false,
   "barrio": "Candioti Sud",
   "descripcion": "Blvd. Gálvez 1456, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "Blvd. Gálvez 1456, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -6492,7 +6492,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_8469": {
-  "activo": true,
+  "activo": false,
   "barrio": "Ex-Plaza España",
   "descripcion": "Belgrano 3110, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "Belgrano 3110, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -6513,7 +6513,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_8479": {
-  "activo": true,
+  "activo": false,
   "barrio": "Candioti Sud",
   "descripcion": "Blvd. Gálvez 1713, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "Blvd. Gálvez 1713, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -6534,7 +6534,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_8505": {
-  "activo": true,
+  "activo": false,
   "barrio": "Mariano Comas",
   "descripcion": "Bv. Pellegrini 2735, S3000ADQ S3000ADD, Santa Fe, Argentina",
   "direccion": "Bv. Pellegrini 2735, S3000ADQ S3000ADD, Santa Fe, Argentina",
@@ -6555,7 +6555,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_8521": {
-  "activo": true,
+  "activo": false,
   "barrio": "Mariano Comas",
   "descripcion": "Bv. Pellegrini 3133, S3002 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "Bv. Pellegrini 3133, S3002 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -6588,7 +6588,7 @@
   "ultima_vez": "2026-12-18T20:03:40Z"
  },
  "BENUZZI_8615": {
-  "activo": true,
+  "activo": false,
   "barrio": "Ex-Plaza España",
   "descripcion": "Bv. Pellegrini 2404, S3000ADA Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "Bv. Pellegrini 2404, S3000ADA Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -6639,7 +6639,7 @@
   "ultima_vez": "2026-12-18T20:03:40Z"
  },
  "BENUZZI_8694": {
-  "activo": true,
+  "activo": false,
   "barrio": "Candioti Sud",
   "descripcion": "Sara Pinasco de Julierac 1773, S3000, Santa Fe, Argentina",
   "direccion": "Sara Pinasco de Julierac 1773, S3000, Santa Fe, Argentina",
@@ -6660,7 +6660,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_8716": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "Saavedra 2032, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "Saavedra 2032, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -6681,7 +6681,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_8717": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "Eva Perón 2643, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "Eva Perón 2643, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -6702,7 +6702,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_8718": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "1º de Mayo 2242, S3000FKA Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "1º de Mayo 2242, S3000FKA Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -6723,7 +6723,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_8719": {
-  "activo": true,
+  "activo": false,
   "barrio": "Candioti Sud",
   "descripcion": "C. 1º de Enero 2472, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "C. 1º de Enero 2472, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -6744,7 +6744,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_8724": {
-  "activo": true,
+  "activo": false,
   "barrio": "Candioti Sud",
   "descripcion": "Sara Pinasco de Julierac 1789, S3000, Santa Fe, Argentina",
   "direccion": "Sara Pinasco de Julierac 1789, S3000, Santa Fe, Argentina",
@@ -6765,7 +6765,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_8725": {
-  "activo": true,
+  "activo": false,
   "barrio": "Candioti Sud",
   "descripcion": "Sara Pinasco de Julierac 1789, S3000, Santa Fe, Argentina",
   "direccion": "Sara Pinasco de Julierac 1789, S3000, Santa Fe, Argentina",
@@ -6786,7 +6786,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_8728": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "Saavedra 2235, S3000EYB Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "Saavedra 2235, S3000EYB Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -6807,7 +6807,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_8732": {
-  "activo": true,
+  "activo": false,
   "barrio": "Guadalupe Oeste",
   "descripcion": "Espora 1948, S1998 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "Espora 1948, S1998 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -6828,7 +6828,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_8733": {
-  "activo": true,
+  "activo": false,
   "barrio": "Candioti Sud",
   "descripcion": "C. 1º de Enero 2472, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "C. 1º de Enero 2472, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -6849,7 +6849,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_8736": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "Juan de Garay 3347, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "Juan de Garay 3347, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -6870,7 +6870,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_8737": {
-  "activo": true,
+  "activo": false,
   "barrio": "Mariano Comas",
   "descripcion": "Bv. Pellegrini 3127, S3002 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "Bv. Pellegrini 3127, S3002 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -6891,7 +6891,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_8745": {
-  "activo": true,
+  "activo": false,
   "barrio": "Nueva Pompeya",
   "descripcion": "Almonacid & San Lorenzo, S3008 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "Almonacid & San Lorenzo, S3008 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -6912,7 +6912,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_8747": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "1º de Mayo 1334, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "1º de Mayo 1334, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -6933,7 +6933,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_8749": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "9 de Julio 1637, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "9 de Julio 1637, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -6954,7 +6954,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_8751": {
-  "activo": true,
+  "activo": false,
   "barrio": "Ex-Plaza España",
   "descripcion": "Blvd. Gálvez 2255, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "Blvd. Gálvez 2255, S3000 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -6975,7 +6975,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_8752": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "4 de Enero 2357, S3000FID Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "4 de Enero 2357, S3000FID Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -6995,7 +6995,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_8753": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "1º de Mayo 3466, S3000FKY S3000FKY, Santa Fe, Argentina",
   "direccion": "1º de Mayo 3466, S3000FKY S3000FKY, Santa Fe, Argentina",
@@ -7016,7 +7016,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_8758": {
-  "activo": true,
+  "activo": false,
   "barrio": "San Martín",
   "descripcion": "Espora 4539, S3006 BMB, Santa Fe, Argentina",
   "direccion": "Espora 4539, S3006 BMB, Santa Fe, Argentina",
@@ -7037,7 +7037,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_8763": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "Gdor. Crespo 3370, S3000 BGB, Santa Fe, Argentina",
   "direccion": "Gdor. Crespo 3370, S3000 BGB, Santa Fe, Argentina",
@@ -7058,7 +7058,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_900": {
-  "activo": true,
+  "activo": false,
   "barrio": "Guadalupe Noreste",
   "descripcion": "Javier de la Rosa 170, S3004 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "Javier de la Rosa 170, S3004 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -7078,7 +7078,7 @@
   "ultima_vez": "2026-12-19T13:51:22Z"
  },
  "BENUZZI_908": {
-  "activo": true,
+  "activo": false,
   "barrio": "Guadalupe Noreste",
   "descripcion": "Javier de la Rosa 170, S3004 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
   "direccion": "Javier de la Rosa 170, S3004 Santa Fe de la Vera Cruz, Santa Fe, Argentina",
@@ -9836,7 +9836,7 @@
   "ultima_vez": "2026-12-18T20:03:40Z"
  },
  "GUASTAVINO_26698": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "San Martin 1947 Piso 4 Departamento 2",
   "direccion": "San Martin 1947 Piso 4 Departamento 2",
@@ -9863,7 +9863,7 @@
   "ultima_vez": "2026-12-18T20:03:40Z"
  },
  "GUASTAVINO_26848": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "Mendoza 2977 Piso 2 Dto.2 Frente",
   "direccion": "Mendoza 2977 Piso 2 Dto.2 Frente",
@@ -9932,7 +9932,7 @@
   "ultima_vez": "2026-12-18T20:03:40Z"
  },
  "GUASTAVINO_28910": {
-  "activo": true,
+  "activo": false,
   "barrio": "Altos del Valle",
   "descripcion": "Las Acacias Nº 10379",
   "direccion": "Las Acacias Nº 10379",
@@ -9953,7 +9953,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_28952": {
-  "activo": true,
+  "activo": false,
   "barrio": "República del Oeste",
   "descripcion": "Gdor.Vera 3376 P.1 D.A Frente",
   "direccion": "Gdor.Vera 3376 P.1 D.A Frente",
@@ -9973,7 +9973,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_29044": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "Mendoza 3058 P.7 D.A Frente",
   "direccion": "Mendoza 3058 P.7 D.A Frente",
@@ -9994,7 +9994,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_29386": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "Francia 2140 P.3 D.2",
   "direccion": "Francia 2140 P.3 D.2",
@@ -10015,7 +10015,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_29421": {
-  "activo": true,
+  "activo": false,
   "barrio": "Ex-Plaza España",
   "descripcion": "4 de Enero 2846 P.6 D.3 Contrafrente",
   "direccion": "4 de Enero 2846 P.6 D.3 Contrafrente",
@@ -10036,7 +10036,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_29439": {
-  "activo": true,
+  "activo": false,
   "barrio": "Ex-Plaza España",
   "descripcion": "Irigoyen Freyre 3034 P.3 D.11",
   "direccion": "Irigoyen Freyre 3034 P.3 D.11",
@@ -10057,7 +10057,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_29471": {
-  "activo": true,
+  "activo": false,
   "barrio": "San Roque",
   "descripcion": "Santiago Derqui Nº 1558 P. Alta",
   "direccion": "Santiago Derqui Nº 1558 P. Alta",
@@ -10078,7 +10078,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_29481": {
-  "activo": true,
+  "activo": false,
   "barrio": "Alberdi",
   "descripcion": "ESPORA 1347",
   "direccion": "ESPORA 1347",
@@ -10099,7 +10099,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_29760": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "Salta 2968 – Piso 5 Depto. 2",
   "direccion": "Salta 2968 – Piso 5 Depto. 2",
@@ -10120,7 +10120,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_30088": {
-  "activo": true,
+  "activo": false,
   "barrio": "Villa Las Flores",
   "descripcion": "Av. Blas Parera Nº 7551 P.1 D.3",
   "direccion": "Av. Blas Parera Nº 7551 P.1 D.3",
@@ -10141,7 +10141,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_30385": {
-  "activo": true,
+  "activo": false,
   "barrio": "Mariano Comas",
   "descripcion": "1 de Mayo 3353 P.3 D.3",
   "direccion": "1 de Mayo 3353 P.3 D.3",
@@ -10162,7 +10162,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_30503": {
-  "activo": true,
+  "activo": false,
   "barrio": "Fomento 9 de Julio",
   "descripcion": "Av. Fdo Zuviria 4967 Planta Alta casa 1",
   "direccion": "Av. Fdo Zuviria 4967 Planta Alta casa 1",
@@ -10183,7 +10183,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_30649": {
-  "activo": true,
+  "activo": false,
   "barrio": "Central Guadalupe",
   "descripcion": "Av. Gral Paz Nº 7667 P.1 D.2 Frente",
   "direccion": "Av. Gral Paz Nº 7667 P.1 D.2 Frente",
@@ -10204,7 +10204,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_30931": {
-  "activo": true,
+  "activo": false,
   "barrio": "General Alvear",
   "descripcion": "Pedro Centeno 1774 D.2 PB",
   "direccion": "Pedro Centeno 1774 D.2 PB",
@@ -10225,7 +10225,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_31113": {
-  "activo": true,
+  "activo": false,
   "barrio": "San Roque",
   "descripcion": "Mitre 5770 P.1 D.5",
   "direccion": "Mitre 5770 P.1 D.5",
@@ -10246,7 +10246,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_31160": {
-  "activo": true,
+  "activo": false,
   "barrio": "Unión, Progreso y Libertad de Barranquitas",
   "descripcion": "Peru 3823 Interno",
   "direccion": "Peru 3823 Interno",
@@ -10267,7 +10267,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_31166": {
-  "activo": true,
+  "activo": false,
   "barrio": "Candioti Sud",
   "descripcion": "Bv.Galvez 2016 P.2 D.C",
   "direccion": "Bv.Galvez 2016 P.2 D.C",
@@ -10288,7 +10288,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_31226": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "Francia 2140 Planta Baja Dpto. 2",
   "direccion": "Francia 2140 Planta Baja Dpto. 2",
@@ -10309,7 +10309,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_31253": {
-  "activo": true,
+  "activo": false,
   "barrio": "Guadalupe Oeste",
   "descripcion": "Alvear Nº 7437 Interno Planta Baja",
   "direccion": "Alvear Nº 7437 Interno Planta Baja",
@@ -10330,7 +10330,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_31255": {
-  "activo": true,
+  "activo": false,
   "barrio": "General Belgrano",
   "descripcion": "Juan Pablo López Nº 3290 Piso 1º Dpto 2",
   "direccion": "Juan Pablo López Nº 3290 Piso 1º Dpto 2",
@@ -10351,7 +10351,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_31271": {
-  "activo": true,
+  "activo": false,
   "barrio": "Ex-Plaza España",
   "descripcion": "Gdor.Crespo 2636 P.3 D.12",
   "direccion": "Gdor.Crespo 2636 P.3 D.12",
@@ -10372,7 +10372,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_31304": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "Tucuman 3008 Piso 1 Dpto. 1",
   "direccion": "Tucuman 3008 Piso 1 Dpto. 1",
@@ -10393,7 +10393,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_31316": {
-  "activo": true,
+  "activo": false,
   "barrio": "República del Oeste",
   "descripcion": "Pasaje Echeverria 2383 Piso 10 Dpto. D",
   "direccion": "Pasaje Echeverria 2383 Piso 10 Dpto. D",
@@ -10414,7 +10414,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_31331": {
-  "activo": true,
+  "activo": false,
   "barrio": "Piquete y Las Flores",
   "descripcion": "Hernandarias Nº 4005 Planta Alta",
   "direccion": "Hernandarias Nº 4005 Planta Alta",
@@ -10435,7 +10435,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_31332": {
-  "activo": true,
+  "activo": false,
   "barrio": "Barranquitas",
   "descripcion": "Padilla 3319 P.1 D.3",
   "direccion": "Padilla 3319 P.1 D.3",
@@ -10456,7 +10456,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_31334": {
-  "activo": true,
+  "activo": false,
   "barrio": "Jardín Mayoraz",
   "descripcion": "Pasaje Venialbo Nº 5919 Piso 2 Dpto 1",
   "direccion": "Pasaje Venialbo Nº 5919 Piso 2 Dpto 1",
@@ -10477,7 +10477,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_31352": {
-  "activo": true,
+  "activo": false,
   "barrio": "Candioti Norte",
   "descripcion": "Domingo Silva 1419 P.3 D.3",
   "direccion": "Domingo Silva 1419 P.3 D.3",
@@ -10498,7 +10498,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_31355": {
-  "activo": true,
+  "activo": false,
   "barrio": "San Roque",
   "descripcion": "Lavalle 5335 D.3 Interno Planta Alta",
   "direccion": "Lavalle 5335 D.3 Interno Planta Alta",
@@ -10519,7 +10519,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_31582": {
-  "activo": true,
+  "activo": false,
   "barrio": "Solidaridad y Progreso San Lorenzo",
   "descripcion": "Gral. Lopez Nro. 3765 Interno",
   "direccion": "Gral. Lopez Nro. 3765 Interno",
@@ -10540,7 +10540,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_31725": {
-  "activo": true,
+  "activo": false,
   "barrio": "Ex-Plaza España",
   "descripcion": "Santiago del Estero 2343 P.4 Dpto.3",
   "direccion": "Santiago del Estero 2343 P.4 Dpto.3",
@@ -10561,7 +10561,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_31772": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "Tucuman 3008 P.2 D.2",
   "direccion": "Tucuman 3008 P.2 D.2",
@@ -10582,7 +10582,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_31805": {
-  "activo": true,
+  "activo": false,
   "barrio": "Alberdi",
   "descripcion": "Av.Galicia 1741 P.4 D.A Frente",
   "direccion": "Av.Galicia 1741 P.4 D.A Frente",
@@ -10603,7 +10603,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_31863": {
-  "activo": true,
+  "activo": false,
   "barrio": "Villa Las Flores",
   "descripcion": "Las Flores I Mon.11 Dpto 19 P. Baja",
   "direccion": "Las Flores I Mon.11 Dpto 19 P. Baja",
@@ -10624,7 +10624,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_31989": {
-  "activo": true,
+  "activo": false,
   "barrio": "Guadalupe Este",
   "descripcion": "Alberti Nro. 576",
   "direccion": "Alberti Nro. 576",
@@ -10645,7 +10645,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_32043": {
-  "activo": true,
+  "activo": false,
   "barrio": "Candioti Sud",
   "descripcion": "Av.Gral.Lopez 3008",
   "direccion": "Av.Gral.Lopez 3008",
@@ -10666,7 +10666,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_32120": {
-  "activo": true,
+  "activo": false,
   "barrio": "Ex-Plaza España",
   "descripcion": "4 de Enero 2867 P.2 D.7",
   "direccion": "4 de Enero 2867 P.2 D.7",
@@ -10687,7 +10687,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_32193": {
-  "activo": true,
+  "activo": false,
   "barrio": "Candioti Norte",
   "descripcion": "Alvear 3561 D.1 Interno Altos y Bajos",
   "direccion": "Alvear 3561 D.1 Interno Altos y Bajos",
@@ -10708,7 +10708,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_32248": {
-  "activo": true,
+  "activo": false,
   "barrio": "República del Oeste",
   "descripcion": "Gobernador Vera 3376 P. 1 D. B frente",
   "direccion": "Gobernador Vera 3376 P. 1 D. B frente",
@@ -10729,7 +10729,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_32266": {
-  "activo": true,
+  "activo": false,
   "barrio": "Ex-Plaza España",
   "descripcion": "I.Freyre 3034 P.2 D.8 Contrafrente",
   "direccion": "I.Freyre 3034 P.2 D.8 Contrafrente",
@@ -10750,7 +10750,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_32287": {
-  "activo": true,
+  "activo": false,
   "barrio": "Candioti Sud",
   "descripcion": "Saavedra 1764 D.1 Interno",
   "direccion": "Saavedra 1764 D.1 Interno",
@@ -10771,7 +10771,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_32297": {
-  "activo": true,
+  "activo": false,
   "barrio": "Fomento 9 de Julio",
   "descripcion": "L.Torrent 2483",
   "direccion": "L.Torrent 2483",
@@ -10792,7 +10792,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_32317": {
-  "activo": true,
+  "activo": false,
   "barrio": "Alberdi",
   "descripcion": "J.J.Castelli 1492 D.2 PA",
   "direccion": "J.J.Castelli 1492 D.2 PA",
@@ -10813,7 +10813,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_32421": {
-  "activo": true,
+  "activo": false,
   "barrio": "Barranquitas",
   "descripcion": "Padilla 3319 D.7 Interno PB",
   "direccion": "Padilla 3319 D.7 Interno PB",
@@ -10834,7 +10834,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_32522": {
-  "activo": true,
+  "activo": false,
   "barrio": "República del Oeste",
   "descripcion": "Gdor.Vera 3376 P.1 D.C Contrafrente",
   "direccion": "Gdor.Vera 3376 P.1 D.C Contrafrente",
@@ -10855,7 +10855,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_32524": {
-  "activo": true,
+  "activo": false,
   "barrio": "Ex-Plaza España",
   "descripcion": "Suipacha 2647 P.2 Dto.D Contrafrente",
   "direccion": "Suipacha 2647 P.2 Dto.D Contrafrente",
@@ -10876,7 +10876,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_32533": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "Urquiza 2367 D.2 Interno",
   "direccion": "Urquiza 2367 D.2 Interno",
@@ -10897,7 +10897,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_32567": {
-  "activo": true,
+  "activo": false,
   "barrio": "Guadalupe Noreste",
   "descripcion": "Javier de la Rosa 266",
   "direccion": "Javier de la Rosa 266",
@@ -10918,7 +10918,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_32570": {
-  "activo": true,
+  "activo": false,
   "barrio": "Jardín Mayoraz",
   "descripcion": "Lavaise 2373 dpto. 1 Planta Alta",
   "direccion": "Lavaise 2373 dpto. 1 Planta Alta",
@@ -10939,7 +10939,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_32581": {
-  "activo": true,
+  "activo": false,
   "barrio": "Ex-Plaza España",
   "descripcion": "4 de Enero N°2850 P. 2 D. 3 Interno",
   "direccion": "4 de Enero N°2850 P. 2 D. 3 Interno",
@@ -10960,7 +10960,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_32674": {
-  "activo": true,
+  "activo": false,
   "barrio": "Ex-Plaza España",
   "descripcion": "4 de Enero N° 2867 Piso 2 D.8",
   "direccion": "4 de Enero N° 2867 Piso 2 D.8",
@@ -10981,7 +10981,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_32760": {
-  "activo": true,
+  "activo": false,
   "barrio": "Ex-Plaza España",
   "descripcion": "4 de Enero 2867 P.1 Dpto. 3",
   "direccion": "4 de Enero 2867 P.1 Dpto. 3",
@@ -11002,7 +11002,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_32848": {
-  "activo": true,
+  "activo": false,
   "barrio": "Mariano Comas",
   "descripcion": "Candido Pujato Nº 2519 P. 2 D. 4",
   "direccion": "Candido Pujato Nº 2519 P. 2 D. 4",
@@ -11022,7 +11022,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_32872": {
-  "activo": true,
+  "activo": false,
   "barrio": "Ex-Plaza España",
   "descripcion": "4 de Enero 2867 P.3 D.11",
   "direccion": "4 de Enero 2867 P.3 D.11",
@@ -11043,7 +11043,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_32883": {
-  "activo": true,
+  "activo": false,
   "barrio": "Candioti Norte",
   "descripcion": "Alvear 3812 Planta Alta",
   "direccion": "Alvear 3812 Planta Alta",
@@ -11064,7 +11064,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_33036": {
-  "activo": true,
+  "activo": false,
   "barrio": "General Alvear",
   "descripcion": "Alberdi 4760 Interno 4",
   "direccion": "Alberdi 4760 Interno 4",
@@ -11085,7 +11085,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_33068": {
-  "activo": true,
+  "activo": false,
   "barrio": "Ex-Plaza España",
   "descripcion": "4 de Enero Nº2846 Piso 5 Departamento 4",
   "direccion": "4 de Enero Nº2846 Piso 5 Departamento 4",
@@ -11106,7 +11106,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_33082": {
-  "activo": true,
+  "activo": false,
   "barrio": "General Belgrano",
   "descripcion": "4 de Enero Nº 6641",
   "direccion": "4 de Enero Nº 6641",
@@ -11127,7 +11127,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_33255": {
-  "activo": true,
+  "activo": false,
   "barrio": "Candioti Norte",
   "descripcion": "L. Molinas N°2334 P. 2 D. A",
   "direccion": "L. Molinas N°2334 P. 2 D. A",
@@ -11148,7 +11148,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_33272": {
-  "activo": true,
+  "activo": false,
   "barrio": "Ex-Plaza España",
   "descripcion": "4 de Enero 2867 Piso 3 Dpto. 13",
   "direccion": "4 de Enero 2867 Piso 3 Dpto. 13",
@@ -11169,7 +11169,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_33279": {
-  "activo": true,
+  "activo": false,
   "barrio": "Candioti Sud",
   "descripcion": "Sargento Cabral N°1756 P. 3 D.C",
   "direccion": "Sargento Cabral N°1756 P. 3 D.C",
@@ -11190,7 +11190,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_33317": {
-  "activo": true,
+  "activo": false,
   "barrio": "Mariano Comas",
   "descripcion": "O. Gelabert N°3032 P. 8 D. B",
   "direccion": "O. Gelabert N°3032 P. 8 D. B",
@@ -11211,7 +11211,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_33334": {
-  "activo": true,
+  "activo": false,
   "barrio": "Parque Juan de Garay",
   "descripcion": "Avenida Freyre 3273",
   "direccion": "Avenida Freyre 3273",
@@ -11232,7 +11232,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_33385": {
-  "activo": true,
+  "activo": false,
   "barrio": "República Los Hornos",
   "descripcion": "Derqui 3125 Int.",
   "direccion": "Derqui 3125 Int.",
@@ -11253,7 +11253,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_33413": {
-  "activo": true,
+  "activo": false,
   "barrio": "San Roque",
   "descripcion": "Avenida Gral Paz Nº 5728/30",
   "direccion": "Avenida Gral Paz Nº 5728/30",
@@ -11274,7 +11274,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_33522": {
-  "activo": true,
+  "activo": false,
   "barrio": "Ex-Plaza España",
   "descripcion": "4 de Enero N°2867 P. 4 D. 17",
   "direccion": "4 de Enero N°2867 P. 4 D. 17",
@@ -11295,7 +11295,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_33524": {
-  "activo": true,
+  "activo": false,
   "descripcion": "Santiago Derqui Nº 2871 P.2 D.A",
   "direccion": "Santiago Derqui Nº 2871 P.2 D.A",
   "dormitorios": 3,
@@ -11313,7 +11313,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_33526": {
-  "activo": true,
+  "activo": false,
   "barrio": "Mariano Comas",
   "descripcion": "Pasaje Pasteur 3947",
   "direccion": "Pasaje Pasteur 3947",
@@ -11334,7 +11334,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_33542": {
-  "activo": true,
+  "activo": false,
   "barrio": "Guadalupe Este",
   "descripcion": "Espora 539 interno",
   "direccion": "Espora 539 interno",
@@ -11355,7 +11355,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_33544": {
-  "activo": true,
+  "activo": false,
   "barrio": "Ex-Plaza España",
   "descripcion": "Bv. Pellegrini N°2519 P. 1 D. A",
   "direccion": "Bv. Pellegrini N°2519 P. 1 D. A",
@@ -11376,7 +11376,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_33553": {
-  "activo": true,
+  "activo": false,
   "barrio": "Ex-Plaza España",
   "descripcion": "4 de Enero 2867 P.Baja D.2",
   "direccion": "4 de Enero 2867 P.Baja D.2",
@@ -11397,7 +11397,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_33627": {
-  "activo": true,
+  "activo": false,
   "barrio": "Candioti Sud",
   "descripcion": "Francia N°1858 D.3 P.B.",
   "direccion": "Francia N°1858 D.3 P.B.",
@@ -11418,7 +11418,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_33635": {
-  "activo": true,
+  "activo": false,
   "barrio": "Barranquitas",
   "descripcion": "Padilla Nº 3319 Piso 2 Dpto 5",
   "direccion": "Padilla Nº 3319 Piso 2 Dpto 5",
@@ -11439,7 +11439,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_33643": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "Juan de Garay N°3077/79 P. 4 D. C",
   "direccion": "Juan de Garay N°3077/79 P. 4 D. C",
@@ -11460,7 +11460,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_33645": {
-  "activo": true,
+  "activo": false,
   "barrio": "Candioti Sud",
   "descripcion": "3 de Febrero N°3533 Altos y Bajos",
   "direccion": "3 de Febrero N°3533 Altos y Bajos",
@@ -11481,7 +11481,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_33647": {
-  "activo": true,
+  "activo": false,
   "barrio": "Candioti Norte",
   "descripcion": "Alberdi N°3947",
   "direccion": "Alberdi N°3947",
@@ -11502,7 +11502,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_33667": {
-  "activo": true,
+  "activo": false,
   "barrio": "Candioti Norte",
   "descripcion": "Iturraspe Nº 1773",
   "direccion": "Iturraspe Nº 1773",
@@ -11523,7 +11523,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_33693": {
-  "activo": true,
+  "activo": false,
   "barrio": "Central Guadalupe",
   "descripcion": "Gral Paz 7667 P.2 Depto. 4",
   "direccion": "Gral Paz 7667 P.2 Depto. 4",
@@ -11544,7 +11544,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_33712": {
-  "activo": true,
+  "activo": false,
   "barrio": "Chalet",
   "descripcion": "Juan Diaz de Solis Nº1077",
   "direccion": "Juan Diaz de Solis Nº1077",
@@ -11565,7 +11565,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_33714": {
-  "activo": true,
+  "activo": false,
   "barrio": "República del Oeste",
   "descripcion": "Catamarca N° 3309 P. A",
   "direccion": "Catamarca N° 3309 P. A",
@@ -11586,7 +11586,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_33720": {
-  "activo": true,
+  "activo": false,
   "barrio": "Ex-Plaza España",
   "descripcion": "4 de Enero 3189 P.2 Dpto.4",
   "direccion": "4 de Enero 3189 P.2 Dpto.4",
@@ -11607,7 +11607,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_33726": {
-  "activo": true,
+  "activo": false,
   "barrio": "Ex-Plaza España",
   "descripcion": "4 de Enero Nº 2867 P. 4 D. 15",
   "direccion": "4 de Enero Nº 2867 P. 4 D. 15",
@@ -11628,7 +11628,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_33729": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "25 de Mayo Nº 1738/42 D. 4 Interno",
   "direccion": "25 de Mayo Nº 1738/42 D. 4 Interno",
@@ -11649,7 +11649,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_33731": {
-  "activo": true,
+  "activo": false,
   "barrio": "Barranquitas",
   "descripcion": "Padilla Nº 3319 Piso 1 Dpto 1",
   "direccion": "Padilla Nº 3319 Piso 1 Dpto 1",
@@ -11670,7 +11670,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_33733": {
-  "activo": true,
+  "activo": false,
   "barrio": "Alberdi",
   "descripcion": "Alberdi Nº 6774",
   "direccion": "Alberdi Nº 6774",
@@ -11691,7 +11691,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_33779": {
-  "activo": true,
+  "activo": false,
   "barrio": "República del Oeste",
   "descripcion": "Mendoza Nº 3261 Piso 2 Dpto 1 Frente",
   "direccion": "Mendoza Nº 3261 Piso 2 Dpto 1 Frente",
@@ -11712,7 +11712,7 @@
   "ultima_vez": "2026-12-19T13:52:06Z"
  },
  "GUASTAVINO_34129": {
-  "activo": true,
+  "activo": false,
   "barrio": "Jardín Mayoraz",
   "descripcion": "Pasaje Venialbo Nº5919 P.2 D.3",
   "direccion": "Pasaje Venialbo Nº5919 P.2 D.3",

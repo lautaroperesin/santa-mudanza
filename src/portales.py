@@ -17,22 +17,10 @@ from src.scrapers.santafe_propiedades import SantaFePropiedadesScraper
 
 
 
-# Localidades vecinas que Benuzzi mezcla con los barrios en su taxonomía de "ciudad"
-OTRAS_LOCALIDADES_BENUZZI = ['arroyo-leyes', 'monte-vera', 'rafaela', 'recreo', 'rincon', 'desvio-arijon',
-                             'santo-tome', 'sauce-viejo', 'colastine', 'colastine-norte', 'san-jose-del-rincon']
-
-
 def construir_scrapers():
     """Prefijos de ID y nombres de portal: no cambiarlos, la base histórica depende de ellos."""
     return [
         # WordPress (API REST)
-        # Benuzzi y Guastavino cortan con 429 a quien pide rápido desde una IP de datacenter (con 3 s
-        # entre pedidos tampoco alcanza): se va despacio y se espera ante un 429. Si igual falla,
-        # salud.json lo muestra y se pueden dar de baja (son ~17 % del mapa).
-        WordPressApiScraper("https://benuzzi.com", "BENUZZI", "Benuzzi", id_desde='cod_slug',
-                            excluir_ciudades=OTRAS_LOCALIDADES_BENUZZI, pausa=20, esperas_429=(40, 70)),
-        WordPressApiScraper("https://guastavinoeimbert.com.ar", "GUASTAVINO", "Guastavino",
-                            direccion_desde='titulo', ciudades=['santa-fe'], pausa=20, esperas_429=(40, 70)),
         WordPressApiScraper("https://tavernainmobiliaria.com.ar", "TAVERNA", "Taverna",
                             tema='houzez', ciudades=['santa-fe']),
         # Tokko Broker

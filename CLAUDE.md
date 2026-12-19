@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Qué es
 
-Santa Mudanza: scraper de ~27 inmobiliarias y portales de Santa Fe capital (Argentina) que junta departamentos y casas en alquiler, los publica en un mapa web (app en `web/`, desplegada en Vercel con cada push que toca `web/`; lee `docs/propiedades.json` del repo) y avisa por Telegram (bot personal) los nuevos que cumplen un filtro. Código, comentarios y mensajes en español.
+Santa Mudanza: scraper de ~21 inmobiliarias y portales de Santa Fe capital (Argentina) que junta departamentos y casas en alquiler, los publica en un mapa web (app en `web/`, desplegada en Vercel con cada push que toca `web/`; lee `docs/propiedades.json` del repo) y avisa por Telegram (bot personal) los nuevos que cumplen un filtro. Código, comentarios y mensajes en español.
 
 ## Comandos
 
@@ -41,7 +41,7 @@ Flujo de `main.py` (corre en `.github/workflows/scraper_cron.yml`, que luego com
 ## Scrapers
 
 Agrupados por plataforma en `src/plataformas/` (una clase configurable por plataforma):
-- `wordpress_api.py`: temas RealHomes/Houzez vía `/wp-json/wp/v2/<ruta>` (Benuzzi, Guastavino, Taverna, Sauce, Lenarduzzi). La ruta suele ser `properties`, pero Sauce usa `Propiedades`: verla en `/wp-json/wp/v2/types`.
+- `wordpress_api.py`: temas RealHomes/Houzez vía `/wp-json/wp/v2/<ruta>` (Taverna, Sauce, Lenarduzzi). La ruta suele ser `properties`, pero Sauce usa `Propiedades`: verla en `/wp-json/wp/v2/types`.
 - `tokko.py`: sitios Tokko Broker (`/Buscar?operation=2`, paginación `&p=N`); el aviso se ancla en el enlace `/p/<id>-...` porque conviven dos plantillas HTML. Descarta otras localidades leyendo "en Alquiler en <barrio>, <ciudad>".
 - `comun.py`: `get`, `recorrer_paginas` (pagina hasta que no hay IDs nuevos), extracción de coordenadas/JSON-LD/JSON de Next.js.
 
@@ -49,7 +49,7 @@ El resto son scrapers propios en `src/scrapers/`, casi todos sobre `recorrer_pag
 
 **Los prefijos de ID (`ARGENPROP_`, `CHRISTEN_`, `SFPROP_`...) no se cambian**: la base histórica depende de ellos y un cambio re-notifica todo el catálogo. `BaseScraper.nombre` es el prefijo y sirve de clave en salud, diagnóstico y fixtures.
 
-**IPs de GitHub Actions**: algunos sitios bloquean los rangos de Azure (cada corrida cae en otra IP: unos fallan de forma intermitente, como Argenprop o Remax, y otros siempre). Las peticiones pasan por `comun.pedir` (reintentos ante 429/5xx/timeouts, `esperas_429` para límites estrictos). Benuzzi y Guastavino cortan con 429 desde el tercer pedido (aun con 3 s entre pedidos): van con `pausa=20` y esperas largas; si `salud.json` sigue mostrando 429, darlos de baja (son ~17 % del mapa). Se eliminaron (dic. 2026) Gimenez, Raffin, Weidmann y Administraciones y Mandatos (plataforma /listing): el servidor no acepta conexiones desde GitHub ni por http (~2 % del mapa), y la decisión fue no depender de hardware propio. `GestorDatos.desactivar_ajenos` inactiva los avisos de portales que ya no están en `construir_scrapers()`: sin eso quedarían activos para siempre.
+**IPs de GitHub Actions**: algunos sitios bloquean los rangos de Azure (cada corrida cae en otra IP: unos fallan de forma intermitente, como Argenprop o Remax, y otros siempre). Las peticiones pasan por `comun.pedir` (reintentos ante 429/5xx/timeouts, `esperas_429` para límites estrictos). Se eliminaron (dic. 2026) por bloqueo de IP, confirmado con un sondeo desde Actions: Gimenez, Raffin, Weidmann y Administraciones y Mandatos (plataforma /listing; el servidor no acepta conexiones ni por http) y Benuzzi y Guastavino (429 desde el tercer pedido, aun con 20 s de pausa y esperas de 110 s: bloqueo por IP, no por ritmo). Sumaban ~20 % de los pines; funcionan desde una IP argentina, pero se decidió no depender de hardware propio. Pedirles un feed sería la vía limpia para recuperarlos. `GestorDatos.desactivar_ajenos` inactiva los avisos de portales que ya no están en `construir_scrapers()`: sin eso quedarían activos para siempre.
 
 Conocido (dic. 2026): Lenarduzzi está detrás de Cloudflare y le responde 520 a clientes que no son navegadores (no se intenta evadirlo); Remax devuelve 202/403 fuera de GitHub Actions; Argenprop bloquea las fichas (solo se usa el listado); Migone carga la ficha por JS desde `xintelapi.com.ar` y el scraper consulta esa API con la clave pública que trae la página. Menzella y Pino Maglione se dieron de baja (sitios caídos).
 

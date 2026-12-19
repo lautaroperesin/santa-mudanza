@@ -5,7 +5,6 @@ precio, coordenadas), mucho más estables que los selectores CSS del listado.
 """
 import html
 import re
-import time
 
 from src.normalizador import precio_numerico
 from src.plataformas.comun import get
@@ -63,28 +62,19 @@ class WordPressApiScraper(BaseScraper):
     ciudades: slugs de la taxonomía de ciudad a incluir (None = todas).
     excluir_ciudades: slugs a descartar (sitios que mezclan barrios y otras localidades).
     ruta: rest_base del tipo de contenido (casi siempre 'properties'; ver /wp-json/wp/v2/types).
-    pausa / esperas_429: segundos entre pedidos y esperas ante un 429, para sitios con límite estricto.
     id_desde: 'wp' (id del post), 'cod_slug' (número tras "cod" en el link) o 'prop_slug' ("propNNN" al final del link).
     """
 
     def __init__(self, url_base, prefijo, portal, tema='realhomes', id_desde='wp',
-                 direccion_desde='meta', ciudades=None, excluir_ciudades=(), max_paginas=10, ruta='properties',
-                 pausa=0, esperas_429=None):
+                 direccion_desde='meta', ciudades=None, excluir_ciudades=(), max_paginas=10, ruta='properties'):
         super().__init__(url_base.rstrip('/'))
         self.prefijo, self.portal, self.tema = prefijo, portal, TEMAS[tema]
         self.id_desde, self.direccion_desde = id_desde, direccion_desde
         self.ciudades, self.excluir_ciudades = ciudades, set(excluir_ciudades)
         self.max_paginas, self.ruta = max_paginas, ruta
-        self.pausa, self.esperas_429, self._ultimo_pedido = pausa, esperas_429, None
 
     def _get(self, ruta, **params):
-        if self.pausa and self._ultimo_pedido is not None:  # sitios con límite de pedidos: ir despacio
-            time.sleep(max(0, self.pausa - (time.monotonic() - self._ultimo_pedido)))
-        try:
-            return get(f"{self.url_base}/wp-json/wp/v2/{ruta}", params=params, headers=HEADERS,
-                       esperas_429=self.esperas_429)
-        finally:
-            self._ultimo_pedido = time.monotonic()
+        return get(f"{self.url_base}/wp-json/wp/v2/{ruta}", params=params, headers=HEADERS)
 
     def _terminos(self, taxonomia):
         r = self._get(taxonomia, per_page=100)

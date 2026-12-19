@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-19T14:08:15+00:00",
- "avisos_activos": 1032,
- "pines": 895,
+ "actualizado": "2026-12-19T14:11:09+00:00",
+ "avisos_activos": 867,
+ "pines": 735,
  "portales": {
   "Alicandro Inmobiliaria": {
    "avisos": 6,
@@ -16,11 +16,6 @@
   "Argenprop": {
    "avisos": 0,
    "ultimo_ok": "2026-12-19T01:00:53Z",
-   "al_dia": true
-  },
-  "Benuzzi": {
-   "avisos": 0,
-   "ultimo_ok": "2026-12-19T13:51:22Z",
    "al_dia": true
   },
   "Bottai": {
@@ -46,11 +41,6 @@
   "Esquivel Inmobiliaria": {
    "avisos": 25,
    "ultimo_ok": "2026-12-19T14:07:32Z",
-   "al_dia": true
-  },
-  "Guastavino": {
-   "avisos": 0,
-   "ultimo_ok": "2026-12-19T13:52:06Z",
    "al_dia": true
   },
   "LENARDUZZI": {

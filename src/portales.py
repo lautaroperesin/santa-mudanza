@@ -1,5 +1,4 @@
 """Portales scrapeados: URL de búsqueda y clase de cada uno."""
-from src.plataformas.listing import ListingScraper
 from src.plataformas.tokko import TokkoScraper
 from src.plataformas.wordpress_api import WordPressApiScraper
 from src.scrapers.orcu import OrcuScraper
@@ -27,10 +26,13 @@ def construir_scrapers():
     """Prefijos de ID y nombres de portal: no cambiarlos, la base histórica depende de ellos."""
     return [
         # WordPress (API REST)
+        # Benuzzi y Guastavino cortan con 429 a quien pide rápido desde una IP de datacenter (con 3 s
+        # entre pedidos tampoco alcanza): se va despacio y se espera ante un 429. Si igual falla,
+        # salud.json lo muestra y se pueden dar de baja (son ~17 % del mapa).
         WordPressApiScraper("https://benuzzi.com", "BENUZZI", "Benuzzi", id_desde='cod_slug',
-                            excluir_ciudades=OTRAS_LOCALIDADES_BENUZZI),
+                            excluir_ciudades=OTRAS_LOCALIDADES_BENUZZI, pausa=20, esperas_429=(40, 70)),
         WordPressApiScraper("https://guastavinoeimbert.com.ar", "GUASTAVINO", "Guastavino",
-                            direccion_desde='titulo', ciudades=['santa-fe']),
+                            direccion_desde='titulo', ciudades=['santa-fe'], pausa=20, esperas_429=(40, 70)),
         WordPressApiScraper("https://tavernainmobiliaria.com.ar", "TAVERNA", "Taverna",
                             tema='houzez', ciudades=['santa-fe']),
         # Tokko Broker
@@ -39,12 +41,6 @@ def construir_scrapers():
         TokkoScraper("https://www.alicandro.com.ar", "ALICANDRO", "Alicandro Inmobiliaria"),
         TokkoScraper("https://www.cofasainmobiliaria.com.ar", "COFASA", "Cofasa Inmobiliaria"),
         TokkoScraper("https://www.conceptonegociosinmobiliarios.com.ar", "CONCEPTO", "Concepto Inmobiliaria"),
-        # Plataforma /listing
-        ListingScraper("https://www.gimenezinmobiliaria.com.ar", "GIMENEZ", "Gimenez Inmobiliaria", 508),
-        ListingScraper("https://www.raffininmobiliaria.com.ar", "RAFFIN", "Raffin Inmobiliaria", 1137),
-        ListingScraper("https://inmobiliariaweidmann.com.ar", "WEIDMANN", "Weidmann Inmobiliaria", 416),
-        ListingScraper("https://administracionesymandatos.com.ar", "ADMINYMANDATOS",
-                       "Administraciones y Mandatos", 1566),
         # Scrapers propios (HTML)
         OrcuScraper(),
         SalasScraper(),

@@ -73,3 +73,11 @@ def test_coordenadas_del_portal_reemplazan_centroide_de_barrio(tmp_path):
     reg['lat'], reg['lng'], reg['precision'] = -31.6, -60.7, 'barrio'
     g.registrar({'id': 'X_1', 'titulo': 't', 'precio': '$ 1', 'link': 'l', 'portal': 'X', 'lat': -31.64, 'lng': -60.71})
     assert (reg['lat'], reg['lng'], reg['precision']) == (-31.64, -60.71, 'exacta')
+
+
+def test_avisos_de_portales_dados_de_baja_pasan_a_inactivos(tmp_path):
+    g = _gestor(tmp_path)
+    g.registrar(_aviso('VIVO_1'))
+    g.registrar(_aviso('MUERTO_1'))
+    assert g.desactivar_ajenos({'VIVO'}) == 1
+    assert g.propiedades['VIVO_1']['activo'] and not g.propiedades['MUERTO_1']['activo']

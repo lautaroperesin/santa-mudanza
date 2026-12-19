@@ -26,8 +26,3 @@ CORRIDAS_SIN_AVISOS_PARA_ALERTA = 3
 # Si un portal no devuelve avisos hace más de estos días, sus avisos dejan de mostrarse en el
 # mapa (siguen en la base y vuelven cuando el portal responde): pueden estar ya alquilados.
 DIAS_PORTAL_VENCIDO = 3
-
-# Portales que bloquean las IPs de GitHub Actions: se corren desde una PC en Argentina
-# (herramientas/corrida_local.py) y CI usa sus avisos si tienen menos de HORAS_AVISOS_EXTERNOS.
-PORTALES_LOCALES = ['BENUZZI', 'GUASTAVINO', 'GIMENEZ', 'RAFFIN', 'WEIDMANN', 'ADMINYMANDATOS']
-HORAS_AVISOS_EXTERNOS = 36

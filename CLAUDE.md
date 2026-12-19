@@ -17,7 +17,6 @@ python -m herramientas.diagnostico remax tokko    # solo algunos (por nombre/pre
 python -m herramientas.diagnostico --grabar       # regenera tests/fixtures/ (primeras 5 respuestas + 1 ficha por portal)
 python main.py --inicial --sin-telegram           # corrida completa sin notificar
 python main.py --solo benuzzi guastavino --sin-telegram  # solo algunos scrapers (no olvida a los demás en salud)
-python -m herramientas.corrida_local              # portales que bloquean a GitHub, desde esta PC: publica data/externos/ y pushea
 python -m http.server -d docs                     # ver el mapa en http://localhost:8000
 python -m herramientas.generar_barrios            # regenera data/barrios.json desde OpenStreetMap (a mano, rara vez)
 python -m herramientas.generar_imagenes           # regenera web/public/og.png e íconos (requiere pillow)
@@ -27,7 +26,7 @@ python -m herramientas.generar_imagenes           # regenera web/public/og.png e
 
 ## Arquitectura
 
-Flujo de `main.py` (corre en `.github/workflows/scraper_cron.yml`, que luego commitea `data/` y `docs/`). El disparo principal es externo: un cron de cron-job.org llama cada hora a la API `workflow_dispatch` con un token fine-grained (Actions: write) del dueño; el `schedule` del workflow (cada 3 h, minuto 37) es solo respaldo, porque GitHub demora o descarta los cron programados:
+Flujo de `main.py` (corre en `.github/workflows/scraper_cron.yml`, que luego commitea `data/` y `docs/`). El disparo principal es externo: un cron de cron-job.org llama cada 4 horas a la API `workflow_dispatch` con un token fine-grained (Actions: write) del dueño; el `schedule` del workflow (cada 6 h, minuto 37) es solo respaldo, porque GitHub demora o descarta los cron programados. El paso de guardar reintenta el push con `-X theirs` (dos corridas solapadas no deben dejar una sin guardar):
 
 1. `src/portales.py:construir_scrapers()` lista todos los portales. Cada scraper devuelve dicts con `id`, `titulo`, `precio`, `descripcion`, `link`, `portal` (los usa el Notificador) y opcionalmente `direccion`, `barrio`, `tipo`, `dormitorios`, `ambientes`, `lat`, `lng` (contrato en `src/scrapers/base_scraper.py`).
 2. `enriquecer()`: para avisos que aún no tienen la ficha visitada (`GestorDatos.necesita_ficha`), algunos scrapers piden la ficha para sacar coordenadas/precio/dormitorios. Hay un tope por corrida (`config.py`); lo que no entra se completa en corridas siguientes.
@@ -44,14 +43,13 @@ Flujo de `main.py` (corre en `.github/workflows/scraper_cron.yml`, que luego com
 Agrupados por plataforma en `src/plataformas/` (una clase configurable por plataforma):
 - `wordpress_api.py`: temas RealHomes/Houzez vía `/wp-json/wp/v2/<ruta>` (Benuzzi, Guastavino, Taverna, Sauce, Lenarduzzi). La ruta suele ser `properties`, pero Sauce usa `Propiedades`: verla en `/wp-json/wp/v2/types`.
 - `tokko.py`: sitios Tokko Broker (`/Buscar?operation=2`, paginación `&p=N`); el aviso se ancla en el enlace `/p/<id>-...` porque conviven dos plantillas HTML. Descarta otras localidades leyendo "en Alquiler en <barrio>, <ciudad>".
-- `listing.py`: plataforma `/listing?user_id=N` (Gimenez, Raffin, Weidmann, Administraciones y Mandatos).
 - `comun.py`: `get`, `recorrer_paginas` (pagina hasta que no hay IDs nuevos), extracción de coordenadas/JSON-LD/JSON de Next.js.
 
 El resto son scrapers propios en `src/scrapers/`, casi todos sobre `recorrer_paginas`.
 
 **Los prefijos de ID (`ARGENPROP_`, `CHRISTEN_`, `SFPROP_`...) no se cambian**: la base histórica depende de ellos y un cambio re-notifica todo el catálogo. `BaseScraper.nombre` es el prefijo y sirve de clave en salud, diagnóstico y fixtures.
 
-**IPs de GitHub Actions**: algunos sitios bloquean los rangos de Azure (cada corrida cae en otra IP, así que unos fallan de forma intermitente y otros siempre). Las peticiones pasan por `comun.pedir` (reintentos ante 429/5xx/timeouts). Los que fallan siempre (`config.PORTALES_LOCALES`: Benuzzi y Guastavino con 429, la plataforma listing con timeouts) se corren desde una PC en Argentina con `herramientas/corrida_local.py` (Programador de tareas de Windows, tarea "Santa Mudanza - corrida local"), que solo escribe `data/externos/<NOMBRE>.json`; si en CI el portal devuelve 0, `main.py:avisos_externos` usa esos avisos mientras tengan menos de `HORAS_AVISOS_EXTERNOS`.
+**IPs de GitHub Actions**: algunos sitios bloquean los rangos de Azure (cada corrida cae en otra IP: unos fallan de forma intermitente, como Argenprop o Remax, y otros siempre). Las peticiones pasan por `comun.pedir` (reintentos ante 429/5xx/timeouts, `esperas_429` para límites estrictos). Benuzzi y Guastavino cortan con 429 desde el tercer pedido (aun con 3 s entre pedidos): van con `pausa=20` y esperas largas; si `salud.json` sigue mostrando 429, darlos de baja (son ~17 % del mapa). Se eliminaron (dic. 2026) Gimenez, Raffin, Weidmann y Administraciones y Mandatos (plataforma /listing): el servidor no acepta conexiones desde GitHub ni por http (~2 % del mapa), y la decisión fue no depender de hardware propio. `GestorDatos.desactivar_ajenos` inactiva los avisos de portales que ya no están en `construir_scrapers()`: sin eso quedarían activos para siempre.
 
 Conocido (dic. 2026): Lenarduzzi está detrás de Cloudflare y le responde 520 a clientes que no son navegadores (no se intenta evadirlo); Remax devuelve 202/403 fuera de GitHub Actions; Argenprop bloquea las fichas (solo se usa el listado); Migone carga la ficha por JS desde `xintelapi.com.ar` y el scraper consulta esa API con la clave pública que trae la página. Menzella y Pino Maglione se dieron de baja (sitios caídos).
 

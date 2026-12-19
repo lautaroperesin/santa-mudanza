@@ -1,18 +1,4 @@
 {
- "ADMINYMANDATOS": {
-  "avisos": 10,
-  "ceros_seguidos": 0,
-  "cobertura": {
-   "dormitorios": 1.0,
-   "lat": 0.9,
-   "precio_num": 1.0,
-   "tipo": 1.0
-  },
-  "error": "Sin respuesta desde GitHub; avisos de la corrida local de hace 10 h (Error scrapeando Administraciones y Mandatos: HTTPSConnectionPool(host='administracionesymandatos.com.ar', port=443): Max retries exceeded with url: /listing?state=21&city=12432&purpose=rent&type=&beds=&q=&user_id=1566&shortBy=null&min_price=&max_price= (Caused by ConnectTimeoutError(<HTTPSConnection(host='administracionesymandatos.com.ar', port=443) at 0x7fe9d314f230>, 'Connection to administracionesymandatos.com.ar timed out. (connect timeout=8)')))",
-  "portal": "Administraciones y Mandatos",
-  "ultima_corrida": "2026-12-19T13:54:37Z",
-  "ultimo_ok": "2026-12-19T13:54:37Z"
- },
  "ALICANDRO": {
   "avisos": 6,
   "ceros_seguidos": 0,
@@ -139,20 +125,6 @@
   "ultima_corrida": "2026-12-19T13:55:12Z",
   "ultimo_ok": "2026-12-19T13:55:12Z"
  },
- "GIMENEZ": {
-  "avisos": 3,
-  "ceros_seguidos": 0,
-  "cobertura": {
-   "dormitorios": 1.0,
-   "lat": 1.0,
-   "precio_num": 0.33,
-   "tipo": 1.0
-  },
-  "error": "Sin respuesta desde GitHub; avisos de la corrida local de hace 10 h (Error scrapeando Gimenez Inmobiliaria: HTTPSConnectionPool(host='www.gimenezinmobiliaria.com.ar', port=443): Max retries exceeded with url: /listing?state=21&city=12432&purpose=rent&type=&beds=&q=&user_id=508&shortBy=null&min_price=&max_price= (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gimenezinmobiliaria.com.ar', port=443) at 0x7fe9d31d4cb0>, 'Connection to www.gimenezinmobiliaria.com.ar timed out. (connect timeout=8)')))",
-  "portal": "Gimenez Inmobiliaria",
-  "ultima_corrida": "2026-12-19T13:52:56Z",
-  "ultimo_ok": "2026-12-19T13:52:56Z"
- },
  "GUASTAVINO": {
   "avisos": 88,
   "ceros_seguidos": 0,
@@ -215,20 +187,6 @@
   "portal": "Penalva",
   "ultima_corrida": "2026-12-19T13:55:22Z",
   "ultimo_ok": "2026-12-19T13:55:22Z"
- },
- "RAFFIN": {
-  "avisos": 7,
-  "ceros_seguidos": 0,
-  "cobertura": {
-   "dormitorios": 1.0,
-   "lat": 1.0,
-   "precio_num": 0.0,
-   "tipo": 1.0
-  },
-  "error": "Sin respuesta desde GitHub; avisos de la corrida local de hace 10 h (Error scrapeando Raffin Inmobiliaria: HTTPSConnectionPool(host='www.raffininmobiliaria.com.ar', port=443): Max retries exceeded with url: /listing?state=21&city=12432&purpose=rent&type=&beds=&q=&user_id=1137&shortBy=null&min_price=&max_price= (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.raffininmobiliaria.com.ar', port=443) at 0x7fe9d314d610>, 'Connection to www.raffininmobiliaria.com.ar timed out. (connect timeout=8)')))",
-  "portal": "Raffin Inmobiliaria",
-  "ultima_corrida": "2026-12-19T13:53:30Z",
-  "ultimo_ok": "2026-12-19T13:53:30Z"
  },
  "REMAX": {
   "avisos": 0,
@@ -353,21 +311,7 @@
   },
   "error": null,
   "portal": "Ureta Cortes Inmobiliaria",
-  "ultima_corrida": "2026-12-19T13:55:43Z",
-  "ultimo_ok": "2026-12-19T13:55:43Z"
- },
- "WEIDMANN": {
-  "avisos": 1,
-  "ceros_seguidos": 0,
-  "cobertura": {
-   "dormitorios": 1.0,
-   "lat": 1.0,
-   "precio_num": 1.0,
-   "tipo": 1.0
-  },
-  "error": "Sin respuesta desde GitHub; avisos de la corrida local de hace 10 h (Error scrapeando Weidmann Inmobiliaria: HTTPSConnectionPool(host='inmobiliariaweidmann.com.ar', port=443): Max retries exceeded with url: /listing?state=21&city=12432&purpose=rent&type=&beds=&q=&user_id=416&shortBy=null&min_price=&max_price= (Caused by ConnectTimeoutError(<HTTPSConnection(host='inmobiliariaweidmann.com.ar', port=443) at 0x7fe9d314dfd0>, 'Connection to inmobiliariaweidmann.com.ar timed out. (connect timeout=8)')))",
-  "portal": "Weidmann Inmobiliaria",
-  "ultima_corrida": "2026-12-19T13:54:03Z",
-  "ultimo_ok": "2026-12-19T13:54:03Z"
+  "ultima_corrida": "2026-12-19T12:48:41Z",
+  "ultimo_ok": "2026-12-19T12:48:41Z"
  }
 }

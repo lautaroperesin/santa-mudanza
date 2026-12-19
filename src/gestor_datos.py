@@ -103,6 +103,16 @@ class GestorDatos:
             if not any(reg['id'] in ids for ids in portal_ids_vistos.values()):
                 reg['activo'] = False
 
+    def desactivar_ajenos(self, prefijos) -> int:
+        """Marca inactivos los avisos de portales que ya no están en la lista de scrapers (dados de
+        baja): ningún scraper los va a volver a ver, así que dar_de_baja nunca los alcanzaría."""
+        n = 0
+        for reg in self.propiedades.values():
+            if reg.get('activo') and reg['id'].split('_', 1)[0] not in prefijos:
+                reg['activo'] = False
+                n += 1
+        return n
+
     def purgar_inactivos(self, dias=DIAS_RETENCION_INACTIVOS):
         limite = (datetime.now(timezone.utc) - timedelta(days=dias)).strftime('%Y-%m-%dT%H:%M:%SZ')
         viejos = [i for i, r in self.propiedades.items()

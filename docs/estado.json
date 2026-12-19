@@ -1,13 +1,8 @@
 {
- "actualizado": "2026-12-19T13:55:47+00:00",
- "avisos_activos": 1053,
- "pines": 914,
+ "actualizado": "2026-12-19T13:58:52+00:00",
+ "avisos_activos": 1032,
+ "pines": 895,
  "portales": {
-  "Administraciones y Mandatos": {
-   "avisos": 10,
-   "ultimo_ok": "2026-12-19T13:54:37Z",
-   "al_dia": true
-  },
   "Alicandro Inmobiliaria": {
    "avisos": 6,
    "ultimo_ok": "2026-12-19T13:52:18Z",
@@ -53,11 +48,6 @@
    "ultimo_ok": "2026-12-19T13:55:12Z",
    "al_dia": true
   },
-  "Gimenez Inmobiliaria": {
-   "avisos": 3,
-   "ultimo_ok": "2026-12-19T13:52:56Z",
-   "al_dia": true
-  },
   "Guastavino": {
    "avisos": 88,
    "ultimo_ok": "2026-12-19T13:52:06Z",
@@ -81,11 +71,6 @@
   "Penalva": {
    "avisos": 32,
    "ultimo_ok": "2026-12-19T13:55:22Z",
-   "al_dia": true
-  },
-  "Raffin Inmobiliaria": {
-   "avisos": 7,
-   "ultimo_ok": "2026-12-19T13:53:30Z",
    "al_dia": true
   },
   "Remax": {
@@ -131,11 +116,6 @@
   "Ureta Cortes Inmobiliaria": {
    "avisos": 38,
    "ultimo_ok": "2026-12-19T13:55:43Z",
-   "al_dia": true
-  },
-  "Weidmann Inmobiliaria": {
-   "avisos": 1,
-   "ultimo_ok": "2026-12-19T13:54:03Z",
    "al_dia": true
   }
  }

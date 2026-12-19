@@ -20,20 +20,29 @@ REINTENTOS = 2
 REINTENTAR_STATUS = {429, 502, 503, 504}
 
 
-def pedir(metodo, url, **kwargs):
+def pedir(metodo, url, esperas_429=None, **kwargs):
     """requests.request con reintentos ante límites de pedidos (429), caídas momentáneas (5xx)
-    y conexiones que no responden. Respeta Retry-After (hasta 20 s)."""
+    y conexiones que no responden. Respeta Retry-After (hasta 20 s).
+
+    esperas_429: segundos a esperar antes de cada reintento tras un 429, para los sitios con un
+    límite de pedidos estricto (p. ej. (40, 70)); por defecto, los reintentos cortos de siempre."""
     kwargs.setdefault('timeout', TIMEOUT)
     kwargs.setdefault('headers', HEADERS)
-    for intento in range(REINTENTOS + 1):
+    reintentos = max(REINTENTOS, len(esperas_429 or ()))
+    for intento in range(reintentos + 1):
         try:
             r = requests.request(metodo, url, **kwargs)
         except (requests.ConnectionError, requests.Timeout):
-            if intento == REINTENTOS:
+            if intento >= REINTENTOS:
                 raise
             time.sleep(3 * 2 ** intento)
             continue
-        if r.status_code not in REINTENTAR_STATUS or intento == REINTENTOS:
+        if r.status_code not in REINTENTAR_STATUS or intento == reintentos:
+            return r
+        if r.status_code == 429 and esperas_429:
+            time.sleep(esperas_429[intento])
+            continue
+        if intento >= REINTENTOS:
             return r
         espera = r.headers.get('Retry-After', '')
         time.sleep(min(int(espera), 20) if espera.isdigit() else 3 * 2 ** intento)

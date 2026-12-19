@@ -30,16 +30,3 @@ def test_portal_sin_actualizar_no_se_exporta(tmp_path):
     estado = json.load(open(tmp_path / 'docs' / 'estado.json', encoding='utf-8'))['portales']
     assert estado['Viejo SRL']['al_dia'] is False       # nombre legible tomado de la base
     assert estado['Al Día']['al_dia'] is True
-
-
-def test_avisos_externos_vigentes_y_vencidos(tmp_path):
-    from main import avisos_externos
-    ahora = datetime.now(timezone.utc)
-    (tmp_path / 'BENUZZI.json').write_text(json.dumps(
-        {'generado': (ahora - timedelta(hours=5)).isoformat(), 'avisos': [{'id': 'BENUZZI_1'}]}), encoding='utf-8')
-    (tmp_path / 'VIEJO.json').write_text(json.dumps(
-        {'generado': (ahora - timedelta(days=3)).isoformat(), 'avisos': [{'id': 'VIEJO_1'}]}), encoding='utf-8')
-    avisos, horas = avisos_externos('BENUZZI', carpeta=str(tmp_path))
-    assert avisos == [{'id': 'BENUZZI_1'}] and round(horas) == 5
-    assert avisos_externos('VIEJO', carpeta=str(tmp_path)) is None
-    assert avisos_externos('NOEXISTE', carpeta=str(tmp_path)) is None

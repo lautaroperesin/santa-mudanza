@@ -18,7 +18,7 @@
   "ultima_vez": "2026-12-18T20:03:40Z"
  },
  "ADMINYMANDATOS_227441": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "ADMINISTRACIONES Y MANDATOS - ALQUILA - 1 DORMIT",
   "direccion": "ADMINISTRACIONES Y MANDATOS - ALQUILA - 1 DORMIT",
@@ -39,7 +39,7 @@
   "ultima_vez": "2026-12-19T13:54:37Z"
  },
  "ADMINYMANDATOS_227619": {
-  "activo": true,
+  "activo": false,
   "barrio": "Roma",
   "descripcion": "ADMINISTRACIONES Y MANDATOS - ALQUILA - INTERNO - 2 DORMIT",
   "direccion": "ADMINISTRACIONES Y MANDATOS - ALQUILA - INTERNO - 2 DORMIT",
@@ -60,7 +60,7 @@
   "ultima_vez": "2026-12-19T13:54:37Z"
  },
  "ADMINYMANDATOS_236072": {
-  "activo": true,
+  "activo": false,
   "descripcion": "ADMINISTRACIONES Y MANDATOS - ALQUILA - 2 DORMITORIOS",
   "direccion": "ADMINISTRACIONES Y MANDATOS - ALQUILA - 2 DORMITORIOS",
   "dormitorios": 2,
@@ -78,7 +78,7 @@
   "ultima_vez": "2026-12-19T13:54:37Z"
  },
  "ADMINYMANDATOS_236650": {
-  "activo": true,
+  "activo": false,
   "barrio": "Candioti Sud",
   "descripcion": "ADMINISTRACIONES Y MANDATOS - ALQUILA - INTERNO - 2 DORMIT",
   "direccion": "ADMINISTRACIONES Y MANDATOS - ALQUILA - INTERNO - 2 DORMIT",
@@ -99,7 +99,7 @@
   "ultima_vez": "2026-12-19T13:54:37Z"
  },
  "ADMINYMANDATOS_237359": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "ADMINISTRACIONES Y MANDATOS - ALQUILA - 2 DORMIT",
   "direccion": "ADMINISTRACIONES Y MANDATOS - ALQUILA - 2 DORMIT",
@@ -120,7 +120,7 @@
   "ultima_vez": "2026-12-19T13:54:37Z"
  },
  "ADMINYMANDATOS_249109": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "ADMINISTRACIONES Y MANDATOS - ALQUILA - 1 DORMIT",
   "direccion": "ADMINISTRACIONES Y MANDATOS - ALQUILA - 1 DORMIT",
@@ -141,7 +141,7 @@
   "ultima_vez": "2026-12-19T13:54:37Z"
  },
  "ADMINYMANDATOS_251890": {
-  "activo": true,
+  "activo": false,
   "barrio": "Ex-Plaza España",
   "descripcion": "ADMINISTRACIONES Y MANDATOS - ALQUILA - 2 DORMIT",
   "direccion": "ADMINISTRACIONES Y MANDATOS - ALQUILA - 2 DORMIT",
@@ -162,7 +162,7 @@
   "ultima_vez": "2026-12-19T13:54:37Z"
  },
  "ADMINYMANDATOS_251891": {
-  "activo": true,
+  "activo": false,
   "barrio": "Candioti Sud",
   "descripcion": "ADMINISTRACIONES Y MANDATOS - ALQUILA - 3 DORMIT",
   "direccion": "ADMINISTRACIONES Y MANDATOS - ALQUILA - 3 DORMIT",
@@ -183,7 +183,7 @@
   "ultima_vez": "2026-12-19T13:54:37Z"
  },
  "ADMINYMANDATOS_251893": {
-  "activo": true,
+  "activo": false,
   "barrio": "Candioti Sud",
   "descripcion": "ADMINISTRACIONES Y MANDATOS - ALQUILA - 2 DORMIT",
   "direccion": "ADMINISTRACIONES Y MANDATOS - ALQUILA - 2 DORMIT",
@@ -204,7 +204,7 @@
   "ultima_vez": "2026-12-19T13:54:37Z"
  },
  "ADMINYMANDATOS_251895": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "ADMINISTRACIONES Y MANDATOS - ALQUILA - 2 DORMIT - PRIMER NIVEL",
   "direccion": "ADMINISTRACIONES Y MANDATOS - ALQUILA - 2 DORMIT - PRIMER NIVEL",
@@ -9767,7 +9767,7 @@
   "ultima_vez": "2026-12-18T20:03:40Z"
  },
  "GIMENEZ_139786": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "San Martin N°1878, ciudad de",
   "direccion": "San Martin N°1878, ciudad de",
@@ -9788,7 +9788,7 @@
   "ultima_vez": "2026-12-19T13:52:56Z"
  },
  "GIMENEZ_140312": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "General Urquiza N°2309, 4° Piso al frente",
   "direccion": "General Urquiza N°2309, 4° Piso al frente",
@@ -9809,7 +9809,7 @@
   "ultima_vez": "2026-12-19T13:52:56Z"
  },
  "GIMENEZ_179306": {
-  "activo": true,
+  "activo": false,
   "barrio": "Ex-Plaza España",
   "descripcion": "SANTA FE: calle Rivadavia 2851, Piso 4° Depto \"G\", ciudad de",
   "direccion": "SANTA FE: calle Rivadavia 2851, Piso 4° Depto \"G\", ciudad de",
@@ -15645,7 +15645,7 @@
   "ultima_vez": "2026-12-19T13:55:22Z"
  },
  "RAFFIN_147248": {
-  "activo": true,
+  "activo": false,
   "barrio": "Schneider",
   "descripcion": "Fray Cayetano Rodriguez 3900 alquiler",
   "direccion": "Fray Cayetano Rodriguez 3900 alquiler",
@@ -15666,7 +15666,7 @@
   "ultima_vez": "2026-12-19T13:53:30Z"
  },
  "RAFFIN_182623": {
-  "activo": true,
+  "activo": false,
   "barrio": "Fomento 9 de Julio",
   "descripcion": "Luciano Torrent 3100 Casa al frente de dos dormitorios y patio seco",
   "direccion": "Luciano Torrent 3100 Casa al frente de dos dormitorios y patio seco",
@@ -15687,7 +15687,7 @@
   "ultima_vez": "2026-12-19T13:53:30Z"
  },
  "RAFFIN_216763": {
-  "activo": true,
+  "activo": false,
   "barrio": "Fomento 9 de Julio",
   "descripcion": "9 de Julio 4700 Casa en alquiler en Barrio Fomento",
   "direccion": "9 de Julio 4700 Casa en alquiler en Barrio Fomento",
@@ -15708,7 +15708,7 @@
   "ultima_vez": "2026-12-19T13:53:30Z"
  },
  "RAFFIN_216766": {
-  "activo": true,
+  "activo": false,
   "barrio": "Barranquitas",
   "descripcion": "4 de Enero al 4300 Casa amoblada con cochera Barrio Fomento",
   "direccion": "4 de Enero al 4300 Casa amoblada con cochera Barrio Fomento",
@@ -15729,7 +15729,7 @@
   "ultima_vez": "2026-12-19T13:53:30Z"
  },
  "RAFFIN_219011": {
-  "activo": true,
+  "activo": false,
   "barrio": "Ex-Plaza España",
   "descripcion": "Departamento de un dormitorio en Torre Hipolito",
   "direccion": "Departamento de un dormitorio en Torre Hipolito",
@@ -15750,7 +15750,7 @@
   "ultima_vez": "2026-12-19T13:53:30Z"
  },
  "RAFFIN_219636": {
-  "activo": true,
+  "activo": false,
   "barrio": "Ex-Plaza España",
   "descripcion": "Departamento un dormitorio en alquiler en Torre Campanario XXI",
   "direccion": "Departamento un dormitorio en alquiler en Torre Campanario XXI",
@@ -15771,7 +15771,7 @@
   "ultima_vez": "2026-12-19T13:53:30Z"
  },
  "RAFFIN_220153": {
-  "activo": true,
+  "activo": false,
   "barrio": "Mariano Comas",
   "descripcion": "Departamento amplio en Aristobulo del Valle al 3600",
   "direccion": "Departamento amplio en Aristobulo del Valle al 3600",
@@ -23107,7 +23107,7 @@
   "ultima_vez": "2026-12-18T20:03:40Z"
  },
  "WEIDMANN_156341": {
-  "activo": true,
+  "activo": false,
   "barrio": "Mariano Comas",
   "descripcion": "Departamento 1 dormitorio con cochera en alquiler, sobre Bv. Pellegrini",
   "direccion": "Departamento 1 dormitorio con cochera en alquiler, sobre Bv. Pellegrini",

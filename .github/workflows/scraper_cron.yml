@@ -2,9 +2,9 @@ name: Scraper Departamentos
 
 on:
   schedule:
-    # Respaldo cada 3 horas, fuera del minuto 0 (GitHub demora o descarta esos). El disparo
-    # principal es externo: cron-job.org llama a workflow_dispatch cada hora (ver CLAUDE.md).
-    - cron: '37 */3 * * *'
+    # Respaldo cada 6 horas, fuera del minuto 0 (GitHub demora o descarta esos). El disparo
+    # principal es externo: cron-job.org llama a workflow_dispatch cada 4 horas (ver CLAUDE.md).
+    - cron: '37 */6 * * *'
   workflow_dispatch: # Permite ejecutarlo manualmente desde la pestaña Actions
 
 permissions:
@@ -62,6 +62,12 @@ jobs:
           git add data docs
           if git diff --staged --quiet; then exit 0; fi
           git commit -m "Auto: Actualizar base de datos de departamentos"
-          # alguien pudo pushear mientras corría el scraper
-          git pull --rebase origin "${GITHUB_REF_NAME}"
-          git push
+          # alguien pudo pushear mientras corría el scraper (otra corrida, un commit mío): estos archivos
+          # se regeneran enteros en cada corrida, así que ante un choque gana la corrida más reciente
+          # (en un rebase, "theirs" es el commit que se está reaplicando: el nuestro)
+          for intento in 1 2 3; do
+            git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep $((intento * 5))
+          done
+          exit 1

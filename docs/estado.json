@@ -1,115 +1,142 @@
 {
- "actualizado": "2026-12-19T01:02:48+00:00",
+ "actualizado": "2026-12-19T03:38:51+00:00",
  "avisos_activos": 1055,
- "pines": 898,
+ "pines": 915,
  "portales": {
-  "ADMINYMANDATOS": {
+  "Administraciones y Mandatos": {
    "avisos": 0,
-   "ultimo_ok": "2026-12-18T20:07:41Z"
+   "ultimo_ok": "2026-12-18T20:07:41Z",
+   "al_dia": true
   },
   "Alicandro Inmobiliaria": {
    "avisos": 6,
-   "ultimo_ok": "2026-12-19T01:00:15Z"
+   "ultimo_ok": "2026-12-19T01:00:15Z",
+   "al_dia": true
   },
   "APL Inmobiliaria": {
    "avisos": 27,
-   "ultimo_ok": "2026-12-19T01:01:15Z"
+   "ultimo_ok": "2026-12-19T01:01:15Z",
+   "al_dia": true
   },
   "Argenprop": {
    "avisos": 205,
-   "ultimo_ok": "2026-12-19T01:00:53Z"
+   "ultimo_ok": "2026-12-19T01:00:53Z",
+   "al_dia": true
   },
-  "BENUZZI": {
+  "Benuzzi": {
    "avisos": 0,
-   "ultimo_ok": "2026-12-18T20:03:56Z"
+   "ultimo_ok": "2026-12-18T20:03:56Z",
+   "al_dia": true
   },
   "Bottai": {
    "avisos": 68,
-   "ultimo_ok": "2026-12-19T01:00:46Z"
+   "ultimo_ok": "2026-12-19T01:00:46Z",
+   "al_dia": true
   },
   "Christen Inmobiliaria": {
    "avisos": 16,
-   "ultimo_ok": "2026-12-19T01:00:11Z"
+   "ultimo_ok": "2026-12-19T01:00:11Z",
+   "al_dia": true
   },
   "Cofasa Inmobiliaria": {
    "avisos": 8,
-   "ultimo_ok": "2026-12-19T01:00:17Z"
+   "ultimo_ok": "2026-12-19T01:00:17Z",
+   "al_dia": true
   },
   "Concepto Inmobiliaria": {
    "avisos": 2,
-   "ultimo_ok": "2026-12-19T01:00:18Z"
+   "ultimo_ok": "2026-12-19T01:00:18Z",
+   "al_dia": true
   },
   "Esquivel Inmobiliaria": {
    "avisos": 25,
-   "ultimo_ok": "2026-12-19T01:00:54Z"
+   "ultimo_ok": "2026-12-19T01:00:54Z",
+   "al_dia": true
   },
-  "GIMENEZ": {
+  "Gimenez Inmobiliaria": {
    "avisos": 0,
-   "ultimo_ok": "2026-12-18T20:06:30Z"
+   "ultimo_ok": "2026-12-18T20:06:30Z",
+   "al_dia": true
   },
-  "GUASTAVINO": {
+  "Guastavino": {
    "avisos": 0,
-   "ultimo_ok": "2026-12-18T20:04:04Z"
+   "ultimo_ok": "2026-12-18T20:04:04Z",
+   "al_dia": true
   },
   "LENARDUZZI": {
    "avisos": 0,
-   "ultimo_ok": null
+   "ultimo_ok": null,
+   "al_dia": true
   },
-  "MIGONE": {
+  "Migone": {
    "avisos": 0,
-   "ultimo_ok": "2026-12-18T22:02:27Z"
+   "ultimo_ok": "2026-12-18T22:02:27Z",
+   "al_dia": true
   },
   "Orcu Inmobiliaria": {
    "avisos": 53,
-   "ultimo_ok": "2026-12-19T01:00:37Z"
+   "ultimo_ok": "2026-12-19T01:00:37Z",
+   "al_dia": true
   },
   "Penalva": {
    "avisos": 32,
-   "ultimo_ok": "2026-12-19T01:01:05Z"
+   "ultimo_ok": "2026-12-19T01:01:05Z",
+   "al_dia": true
   },
-  "RAFFIN": {
+  "Raffin Inmobiliaria": {
    "avisos": 0,
-   "ultimo_ok": "2026-12-18T20:06:58Z"
+   "ultimo_ok": "2026-12-18T20:06:58Z",
+   "al_dia": true
   },
   "Remax": {
    "avisos": 77,
-   "ultimo_ok": "2026-12-19T01:00:44Z"
+   "ultimo_ok": "2026-12-19T01:00:44Z",
+   "al_dia": true
   },
   "Royo Inmobiliaria": {
    "avisos": 19,
-   "ultimo_ok": "2026-12-19T01:00:13Z"
+   "ultimo_ok": "2026-12-19T01:00:13Z",
+   "al_dia": true
   },
   "Salas Inmobiliaria": {
    "avisos": 106,
-   "ultimo_ok": "2026-12-19T01:00:41Z"
+   "ultimo_ok": "2026-12-19T01:00:41Z",
+   "al_dia": true
   },
   "Samar": {
    "avisos": 28,
-   "ultimo_ok": "2026-12-19T01:00:56Z"
+   "ultimo_ok": "2026-12-19T01:00:56Z",
+   "al_dia": true
   },
   "Sarricchio Inmobiliaria": {
    "avisos": 18,
-   "ultimo_ok": "2026-12-19T01:01:22Z"
+   "ultimo_ok": "2026-12-19T01:01:22Z",
+   "al_dia": true
   },
   "Sauce": {
    "avisos": 39,
-   "ultimo_ok": "2026-12-19T01:01:03Z"
+   "ultimo_ok": "2026-12-19T01:01:03Z",
+   "al_dia": true
   },
-  "SFPROP": {
+  "Santa Fe Propiedades": {
    "avisos": 0,
-   "ultimo_ok": "2026-12-18T22:05:38Z"
+   "ultimo_ok": "2026-12-18T22:05:38Z",
+   "al_dia": true
   },
   "Taverna": {
    "avisos": 1,
-   "ultimo_ok": "2026-12-19T01:00:09Z"
+   "ultimo_ok": "2026-12-19T01:00:09Z",
+   "al_dia": true
   },
-  "URETACORTES": {
+  "Ureta Cortes Inmobiliaria": {
    "avisos": 0,
-   "ultimo_ok": "2026-12-18T22:05:11Z"
+   "ultimo_ok": "2026-12-18T22:05:11Z",
+   "al_dia": true
   },
-  "WEIDMANN": {
+  "Weidmann Inmobiliaria": {
    "avisos": 0,
-   "ultimo_ok": "2026-12-18T20:07:05Z"
+   "ultimo_ok": "2026-12-18T20:07:05Z",
+   "al_dia": true
   }
  }
 }

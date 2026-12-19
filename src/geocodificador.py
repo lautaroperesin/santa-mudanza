@@ -12,6 +12,22 @@ CIUDAD = "Santa Fe, Argentina"
 USER_AGENT = "mapa-departamentos-santafe/1.0"
 
 
+# Abreviaturas que Nominatim no reconoce ("Pje Irala al 2800" no se encuentra; "Pasaje Irala 2800" sí)
+ABREVIATURAS = [
+    (r'\bpje\.?(?=\s)', 'Pasaje'), (r'\bgdor\.?(?=\s)', 'Gobernador'), (r'\bmons\.?(?=\s)', 'Monseñor'),
+    (r'\bgral\.?(?=\s)', 'General'), (r'\bdr\.?(?=\s)', 'Doctor'), (r'\bpte\.?(?=\s)', 'Presidente'),
+    (r'\bfdo\.?(?=\s)', 'Fernando'), (r'\bbv\.?(?=\s)|\bbvard\.?(?=\s)|\bblvd\.?(?=\s)', 'Bulevar'),
+    (r'\bav\.?(?=\s)|\bavda\.?(?=\s)', 'Avenida'), (r'\bsto\.?(?=\s)', 'Santo'),
+    (r'\b(\d+)\s*(?:ro|ero|°|º)(?=\s+de\b)', r'\1'),            # "1ro de Enero" -> "1 de Enero"
+]
+
+
+def expandir_abreviaturas(texto: str) -> str:
+    for patron, reemplazo in ABREVIATURAS:
+        texto = re.sub(patron, reemplazo, texto, flags=re.I)
+    return texto
+
+
 def limpiar_direccion(texto: str) -> str:
     """Deja 'Calle 1234' quitando piso/depto y texto sobrante."""
     texto = (texto or '').split(',')[0]
@@ -82,7 +98,7 @@ class Geocodificador:
 
         precision: 'exacta' (calle y número), 'barrio' o 'ciudad'.
         """
-        calle = limpiar_direccion(direccion)
+        calle = expandir_abreviaturas(limpiar_direccion(direccion))
         if calle and re.search(r'\d', calle):
             res = self._consultar(f"{calle}, {CIUDAD}")
             if res:

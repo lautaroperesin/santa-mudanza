@@ -25,7 +25,7 @@ export interface Estado {
   actualizado: string
   avisos_activos: number
   pines: number
-  portales: Record<string, { avisos: number; ultimo_ok?: string }>
+  portales: Record<string, { avisos: number; ultimo_ok?: string; al_dia?: boolean }>
 }
 
 // En producción los datos frescos salen del repo (los commitea el workflow cada hora), así no hace
@@ -68,9 +68,20 @@ export const cargarEstado = () => primeraQueResponda<Estado>('estado.json')
 
 // ---------------------------------------------------------------- formato
 
+// Relleno que agregan los portales y no le dice nada a quien busca en Santa Fe
+const RELLENO: [RegExp, string][] = [
+  [/\s*-\s*alquiler\s*-\s*argentina,\s*santa fe\s*-\s*/i, ' en '],  // "Departamento - alquiler - argentina, santa fe - X"
+  [/^(se alquila|alquilo|alquiler( de)?)\s+/i, ''],
+  [/\ben alquiler\s+en\b/i, 'en'],
+  [/,?\s*santa fe( capital)?\s*$/i, ''],
+]
+
 /** "SAN JERONIMO 1900 - Cod:123" -> "San Jeronimo 1900" */
 export function limpiarTitulo(t: string): string {
-  let s = t.replace(/\s*[-–|]?\s*c[oó]d(igo)?\.?\s*:?\s*\d+.*$/i, '').replace(/\s+/g, ' ').trim()
+  let s = t.replace(/\uFFFD+/g, ' ').replace(/\s*[-–|]?\s*c[oó]d(igo)?\.?\s*:?\s*\d+.*$/i, '').replace(/\s+/g, ' ').trim()
+  for (const [patron, reemplazo] of RELLENO) s = s.replace(patron, reemplazo).trim()
+  s = s.replace(/[\s\-–·|,.:\uFFFD]+$/u, '').replace(/^[\s\-–·|,.:]+/u, '')
+  if (s) s = s[0].toUpperCase() + s.slice(1)
   const letras = s.replace(/[^A-Za-zÁÉÍÓÚÑáéíóúñ]/g, '')
   if (letras.length > 3 && letras === letras.toUpperCase()) {
     s = s.toLowerCase().replace(/(^|[\s(/-])(\p{L})/gu, (_, a, b) => a + b.toUpperCase())

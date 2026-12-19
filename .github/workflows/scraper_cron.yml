@@ -2,8 +2,9 @@ name: Scraper Departamentos
 
 on:
   schedule:
-    # Ejecutar cada una hora
-    - cron: '0 * * * *'
+    # Respaldo cada 3 horas, fuera del minuto 0 (GitHub demora o descarta esos). El disparo
+    # principal es externo: cron-job.org llama a workflow_dispatch cada hora (ver CLAUDE.md).
+    - cron: '37 */3 * * *'
   workflow_dispatch: # Permite ejecutarlo manualmente desde la pestaña Actions
 
 permissions:
@@ -26,7 +27,7 @@ jobs:
       - name: Configurar Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.10'
+          python-version: '3.12'
           cache: pip
 
       - name: Instalar dependencias
@@ -39,6 +40,19 @@ jobs:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python main.py
+
+      - name: Resumen de portales
+        if: always()
+        run: |
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          salud = json.load(open('data/salud.json', encoding='utf-8'))
+          print('| Portal | Avisos | Corridas en 0 | Error |')
+          print('|---|---:|---:|---|')
+          for n, e in sorted(salud.items(), key=lambda x: (x[1].get('avisos', 0) > 0, x[0])):
+              error = (e.get('error') or '').replace('|', '/')[:200]
+              print(f"| {n} | {e.get('avisos', 0)} | {e.get('ceros_seguidos', 0)} | {error} |")
+          PY
 
       - name: Guardar base de datos y datos del mapa
         run: |

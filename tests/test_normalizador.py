@@ -57,7 +57,7 @@ def test_coordenadas_fuera_de_santa_fe_se_descartan():
 
 
 def test_normalizar_respeta_datos_del_scraper():
-    p = normalizar({'id': 'X_1', 'titulo': 'Casa 3 dormitorios', 'precio': '$ 900.000',
+    p = normalizar({'id': 'X_1', 'titulo': 'Hermosa unidad, ideal casa de estudiantes, 3 dormitorios', 'precio': '$ 900.000',
                     'tipo': 'departamento', 'dormitorios': '2', 'lat': -31.63, 'lng': -60.70})
     assert p['tipo'] == 'departamento'
     assert p['dormitorios'] == 2
@@ -67,3 +67,23 @@ def test_normalizar_respeta_datos_del_scraper():
 
 def test_ambientes_a_dormitorios():
     assert normalizar({'id': 'X_1', 'titulo': 'Depto', 'precio': '', 'ambientes': 3})['dormitorios'] == 2
+
+
+def test_tipo_del_titulo_gana_al_del_portal():
+    from src.normalizador import normalizar
+    assert normalizar({'titulo': 'Casa 2 Dorm I H. Yrigoyen 3700', 'tipo': 'departamento'})['tipo'] == 'casa'
+    assert normalizar({'titulo': 'Dpto 1 Dorm I Suipacha 3100', 'tipo': 'casa'})['tipo'] == 'departamento'
+    assert normalizar({'titulo': 'Hermosa unidad en Candioti', 'tipo': 'casa'})['tipo'] == 'casa'
+
+
+def test_pedro_candioti_sud_se_muestra_como_candioti_sud():
+    from src.normalizador import barrio_canonico
+    assert barrio_canonico('Pedro Candioti Sud') == 'Candioti Sud'
+
+
+def test_abreviaturas_de_calles_se_expanden_para_geocodificar():
+    from src.geocodificador import expandir_abreviaturas, limpiar_direccion
+    assert expandir_abreviaturas(limpiar_direccion('Pje Irala al 2800')) == 'Pasaje Irala 2800'
+    assert expandir_abreviaturas(limpiar_direccion('Gdor. Vera al 3300')) == 'Gobernador Vera 3300'
+    assert expandir_abreviaturas(limpiar_direccion('1ro De Enero 100, Piso 7°')) == '1 De Enero 100'
+    assert expandir_abreviaturas('25 de Mayo 1500') == '25 de Mayo 1500'

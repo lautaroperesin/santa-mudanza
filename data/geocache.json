@@ -24,6 +24,10 @@
   -31.650769,
   -60.7118236
  ],
+ "1 De Enero 100, Santa Fe, Argentina": [
+  -31.6498912,
+  -60.6982092
+ ],
  "1 de Mayo 2400, Santa Fe, Argentina": [
   -31.6471042,
   -60.7107991
@@ -98,6 +102,10 @@
   -31.6375159,
   -60.7030069
  ],
+ "25 De Mayo 3144, Santa Fe, Argentina": [
+  -31.6397107,
+  -60.7036731
+ ],
  "25 de Mayo 1774, Santa Fe, Argentina": [
   -31.6552825,
   -60.7077822
@@ -126,6 +134,10 @@
  "4 DE ENERO 3400, Santa Fe, Argentina": [
   -31.63575,
   -60.708843
+ ],
+ "4 De Enero 3449, Santa Fe, Argentina": [
+  -31.6350883,
+  -60.70881
  ],
  "4 de Enero 1400, Santa Fe, Argentina": [
   -31.6583403,
@@ -186,6 +198,10 @@
  "9 DE JULIO 3400, Santa Fe, Argentina": [
   -31.6363654,
   -60.7062048
+ ],
+ "9 De Julio 1637, Santa Fe, Argentina": [
+  -31.6561151,
+  -60.7121891
  ],
  "9 De Julio 2910, Santa Fe, Argentina": [
   -31.6415739,
@@ -293,6 +309,10 @@
  "Amenabar 3000, Santa Fe, Argentina": [
   -31.6589404,
   -60.7116098
+ ],
+ "Amenabar 3332, Santa Fe, Argentina": [
+  -31.6574736,
+  -60.7198786
  ],
  "Antonia Godoy 6800, Santa Fe, Argentina": [
   -31.6100471,
@@ -408,6 +428,10 @@
   -31.6393272,
   -60.6994388
  ],
+ "Belgrano 3295, Santa Fe, Argentina": [
+  -31.6384989,
+  -60.6993019
+ ],
  "Belgrano 3500, Santa Fe, Argentina": [
   -31.637538,
   -60.6989616
@@ -500,6 +524,8 @@
   -31.6422799,
   -60.6945372
  ],
+ "Calle 1 de Enero 2200, Santa Fe, Argentina": null,
+ "Calle 1 de Enero 2400, Santa Fe, Argentina": null,
  "Calle 1º de Enero 2200, Santa Fe, Argentina": null,
  "Calle 1º de Enero 2400, Santa Fe, Argentina": null,
  "Calle 6 Lote 100, Santa Fe, Argentina": [
@@ -537,6 +563,10 @@
   -31.6341699,
   -60.6955791
  ],
+ "Chacabuco 2091, Santa Fe, Argentina": [
+  -31.6340646,
+  -60.6965946
+ ],
  "Corrientes 1500, Santa Fe, Argentina": [
   -31.6576462,
   -60.7791292
@@ -564,6 +594,10 @@
  "Crespo 3200, Santa Fe, Argentina": [
   -31.6760611,
   -60.774823
+ ],
+ "Cruz Roja 1556, Santa Fe, Argentina": [
+  -31.6577596,
+  -60.7071258
  ],
  "Cándido Pujato 2900, Santa Fe, Argentina": [
   -31.6333637,
@@ -624,6 +658,10 @@
   -31.6006497,
   -60.7163911
  ],
+ "Eva Peron 2920, Santa Fe, Argentina": [
+  -31.6436853,
+  -60.7101216
+ ],
  "Eva Perón 2400, Santa Fe, Argentina": [
   -31.6448435,
   -60.703906
@@ -645,9 +683,17 @@
   -31.6488146,
   -60.7153125
  ],
+ "Francia 2215, Santa Fe, Argentina": [
+  -31.6483297,
+  -60.715309
+ ],
  "Francia 2500, Santa Fe, Argentina": [
   -31.6450257,
   -60.7142392
+ ],
+ "Francia 2560, Santa Fe, Argentina": [
+  -31.6443114,
+  -60.714025
  ],
  "Francia 2900, Santa Fe, Argentina": [
   -31.6409809,
@@ -665,6 +711,22 @@
  ],
  "Gdor. Crespo 2500, Santa Fe, Argentina": null,
  "Gdor. Vera 3300, Santa Fe, Argentina": null,
+ "General E López 3600, Santa Fe, Argentina": [
+  -31.5818369,
+  -60.7279067
+ ],
+ "General LAS HERAS 7200, Santa Fe, Argentina": [
+  -31.6032358,
+  -60.6877104
+ ],
+ "General López 2900, Santa Fe, Argentina": [
+  -31.6697322,
+  -60.7740864
+ ],
+ "Gobernador Crespo 2500, Santa Fe, Argentina": [
+  -31.6404882,
+  -60.7083909
+ ],
  "Gobernador Vera 3300, Santa Fe, Argentina": [
   -31.6416799,
   -60.7145848
@@ -762,6 +824,18 @@
  "José María Zuviría 1200, Santa Fe, Argentina": [
   -31.620581,
   -60.6824745
+ ],
+ "Juan De Garay 3077, Santa Fe, Argentina": [
+  -31.6514916,
+  -60.7143812
+ ],
+ "Juan De Garay 3347, Santa Fe, Argentina": [
+  -31.6508371,
+  -60.7180174
+ ],
+ "Juan Diaz De Solis 3020, Santa Fe, Argentina": [
+  -31.5671721,
+  -60.7036031
  ],
  "Juan Diaz de Solis 3000, Santa Fe, Argentina": [
   -31.62356,
@@ -887,6 +961,10 @@
   -31.6491212,
   -60.7073114
  ],
+ "Mendoza 2907, Santa Fe, Argentina": [
+  -31.6481255,
+  -60.7112748
+ ],
  "Mendoza 3600, Santa Fe, Argentina": [
   -31.6458141,
   -60.7198853
@@ -900,6 +978,10 @@
   -60.6782214
  ],
  "Mons. Zaspe 2600, Santa Fe, Argentina": null,
+ "Monseñor Zaspe 2600, Santa Fe, Argentina": [
+  -31.651697,
+  -60.7334979
+ ],
  "Monseñor Zazpe 2400, Santa Fe, Argentina": [
   -31.6561828,
   -60.7068264
@@ -956,6 +1038,10 @@
   -31.6358126,
   -60.7082176
  ],
+ "Obispo Gelabert 2562, Santa Fe, Argentina": [
+  -31.6368555,
+  -60.7032943
+ ],
  "Obispo Gelabert 3200, Santa Fe, Argentina": [
   -31.6350427,
   -60.7114812
@@ -987,11 +1073,35 @@
   -31.5993185,
   -60.69612
  ],
+ "Pasaje Arzamendia 5900, Santa Fe, Argentina": [
+  -31.6168912,
+  -60.6822287
+ ],
  "Pasaje Bepmale 3700, Santa Fe, Argentina": null,
+ "Pasaje Castrobarro 3300, Santa Fe, Argentina": [
+  -31.6292191,
+  -60.7118446
+ ],
  "Pasaje Cingolani 3882, Santa Fe, Argentina": null,
  "Pasaje Echeverria 2300, Santa Fe, Argentina": [
   -31.5976827,
   -60.7054771
+ ],
+ "Pasaje Echeverría 5400, Santa Fe, Argentina": [
+  -31.6509553,
+  -60.7207612
+ ],
+ "Pasaje IRALA 2800, Santa Fe, Argentina": [
+  -31.6311321,
+  -60.7051114
+ ],
+ "Pasaje IRALA 2900, Santa Fe, Argentina": [
+  -31.6308669,
+  -60.7059756
+ ],
+ "Pasaje Irala 2800, Santa Fe, Argentina": [
+  -31.6311321,
+  -60.7051114
  ],
  "Pasaje dean funes 1100, Santa Fe, Argentina": [
   -31.6166516,
@@ -1027,6 +1137,10 @@
  "Pje Irala 2800, Santa Fe, Argentina": null,
  "Pje. Arzamendia 5900, Santa Fe, Argentina": null,
  "Pje. Echeverría 5400, Santa Fe, Argentina": null,
+ "Presidente Roca 100, Santa Fe, Argentina": [
+  -31.5547477,
+  -60.7258863
+ ],
  "Primera Junta 3200, Santa Fe, Argentina": [
   -31.6460046,
   -60.7144178
@@ -1061,6 +1175,10 @@
  "Rivadavia 2400, Santa Fe, Argentina": [
   -31.6481583,
   -60.7056973
+ ],
+ "Rivadavia 2447, Santa Fe, Argentina": [
+  -31.6477419,
+  -60.7054755
  ],
  "Rivadavia 2600, Santa Fe, Argentina": [
   -31.6710661,
@@ -1203,6 +1321,10 @@
   -31.6504869,
   -60.7173297
  ],
+ "Saavedra 2233, Santa Fe, Argentina": [
+  -31.6477961,
+  -60.7165316
+ ],
  "Saavedra 2300, Santa Fe, Argentina": [
   -31.6467476,
   -60.7160356
@@ -1219,6 +1341,10 @@
   -31.6418159,
   -60.7146853
  ],
+ "Saavedra 3012, Santa Fe, Argentina": [
+  -31.639049,
+  -60.7138952
+ ],
  "Salta 2900, Santa Fe, Argentina": [
   -31.6493783,
   -60.711354
@@ -1231,6 +1357,14 @@
  "Salvador Del Carril 1257, Santa Fe, Argentina": [
   -31.6210747,
   -60.683448
+ ],
+ "San Jeronimo 1771, Santa Fe, Argentina": [
+  -31.6548985,
+  -60.7104606
+ ],
+ "San Jeronimo 1963, Santa Fe, Argentina": [
+  -31.6527298,
+  -60.7098363
  ],
  "San Jeronimo 3900, Santa Fe, Argentina": [
   -31.6315843,
@@ -1292,6 +1426,10 @@
   -31.6409421,
   -60.701391
  ],
+ "San Martin 1961, Santa Fe, Argentina": [
+  -31.6529548,
+  -60.7085555
+ ],
  "San Martin 2200, Santa Fe, Argentina": [
   -31.6502271,
   -60.7076758
@@ -1315,6 +1453,10 @@
  "San Martín 3249, Santa Fe, Argentina": [
   -31.6622441,
   -60.7758291
+ ],
+ "Santa Rosa 3622, Santa Fe, Argentina": [
+  -31.6422768,
+  -60.7327331
  ],
  "Santiago Derqui 2871, Santa Fe, Argentina": null,
  "Santiago del Estero 2381, Santa Fe, Argentina": [
@@ -1404,6 +1546,10 @@
  "Urquiza 1900, Santa Fe, Argentina": [
   -31.6526505,
   -60.7150911
+ ],
+ "Urquiza 2039, Santa Fe, Argentina": [
+  -31.6508802,
+  -60.7146606
  ],
  "Urquiza 2200, Santa Fe, Argentina": [
   -31.6490759,

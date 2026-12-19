@@ -16,6 +16,7 @@ python -m herramientas.diagnostico                # corre todos los scrapers con
 python -m herramientas.diagnostico remax tokko    # solo algunos (por nombre/prefijo)
 python -m herramientas.diagnostico --grabar       # regenera tests/fixtures/ (primeras 5 respuestas + 1 ficha por portal)
 python main.py --inicial --sin-telegram           # corrida completa sin notificar
+python main.py --solo benuzzi guastavino --sin-telegram  # solo algunos scrapers (no olvida a los demás en salud)
 python -m http.server -d docs                     # ver el mapa en http://localhost:8000
 python -m herramientas.generar_barrios            # regenera data/barrios.json desde OpenStreetMap (a mano, rara vez)
 python -m herramientas.generar_imagenes           # regenera web/public/og.png e íconos (requiere pillow)
@@ -25,15 +26,15 @@ python -m herramientas.generar_imagenes           # regenera web/public/og.png e
 
 ## Arquitectura
 
-Flujo de `main.py` (una corrida por hora en `.github/workflows/scraper_cron.yml`, que luego commitea `data/` y `docs/`):
+Flujo de `main.py` (corre en `.github/workflows/scraper_cron.yml`, que luego commitea `data/` y `docs/`). El disparo principal es externo: un cron de cron-job.org llama cada hora a la API `workflow_dispatch` con un token fine-grained (Actions: write) del dueño; el `schedule` del workflow (cada 3 h, minuto 37) es solo respaldo, porque GitHub demora o descarta los cron programados:
 
 1. `src/portales.py:construir_scrapers()` lista todos los portales. Cada scraper devuelve dicts con `id`, `titulo`, `precio`, `descripcion`, `link`, `portal` (los usa el Notificador) y opcionalmente `direccion`, `barrio`, `tipo`, `dormitorios`, `ambientes`, `lat`, `lng` (contrato en `src/scrapers/base_scraper.py`).
 2. `enriquecer()`: para avisos que aún no tienen la ficha visitada (`GestorDatos.necesita_ficha`), algunos scrapers piden la ficha para sacar coordenadas/precio/dormitorios. Hay un tope por corrida (`config.py`); lo que no entra se completa en corridas siguientes.
 3. `src/gestor_datos.py` guarda un registro por aviso en `data/propiedades.json`. `registrar()` normaliza (ver abajo); `precio` se actualiza solo si llega un monto (un "Consultar" del listado no pisa el precio de la ficha); `tipo/dormitorios/barrio/lat/lng` solo se completan si faltan. `dar_de_baja()` marca inactivo lo que desapareció de su portal, **solo para portales que devolvieron algo** (un scraper roto no da de baja todo). Inactivos de más de 90 días se purgan.
 4. Telegram: solo avisos nuevos que cumplen `config.FILTRO_TELEGRAM` (un dato faltante no descarta). Si la base es nueva o se pasa `--inicial`, no se notifica nada; si hay más de `MAX_NOTIFICACIONES_POR_CORRIDA`, se manda un resumen.
-5. `src/salud.py` (`data/salud.json`): alerta por Telegram cuando un scraper llega a N corridas seguidas sin avisos. Guarda en `error` las líneas de error que imprimió cada scraper en la última corrida (los logs de Actions piden permisos de admin; este archivo es público).
+5. `src/salud.py` (`data/salud.json`): alerta por Telegram cuando un scraper llega a N corridas seguidas sin avisos. Guarda en `error` las líneas de error que imprimió cada scraper en la última corrida o, si devolvió 0 sin errores, un resumen de la última respuesta HTTP (status, tipo, tamaño, `<title>`: delata páginas anti-bots). Los logs de Actions piden permisos de admin; este archivo es público y el workflow también lo vuelca en el resumen del job.
 6. `geocodificar_pendientes`: Nominatim con caché (`data/geocache.json`, `src/geocodificador.py`) para avisos sin coordenadas; si falla, centroide del barrio (`precision='barrio'`).
-7. `exportar_mapa`: `src/deduplicador.py` agrupa el mismo inmueble publicado en varios portales (misma dirección exacta + precio ±5%) y escribe `docs/propiedades.json` y `docs/estado.json`. `docs/index.html` filtra todo en el navegador.
+7. `exportar_mapa`: `src/deduplicador.py` agrupa el mismo inmueble publicado en varios portales (misma dirección exacta + precio ±5%) y escribe `docs/propiedades.json` y `docs/estado.json`. Los avisos de un portal que no devuelve nada hace más de `config.DIAS_PORTAL_VENCIDO` días no se exportan (pueden estar alquilados; siguen en la base y vuelven cuando el portal responde) y `estado.json` lo marca con `al_dia: false`. `docs/index.html` filtra todo en el navegador.
 
 `src/normalizador.py` es la única fuente de verdad de los campos filtrables (`precio_num`, `moneda`, `tipo`, `dormitorios`, `barrio`): lo que trae el scraper tiene prioridad sobre lo inferido del texto. Los barrios canónicos son los de `data/barrios.json` (OSM) más `ALIAS_EXTRA`. El barrio **no** se busca suelto en el texto (muchos barrios se llaman como calles: San Martín, Alberdi), solo como "barrio X"/"B° X", por el campo del portal o por coordenadas. Coordenadas fuera de la caja de Santa Fe se descartan (p. ej. datos demo de temas de WordPress).
 

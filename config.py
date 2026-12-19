@@ -22,3 +22,7 @@ MAX_GEOCODIFICACIONES_POR_CORRIDA = 150
 
 # Corridas seguidas con 0 avisos antes de alertar que un scraper está roto.
 CORRIDAS_SIN_AVISOS_PARA_ALERTA = 3
+
+# Si un portal no devuelve avisos hace más de estos días, sus avisos dejan de mostrarse en el
+# mapa (siguen en la base y vuelven cuando el portal responde): pueden estar ya alquilados.
+DIAS_PORTAL_VENCIDO = 3

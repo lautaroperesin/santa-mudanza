@@ -1,7 +1,7 @@
 """Seguimiento de la salud de cada scraper entre corridas (data/salud.json)."""
 import json
 import os
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 from .normalizador import normalizar
 
@@ -24,7 +24,8 @@ class Salud:
     def registrar(self, nombre, portal, avisos, error=None):
         """avisos: lista cruda devuelta por el scraper (ya enriquecida si correspondía)."""
         e = self.estado.setdefault(nombre, {'ceros_seguidos': 0})
-        e['portal'] = portal
+        if avisos or 'portal' not in e:  # sin avisos no hay nombre legible: se conserva el anterior
+            e['portal'] = portal
         e['avisos'] = len(avisos)
         e['ultima_corrida'] = _ahora()
         if avisos:
@@ -52,7 +53,16 @@ class Salud:
         with open(self.archivo, 'w', encoding='utf-8') as f:
             json.dump(self.estado, f, indent=1, ensure_ascii=False, sort_keys=True)
 
-    def resumen_publico(self):
-        """Lo que se publica en docs/estado.json (sin errores internos)."""
-        return {e.get('portal', n): {'avisos': e.get('avisos', 0), 'ultimo_ok': e.get('ultimo_ok')}
+    def vencidos(self, dias, ahora=None):
+        """Scrapers que no devuelven avisos hace más de `dias` días."""
+        limite = (ahora or datetime.now(timezone.utc)) - timedelta(days=dias)
+        return {n for n, e in self.estado.items()
+                if e.get('ultimo_ok') and datetime.fromisoformat(e['ultimo_ok'].replace('Z', '+00:00')) < limite}
+
+    def resumen_publico(self, nombres=None, dias=None):
+        """Lo que se publica en docs/estado.json (sin errores internos). `nombres`: prefijo -> nombre
+        legible (sale de la base, porque un scraper en 0 no informa el suyo)."""
+        nombres, vencidos = nombres or {}, self.vencidos(dias) if dias else set()
+        return {nombres.get(n) or e.get('portal', n): {'avisos': e.get('avisos', 0), 'ultimo_ok': e.get('ultimo_ok'),
+                                                    'al_dia': n not in vencidos}
                 for n, e in sorted(self.estado.items())}

@@ -44,6 +44,16 @@ def tipo_desde_slug(slug: str):
     return None  # cocheras, locales, terrenos, etc.: fuera del alcance
 
 
+def _json(r):
+    """JSON de la API; si el sitio devolvió otra cosa (bloqueo, desafío anti-bots), un error que lo muestre."""
+    r.raise_for_status()
+    try:
+        return r.json()
+    except ValueError:
+        cuerpo = ' '.join(r.text[:600].split())[:150]
+        raise ValueError(f"la API respondió {r.status_code} {r.headers.get('content-type', '')} sin JSON: {cuerpo}") from None
+
+
 class WordPressApiScraper(BaseScraper):
     """
     url_base: raíz del sitio, p. ej. "https://benuzzi.com".
@@ -70,8 +80,7 @@ class WordPressApiScraper(BaseScraper):
 
     def _terminos(self, taxonomia):
         r = self._get(taxonomia, per_page=100)
-        r.raise_for_status()
-        return {t['id']: t['slug'] for t in r.json()}
+        return {t['id']: t['slug'] for t in _json(r)}
 
     def scrapear(self):
         print(f"Buscando en {self.portal} (API WordPress {self.url_base})...")
@@ -104,8 +113,7 @@ class WordPressApiScraper(BaseScraper):
             r = self._get(self.ruta, page=pagina, **params)
             if r.status_code == 400:  # página fuera de rango
                 break
-            r.raise_for_status()
-            items = r.json()
+            items = _json(r)
             for item in items:
                 try:
                     prop = self._convertir(item, tipos, ciudades, barrios)

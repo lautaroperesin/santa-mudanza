@@ -22,7 +22,8 @@ MAX_KM_BARRIO = 2.0
 # Nombres coloquiales que no coinciden con OSM -> nombre en data/barrios.json
 ALIAS_EXTRA = {
     'candioti sur': 'Candioti Sud',
-    'pedro candioti sur': 'Pedro Candioti Sud',
+    'pedro candioti sur': 'Candioti Sud',
+    'pedro candioti sud': 'Candioti Sud',
     'microcentro': 'Centro',
     'macrocentro': 'Centro',
     'centro norte': 'Centro',
@@ -30,6 +31,9 @@ ALIAS_EXTRA = {
     'villa setubal': 'Villa Setúbal',
     'guadalupe': 'Guadalupe Oeste',
 }
+
+# Barrios de OSM que la gente no distingue: se muestran con el nombre de uso común
+FUSIONES = {'Pedro Candioti Sud': 'Candioti Sud'}
 
 _barrios = None
 
@@ -86,6 +90,17 @@ def inferir_dormitorios(texto: str):
         n = _a_int(m.group(1))
         if n is not None and 1 <= n <= 10:
             return n - 1
+    return None
+
+
+def tipo_del_titulo(titulo):
+    """El tipo cuando el título arranca nombrándolo ("Casa 2 Dorm", "Dpto 1 Dorm"): le gana al dato
+    del portal, que a veces viene mal cargado (Penalva marca casas como departamento)."""
+    t = _texto(titulo).strip()
+    if re.match(r'(casa|chalet)\b', t):
+        return 'casa'
+    if re.match(r'(departamento|depto|dpto|monoambiente)\b', t):
+        return 'departamento'
     return None
 
 
@@ -151,7 +166,7 @@ def barrio_por_coordenadas(lat, lng):
         d = _km(lat, lng, b['lat'], b['lng'])
         if d < dist:
             mejor, dist = b['nombre'], d
-    return mejor
+    return FUSIONES.get(mejor, mejor)
 
 
 def centroide_barrio(nombre):
@@ -181,8 +196,7 @@ def normalizar(prop: dict) -> dict:
         p['precio_num'] = precio_numerico(p.get('precio'))
     p.setdefault('moneda', moneda(p.get('precio')))
 
-    if p.get('tipo') is None:
-        p['tipo'] = inferir_tipo(texto)
+    p['tipo'] = tipo_del_titulo(p.get('titulo')) or p.get('tipo') or inferir_tipo(texto)
 
     if p.get('dormitorios') is None and p.get('ambientes') is not None:
         try:

@@ -13,6 +13,8 @@ export default function Acerca({ avisos, onCerrar }: { avisos: Aviso[]; onCerrar
   }, [onCerrar])
 
   const fuentes = useMemo(() => avisosPorPortal(avisos), [avisos])
+  // portales que no responden hace días: sus avisos se ocultan hasta que vuelvan
+  const vencidos = estado ? Object.entries(estado.portales).filter(([, e]) => e.al_dia === false) : []
 
   return (
     <div className="fixed inset-0 z-50 flex items-end justify-center bg-zinc-950/40 sm:items-center sm:p-6 animate-[aparecer_.15s]"
@@ -50,6 +52,12 @@ export default function Acerca({ avisos, onCerrar }: { avisos: Aviso[]; onCerrar
             </li>
           ))}
         </ul>
+        {vencidos.length > 0 && (
+          <p className="mt-3 text-xs text-amber-800">
+            Sin actualizar (sus avisos no se muestran hasta que vuelvan a responder):{' '}
+            {vencidos.map(([n, e]) => `${n}${e.ultimo_ok ? ` (${hace(e.ultimo_ok)})` : ''}`).join(', ')}.
+          </p>
+        )}
         {estado && (
           <p className="mt-3 text-xs text-zinc-500">
             Última actualización {hace(estado.actualizado)}. Un mismo inmueble publicado en varios sitios cuenta para cada

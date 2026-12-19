@@ -110,7 +110,8 @@ export default function App() {
           <div className="leading-tight">
             <h1 className="text-[17px] font-semibold tracking-tight">Santa <span className="text-teal-700">Mudanza</span></h1>
             <p className="hidden text-xs text-zinc-500 sm:block">
-              {todos ? <>Alquileres en Santa Fe · {todos.length.toLocaleString('es-AR')} avisos en el mapa{fuentes ? ` de ${fuentes} inmobiliarias y portales` : ''} · actualizado {hace(actualizado)}</>
+              {todos ? <>Alquileres en Santa Fe · {todos.length.toLocaleString('es-AR')} avisos en el mapa{fuentes ? ` de ${fuentes} inmobiliarias y portales` : ''} · <span className={horasDesde(actualizado) > 3 ? 'font-medium text-amber-700' : undefined}
+                       title={horasDesde(actualizado) > 3 ? 'Los datos no se actualizan hace más de 3 horas' : undefined}>actualizado {hace(actualizado)}</span></>
                      : 'Cargando avisos…'}
             </p>
           </div>

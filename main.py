@@ -14,6 +14,8 @@ import sys
 import time
 from datetime import datetime, timezone
 
+import requests
+
 import config
 from src.deduplicador import agrupar
 from src.geocodificador import Geocodificador
@@ -41,6 +43,33 @@ def cumple_filtro_telegram(prop, filtro=config.FILTRO_TELEGRAM) -> bool:
         if p['precio_num'] > filtro['precio_max_ars']:
             return False
     return True
+
+
+class _UltimaRespuesta:
+    """Recuerda la última respuesta HTTP mientras corre un scraper: si devuelve 0 avisos sin
+    imprimir errores (p. ej. un 200 con una página anti-bots), explica qué recibió."""
+
+    def __enter__(self):
+        self.r, self._original = None, requests.Session.request
+        yo = self
+
+        def request(sesion, *a, **k):
+            yo.r = yo._original(sesion, *a, **k)
+            return yo.r
+        requests.Session.request = request
+        return self
+
+    def __exit__(self, *_):
+        requests.Session.request = self._original
+
+    def resumen(self):
+        if self.r is None:
+            return 'sin respuestas HTTP'
+        r, texto = self.r, self.r.text
+        titulo = re.search(r'<title[^>]*>(.*?)</title>', texto, re.S | re.I)
+        muestra = titulo.group(1) if titulo else texto[:300]
+        return (f"0 avisos; última respuesta {r.status_code} {r.headers.get('content-type', '')}, "
+                f"{len(texto) // 1024} KB ({r.url[:100]}): {' '.join(muestra.split())[:120]}")
 
 
 class _Copia(io.TextIOBase):
@@ -97,9 +126,16 @@ def geocodificar_pendientes(gestor):
     print(f"Geocodificadas {hechas} direcciones.")
 
 
+def _prefijo(id_aviso):
+    return id_aviso.split('_', 1)[0]
+
+
 def exportar_mapa(gestor, salud, carpeta='docs'):
+    # portales que no responden hace días: sus avisos pueden estar alquilados, no se muestran
+    vencidos = salud.vencidos(config.DIAS_PORTAL_VENCIDO)
     ubicados = [dict(r) for r in gestor.activos()
-                if r.get('precision') in ('exacta', 'barrio') and r.get('tipo') in ('departamento', 'casa')]
+                if r.get('precision') in ('exacta', 'barrio') and r.get('tipo') in ('departamento', 'casa')
+                and _prefijo(r['id']) not in vencidos]
     # el más antiguo primero, para que el grupo conserve la fecha de la primera publicación
     ubicados.sort(key=lambda r: r.get('primera_vez', ''))
     salida = [{
@@ -112,19 +148,24 @@ def exportar_mapa(gestor, salud, carpeta='docs'):
         'enlaces': g['enlaces'],
     } for g in agrupar(ubicados)]
     ahora = datetime.now(timezone.utc).isoformat(timespec='seconds')
+    nombres = {_prefijo(r['id']): r['portal'] for r in gestor.propiedades.values() if r.get('portal')}
     os.makedirs(carpeta, exist_ok=True)
     with open(os.path.join(carpeta, 'propiedades.json'), 'w', encoding='utf-8') as f:
         json.dump({'actualizado': ahora, 'propiedades': salida}, f, ensure_ascii=False, separators=(',', ':'))
     with open(os.path.join(carpeta, 'estado.json'), 'w', encoding='utf-8') as f:
         json.dump({'actualizado': ahora, 'avisos_activos': len(gestor.activos()), 'pines': len(salida),
-                   'portales': salud.resumen_publico()}, f, ensure_ascii=False, indent=1)
-    print(f"Mapa exportado: {len(salida)} pines ({len(gestor.activos())} avisos activos).")
+                   'portales': salud.resumen_publico(nombres, config.DIAS_PORTAL_VENCIDO)},
+                  f, ensure_ascii=False, indent=1)
+    print(f"Mapa exportado: {len(salida)} pines ({len(gestor.activos())} avisos activos)."
+          + (f" Ocultos por portal sin actualizar: {', '.join(sorted(vencidos))}." if vencidos else ''))
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('--inicial', action='store_true', help='registrar todo sin notificar')
     ap.add_argument('--sin-telegram', action='store_true', help='no enviar mensajes (pruebas)')
+    ap.add_argument('--solo', nargs='+', metavar='NOMBRE',
+                    help='correr solo estos scrapers (por nombre o prefijo, p. ej. benuzzi guastavino)')
     args = ap.parse_args()
 
     print("Iniciando búsqueda...")
@@ -139,12 +180,16 @@ def main():
     nuevos, ids_por_scraper = [], {}
 
     scrapers = construir_scrapers()
-    salud.quitar_ajenos({s.nombre for s in scrapers})
+    if args.solo:
+        pedidos = [n.upper() for n in args.solo]
+        scrapers = [s for s in scrapers if any(s.nombre.startswith(p) for p in pedidos)]
+    else:
+        salud.quitar_ajenos({s.nombre for s in scrapers})
     for scraper in scrapers:
         # lo que imprime el scraper se guarda en data/salud.json: en CI es la única forma de
         # ver por qué un portal falló sin entrar a los logs de GitHub Actions
         salida = _Copia(sys.stdout)
-        with contextlib.redirect_stdout(salida):
+        with contextlib.redirect_stdout(salida), _UltimaRespuesta() as http:
             try:
                 props = scraper.scrapear()
             except Exception as e:  # los scrapers capturan sus errores, pero por las dudas
@@ -152,7 +197,7 @@ def main():
                 props = []
         props = enriquecer(scraper, props, gestor, presupuesto_fichas)
         salud.registrar(scraper.nombre, props[0]['portal'] if props else scraper.nombre, props,
-                        error=salida.errores())
+                        error=salida.errores() or (None if props else http.resumen()))
         ids_por_scraper[scraper.nombre] = {p['id'] for p in props}
         for p in props:
             if gestor.es_nuevo(p['id']):

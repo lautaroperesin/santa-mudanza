@@ -1,16 +1,16 @@
 {
  "ADMINYMANDATOS": {
   "avisos": 0,
-  "ceros_seguidos": 2,
+  "ceros_seguidos": 3,
   "cobertura": {
    "dormitorios": 1.0,
    "lat": 0.9,
    "precio_num": 1.0,
    "tipo": 1.0
   },
-  "error": null,
+  "error": "Error scrapeando Administraciones y Mandatos: HTTPSConnectionPool(host='administracionesymandatos.com.ar', port=443): Max retries exceeded with url: /listing?state=21&city=12432&purpose=rent&type=&beds=&q=&user_id=1566&shortBy=null&min_price=&max_price= (Caused by ConnectTimeoutError(<HTTPSConnection(host='administracionesymandatos.com.ar', port=443) at 0x7f25d2bfb200>, 'Connection to administracionesymandatos.com.ar timed out. (connect timeout=20)'))",
   "portal": "ADMINYMANDATOS",
-  "ultima_corrida": "2026-12-19T01:00:19Z",
+  "ultima_corrida": "2026-12-19T03:59:47Z",
   "ultimo_ok": "2026-12-18T20:07:41Z"
  },
  "ALICANDRO": {
@@ -24,8 +24,8 @@
   },
   "error": null,
   "portal": "Alicandro Inmobiliaria",
-  "ultima_corrida": "2026-12-19T01:00:15Z",
-  "ultimo_ok": "2026-12-19T01:00:15Z"
+  "ultima_corrida": "2026-12-19T03:58:21Z",
+  "ultimo_ok": "2026-12-19T03:58:21Z"
  },
  "APL": {
   "avisos": 27,
@@ -38,35 +38,35 @@
   },
   "error": null,
   "portal": "APL Inmobiliaria",
-  "ultima_corrida": "2026-12-19T01:01:15Z",
-  "ultimo_ok": "2026-12-19T01:01:15Z"
+  "ultima_corrida": "2026-12-19T04:01:02Z",
+  "ultimo_ok": "2026-12-19T04:01:02Z"
  },
  "ARGENPROP": {
-  "avisos": 205,
-  "ceros_seguidos": 0,
+  "avisos": 0,
+  "ceros_seguidos": 1,
   "cobertura": {
    "dormitorios": 0.99,
    "lat": 0.0,
    "precio_num": 0.98,
    "tipo": 1.0
   },
-  "error": null,
+  "error": "Error 405 al conectar con Argenprop (https://www.argenprop.com/departamentos/alquiler/santa-fe-la-capital) | Error 405 al conectar con Argenprop (https://www.argenprop.com/casas/alquiler/santa-fe-la-capital)",
   "portal": "Argenprop",
-  "ultima_corrida": "2026-12-19T01:00:53Z",
+  "ultima_corrida": "2026-12-19T04:00:26Z",
   "ultimo_ok": "2026-12-19T01:00:53Z"
  },
  "BENUZZI": {
   "avisos": 0,
-  "ceros_seguidos": 2,
+  "ceros_seguidos": 3,
   "cobertura": {
    "dormitorios": 0.91,
    "lat": 1.0,
    "precio_num": 0.83,
    "tipo": 1.0
   },
-  "error": "Error scrapeando Benuzzi: Expecting value: line 1 column 1 (char 0)",
+  "error": "Error scrapeando Benuzzi: 429 Client Error: Too Many Requests for url: https://benuzzi.com/wp-json/wp/v2/ciudades-propiedad?per_page=100",
   "portal": "BENUZZI",
-  "ultima_corrida": "2026-12-19T01:00:02Z",
+  "ultima_corrida": "2026-12-19T03:58:01Z",
   "ultimo_ok": "2026-12-18T20:03:56Z"
  },
  "BOTTAI": {
@@ -80,8 +80,8 @@
   },
   "error": null,
   "portal": "Bottai",
-  "ultima_corrida": "2026-12-19T01:00:46Z",
-  "ultimo_ok": "2026-12-19T01:00:46Z"
+  "ultima_corrida": "2026-12-19T04:00:04Z",
+  "ultimo_ok": "2026-12-19T04:00:04Z"
  },
  "CHRISTEN": {
   "avisos": 16,
@@ -94,8 +94,8 @@
   },
   "error": null,
   "portal": "Christen Inmobiliaria",
-  "ultima_corrida": "2026-12-19T01:00:11Z",
-  "ultimo_ok": "2026-12-19T01:00:11Z"
+  "ultima_corrida": "2026-12-19T03:58:16Z",
+  "ultimo_ok": "2026-12-19T03:58:16Z"
  },
  "COFASA": {
   "avisos": 8,
@@ -108,8 +108,8 @@
   },
   "error": null,
   "portal": "Cofasa Inmobiliaria",
-  "ultima_corrida": "2026-12-19T01:00:17Z",
-  "ultimo_ok": "2026-12-19T01:00:17Z"
+  "ultima_corrida": "2026-12-19T03:58:23Z",
+  "ultimo_ok": "2026-12-19T03:58:23Z"
  },
  "CONCEPTO": {
   "avisos": 2,
@@ -122,8 +122,8 @@
   },
   "error": null,
   "portal": "Concepto Inmobiliaria",
-  "ultima_corrida": "2026-12-19T01:00:18Z",
-  "ultimo_ok": "2026-12-19T01:00:18Z"
+  "ultima_corrida": "2026-12-19T03:58:25Z",
+  "ultimo_ok": "2026-12-19T03:58:25Z"
  },
  "ESQUIVEL": {
   "avisos": 25,
@@ -136,60 +136,60 @@
   },
   "error": null,
   "portal": "Esquivel Inmobiliaria",
-  "ultima_corrida": "2026-12-19T01:00:54Z",
-  "ultimo_ok": "2026-12-19T01:00:54Z"
+  "ultima_corrida": "2026-12-19T04:00:27Z",
+  "ultimo_ok": "2026-12-19T04:00:27Z"
  },
  "GIMENEZ": {
   "avisos": 0,
-  "ceros_seguidos": 2,
+  "ceros_seguidos": 3,
   "cobertura": {
    "dormitorios": 1.0,
    "lat": 1.0,
    "precio_num": 0.33,
    "tipo": 1.0
   },
-  "error": null,
+  "error": "Error scrapeando Gimenez Inmobiliaria: HTTPSConnectionPool(host='www.gimenezinmobiliaria.com.ar', port=443): Max retries exceeded with url: /listing?state=21&city=12432&purpose=rent&type=&beds=&q=&user_id=508&shortBy=null&min_price=&max_price= (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gimenezinmobiliaria.com.ar', port=443) at 0x7f25d2bfb800>, 'Connection to www.gimenezinmobiliaria.com.ar timed out. (connect timeout=20)'))",
   "portal": "GIMENEZ",
-  "ultima_corrida": "2026-12-19T01:00:19Z",
+  "ultima_corrida": "2026-12-19T03:58:46Z",
   "ultimo_ok": "2026-12-18T20:06:30Z"
  },
  "GUASTAVINO": {
   "avisos": 0,
-  "ceros_seguidos": 2,
+  "ceros_seguidos": 3,
   "cobertura": {
    "dormitorios": 0.98,
    "lat": 0.94,
    "precio_num": 1.0,
    "tipo": 1.0
   },
-  "error": "Error scrapeando Guastavino: Expecting value: line 1 column 1 (char 0)",
+  "error": "Error scrapeando Guastavino: 429 Client Error: Too Many Requests for url: https://guastavinoeimbert.com.ar/wp-json/wp/v2/ciudades-propiedad?per_page=100",
   "portal": "GUASTAVINO",
-  "ultima_corrida": "2026-12-19T01:00:03Z",
+  "ultima_corrida": "2026-12-19T03:58:06Z",
   "ultimo_ok": "2026-12-18T20:04:04Z"
  },
  "LENARDUZZI": {
   "avisos": 0,
-  "ceros_seguidos": 3,
-  "error": "Error scrapeando Lenarduzzi: Expecting value: line 1 column 1 (char 0)",
+  "ceros_seguidos": 4,
+  "error": "Error scrapeando Lenarduzzi: 520 Server Error: <none> for url: https://lenarduzzi.com.ar/wp-json/wp/v2/property_status?per_page=100",
   "portal": "LENARDUZZI",
-  "ultima_corrida": "2026-12-19T01:01:05Z"
+  "ultima_corrida": "2026-12-19T04:00:52Z"
  },
  "MIGONE": {
-  "avisos": 0,
-  "ceros_seguidos": 1,
+  "avisos": 92,
+  "ceros_seguidos": 0,
   "cobertura": {
-   "dormitorios": 1.0,
+   "dormitorios": 0.98,
    "lat": 0.0,
-   "precio_num": 0.73,
+   "precio_num": 0.0,
    "tipo": 1.0
   },
   "error": null,
-  "portal": "MIGONE",
-  "ultima_corrida": "2026-12-19T01:00:48Z",
-  "ultimo_ok": "2026-12-18T22:02:27Z"
+  "portal": "Migone",
+  "ultima_corrida": "2026-12-19T04:00:26Z",
+  "ultimo_ok": "2026-12-19T04:00:26Z"
  },
  "ORCU": {
-  "avisos": 53,
+  "avisos": 52,
   "ceros_seguidos": 0,
   "cobertura": {
    "dormitorios": 1.0,
@@ -199,8 +199,8 @@
   },
   "error": null,
   "portal": "Orcu Inmobiliaria",
-  "ultima_corrida": "2026-12-19T01:00:37Z",
-  "ultimo_ok": "2026-12-19T01:00:37Z"
+  "ultima_corrida": "2026-12-19T03:59:55Z",
+  "ultimo_ok": "2026-12-19T03:59:55Z"
  },
  "PENALVA": {
   "avisos": 32,
@@ -213,35 +213,35 @@
   },
   "error": null,
   "portal": "Penalva",
-  "ultima_corrida": "2026-12-19T01:01:05Z",
-  "ultimo_ok": "2026-12-19T01:01:05Z"
+  "ultima_corrida": "2026-12-19T04:00:52Z",
+  "ultimo_ok": "2026-12-19T04:00:52Z"
  },
  "RAFFIN": {
   "avisos": 0,
-  "ceros_seguidos": 2,
+  "ceros_seguidos": 3,
   "cobertura": {
    "dormitorios": 1.0,
    "lat": 1.0,
    "precio_num": 0.0,
    "tipo": 1.0
   },
-  "error": null,
+  "error": "Error scrapeando Raffin Inmobiliaria: HTTPSConnectionPool(host='www.raffininmobiliaria.com.ar', port=443): Max retries exceeded with url: /listing?state=21&city=12432&purpose=rent&type=&beds=&q=&user_id=1137&shortBy=null&min_price=&max_price= (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.raffininmobiliaria.com.ar', port=443) at 0x7f25d2bfa540>, 'Connection to www.raffininmobiliaria.com.ar timed out. (connect timeout=20)'))",
   "portal": "RAFFIN",
-  "ultima_corrida": "2026-12-19T01:00:19Z",
+  "ultima_corrida": "2026-12-19T03:59:06Z",
   "ultimo_ok": "2026-12-18T20:06:58Z"
  },
  "REMAX": {
-  "avisos": 77,
-  "ceros_seguidos": 0,
+  "avisos": 0,
+  "ceros_seguidos": 1,
   "cobertura": {
    "dormitorios": 1.0,
    "lat": 1.0,
    "precio_num": 1.0,
    "tipo": 1.0
   },
-  "error": null,
+  "error": "Error 403 al conectar con Remax (https://www.remax.com.ar/listings/rent?page=0&pageSize=24&sort=-createdAt&in:operationId=2&eq:entrepreneurship=false&in:)",
   "portal": "Remax",
-  "ultima_corrida": "2026-12-19T01:00:44Z",
+  "ultima_corrida": "2026-12-19T04:00:01Z",
   "ultimo_ok": "2026-12-19T01:00:44Z"
  },
  "ROYO": {
@@ -255,8 +255,8 @@
   },
   "error": null,
   "portal": "Royo Inmobiliaria",
-  "ultima_corrida": "2026-12-19T01:00:13Z",
-  "ultimo_ok": "2026-12-19T01:00:13Z"
+  "ultima_corrida": "2026-12-19T03:58:19Z",
+  "ultimo_ok": "2026-12-19T03:58:19Z"
  },
  "SALAS": {
   "avisos": 106,
@@ -269,8 +269,8 @@
   },
   "error": null,
   "portal": "Salas Inmobiliaria",
-  "ultima_corrida": "2026-12-19T01:00:41Z",
-  "ultimo_ok": "2026-12-19T01:00:41Z"
+  "ultima_corrida": "2026-12-19T04:00:01Z",
+  "ultimo_ok": "2026-12-19T04:00:01Z"
  },
  "SAMAR": {
   "avisos": 28,
@@ -283,8 +283,8 @@
   },
   "error": null,
   "portal": "Samar",
-  "ultima_corrida": "2026-12-19T01:00:56Z",
-  "ultimo_ok": "2026-12-19T01:00:56Z"
+  "ultima_corrida": "2026-12-19T04:00:30Z",
+  "ultimo_ok": "2026-12-19T04:00:30Z"
  },
  "SARRICCHIO": {
   "avisos": 18,
@@ -297,36 +297,36 @@
   },
   "error": null,
   "portal": "Sarricchio Inmobiliaria",
-  "ultima_corrida": "2026-12-19T01:01:22Z",
-  "ultimo_ok": "2026-12-19T01:01:22Z"
+  "ultima_corrida": "2026-12-19T04:01:10Z",
+  "ultimo_ok": "2026-12-19T04:01:10Z"
  },
  "SAUCE": {
-  "avisos": 39,
-  "ceros_seguidos": 0,
+  "avisos": 0,
+  "ceros_seguidos": 1,
   "cobertura": {
    "dormitorios": 0.92,
    "lat": 1.0,
    "precio_num": 1.0,
    "tipo": 1.0
   },
-  "error": null,
+  "error": "Error scrapeando Sauce: HTTPSConnectionPool(host='sauce.com.ar', port=443): Max retries exceeded with url: /wp-json/wp/v2/property_status?per_page=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='sauce.com.ar', port=443) at 0x7f25d305e780>, 'Connection to sauce.com.ar timed out. (connect timeout=20)'))",
   "portal": "Sauce",
-  "ultima_corrida": "2026-12-19T01:01:03Z",
+  "ultima_corrida": "2026-12-19T04:00:50Z",
   "ultimo_ok": "2026-12-19T01:01:03Z"
  },
  "SFPROP": {
-  "avisos": 0,
-  "ceros_seguidos": 1,
+  "avisos": 9,
+  "ceros_seguidos": 0,
   "cobertura": {
    "dormitorios": 1.0,
-   "lat": 0.22,
+   "lat": 0.56,
    "precio_num": 1.0,
    "tipo": 1.0
   },
-  "error": "Error scrapeando Santa Fe Propiedades: HTTPSConnectionPool(host='www.santafe-propiedades.com.ar', port=443): Max retries exceeded with url: /propiedades?operacion=alquiler&tipo=departamento&pagina=1 (Caused by NewConnectionError(\"HTTPSConnection(host='www.santafe-propiedades.com.ar', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")) | Error scrapeando Santa Fe Propiedades: HTTPSConnectionPool(host='www.santafe-propiedades.com.ar', port=443): Max retries excee",
-  "portal": "SFPROP",
-  "ultima_corrida": "2026-12-19T01:02:43Z",
-  "ultimo_ok": "2026-12-18T22:05:38Z"
+  "error": null,
+  "portal": "Santa Fe Propiedades",
+  "ultima_corrida": "2026-12-19T04:01:44Z",
+  "ultimo_ok": "2026-12-19T04:01:44Z"
  },
  "TAVERNA": {
   "avisos": 1,
@@ -339,12 +339,12 @@
   },
   "error": null,
   "portal": "Taverna",
-  "ultima_corrida": "2026-12-19T01:00:09Z",
-  "ultimo_ok": "2026-12-19T01:00:09Z"
+  "ultima_corrida": "2026-12-19T03:58:13Z",
+  "ultimo_ok": "2026-12-19T03:58:13Z"
  },
  "URETACORTES": {
-  "avisos": 0,
-  "ceros_seguidos": 1,
+  "avisos": 38,
+  "ceros_seguidos": 0,
   "cobertura": {
    "dormitorios": 1.0,
    "lat": 0.0,
@@ -352,22 +352,22 @@
    "tipo": 0.89
   },
   "error": null,
-  "portal": "URETACORTES",
-  "ultima_corrida": "2026-12-19T01:01:23Z",
-  "ultimo_ok": "2026-12-18T22:05:11Z"
+  "portal": "Ureta Cortes Inmobiliaria",
+  "ultima_corrida": "2026-12-19T04:01:19Z",
+  "ultimo_ok": "2026-12-19T04:01:19Z"
  },
  "WEIDMANN": {
   "avisos": 0,
-  "ceros_seguidos": 2,
+  "ceros_seguidos": 3,
   "cobertura": {
    "dormitorios": 1.0,
    "lat": 1.0,
    "precio_num": 1.0,
    "tipo": 1.0
   },
-  "error": null,
+  "error": "Error scrapeando Weidmann Inmobiliaria: HTTPSConnectionPool(host='inmobiliariaweidmann.com.ar', port=443): Max retries exceeded with url: /listing?state=21&city=12432&purpose=rent&type=&beds=&q=&user_id=416&shortBy=null&min_price=&max_price= (Caused by ConnectTimeoutError(<HTTPSConnection(host='inmobiliariaweidmann.com.ar', port=443) at 0x7f25d2bcf050>, 'Connection to inmobiliariaweidmann.com.ar timed out. (connect timeout=20)'))",
   "portal": "WEIDMANN",
-  "ultima_corrida": "2026-12-19T01:00:19Z",
+  "ultima_corrida": "2026-12-19T03:59:26Z",
   "ultimo_ok": "2026-12-18T20:07:05Z"
  }
 }

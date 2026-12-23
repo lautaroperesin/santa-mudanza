@@ -28,18 +28,18 @@
   "ultimo_ok": "2026-12-23T14:16:31Z"
  },
  "ARGENPROP": {
-  "avisos": 0,
-  "ceros_seguidos": 15,
+  "avisos": 204,
+  "ceros_seguidos": 0,
   "cobertura": {
    "dormitorios": 0.99,
    "lat": 0.0,
-   "precio_num": 0.98,
+   "precio_num": 0.99,
    "tipo": 1.0
   },
-  "error": "Error 405 al conectar con Argenprop (https://www.argenprop.com/departamentos/alquiler/santa-fe-la-capital) | Error 405 al conectar con Argenprop (https://www.argenprop.com/casas/alquiler/santa-fe-la-capital)",
+  "error": null,
   "portal": "Argenprop",
-  "ultima_corrida": "2026-12-23T14:16:07Z",
-  "ultimo_ok": "2026-12-19T01:00:53Z"
+  "ultima_corrida": "2026-12-23T15:59:46Z",
+  "ultimo_ok": "2026-12-23T15:59:46Z"
  },
  "BOTTAI": {
   "avisos": 65,
@@ -161,18 +161,18 @@
   "ultimo_ok": "2026-12-23T14:16:21Z"
  },
  "REMAX": {
-  "avisos": 0,
-  "ceros_seguidos": 15,
+  "avisos": 79,
+  "ceros_seguidos": 0,
   "cobertura": {
    "dormitorios": 1.0,
    "lat": 1.0,
    "precio_num": 1.0,
    "tipo": 1.0
   },
-  "error": "Error 403 al conectar con Remax (https://www.remax.com.ar/listings/rent?page=0&pageSize=24&sort=-createdAt&in:operationId=2&eq:entrepreneurship=false&in:)",
+  "error": null,
   "portal": "Remax",
-  "ultima_corrida": "2026-12-23T14:15:42Z",
-  "ultimo_ok": "2026-12-19T01:00:44Z"
+  "ultima_corrida": "2026-12-23T15:59:40Z",
+  "ultimo_ok": "2026-12-23T15:59:40Z"
  },
  "ROYO": {
   "avisos": 18,

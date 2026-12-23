@@ -130,6 +130,10 @@
   -31.6325545,
   -60.7015467
  ],
+ "3 De Febrero 3100, Santa Fe, Argentina": [
+  -31.6569502,
+  -60.7163776
+ ],
  "30 de Abril 856, Santa Fe, Argentina": null,
  "4 DE ENERO 2800, Santa Fe, Argentina": [
   -31.6425219,
@@ -371,6 +375,10 @@
   -31.6116676,
   -60.6949061
  ],
+ "Avenida Facundo Zuviría 4800, Santa Fe, Argentina": [
+  -31.6226219,
+  -60.7052593
+ ],
  "Avenida Urquiza 3400, Santa Fe, Argentina": null,
  "Ayacucho 2800, Santa Fe, Argentina": [
   -31.5966916,
@@ -419,6 +427,10 @@
  "Belgrano 2200, Santa Fe, Argentina": [
   -31.6678529,
   -60.7612009
+ ],
+ "Belgrano 2600, Santa Fe, Argentina": [
+  -31.6466274,
+  -60.7017186
  ],
  "Belgrano 2625, Santa Fe, Argentina": [
   -31.6463436,
@@ -731,6 +743,10 @@
   -31.6404882,
   -60.7083909
  ],
+ "Gobernador Crespo 3500, Santa Fe, Argentina": [
+  -31.6388245,
+  -60.7162792
+ ],
  "Gobernador Vera 3300, Santa Fe, Argentina": [
   -31.6416799,
   -60.7145848
@@ -801,6 +817,7 @@
   -31.6924055,
   -60.7724145
  ],
+ "J. P. López 4400, Santa Fe, Argentina": null,
  "JAVIER DE LA ROSA 2361, Santa Fe, Argentina": [
   -31.599774,
   -60.6898812
@@ -1050,6 +1067,10 @@
   -31.6368555,
   -60.7032943
  ],
+ "Obispo Gelabert 2800, Santa Fe, Argentina": [
+  -31.6362212,
+  -60.7060988
+ ],
  "Obispo Gelabert 3200, Santa Fe, Argentina": [
   -31.6350427,
   -60.7114812
@@ -1180,6 +1201,10 @@
   -31.6094753,
   -60.6986339
  ],
+ "Riobamba 7200, Santa Fe, Argentina": [
+  -31.6074456,
+  -60.6675522
+ ],
  "Rivadavia 1300, Santa Fe, Argentina": [
   -31.6586345,
   -60.7625764
@@ -1207,6 +1232,10 @@
  "Rivadavia 6200, Santa Fe, Argentina": [
   -31.611523,
   -60.693791
+ ],
+ "Rodríguez Peña 500, Santa Fe, Argentina": [
+  -31.6654602,
+  -60.7265291
  ],
  "Roque Saenz Peña 2500, Santa Fe, Argentina": [
   -31.6424605,
@@ -1382,6 +1411,10 @@
   -31.6315843,
   -60.7034864
  ],
+ "San Jeronimo 4700, Santa Fe, Argentina": [
+  -31.6244118,
+  -60.7014133
+ ],
  "San Jerónimo 1100, Santa Fe, Argentina": [
   -31.5983585,
   -60.6938638
@@ -1461,6 +1494,10 @@
  "San Martín 1800, Santa Fe, Argentina": [
   -31.6546965,
   -60.7089579
+ ],
+ "San Martín 2000, Santa Fe, Argentina": [
+  -31.6523147,
+  -60.7083776
  ],
  "San Martín 3249, Santa Fe, Argentina": [
   -31.6622441,
@@ -1579,6 +1616,14 @@
   -31.6407126,
   -60.7115953
  ],
+ "Urquiza 3000, Santa Fe, Argentina": [
+  -31.6257129,
+  -60.7074174
+ ],
+ "Urquiza 3100, Santa Fe, Argentina": [
+  -31.6388064,
+  -60.7110813
+ ],
  "Urquiza 3747, Santa Fe, Argentina": [
   -31.6311461,
   -60.7091134
@@ -1595,5 +1640,9 @@
  "Velez Sársfield 3466, Santa Fe, Argentina": [
   -31.6397574,
   -60.6857776
+ ],
+ "regis MartÍnez 1300, Santa Fe, Argentina": [
+  -31.6221497,
+  -60.684094
  ]
 }

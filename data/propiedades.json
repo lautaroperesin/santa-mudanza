@@ -1056,7 +1056,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "casa",
   "titulo": "Hermosa casa en country el pinar",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_18295681": {
   "activo": false,
@@ -1125,7 +1125,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, santa fe - 4 de enero 3400",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_18484644": {
   "activo": false,
@@ -1164,7 +1164,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, santa fe - tucuman 2700",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_18596260": {
   "activo": false,
@@ -1305,7 +1305,7 @@
   "primera_vez": "2026-12-18T20:03:40Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, santa fe - av. freyre 2300",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_18826876": {
   "activo": false,
@@ -1344,13 +1344,13 @@
   "lng": -60.7056973,
   "moneda": "ARS",
   "portal": "Argenprop",
-  "precio": "$ 875.000",
-  "precio_num": 875000,
+  "precio": "$ 880.000",
+  "precio_num": 880000,
   "precision": "exacta",
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento amoblado en alquiler - rivadavia 2465 - 1 dormitorio",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_18977361": {
   "activo": true,
@@ -1368,10 +1368,10 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, santa fe",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_19253011": {
-  "activo": true,
+  "activo": false,
   "barrio": "Fomento 9 de Julio",
   "descripcion": "Facundo Zuvirìa 5100, Piso 1, Fomento 9 De Julio",
   "direccion": "Facundo Zuvirìa 5100, Piso 1, Fomento 9 De Julio",
@@ -1407,7 +1407,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Alquiler departamento santa fe - puerto de santa fe - 2 dormitorios amoblado",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_19468521": {
   "activo": true,
@@ -1428,7 +1428,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, santa fe - 1 de mayo 1400",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_19468858": {
   "activo": true,
@@ -1449,7 +1449,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, santa fe - juan de garay 3300",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_19469459": {
   "activo": true,
@@ -1470,7 +1470,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, santa fe - chacabuco 2000",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_19531946": {
   "activo": true,
@@ -1491,7 +1491,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento a estrenar - en alquiler",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_19540427": {
   "activo": true,
@@ -1512,7 +1512,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento en  alquiler",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_19556927": {
   "activo": true,
@@ -1533,7 +1533,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_19642449": {
   "activo": true,
@@ -1554,7 +1554,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Monoambiente amueblado",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_19737438": {
   "activo": true,
@@ -1575,7 +1575,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento en zona sur",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_19770510": {
   "activo": true,
@@ -1596,7 +1596,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, santa fe - saavedra 1300",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_19850719": {
   "activo": true,
@@ -1617,7 +1617,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "casa",
   "titulo": "Casa quinta sauce viejo  5 ambientes + pileta + cancha de padle + jardín + cochera + parrilla",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_19916868": {
   "activo": true,
@@ -1635,7 +1635,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Monoambiente en alquiler en puerto amarras",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20001437": {
   "activo": true,
@@ -1656,7 +1656,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "casa",
   "titulo": "Casa - alquiler - argentina, san jose del rincon - santa rosa 3600",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20050291": {
   "activo": true,
@@ -1677,7 +1677,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - barrio centro - 1º de mayo 2931",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20052543": {
   "activo": true,
@@ -1698,7 +1698,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "2 dormitorios | amenabar al 3300",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20052653": {
   "activo": true,
@@ -1719,7 +1719,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, ciudad de santa fe - 9 de julio 3100",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20089898": {
   "activo": true,
@@ -1740,7 +1740,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, santa fe - irigoyen freyre 2600",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20090025": {
   "activo": true,
@@ -1761,7 +1761,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, santa fe - eva peron 2900",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20163575": {
   "activo": true,
@@ -1782,7 +1782,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, santa fe - cruz roja 1500",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20165385": {
   "activo": true,
@@ -1803,7 +1803,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, santa fe - av. freyre 1700",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20185439": {
   "activo": true,
@@ -1823,7 +1823,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "casa",
   "titulo": "Casa - alquiler - argentina, santa fe - saavedra 3000",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20226515": {
   "activo": true,
@@ -1844,7 +1844,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - barrio barranquitas - domingo silva 3430",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20226764": {
   "activo": true,
@@ -1865,7 +1865,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - barrio  - boulevard pellegrini 2401",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20237471": {
   "activo": true,
@@ -1886,7 +1886,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler en puerto amarras – 2 dormitorios",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20294276": {
   "activo": true,
@@ -1907,7 +1907,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, santa fe - avenida freyre 2700",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20300973": {
   "activo": true,
@@ -1928,7 +1928,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler ciudad de santa fe centro 1 de mayo al 1400",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20313167": {
   "activo": true,
@@ -1949,7 +1949,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, santa fe - urquiza 1700",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20323423": {
   "activo": true,
@@ -1970,7 +1970,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, ciudad de santa fe - san martin 2500",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20357283": {
   "activo": true,
@@ -1987,7 +1987,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "casa",
   "titulo": "Casa o local ideal para consultorio",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20364743": {
   "activo": true,
@@ -2008,7 +2008,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, santa fe - san jeronimo 1900",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20364833": {
   "activo": true,
@@ -2029,7 +2029,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, santa fe - 1° de enero  2400",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20379588": {
   "activo": true,
@@ -2047,7 +2047,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Semipiso amplio, dos balcones, estar comedor y cocina sectorizada con barra, un baño, un dormitorio",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20402627": {
   "activo": true,
@@ -2068,7 +2068,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento interno en alquiler",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20413153": {
   "activo": true,
@@ -2089,7 +2089,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, santa fe - urquiza 2000",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20422881": {
   "activo": true,
@@ -2110,7 +2110,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, santa fe - cochabamba 3800",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20463855": {
   "activo": true,
@@ -2131,7 +2131,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - barrio  - salta 2968",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20464032": {
   "activo": true,
@@ -2149,7 +2149,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - barrio don bosco - av. facundo zuviría 6600",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20464965": {
   "activo": true,
@@ -2170,7 +2170,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, ciudad de santa fe - 1ro de mayo 2600",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20474409": {
   "activo": true,
@@ -2191,7 +2191,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento 3d en alquiler santa fe barrio roma pasaje alfonso al 3000",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20474459": {
   "activo": true,
@@ -2212,7 +2212,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento 1d en alquiler santa fefomento 9 de julio pedro vittori al 4200",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20478608": {
   "activo": true,
@@ -2233,7 +2233,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, santa fe - san jeronimo 1700",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20498043": {
   "activo": true,
@@ -2254,7 +2254,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, santa fe - obispo gelabert 2500",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20540525": {
   "activo": true,
@@ -2275,7 +2275,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler en zona unl",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20569760": {
   "activo": true,
@@ -2296,7 +2296,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, ciudad de santa fe - san martin 1800",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20576138": {
   "activo": true,
@@ -2317,7 +2317,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, ciudad de santa fe - suipacha 2600",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20580283": {
   "activo": true,
@@ -2338,7 +2338,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, santa fe - juan diaz de solis 3000",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20587892": {
   "activo": true,
@@ -2359,7 +2359,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento en santa fe, la capital zona sur av. gobernador freyre al 1500",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20588041": {
   "activo": true,
@@ -2380,7 +2380,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler santa fe centro sur 1ro de mayo al 1600",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20621457": {
   "activo": true,
@@ -2401,7 +2401,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "casa",
   "titulo": "Casa - alquiler - argentina, santa fe - pje. irala 2900",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20641890": {
   "activo": true,
@@ -2422,7 +2422,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Luminoso dpto a estrenar",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20645711": {
   "activo": true,
@@ -2443,7 +2443,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20646999": {
   "activo": true,
@@ -2464,7 +2464,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, santa fe - bv. galvez 2000",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20647389": {
   "activo": true,
@@ -2485,7 +2485,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, santa fe - pedro diaz colodrero 2400",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20654291": {
   "activo": true,
@@ -2506,7 +2506,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento 2 dormitorios - candioti sur",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20657286": {
   "activo": true,
@@ -2527,7 +2527,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, santa fe - alvear 2900",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20661566": {
   "activo": true,
@@ -2548,7 +2548,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, santa fe - san geronimo 3500",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20667376": {
   "activo": true,
@@ -2569,7 +2569,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, santa fe - 9 de julio 1600",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20670312": {
   "activo": true,
@@ -2590,7 +2590,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler santa fe centro salta al 3100",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20682383": {
   "activo": true,
@@ -2611,7 +2611,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento en santa fe",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20685352": {
   "activo": true,
@@ -2632,7 +2632,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler santa fe constituyentes santiago del estero al 2800",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20689228": {
   "activo": true,
@@ -2653,7 +2653,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - centro",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20707499": {
   "activo": true,
@@ -2671,7 +2671,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "casa",
   "titulo": "Alquiler casa 3 dormitorios en country los molinos",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20710849": {
   "activo": true,
@@ -2689,7 +2689,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "casa",
   "titulo": "Alquiler casa 3 dormitorios en country los molinos",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20721051": {
   "activo": true,
@@ -2707,7 +2707,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento en santa fe",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20746188": {
   "activo": true,
@@ -2728,7 +2728,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, ciudad de santa fe - mendoza 2500",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20747395": {
   "activo": true,
@@ -2749,7 +2749,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento 1 dorm. a estrenar en barrio sargento cabral",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20750372": {
   "activo": true,
@@ -2770,7 +2770,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, santa fe - 1 de mayo 2100",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20751274": {
   "activo": true,
@@ -2791,7 +2791,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "casa",
   "titulo": "Casa - alquiler - argentina, santa fe - san martin 4300",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20758820": {
   "activo": true,
@@ -2812,7 +2812,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, santa fe - guemes 5400",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20811517": {
   "activo": true,
@@ -2833,7 +2833,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, santa fe - necochea 3000",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20811572": {
   "activo": true,
@@ -2854,7 +2854,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, ciudad de santa fe - 9 de julio 3400",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20841999": {
   "activo": true,
@@ -2875,7 +2875,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - sargento cabral",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20842116": {
   "activo": true,
@@ -2896,7 +2896,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - sargento cabral",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20844574": {
   "activo": true,
@@ -2917,7 +2917,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento 1 dormitorio con amenitis en alquiler. a metros de bv. pellegrini, santa fe",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20845119": {
   "activo": true,
@@ -2935,7 +2935,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "casa",
   "titulo": "Casa moderna amoblada y equipada en country nautico ubajay",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20845317": {
   "activo": true,
@@ -2953,7 +2953,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "casa",
   "titulo": "Casa en country ubajay",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20870274": {
   "activo": true,
@@ -2974,7 +2974,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento 2d en alquiler santa fe san lorenzo al 1500",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20870506": {
   "activo": true,
@@ -2995,7 +2995,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento en  alquiler",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20872012": {
   "activo": true,
@@ -3016,7 +3016,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, ciudad de santa fe - juan de garay 3300",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20875502": {
   "activo": true,
@@ -3037,7 +3037,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler - zona hosp. cullen",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20875983": {
   "activo": true,
@@ -3058,7 +3058,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, santa fe - rivadavia 2400",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20877318": {
   "activo": true,
@@ -3079,7 +3079,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento de 2 dormitorios con amenitis en zona de puerto amarras. santa fe",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20888631": {
   "activo": true,
@@ -3097,7 +3097,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20896715": {
   "activo": true,
@@ -3118,7 +3118,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "casa",
   "titulo": "Casa - alquiler - argentina, ciudad de santa fe - angel cassanello 3100",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20904223": {
   "activo": true,
@@ -3136,7 +3136,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "casa",
   "titulo": "Casa 5 dormitorios y pileta en country ubajay alquiler",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20907379": {
   "activo": true,
@@ -3157,7 +3157,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Alquiler - departamento de 1 dormitorio - santa fe",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20910693": {
   "activo": true,
@@ -3178,7 +3178,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "casa",
   "titulo": "Casa en alquiler santa fecentro 9 de julio al 2400",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20914143": {
   "activo": true,
@@ -3199,10 +3199,10 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "casa",
   "titulo": "Alquiler - casa en santa fe centro, tres habitaciones, tres baños, cochera y patio",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20918272": {
-  "activo": true,
+  "activo": false,
   "barrio": "Candioti Sud",
   "descripcion": "1 DE MAYO 1400, Santa Fe",
   "direccion": "1 DE MAYO 1400",
@@ -3241,7 +3241,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, ciudad de santa fe - san martin 2500",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20922777": {
   "activo": true,
@@ -3262,10 +3262,10 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Garden inn torre 1 departamento 1 dormitorio en alquiler | zona puerto",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20924669": {
-  "activo": true,
+  "activo": false,
   "barrio": "Mariano Comas",
   "descripcion": "Obispo Gelabert 3200, Santa Fe",
   "direccion": "Obispo Gelabert 3200",
@@ -3304,7 +3304,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, santa fe - cochabamba 3800",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20925523": {
   "activo": true,
@@ -3325,10 +3325,10 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, ciudad de santa fe - dr zavalla 2200",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20925555": {
-  "activo": true,
+  "activo": false,
   "barrio": "Barrio El Chaparral",
   "descripcion": "Rivadavia 1300, Santo Tome",
   "direccion": "Rivadavia 1300, Santo Tome",
@@ -3349,7 +3349,7 @@
   "ultima_vez": "2026-12-19T01:00:53Z"
  },
  "ARGENPROP_20925558": {
-  "activo": true,
+  "activo": false,
   "barrio": "Roque Sáenz Peña",
   "descripcion": "Corrientes 4700, Santo Tome",
   "direccion": "Corrientes 4700, Santo Tome",
@@ -3388,10 +3388,10 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "casa",
   "titulo": "Casa 2 dormitorios con cochera amoblada",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20934786": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "Mendoza 2600, Santa Fe",
   "direccion": "Mendoza 2600",
@@ -3412,7 +3412,7 @@
   "ultima_vez": "2026-12-19T01:00:53Z"
  },
  "ARGENPROP_20934787": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "Mendoza 2600, Santa Fe",
   "direccion": "Mendoza 2600",
@@ -3433,7 +3433,7 @@
   "ultima_vez": "2026-12-19T01:00:53Z"
  },
  "ARGENPROP_20938495": {
-  "activo": true,
+  "activo": false,
   "barrio": "Fomento 9 de Julio",
   "descripcion": "San Jerónimo 3000, Santa Fe",
   "direccion": "San Jerónimo 3000",
@@ -3454,7 +3454,7 @@
   "ultima_vez": "2026-12-19T01:00:53Z"
  },
  "ARGENPROP_20939830": {
-  "activo": true,
+  "activo": false,
   "barrio": "La Costa",
   "descripcion": "Calle 6 Lote 100, Sauce Viejo",
   "direccion": "Calle 6 Lote 100, Sauce Viejo",
@@ -3475,7 +3475,7 @@
   "ultima_vez": "2026-12-19T01:00:53Z"
  },
  "ARGENPROP_20944560": {
-  "activo": true,
+  "activo": false,
   "descripcion": "Salvador Caputto al 3100 , Santa Fe",
   "direccion": "Salvador Caputto al 3100",
   "dormitorios": 2,
@@ -3508,10 +3508,10 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "casa",
   "titulo": "Alquiler casa en arroyo leyes",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20949485": {
-  "activo": true,
+  "activo": false,
   "barrio": "Adelina Centro",
   "descripcion": "Ituzaingó 4700, Santo Tome",
   "direccion": "Ituzaingó 4700, Santo Tome",
@@ -3550,10 +3550,10 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "casa",
   "titulo": "Alquiler casa 2 dor. planta alta",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20950704": {
-  "activo": true,
+  "activo": false,
   "barrio": "Altos de La Ribera",
   "descripcion": "Altos de la Ribera 100, Santo Tome",
   "direccion": "Altos de la Ribera 100, Santo Tome",
@@ -3586,13 +3586,13 @@
   "lng": -60.7065144,
   "moneda": "ARS",
   "portal": "Argenprop",
-  "precio": "$ 1.300.000",
-  "precio_num": 1300000,
+  "precio": "$ 1.250.000",
+  "precio_num": 1250000,
   "precision": "exacta",
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Alquiler amoblado - departamento santa fe- torre fenix en  boulevard pellegrini",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20953293": {
   "activo": true,
@@ -3610,7 +3610,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Alquiler de departamento en una ubicación privilegiada",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20956901": {
   "activo": true,
@@ -3631,10 +3631,10 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento 1d en alquiler santa fecentro rivadavia al 2600",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20956963": {
-  "activo": true,
+  "activo": false,
   "barrio": "República del Oeste",
   "descripcion": "San Lorenzo 2800, Santa Fe",
   "direccion": "San Lorenzo 2800",
@@ -3673,7 +3673,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Alquiler departamento dos dormitorios",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20964469": {
   "activo": true,
@@ -3694,10 +3694,10 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, ciudad de santa fe - dr zavalla 2200",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20969507": {
-  "activo": true,
+  "activo": false,
   "barrio": "San Roque",
   "descripcion": "José María Zuviría 1200, Santa Fe",
   "direccion": "José María Zuviría 1200",
@@ -3736,7 +3736,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "casa",
   "titulo": "Alquiler casa b. sur, 2 dor., patio y cochera.",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20972434": {
   "activo": true,
@@ -3757,10 +3757,10 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Alquiler dpto 4 dormitorios en santo tome",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20973453": {
-  "activo": true,
+  "activo": false,
   "barrio": "Centro",
   "descripcion": "25 de Mayo al 2000 , Santa Fe",
   "direccion": "25 de Mayo al 2000",
@@ -3799,7 +3799,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Alquiler - 1 dormitorio/balcón - san lorenzo 1100",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20978702": {
   "activo": true,
@@ -3817,7 +3817,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Alquiler dpto amoblado 1 dormitorio en el puerto",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20981652": {
   "activo": true,
@@ -3838,10 +3838,10 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Alquiler departamento 2 dormitorios",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20982181": {
-  "activo": true,
+  "activo": false,
   "descripcion": "Fonavi san jerónimo maz 100, Santa Fe",
   "direccion": "Fonavi san jerónimo maz 100",
   "dormitorios": 2,
@@ -3859,7 +3859,7 @@
   "ultima_vez": "2026-12-19T01:00:53Z"
  },
  "ARGENPROP_20982187": {
-  "activo": true,
+  "activo": false,
   "barrio": "Santa Rosa de Lima",
   "descripcion": "ARENALES 2500, Santo Tome",
   "direccion": "ARENALES 2500, Santo Tome",
@@ -3898,7 +3898,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Se alquila departamento a estrenar",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20987614": {
   "activo": true,
@@ -3919,7 +3919,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Alquiler departamento 2 dormitorios",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20988269": {
   "activo": true,
@@ -3940,7 +3940,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento de 2 dormitorios en barrio ciudadela.",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20989069": {
   "activo": true,
@@ -3961,7 +3961,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, santa fe - juan de garay 3300",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20990782": {
   "activo": true,
@@ -3982,7 +3982,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "casa",
   "titulo": "Amplia casa con piscina y garaje en candioti sur",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20997576": {
   "activo": true,
@@ -4003,7 +4003,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "casa",
   "titulo": "Venta - casa a refaccionar - costanera, santa fe",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_20998789": {
   "activo": true,
@@ -4021,10 +4021,10 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento en santa fe",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21000135": {
-  "activo": true,
+  "activo": false,
   "barrio": "Mariano Comas",
   "descripcion": "Candido Pujato 2700, Santa Fe",
   "direccion": "Candido Pujato 2700",
@@ -4063,10 +4063,10 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Se alquila dpto 1 dormitorio sobre calle rivadavia",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21005383": {
-  "activo": true,
+  "activo": false,
   "descripcion": "Sara Pinasco de Julierac 1700, Santa Fe",
   "direccion": "Sara Pinasco de Julierac 1700",
   "dormitorios": 2,
@@ -4096,13 +4096,13 @@
   "lng": -60.7146853,
   "moneda": "ARS",
   "portal": "Argenprop",
-  "precio": "$ 600.000",
-  "precio_num": 600000,
+  "precio": "$ 580.000",
+  "precio_num": 580000,
   "precision": "exacta",
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Alquiler depto en barrio constituyentes",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21007664": {
   "activo": true,
@@ -4120,7 +4120,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento en santa fe",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21013230": {
   "activo": true,
@@ -4141,7 +4141,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "casa",
   "titulo": "López y planes 1424 - casa interna",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21013238": {
   "activo": true,
@@ -4162,7 +4162,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Alquiler dpto. de 1 dormitorio en p.a.",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21013247": {
   "activo": true,
@@ -4183,7 +4183,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Se alquila - dpto 1 dormitorio - santo tomé",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21014661": {
   "activo": true,
@@ -4204,7 +4204,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "casa",
   "titulo": "Casa en alquiler a una cuadra de bv. gálvez",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21014663": {
   "activo": true,
@@ -4222,7 +4222,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Alquiler dpto. 1 dormtorio amarras center",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21017001": {
   "activo": true,
@@ -4240,7 +4240,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "casa",
   "titulo": "Casa 3 dormitorios en santo tomé",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21021530": {
   "activo": true,
@@ -4261,7 +4261,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Alquiler dpto de 2 dorm - zona centro-sur",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21022415": {
   "activo": true,
@@ -4282,7 +4282,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Monoambiente en alquiler en pleno centro!",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21022779": {
   "activo": true,
@@ -4303,7 +4303,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Alquiler duplex a estrenar en santo tome",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21025929": {
   "activo": true,
@@ -4324,7 +4324,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, santa fe - bv. pellegrini 2700",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21025930": {
   "activo": true,
@@ -4345,7 +4345,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, santa fe - irigoyen freyre 2600",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21025968": {
   "activo": true,
@@ -4366,10 +4366,10 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, santa fe - 1 de enero 100",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21025997": {
-  "activo": true,
+  "activo": false,
   "barrio": "Ex-Plaza España",
   "descripcion": "BV. PELLEGRINI 3100, Santa Fe",
   "direccion": "BV. PELLEGRINI 3100",
@@ -4408,7 +4408,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Se alquila departamento 1 dorm barrio sur santa fe",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21026203": {
   "activo": true,
@@ -4426,7 +4426,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Remax alquila dpto 2 dormitorio en urquiza y bvar",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21028561": {
   "activo": true,
@@ -4447,7 +4447,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Dpto en alquiler de dos dormitorios en barrio sur",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21036714": {
   "activo": true,
@@ -4468,7 +4468,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Alquiler - departamentos de 2 dormitorios - santa fe.",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21037599": {
   "activo": true,
@@ -4489,7 +4489,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Alquiler departamento de 4 dormitorios.",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21039106": {
   "activo": true,
@@ -4510,7 +4510,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Alquiler departamento de 1 dormitorio en santo tome",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21042434": {
   "activo": true,
@@ -4531,7 +4531,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Se alquila semipiso zona sur 1 dorm  a estrenar",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21043807": {
   "activo": true,
@@ -4552,7 +4552,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "casa",
   "titulo": "Casa quinta en alquiler. 2 dorm  sauce viejo.",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21044195": {
   "activo": true,
@@ -4573,7 +4573,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "casa",
   "titulo": "Se alquila casa en monte vera",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21044213": {
   "activo": true,
@@ -4594,7 +4594,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "casa",
   "titulo": "Se alquila casa en monte vera",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21044257": {
   "activo": true,
@@ -4612,10 +4612,10 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Alquiler departamento a estrenar 1 dormitorio",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21045273": {
-  "activo": true,
+  "activo": false,
   "barrio": "General Alvear",
   "descripcion": "BELGRANO 4700, Santa Fe",
   "direccion": "BELGRANO 4700",
@@ -4636,7 +4636,7 @@
   "ultima_vez": "2026-12-19T01:00:53Z"
  },
  "ARGENPROP_21045321": {
-  "activo": true,
+  "activo": false,
   "barrio": "Candioti Sud",
   "descripcion": "Saavedra 1900, Santa Fe",
   "direccion": "Saavedra 1900",
@@ -4675,7 +4675,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Dpto de tres dormitorios en alquiler!",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21053258": {
   "activo": true,
@@ -4696,7 +4696,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, santa fe - belgrano 4700",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21054966": {
   "activo": true,
@@ -4717,7 +4717,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "2 dormitorios | san jeronimo al 1900",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21055875": {
   "activo": true,
@@ -4738,7 +4738,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "casa",
   "titulo": "Alquiler casa 3 dormitorios",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21056469": {
   "activo": true,
@@ -4759,7 +4759,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento en planta baja en alquiler",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21056470": {
   "activo": true,
@@ -4780,7 +4780,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Alquiler dpto de 2 dormit. centro",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21060111": {
   "activo": true,
@@ -4801,7 +4801,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Alquiler departamento impecable",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21061594": {
   "activo": true,
@@ -4822,10 +4822,10 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "casa",
   "titulo": "Remax alquila casa 2dormitorio patio en guadalupe",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21061596": {
-  "activo": true,
+  "activo": false,
   "barrio": "Transporte",
   "descripcion": "Pasaje Almafuerte 3100, Santa Fe",
   "direccion": "Pasaje Almafuerte 3100",
@@ -4864,10 +4864,10 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Alquiler de dpto en ayacucho y 1° de mayo santa fe",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21064033": {
-  "activo": true,
+  "activo": false,
   "descripcion": "Calle Independencia 2400, San José del Rincón",
   "direccion": "Calle Independencia 2400, San José del Rincón",
   "dormitorios": 2,
@@ -4903,7 +4903,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Alquiler departamento de dos dorm. en bv. galvez",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21064555": {
   "activo": true,
@@ -4924,10 +4924,10 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Alquiler depto 2 dormi y cochera facultad ucsf",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21064777": {
-  "activo": true,
+  "activo": false,
   "barrio": "Mariano Comas",
   "descripcion": "San Jerónimo 3700, Piso 2, Mariano Comas",
   "direccion": "San Jerónimo 3700, Piso 2, Mariano Comas",
@@ -4966,7 +4966,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Alquiler dpto 2 dormitorios + cochera - centro",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21067655": {
   "activo": true,
@@ -4987,7 +4987,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Se alquila dpto 2 dor y cochera tucuman 3148",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21069962": {
   "activo": true,
@@ -5008,7 +5008,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Remax alquila dpto con gran balcon sobre avenida",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21070662": {
   "activo": true,
@@ -5029,7 +5029,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento 1d en alquiler santa fe candido pujato al 2700",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21070761": {
   "activo": true,
@@ -5047,7 +5047,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, santa fe",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21070961": {
   "activo": true,
@@ -5062,13 +5062,13 @@
   "lng": -60.7043408,
   "moneda": "ARS",
   "portal": "Argenprop",
-  "precio": "$ 700.000",
-  "precio_num": 700000,
+  "precio": "$ 850.000",
+  "precio_num": 850000,
   "precision": "exacta",
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Alquiler - departamento de 1 dormitorio - santa fe",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21072348": {
   "activo": true,
@@ -5089,7 +5089,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento 1 dormitorio en barrio sur",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21072617": {
   "activo": true,
@@ -5110,7 +5110,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21075978": {
   "activo": true,
@@ -5128,7 +5128,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "casa",
   "titulo": "Alquiler casa moderna country ubajay",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21078616": {
   "activo": true,
@@ -5149,7 +5149,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento 2 dormitorios en alquiler",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21081020": {
   "activo": true,
@@ -5170,7 +5170,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Alquier - departamento - santa fe",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21081802": {
   "activo": true,
@@ -5191,7 +5191,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Alquiler departamento 2 dormitorios a estrenar",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21084138": {
   "activo": true,
@@ -5212,7 +5212,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Alquiler - dpto 1 dormitorio en santo tome",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21084383": {
   "activo": true,
@@ -5233,7 +5233,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento a estrenar - en alquiler",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21084886": {
   "activo": true,
@@ -5254,7 +5254,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Se alquila dúplex 9 de julio 2600 - santa fe",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21087280": {
   "activo": true,
@@ -5275,7 +5275,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Alquiler dpto 2 dormit. barrio sur",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21090453": {
   "activo": true,
@@ -5296,7 +5296,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Se alquila departamento de 1 dormitorio entre bv.",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21090673": {
   "activo": true,
@@ -5317,7 +5317,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento alquiler de 1 dorm y cochera",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21091168": {
   "activo": true,
@@ -5338,7 +5338,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento de 2 dormitorios en alquiler en santo tome sobre avenida lujan",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21091513": {
   "activo": true,
@@ -5356,7 +5356,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "casa",
   "titulo": "Casa familiar clásica en venta en country los molinos",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21092552": {
   "activo": true,
@@ -5377,7 +5377,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento en alquiler a metros de av. general paz y costanera",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21097073": {
   "activo": true,
@@ -5398,10 +5398,10 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "casa",
   "titulo": "Casa en alquiler santa fe 4d zona sur entre rios al 2900",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21097202": {
-  "activo": true,
+  "activo": false,
   "barrio": "Candioti Norte",
   "descripcion": "Castellanos 1500, Santa Fe",
   "direccion": "Castellanos 1500",
@@ -5440,7 +5440,7 @@
   "primera_vez": "2026-12-18T20:12:05Z",
   "tipo": "departamento",
   "titulo": "Departamento - alquiler - argentina, ciudad de santa fe - aristobulo del valle 4400",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "ARGENPROP_21099610": {
   "activo": true,
@@ -5461,7 +5461,526 @@
   "primera_vez": "2026-12-19T01:00:53Z",
   "tipo": "departamento",
   "titulo": "1 dormitorio | 9 de julio al 3400",
-  "ultima_vez": "2026-12-19T01:00:53Z"
+  "ultima_vez": "2026-12-23T15:59:46Z"
+ },
+ "ARGENPROP_21102746": {
+  "activo": true,
+  "barrio": "Mariano Comas",
+  "descripcion": "Obispo Gelabert 3200, Santa Fe",
+  "direccion": "Obispo Gelabert 3200",
+  "dormitorios": 1,
+  "enriquecido": true,
+  "id": "ARGENPROP_21102746",
+  "lat": -31.6350427,
+  "link": "https://www.argenprop.com/departamento-en-alquiler-en-santa-fe-3-ambientes--21102746",
+  "lng": -60.7114812,
+  "moneda": "ARS",
+  "portal": "Argenprop",
+  "precio": "$ 800.000",
+  "precio_num": 800000,
+  "precision": "exacta",
+  "primera_vez": "2026-12-23T15:59:46Z",
+  "tipo": "departamento",
+  "titulo": "Dpto de 1 dormi+cochera en alquiler constituyentes",
+  "ultima_vez": "2026-12-23T15:59:46Z"
+ },
+ "ARGENPROP_21102774": {
+  "activo": true,
+  "barrio": "Barrio El Chaparral",
+  "descripcion": "Rivadavia 1300, Santo Tome",
+  "direccion": "Rivadavia 1300, Santo Tome",
+  "dormitorios": 1,
+  "enriquecido": true,
+  "id": "ARGENPROP_21102774",
+  "lat": -31.6586345,
+  "link": "https://www.argenprop.com/departamento-en-alquiler-en-santo-tome-2-ambientes--21102774",
+  "lng": -60.7625764,
+  "moneda": "ARS",
+  "portal": "Argenprop",
+  "precio": "$ 450.000",
+  "precio_num": 450000,
+  "precision": "exacta",
+  "primera_vez": "2026-12-23T15:59:46Z",
+  "tipo": "departamento",
+  "titulo": "Alquiler depto. de 1 dormitorio en santo tomé",
+  "ultima_vez": "2026-12-23T15:59:46Z"
+ },
+ "ARGENPROP_21102776": {
+  "activo": true,
+  "barrio": "Roque Sáenz Peña",
+  "descripcion": "Corrientes 4700, Santo Tome",
+  "direccion": "Corrientes 4700, Santo Tome",
+  "dormitorios": 1,
+  "enriquecido": true,
+  "id": "ARGENPROP_21102776",
+  "lat": -31.6502585,
+  "link": "https://www.argenprop.com/departamento-en-alquiler-en-santo-tome-2-ambientes--21102776",
+  "lng": -60.7285738,
+  "moneda": "ARS",
+  "portal": "Argenprop",
+  "precio": "$ 380.000",
+  "precio_num": 380000,
+  "precision": "exacta",
+  "primera_vez": "2026-12-23T15:59:46Z",
+  "tipo": "departamento",
+  "titulo": "Se alquila depto interno - santo tomé",
+  "ultima_vez": "2026-12-23T15:59:46Z"
+ },
+ "ARGENPROP_21106823": {
+  "activo": true,
+  "barrio": "Santa Rosa de Lima",
+  "descripcion": "ARENALES 2500, Santo Tome",
+  "direccion": "ARENALES 2500, Santo Tome",
+  "dormitorios": 2,
+  "enriquecido": true,
+  "id": "ARGENPROP_21106823",
+  "lat": -31.6397298,
+  "link": "https://www.argenprop.com/departamento-en-alquiler-en-santo-tome-3-ambientes--21106823",
+  "lng": -60.7342415,
+  "moneda": "ARS",
+  "portal": "Argenprop",
+  "precio": "$ 650.000",
+  "precio_num": 650000,
+  "precision": "exacta",
+  "primera_vez": "2026-12-23T15:59:46Z",
+  "tipo": "departamento",
+  "titulo": "Departamento 2 dorm con cochera",
+  "ultima_vez": "2026-12-23T15:59:46Z"
+ },
+ "ARGENPROP_21108027": {
+  "activo": true,
+  "barrio": "Candioti Norte",
+  "descripcion": "Castellanos 1500, Santa Fe",
+  "direccion": "Castellanos 1500",
+  "dormitorios": 2,
+  "enriquecido": true,
+  "id": "ARGENPROP_21108027",
+  "lat": -31.6371431,
+  "link": "https://www.argenprop.com/departamento-en-alquiler-en-santa-fe-3-ambientes--21108027",
+  "lng": -60.6907728,
+  "moneda": "ARS",
+  "portal": "Argenprop",
+  "precio": "$ 850.000",
+  "precio_num": 850000,
+  "precision": "exacta",
+  "primera_vez": "2026-12-23T15:59:46Z",
+  "tipo": "departamento",
+  "titulo": "Alquiler duplex 2 dormitorios en candioti",
+  "ultima_vez": "2026-12-23T15:59:46Z"
+ },
+ "ARGENPROP_21108606": {
+  "activo": true,
+  "barrio": "Ex-Plaza España",
+  "descripcion": "Belgrano 2600, Santa Fe",
+  "direccion": "Belgrano 2600",
+  "dormitorios": 3,
+  "enriquecido": true,
+  "id": "ARGENPROP_21108606",
+  "lat": -31.6466274,
+  "link": "https://www.argenprop.com/departamento-en-alquiler-en-santa-fe-4-ambientes--21108606",
+  "lng": -60.7017186,
+  "moneda": "ARS",
+  "portal": "Argenprop",
+  "precio": "$ 1.200.000",
+  "precio_num": 1200000,
+  "precision": "exacta",
+  "primera_vez": "2026-12-23T15:59:46Z",
+  "tipo": "departamento",
+  "titulo": "Duplex 3 dormitorios-en alquiler-vista este",
+  "ultima_vez": "2026-12-23T15:59:46Z"
+ },
+ "ARGENPROP_21108710": {
+  "activo": true,
+  "barrio": "Centro",
+  "descripcion": "San Martín 2000, Santo Tome",
+  "direccion": "San Martín 2000, Santo Tome",
+  "dormitorios": 3,
+  "enriquecido": true,
+  "id": "ARGENPROP_21108710",
+  "lat": -31.6523147,
+  "link": "https://www.argenprop.com/casa-en-alquiler-en-santo-tome-4-ambientes--21108710",
+  "lng": -60.7083776,
+  "moneda": "USD",
+  "portal": "Argenprop",
+  "precio": "USD 1.400.000",
+  "precio_num": 1400000,
+  "precision": "exacta",
+  "primera_vez": "2026-12-23T15:59:46Z",
+  "tipo": "casa",
+  "titulo": "Se alquila casa 3 dormitorios en santo tome centro",
+  "ultima_vez": "2026-12-23T15:59:46Z"
+ },
+ "ARGENPROP_21108934": {
+  "activo": true,
+  "barrio": "Guadalupe Noreste",
+  "descripcion": "Riobamba 7200, Santa Fe",
+  "direccion": "Riobamba 7200",
+  "dormitorios": 1,
+  "enriquecido": true,
+  "id": "ARGENPROP_21108934",
+  "lat": -31.6074456,
+  "link": "https://www.argenprop.com/departamento-en-alquiler-en-santa-fe-2-ambientes--21108934",
+  "lng": -60.6675522,
+  "moneda": "ARS",
+  "portal": "Argenprop",
+  "precio": "$ 800.000",
+  "precio_num": 800000,
+  "precision": "exacta",
+  "primera_vez": "2026-12-23T15:59:46Z",
+  "tipo": "departamento",
+  "titulo": "Alquiler dpto. amoblado santa fe",
+  "ultima_vez": "2026-12-23T15:59:46Z"
+ },
+ "ARGENPROP_21109483": {
+  "activo": true,
+  "descripcion": "Sara Pinasco de Julierac 1700, Santa Fe",
+  "direccion": "Sara Pinasco de Julierac 1700",
+  "dormitorios": 2,
+  "enriquecido": true,
+  "id": "ARGENPROP_21109483",
+  "link": "https://www.argenprop.com/departamento-en-alquiler-en-santa-fe-3-ambientes--21109483",
+  "moneda": "ARS",
+  "portal": "Argenprop",
+  "precio": "$ 1.550.000",
+  "precio_num": 1550000,
+  "precision": "sin_ubicacion",
+  "primera_vez": "2026-12-23T15:59:46Z",
+  "tipo": "departamento",
+  "titulo": "Alquiler dpto 2 dorm. c/ cochera amarras center 3",
+  "ultima_vez": "2026-12-23T15:59:46Z"
+ },
+ "ARGENPROP_21110647": {
+  "activo": true,
+  "descripcion": "J. P. López 4400, Santa Fe",
+  "direccion": "J. P. López 4400",
+  "dormitorios": 2,
+  "enriquecido": true,
+  "id": "ARGENPROP_21110647",
+  "link": "https://www.argenprop.com/casa-en-alquiler-en-santa-fe-4-ambientes--21110647",
+  "moneda": "ARS",
+  "portal": "Argenprop",
+  "precio": "$ 750.000",
+  "precio_num": 750000,
+  "precision": "sin_ubicacion",
+  "primera_vez": "2026-12-23T15:59:46Z",
+  "tipo": "casa",
+  "titulo": "Se alquila casa a cuadas de avenida peñaloza",
+  "ultima_vez": "2026-12-23T15:59:46Z"
+ },
+ "ARGENPROP_21112577": {
+  "activo": true,
+  "barrio": "Centro",
+  "descripcion": "Mendoza 2600, Santa Fe",
+  "direccion": "Mendoza 2600",
+  "dormitorios": 1,
+  "enriquecido": true,
+  "id": "ARGENPROP_21112577",
+  "lat": -31.6491212,
+  "link": "https://www.argenprop.com/departamento-en-alquiler-en-santa-fe-1-ambiente--21112577",
+  "lng": -60.7073114,
+  "moneda": "ARS",
+  "portal": "Argenprop",
+  "precio": "$ 3.700.000",
+  "precio_num": 3700000,
+  "precision": "exacta",
+  "primera_vez": "2026-12-23T15:59:46Z",
+  "tipo": "departamento",
+  "titulo": "Alquiler local comercial",
+  "ultima_vez": "2026-12-23T15:59:46Z"
+ },
+ "ARGENPROP_21112578": {
+  "activo": true,
+  "barrio": "Centro",
+  "descripcion": "Mendoza 2600, Santa Fe",
+  "direccion": "Mendoza 2600",
+  "dormitorios": 3,
+  "enriquecido": true,
+  "id": "ARGENPROP_21112578",
+  "lat": -31.6491212,
+  "link": "https://www.argenprop.com/departamento-en-alquiler-en-santa-fe-6-ambientes--21112578",
+  "lng": -60.7073114,
+  "moneda": "ARS",
+  "portal": "Argenprop",
+  "precio": "$ 4.200.000",
+  "precio_num": 4200000,
+  "precision": "exacta",
+  "primera_vez": "2026-12-23T15:59:46Z",
+  "tipo": "departamento",
+  "titulo": "Alquiler planta alta en pleno centro",
+  "ultima_vez": "2026-12-23T15:59:46Z"
+ },
+ "ARGENPROP_21113709": {
+  "activo": true,
+  "barrio": "San Gerónimo",
+  "descripcion": "Rodríguez Peña 500, Santa Fe",
+  "direccion": "Rodríguez Peña 500",
+  "dormitorios": 3,
+  "enriquecido": true,
+  "id": "ARGENPROP_21113709",
+  "lat": -31.6654602,
+  "link": "https://www.argenprop.com/departamento-en-alquiler-en-santa-fe-5-ambientes--21113709",
+  "lng": -60.7265291,
+  "moneda": "ARS",
+  "portal": "Argenprop",
+  "precio": "$ 450.000",
+  "precio_num": 450000,
+  "precision": "exacta",
+  "primera_vez": "2026-12-23T15:59:46Z",
+  "tipo": "departamento",
+  "titulo": "Alquiler departamento de 3 dorm. en centenario",
+  "ultima_vez": "2026-12-23T15:59:46Z"
+ },
+ "ARGENPROP_21115637": {
+  "activo": true,
+  "barrio": "Fomento 9 de Julio",
+  "descripcion": "Avenida Facundo Zuviría 4800, Santa Fe",
+  "direccion": "Avenida Facundo Zuviría 4800",
+  "dormitorios": 1,
+  "enriquecido": true,
+  "id": "ARGENPROP_21115637",
+  "lat": -31.6226219,
+  "link": "https://www.argenprop.com/departamento-en-alquiler-en-santa-fe-2-ambientes--21115637",
+  "lng": -60.7052593,
+  "moneda": "ARS",
+  "portal": "Argenprop",
+  "precio": "$ 600.000",
+  "precio_num": 600000,
+  "precision": "exacta",
+  "primera_vez": "2026-12-23T15:59:46Z",
+  "tipo": "departamento",
+  "titulo": "Se alquila depto en facundo zuviria",
+  "ultima_vez": "2026-12-23T15:59:46Z"
+ },
+ "ARGENPROP_21116012": {
+  "activo": true,
+  "barrio": "Parque Juan de Garay",
+  "descripcion": "Gdor Crespo al 3500 , Santa Fe",
+  "direccion": "Gdor Crespo al 3500",
+  "dormitorios": 2,
+  "enriquecido": true,
+  "id": "ARGENPROP_21116012",
+  "lat": -31.6388245,
+  "link": "https://www.argenprop.com/departamento-en-alquiler-en-santa-fe-3-ambientes--21116012",
+  "lng": -60.7162792,
+  "moneda": "ARS",
+  "portal": "Argenprop",
+  "precio": "$ 850.000",
+  "precio_num": 850000,
+  "precision": "exacta",
+  "primera_vez": "2026-12-23T15:59:46Z",
+  "tipo": "departamento",
+  "titulo": "Departamento con cochera en alquiler",
+  "ultima_vez": "2026-12-23T15:59:46Z"
+ },
+ "ARGENPROP_21128443": {
+  "activo": true,
+  "barrio": "Mariano Comas",
+  "descripcion": "Candido Pujato 2700, Santa Fe",
+  "direccion": "Candido Pujato 2700",
+  "dormitorios": 1,
+  "enriquecido": true,
+  "id": "ARGENPROP_21128443",
+  "lat": -31.6338556,
+  "link": "https://www.argenprop.com/departamento-en-alquiler-en-santa-fe-3-ambientes--21128443",
+  "lng": -60.7043517,
+  "moneda": "ARS",
+  "portal": "Argenprop",
+  "precio": "$ 650.000",
+  "precio_num": 650000,
+  "precision": "exacta",
+  "primera_vez": "2026-12-23T15:59:46Z",
+  "tipo": "departamento",
+  "titulo": "Depto 1 dormi en alquiler frente a la unl",
+  "ultima_vez": "2026-12-23T15:59:46Z"
+ },
+ "ARGENPROP_21129127": {
+  "activo": true,
+  "barrio": "Fomento 9 de Julio",
+  "descripcion": "San Jerónimo 3000, Santa Fe",
+  "direccion": "San Jerónimo 3000",
+  "dormitorios": 2,
+  "enriquecido": true,
+  "id": "ARGENPROP_21129127",
+  "lat": -31.6229152,
+  "link": "https://www.argenprop.com/departamento-en-alquiler-en-santa-fe-4-ambientes--21129127",
+  "lng": -60.7010226,
+  "moneda": "ARS",
+  "portal": "Argenprop",
+  "precio": "$ 800.000",
+  "precio_num": 800000,
+  "precision": "exacta",
+  "primera_vez": "2026-12-23T15:59:46Z",
+  "tipo": "departamento",
+  "titulo": "Alquiler dpto. – zona centrica santa fe",
+  "ultima_vez": "2026-12-23T15:59:46Z"
+ },
+ "ARGENPROP_21129239": {
+  "activo": true,
+  "barrio": "General Alvear",
+  "descripcion": "BELGRANO 4700, Santa Fe",
+  "direccion": "BELGRANO 4700",
+  "dormitorios": 2,
+  "enriquecido": true,
+  "id": "ARGENPROP_21129239",
+  "lat": -31.6256662,
+  "link": "https://www.argenprop.com/departamento-en-alquiler-en-santa-fe-3-ambientes--21129239",
+  "lng": -60.6953929,
+  "moneda": "ARS",
+  "portal": "Argenprop",
+  "precio": "$ 750.000",
+  "precio_num": 750000,
+  "precision": "exacta",
+  "primera_vez": "2026-12-23T15:59:46Z",
+  "tipo": "departamento",
+  "titulo": "Re/max  alquila despto. 2 dorm parque federal",
+  "ultima_vez": "2026-12-23T15:59:46Z"
+ },
+ "ARGENPROP_21130041": {
+  "activo": true,
+  "barrio": "Mariano Comas",
+  "descripcion": "Obispo Gelabert 2800, Santa Fe",
+  "direccion": "Obispo Gelabert 2800",
+  "dormitorios": 1,
+  "enriquecido": true,
+  "id": "ARGENPROP_21130041",
+  "lat": -31.6362212,
+  "link": "https://www.argenprop.com/departamento-en-alquiler-en-santa-fe--21130041",
+  "lng": -60.7060988,
+  "moneda": "ARS",
+  "portal": "Argenprop",
+  "precio": "$ 650.000",
+  "precio_num": 650000,
+  "precision": "exacta",
+  "primera_vez": "2026-12-23T15:59:46Z",
+  "tipo": "departamento",
+  "titulo": "Departamento en alquiler santa fe 1d constituyentes obispo gelabert al 2800",
+  "ultima_vez": "2026-12-23T15:59:46Z"
+ },
+ "ARGENPROP_21131163": {
+  "activo": true,
+  "barrio": "Barrio Sarmiento",
+  "descripcion": "Corrientes 1500, Santo Tome",
+  "direccion": "Corrientes 1500, Santo Tome",
+  "dormitorios": 2,
+  "enriquecido": true,
+  "id": "ARGENPROP_21131163",
+  "lat": -31.6576462,
+  "link": "https://www.argenprop.com/departamento-en-alquiler-en-santo-tome-3-ambientes--21131163",
+  "lng": -60.7791292,
+  "moneda": "ARS",
+  "portal": "Argenprop",
+  "precio": "$ 480.000",
+  "precio_num": 480000,
+  "precision": "exacta",
+  "primera_vez": "2026-12-23T15:59:46Z",
+  "tipo": "departamento",
+  "titulo": "Alquiler departamento 2 dormitorios",
+  "ultima_vez": "2026-12-23T15:59:46Z"
+ },
+ "ARGENPROP_21131525": {
+  "activo": true,
+  "barrio": "Barranquitas",
+  "descripcion": "Urquiza 3000, Constituyentes",
+  "direccion": "Urquiza 3000, Constituyentes",
+  "dormitorios": 1,
+  "enriquecido": true,
+  "id": "ARGENPROP_21131525",
+  "lat": -31.6257129,
+  "link": "https://www.argenprop.com/departamento-en-alquiler-en-constituyentes-2-ambientes--21131525",
+  "lng": -60.7074174,
+  "moneda": "ARS",
+  "portal": "Argenprop",
+  "precio": "$ 850.000",
+  "precio_num": 850000,
+  "precision": "exacta",
+  "primera_vez": "2026-12-23T15:59:46Z",
+  "tipo": "departamento",
+  "titulo": "Departamento - barrio constituyentes - urquiza 3064",
+  "ultima_vez": "2026-12-23T15:59:46Z"
+ },
+ "ARGENPROP_21131814": {
+  "activo": true,
+  "barrio": "Fomento 9 de Julio",
+  "descripcion": "San Jeronimo 4700, Fomento 9 De Julio",
+  "direccion": "San Jeronimo 4700, Fomento 9 De Julio",
+  "dormitorios": 2,
+  "enriquecido": true,
+  "id": "ARGENPROP_21131814",
+  "lat": -31.6244118,
+  "link": "https://www.argenprop.com/casa-en-alquiler-en-fomento-9-de-julio-3-ambientes--21131814",
+  "lng": -60.7014133,
+  "moneda": "ARS",
+  "portal": "Argenprop",
+  "precio": "$ 900.000",
+  "precio_num": 900000,
+  "precision": "exacta",
+  "primera_vez": "2026-12-23T15:59:46Z",
+  "tipo": "casa",
+  "titulo": "Casa - barrio  - san jerónimo 4741",
+  "ultima_vez": "2026-12-23T15:59:46Z"
+ },
+ "ARGENPROP_21131984": {
+  "activo": true,
+  "barrio": "San Roque",
+  "descripcion": "-regis MartÍnez 1300, Sargento Cabral",
+  "direccion": "-regis MartÍnez 1300, Sargento Cabral",
+  "dormitorios": 1,
+  "enriquecido": true,
+  "id": "ARGENPROP_21131984",
+  "lat": -31.6221497,
+  "link": "https://www.argenprop.com/departamento-en-alquiler-en-sargento-cabral-2-ambientes--21131984",
+  "lng": -60.684094,
+  "moneda": "ARS",
+  "portal": "Argenprop",
+  "precio": "$ 520.000",
+  "precio_num": 520000,
+  "precision": "exacta",
+  "primera_vez": "2026-12-23T15:59:46Z",
+  "tipo": "departamento",
+  "titulo": "Departamento -regis martínez 1374- santa fe",
+  "ultima_vez": "2026-12-23T15:59:46Z"
+ },
+ "ARGENPROP_21132207": {
+  "activo": true,
+  "barrio": "Ex-Plaza España",
+  "descripcion": "Urquiza 3100, Constituyentes",
+  "direccion": "Urquiza 3100, Constituyentes",
+  "dormitorios": 3,
+  "enriquecido": true,
+  "id": "ARGENPROP_21132207",
+  "lat": -31.6388064,
+  "link": "https://www.argenprop.com/casa-en-alquiler-en-constituyentes-4-ambientes--21132207",
+  "lng": -60.7110813,
+  "moneda": "ARS",
+  "portal": "Argenprop",
+  "precio": "$ 2.200.000",
+  "precio_num": 2200000,
+  "precision": "exacta",
+  "primera_vez": "2026-12-23T15:59:46Z",
+  "tipo": "casa",
+  "titulo": "Casa - barrio constituyentes - urquiza 3124",
+  "ultima_vez": "2026-12-23T15:59:46Z"
+ },
+ "ARGENPROP_21132672": {
+  "activo": true,
+  "barrio": "Candioti Sud",
+  "descripcion": "3 De Febrero 3100, Barrio Sur",
+  "direccion": "3 De Febrero 3100, Barrio Sur",
+  "dormitorios": 1,
+  "enriquecido": true,
+  "id": "ARGENPROP_21132672",
+  "lat": -31.6569502,
+  "link": "https://www.argenprop.com/departamento-en-alquiler-en-barrio-sur-2-ambientes--21132672",
+  "lng": -60.7163776,
+  "moneda": "ARS",
+  "portal": "Argenprop",
+  "precio": "$ 750.000",
+  "precio_num": 750000,
+  "precision": "exacta",
+  "primera_vez": "2026-12-23T15:59:46Z",
+  "tipo": "departamento",
+  "titulo": "Departamento - barrio sur - 3 de febrero 3160",
+  "ultima_vez": "2026-12-23T15:59:46Z"
  },
  "BENUZZI_-9-cod596/": {
   "activo": false,
@@ -16164,7 +16683,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "ALQUILER DPTO AMOBLADO en AMARRAS CENTER I",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_416677": {
   "activo": false,
@@ -16251,7 +16770,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "DEPARTAMENTO 2 DORMITORIOS EN ZONA CENTRO/SUR",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_519579": {
   "activo": true,
@@ -16272,7 +16791,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "Amplio Dpto en Alquiler sobre la peatonal",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_596590": {
   "activo": true,
@@ -16293,7 +16812,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "Alquiler de Dpto en Ayacucho y 1° de Mayo Santa Fe",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_599371": {
   "activo": true,
@@ -16314,7 +16833,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "Departamento 2 dormitorios en alquiler",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_600972": {
   "activo": true,
@@ -16335,7 +16854,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "REMAX ALQUILA DPTO PB 1 D PATIO, AV GRAL PAZ 5451",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_620766": {
   "activo": true,
@@ -16356,7 +16875,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "Se alquila - Dpto 1 Dormitorio - Santo Tomé",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_625671": {
   "activo": true,
@@ -16377,7 +16896,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "ALQUILER DPTO DE 2 DORMIT. CENTRO",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_625754": {
   "activo": true,
@@ -16398,7 +16917,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "DEPARTAMENTO EN PLANTA BAJA EN ALQUILER",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_639309": {
   "activo": true,
@@ -16419,7 +16938,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "ALQUILER DPTO AMOBLADO 1 DORMITORIO EN EL PUERTO",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_640233": {
   "activo": true,
@@ -16440,7 +16959,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "Dpto de 3 dorm y cochera categoria. Zona Sur",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_640361": {
   "activo": true,
@@ -16461,10 +16980,10 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "Alquiler planta alta en pleno centro",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_641342": {
-  "activo": true,
+  "activo": false,
   "barrio": "San Gerónimo",
   "descripcion": "Fonavi San Jerónimo Maz 0",
   "direccion": "Fonavi San Jerónimo Maz 0",
@@ -16503,10 +17022,10 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "ALQUILER LOCAL COMERCIAL",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_643907": {
-  "activo": true,
+  "activo": false,
   "barrio": "Mariano Comas",
   "descripcion": "Obispo Gelabert 3200",
   "direccion": "Obispo Gelabert 3200",
@@ -16545,7 +17064,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "ALQUILER DPTO  DE 1 DORMITORIO CENTRO.",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_652643": {
   "activo": true,
@@ -16566,7 +17085,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "SE ALQUILA DEPARTAMENTO 1 DORM BARRIO SUR SANTA FE",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_652673": {
   "activo": true,
@@ -16587,7 +17106,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "ALQUILER DPTO 2 DORMIT. BARRIO SUR",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_655495": {
   "activo": true,
@@ -16608,7 +17127,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "ALQUILER DPTO. SANTA FE",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_664062": {
   "activo": true,
@@ -16629,7 +17148,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "Alquiler dpto. de 1 dormitorio en P.A.",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_664456": {
   "activo": true,
@@ -16650,7 +17169,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "ALQUILER DPTO 2 DORMITORIOS, 2 BAÑOS Y COCHERA",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_671980": {
   "activo": true,
@@ -16671,7 +17190,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "ALQUILER DPTO. 1 DORMTORIO AMARRAS CENTER",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_673328": {
   "activo": true,
@@ -16692,7 +17211,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "RE/MAX  ALQUILA DESPTO. 2 DORM PARQUE FEDERAL",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_678383": {
   "activo": true,
@@ -16713,7 +17232,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "ALQUILER DPTO. – ZONA CENTRICA SANTA FE",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_679515": {
   "activo": true,
@@ -16734,7 +17253,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "Alquiler Departamento Dos Dormitorios",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_681333": {
   "activo": true,
@@ -16755,7 +17274,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "ALQUILER PISO EXCLUSIVO BV GÁLVEZ AMOBLADO",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_681725": {
   "activo": true,
@@ -16776,7 +17295,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "DPTO EN ALQUILER DE DOS DORMITORIOS EN BARRIO SUR",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_682266": {
   "activo": true,
@@ -16797,7 +17316,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "Alquiler Departamento de 4 dormitorios.",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_682319": {
   "activo": true,
@@ -16818,7 +17337,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "ALQUILER. Departamento un dormitorio en el centro",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_682543": {
   "activo": true,
@@ -16839,7 +17358,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "ALQUILER - 1 DORMITORIO/BALCÓN - SAN LORENZO 1100",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_683534": {
   "activo": true,
@@ -16860,7 +17379,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "Se Alquila, T. Catalina, 2 Dorm.,Frente, Amenities",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_684102": {
   "activo": true,
@@ -16881,7 +17400,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "REMAX ALQUILA DPTO CON GRAN BALCON SOBRE AVENIDA",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_684197": {
   "activo": true,
@@ -16902,7 +17421,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "ALQUILER DEPARTAMENTO 2 DORMITORIOS",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_685047": {
   "activo": true,
@@ -16923,7 +17442,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "Alquiler Departamento 2 Dormitorios",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_685457": {
   "activo": true,
@@ -16944,7 +17463,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "ALQUILER DPTO 2 DORM. C/ COCHERA AMARRAS CENTER 3",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_686301": {
   "activo": true,
@@ -16965,7 +17484,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "Se alquila Depto 2 Dorm, Macrocentro, interno",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_688205": {
   "activo": true,
@@ -16986,7 +17505,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "ALQUILER DUPLEX A ESTRENAR EN SANTO TOME",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_688227": {
   "activo": true,
@@ -17007,7 +17526,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "MONOAMBIENTE EN ALQUILER EN PLENO CENTRO!",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_688470": {
   "activo": true,
@@ -17028,7 +17547,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "Departamento 1 dormitorio en barrio Sur",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_688548": {
   "activo": true,
@@ -17049,7 +17568,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "DEPARTAMENTO 3 DORMITORIOS Y COCHERA EN GUADALUPE",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_688976": {
   "activo": true,
@@ -17070,7 +17589,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "REMAX ALQUILA DPTO 2 DORMITORIO EN URQUIZA Y BVAR",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_688992": {
   "activo": true,
@@ -17091,7 +17610,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "SE ALQUILA SEMIPISO zona sur 1 dorm  a estrenar",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_690531": {
   "activo": true,
@@ -17112,7 +17631,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "Dpto de tres dormitorios en alquiler!",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_690593": {
   "activo": true,
@@ -17133,7 +17652,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "ALQUILER - DPTO. 1 DORMITORIO SOBRE BV. A ESTRENAR",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_691959": {
   "activo": true,
@@ -17154,7 +17673,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "ALQUILER DEPARTAMENTO 2 DORMITORIOS A ESTRENAR",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_692072": {
   "activo": true,
@@ -17175,7 +17694,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "Alquiler departamento impecable",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_692076": {
   "activo": true,
@@ -17196,7 +17715,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "DEPARTAMENTO 2 DORM CON COCHERA",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_693464": {
   "activo": true,
@@ -17217,7 +17736,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "Alquiler depto 1 dormitorio en Torre ELE",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_693466": {
   "activo": true,
@@ -17238,7 +17757,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "Depto de 1 dormi en alquiler a metros de la FIQ",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_694180": {
   "activo": true,
@@ -17259,7 +17778,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "Dpto en alquiler 1 dormitorio",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_694645": {
   "activo": true,
@@ -17280,7 +17799,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "DEPTO DE 2 DORMITORIOS SOBRE BV. C/COCHERA",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_694813": {
   "activo": true,
@@ -17301,7 +17820,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "Alquiler dpto a estrenar sobre Bv. Pellegrini",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_695572": {
   "activo": true,
@@ -17322,7 +17841,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "ALQUILER DPTO A ESTRENAR UN DORMITORIO CANDIOTI",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_697175": {
   "activo": true,
@@ -17343,7 +17862,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "Depto 1 dormi en alquiler frente a la UNL",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_697316": {
   "activo": true,
@@ -17364,7 +17883,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "Dpto de 1 dormi+cochera en alquiler Constituyentes",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_697463": {
   "activo": true,
@@ -17385,7 +17904,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "Alquiler, Departamento en Santo Tome.",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_697464": {
   "activo": true,
@@ -17406,7 +17925,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "ALQUILER DEPTO. DE 1 DORMITORIO EN SANTO TOMÉ",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_697466": {
   "activo": true,
@@ -17427,7 +17946,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "Se ALQUILA depto interno - Santo Tomé",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_699459": {
   "activo": true,
@@ -17448,7 +17967,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "ALQUILER DPTO A ESTRENAR UN DORMITORIO CANDIOTI",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_702148": {
   "activo": true,
@@ -17469,7 +17988,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "ALQUILER DUPLEX 2 DORM + COCHERA, SARGENTO CABRAL",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_702605": {
   "activo": true,
@@ -17490,7 +18009,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "Alquiler dpto 4 dormitorios en santo tome",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_703361": {
   "activo": true,
@@ -17511,7 +18030,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "SE ALQUILA DEPARTAMENTO A ESTRENAR",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_704162": {
   "activo": true,
@@ -17532,7 +18051,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "Departamento de 2 dormitorios en barrio Ciudadela.",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_704341": {
   "activo": true,
@@ -17553,7 +18072,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "Alquiler Departamento de dos dorm. en Bv. Galvez",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_705793": {
   "activo": true,
@@ -17574,7 +18093,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "SE ALQUILA DPTO 1 DORMITORIO SOBRE CALLE RIVADAVIA",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_706302": {
   "activo": true,
@@ -17595,7 +18114,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "ALQUILER DEPTO 1 DORMITORIO A ESTRENAR, CENTRO SUR",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_708107": {
   "activo": true,
@@ -17616,7 +18135,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "Alquiler Dpto de 2 Dorm - zona Centro-Sur",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_708703": {
   "activo": true,
@@ -17637,7 +18156,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "SE ALQUILA DPTO EN PLENO CENTRO .",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_709190": {
   "activo": true,
@@ -17658,7 +18177,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "ALQUILER Dpto 2 dormitorios + Cochera - CENTRO",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_709709": {
   "activo": true,
@@ -17679,7 +18198,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "ALQUILER DEPARTAMENTO A ESTRENAR 1 DORMITORIO",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_711800": {
   "activo": true,
@@ -17700,7 +18219,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "Alquiler Depto 2 dormi y cochera facultad Ucsf",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_712251": {
   "activo": true,
@@ -17721,7 +18240,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "SE ALQUILA DPTO 2 DOR Y COCHERA TUCUMAN 3148",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_714113": {
   "activo": true,
@@ -17742,7 +18261,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "ALQUILER - DPTO 1 DORMITORIO EN SANTO TOME",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_714242": {
   "activo": true,
@@ -17763,7 +18282,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "Se alquila Dúplex 9 de Julio 2600 - Santa Fe",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_714660": {
   "activo": true,
@@ -17784,7 +18303,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "SE ALQUILA DEPARTAMENTO DE 1 DORMITORIO ENTRE BV.",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_714672": {
   "activo": true,
@@ -17805,7 +18324,7 @@
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
   "titulo": "DEPARTAMENTO ALQUILER DE 1 DORM Y COCHERA",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "REMAX_715532": {
   "activo": true,
@@ -17816,17 +18335,101 @@
   "enriquecido": true,
   "id": "REMAX_715532",
   "lat": -31.636685147457,
-  "link": "https://www.remax.com.ar/listings/alquiler-2-dormitorios-en-candioti",
+  "link": "https://www.remax.com.ar/listings/alquiler-duplex-2-dormitorios-en-candioti",
   "lng": -60.691373348236,
-  "moneda": "USD",
+  "moneda": "ARS",
   "portal": "Remax",
-  "precio": "USD 850000",
+  "precio": "ARS 850000",
   "precio_num": 850000,
   "precision": "exacta",
   "primera_vez": "2026-12-18T20:10:34Z",
   "tipo": "departamento",
-  "titulo": "ALQUILER 2 DORMITORIOS EN CANDIOTI",
-  "ultima_vez": "2026-12-19T01:00:44Z"
+  "titulo": "ALQUILER DUPLEX 2 DORMITORIOS EN CANDIOTI",
+  "ultima_vez": "2026-12-23T15:59:40Z"
+ },
+ "REMAX_716657": {
+  "activo": true,
+  "barrio": "Ex-Plaza España",
+  "descripcion": "Belgrano 2600",
+  "direccion": "Belgrano 2600",
+  "dormitorios": 3,
+  "enriquecido": true,
+  "id": "REMAX_716657",
+  "lat": -31.6463221,
+  "link": "https://www.remax.com.ar/listings/duplex-3-dormitorios-en-alquiler-vista-este",
+  "lng": -60.7018591,
+  "moneda": "ARS",
+  "portal": "Remax",
+  "precio": "ARS 1200000",
+  "precio_num": 1200000,
+  "precision": "exacta",
+  "primera_vez": "2026-12-23T15:59:40Z",
+  "tipo": "departamento",
+  "titulo": "DUPLEX 3 DORMITORIOS-EN ALQUILER-VISTA ESTE",
+  "ultima_vez": "2026-12-23T15:59:40Z"
+ },
+ "REMAX_716719": {
+  "activo": true,
+  "barrio": "Guadalupe Noreste",
+  "descripcion": "Riobamba 7200",
+  "direccion": "Riobamba 7200",
+  "dormitorios": 1,
+  "enriquecido": true,
+  "id": "REMAX_716719",
+  "lat": -31.6066707,
+  "link": "https://www.remax.com.ar/listings/alquiler-dpto-amoblado-santa-fe",
+  "lng": -60.6675568,
+  "moneda": "ARS",
+  "portal": "Remax",
+  "precio": "ARS 800000",
+  "precio_num": 800000,
+  "precision": "exacta",
+  "primera_vez": "2026-12-23T15:59:40Z",
+  "tipo": "departamento",
+  "titulo": "ALQUILER DPTO. AMOBLADO SANTA FE",
+  "ultima_vez": "2026-12-23T15:59:40Z"
+ },
+ "REMAX_717418": {
+  "activo": true,
+  "barrio": "San Gerónimo",
+  "descripcion": "Rodríguez Peña 500",
+  "direccion": "Rodríguez Peña 500",
+  "dormitorios": 3,
+  "enriquecido": true,
+  "id": "REMAX_717418",
+  "lat": -31.6649611,
+  "link": "https://www.remax.com.ar/listings/alquiler-departamento-de-3-dorm-en-centenario",
+  "lng": -60.7258569,
+  "moneda": "ARS",
+  "portal": "Remax",
+  "precio": "ARS 450000",
+  "precio_num": 450000,
+  "precision": "exacta",
+  "primera_vez": "2026-12-23T15:59:40Z",
+  "tipo": "departamento",
+  "titulo": "ALQUILER Departamento de 3 Dorm. en Centenario",
+  "ultima_vez": "2026-12-23T15:59:40Z"
+ },
+ "REMAX_717728": {
+  "activo": true,
+  "barrio": "Fomento 9 de Julio",
+  "descripcion": "Avenida Facundo Zuviría 4800",
+  "direccion": "Avenida Facundo Zuviría 4800",
+  "dormitorios": 1,
+  "enriquecido": true,
+  "id": "REMAX_717728",
+  "lat": -31.6217015,
+  "link": "https://www.remax.com.ar/listings/se-alquila-depto-en-facundo-zuviria",
+  "lng": -60.7055865,
+  "moneda": "ARS",
+  "portal": "Remax",
+  "precio": "ARS 600000",
+  "precio_num": 600000,
+  "precision": "exacta",
+  "primera_vez": "2026-12-23T15:59:40Z",
+  "tipo": "departamento",
+  "titulo": "Se alquila depto en facundo zuviria",
+  "ultima_vez": "2026-12-23T15:59:40Z"
  },
  "ROYO_11466380": {
   "activo": true,

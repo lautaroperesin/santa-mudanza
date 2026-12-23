@@ -31,7 +31,7 @@ export interface Estado {
 // En producción los datos frescos salen del repo (los commitea el workflow cada hora), así no hace
 // falta redeployar. La copia local en /datos es el respaldo (desarrollo y primer deploy).
 const REMOTO = import.meta.env.VITE_DATOS_URL ??
-  'https://raw.githubusercontent.com/lautaroperesin/scraping-departamentos/main/docs'
+  'https://raw.githubusercontent.com/lautaroperesin/santa-mudanza/main/docs'
 const FUENTES = [REMOTO, '/datos']
 
 async function primeraQueResponda<T>(archivo: string): Promise<T> {

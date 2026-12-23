@@ -1,46 +1,46 @@
 {
- "actualizado": "2026-12-23T16:00:03+00:00",
- "avisos_activos": 878,
- "pines": 746,
+ "actualizado": "2026-12-23T23:29:07+00:00",
+ "avisos_activos": 870,
+ "pines": 738,
  "portales": {
   "Alicandro Inmobiliaria": {
    "avisos": 8,
-   "ultimo_ok": "2026-12-23T14:15:25Z",
+   "ultimo_ok": "2026-12-23T23:27:58Z",
    "al_dia": true
   },
   "APL Inmobiliaria": {
-   "avisos": 29,
-   "ultimo_ok": "2026-12-23T14:16:31Z",
+   "avisos": 31,
+   "ultimo_ok": "2026-12-23T23:28:53Z",
    "al_dia": true
   },
   "Argenprop": {
-   "avisos": 204,
+   "avisos": 0,
    "ultimo_ok": "2026-12-23T15:59:46Z",
    "al_dia": true
   },
   "Bottai": {
-   "avisos": 65,
-   "ultimo_ok": "2026-12-23T14:15:44Z",
+   "avisos": 61,
+   "ultimo_ok": "2026-12-23T23:28:08Z",
    "al_dia": true
   },
   "Christen Inmobiliaria": {
    "avisos": 17,
-   "ultimo_ok": "2026-12-23T14:15:20Z",
+   "ultimo_ok": "2026-12-23T23:27:52Z",
    "al_dia": true
   },
   "Cofasa Inmobiliaria": {
    "avisos": 8,
-   "ultimo_ok": "2026-12-23T14:15:27Z",
+   "ultimo_ok": "2026-12-23T23:28:00Z",
    "al_dia": true
   },
   "Concepto Inmobiliaria": {
    "avisos": 1,
-   "ultimo_ok": "2026-12-23T14:15:28Z",
+   "ultimo_ok": "2026-12-23T23:28:01Z",
    "al_dia": true
   },
   "Esquivel Inmobiliaria": {
-   "avisos": 30,
-   "ultimo_ok": "2026-12-23T14:16:10Z",
+   "avisos": 31,
+   "ultimo_ok": "2026-12-23T23:28:31Z",
    "al_dia": true
   },
   "LENARDUZZI": {
@@ -49,63 +49,63 @@
    "al_dia": true
   },
   "Migone": {
-   "avisos": 93,
-   "ultimo_ok": "2026-12-23T14:16:07Z",
+   "avisos": 86,
+   "ultimo_ok": "2026-12-23T23:28:28Z",
    "al_dia": true
   },
   "Orcu Inmobiliaria": {
    "avisos": 55,
-   "ultimo_ok": "2026-12-23T14:15:37Z",
+   "ultimo_ok": "2026-12-23T23:28:03Z",
    "al_dia": true
   },
   "Penalva": {
    "avisos": 32,
-   "ultimo_ok": "2026-12-23T14:16:21Z",
+   "ultimo_ok": "2026-12-23T23:28:38Z",
    "al_dia": true
   },
   "Remax": {
-   "avisos": 79,
+   "avisos": 0,
    "ultimo_ok": "2026-12-23T15:59:40Z",
    "al_dia": true
   },
   "Royo Inmobiliaria": {
    "avisos": 18,
-   "ultimo_ok": "2026-12-23T14:15:22Z",
+   "ultimo_ok": "2026-12-23T23:27:56Z",
    "al_dia": true
   },
   "Salas Inmobiliaria": {
    "avisos": 106,
-   "ultimo_ok": "2026-12-23T14:15:41Z",
+   "ultimo_ok": "2026-12-23T23:28:06Z",
    "al_dia": true
   },
   "Samar": {
    "avisos": 26,
-   "ultimo_ok": "2026-12-23T14:16:13Z",
+   "ultimo_ok": "2026-12-23T23:28:32Z",
    "al_dia": true
   },
   "Sarricchio Inmobiliaria": {
    "avisos": 18,
-   "ultimo_ok": "2026-12-23T14:16:39Z",
+   "ultimo_ok": "2026-12-23T23:28:59Z",
    "al_dia": true
   },
   "Sauce": {
    "avisos": 42,
-   "ultimo_ok": "2026-12-23T14:16:20Z",
+   "ultimo_ok": "2026-12-23T23:28:38Z",
    "al_dia": true
   },
   "Santa Fe Propiedades": {
    "avisos": 9,
-   "ultimo_ok": "2026-12-23T14:16:49Z",
+   "ultimo_ok": "2026-12-23T23:29:06Z",
    "al_dia": true
   },
   "Taverna": {
    "avisos": 1,
-   "ultimo_ok": "2026-12-23T14:15:17Z",
+   "ultimo_ok": "2026-12-23T23:27:50Z",
    "al_dia": true
   },
   "Ureta Cortes Inmobiliaria": {
    "avisos": 37,
-   "ultimo_ok": "2026-12-23T14:16:46Z",
+   "ultimo_ok": "2026-12-23T23:29:03Z",
    "al_dia": true
   }
  }

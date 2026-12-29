@@ -135,6 +135,10 @@
   -60.7163776
  ],
  "30 de Abril 856, Santa Fe, Argentina": null,
+ "4 DE ENERO 2300, Santa Fe, Argentina": [
+  -31.6478907,
+  -60.7122719
+ ],
  "4 DE ENERO 2800, Santa Fe, Argentina": [
   -31.6425219,
   -60.7107619
@@ -702,6 +706,10 @@
   -31.6448435,
   -60.703906
  ],
+ "FRANCIA 2000, Santa Fe, Argentina": [
+  -31.6512686,
+  -60.7160431
+ ],
  "FRANCIA 2600, Santa Fe, Argentina": [
   -31.6439652,
   -60.7139243
@@ -1129,6 +1137,7 @@
  ],
  "PJE IRALA 2800, Santa Fe, Argentina": null,
  "PJE. IRALA 2900, Santa Fe, Argentina": null,
+ "PRIMERO DE MAYO 1800, Santa Fe, Argentina": null,
  "PUERTO AMARRAS II 100, Santa Fe, Argentina": null,
  "Pasaje Almafuerte 3100, Santa Fe, Argentina": [
   -31.5993185,

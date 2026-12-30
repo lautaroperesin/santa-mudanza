@@ -4,32 +4,32 @@
   "ceros_seguidos": 0,
   "cobertura": {
    "dormitorios": 1.0,
-   "lat": 0.0,
+   "lat": 0.12,
    "precio_num": 1.0,
    "tipo": 1.0
   },
   "error": null,
   "portal": "Alicandro Inmobiliaria",
-  "ultima_corrida": "2026-12-30T07:09:08Z",
-  "ultimo_ok": "2026-12-30T07:09:08Z"
+  "ultima_corrida": "2026-12-30T19:51:50Z",
+  "ultimo_ok": "2026-12-30T19:51:50Z"
  },
  "APL": {
-  "avisos": 32,
+  "avisos": 31,
   "ceros_seguidos": 0,
   "cobertura": {
-   "dormitorios": 0.88,
+   "dormitorios": 0.9,
    "lat": 0.0,
    "precio_num": 0.0,
    "tipo": 1.0
   },
   "error": null,
   "portal": "APL Inmobiliaria",
-  "ultima_corrida": "2026-12-30T07:10:05Z",
-  "ultimo_ok": "2026-12-30T07:10:05Z"
+  "ultima_corrida": "2026-12-30T19:52:56Z",
+  "ultimo_ok": "2026-12-30T19:52:56Z"
  },
  "ARGENPROP": {
   "avisos": 0,
-  "ceros_seguidos": 4,
+  "ceros_seguidos": 5,
   "cobertura": {
    "dormitorios": 0.99,
    "lat": 0.0,
@@ -38,11 +38,11 @@
   },
   "error": "Error 405 al conectar con Argenprop (https://www.argenprop.com/departamentos/alquiler/santa-fe-la-capital) | Error 405 al conectar con Argenprop (https://www.argenprop.com/casas/alquiler/santa-fe-la-capital)",
   "portal": "Argenprop",
-  "ultima_corrida": "2026-12-30T07:09:42Z",
+  "ultima_corrida": "2026-12-30T19:52:31Z",
   "ultimo_ok": "2026-12-28T07:21:00Z"
  },
  "BOTTAI": {
-  "avisos": 59,
+  "avisos": 57,
   "ceros_seguidos": 0,
   "cobertura": {
    "dormitorios": 0.95,
@@ -52,11 +52,11 @@
   },
   "error": null,
   "portal": "Bottai",
-  "ultima_corrida": "2026-12-30T07:09:25Z",
-  "ultimo_ok": "2026-12-30T07:09:25Z"
+  "ultima_corrida": "2026-12-30T19:52:13Z",
+  "ultimo_ok": "2026-12-30T19:52:13Z"
  },
  "CHRISTEN": {
-  "avisos": 17,
+  "avisos": 16,
   "ceros_seguidos": 0,
   "cobertura": {
    "dormitorios": 1.0,
@@ -66,8 +66,8 @@
   },
   "error": null,
   "portal": "Christen Inmobiliaria",
-  "ultima_corrida": "2026-12-30T07:09:05Z",
-  "ultimo_ok": "2026-12-30T07:09:05Z"
+  "ultima_corrida": "2026-12-30T19:51:46Z",
+  "ultimo_ok": "2026-12-30T19:51:46Z"
  },
  "COFASA": {
   "avisos": 8,
@@ -80,43 +80,43 @@
   },
   "error": null,
   "portal": "Cofasa Inmobiliaria",
-  "ultima_corrida": "2026-12-30T07:09:10Z",
-  "ultimo_ok": "2026-12-30T07:09:10Z"
+  "ultima_corrida": "2026-12-30T19:51:51Z",
+  "ultimo_ok": "2026-12-30T19:51:51Z"
  },
  "CONCEPTO": {
-  "avisos": 1,
+  "avisos": 2,
   "ceros_seguidos": 0,
   "cobertura": {
-   "dormitorios": 0.0,
-   "lat": 0.0,
-   "precio_num": 0.0,
+   "dormitorios": 0.5,
+   "lat": 0.5,
+   "precio_num": 0.5,
    "tipo": 1.0
   },
   "error": null,
   "portal": "Concepto Inmobiliaria",
-  "ultima_corrida": "2026-12-30T07:09:12Z",
-  "ultimo_ok": "2026-12-30T07:09:12Z"
+  "ultima_corrida": "2026-12-30T19:51:54Z",
+  "ultimo_ok": "2026-12-30T19:51:54Z"
  },
  "ESQUIVEL": {
   "avisos": 28,
   "ceros_seguidos": 0,
   "cobertura": {
-   "dormitorios": 0.0,
-   "lat": 0.0,
-   "precio_num": 0.0,
+   "dormitorios": 0.04,
+   "lat": 0.04,
+   "precio_num": 0.04,
    "tipo": 1.0
   },
   "error": null,
   "portal": "Esquivel Inmobiliaria",
-  "ultima_corrida": "2026-12-30T07:09:44Z",
-  "ultimo_ok": "2026-12-30T07:09:44Z"
+  "ultima_corrida": "2026-12-30T19:52:35Z",
+  "ultimo_ok": "2026-12-30T19:52:35Z"
  },
  "LENARDUZZI": {
   "avisos": 0,
-  "ceros_seguidos": 34,
+  "ceros_seguidos": 35,
   "error": "Error scrapeando Lenarduzzi: 520 Server Error: <none> for url: https://lenarduzzi.com.ar/wp-json/wp/v2/property_status?per_page=100",
   "portal": "LENARDUZZI",
-  "ultima_corrida": "2026-12-30T07:09:56Z"
+  "ultima_corrida": "2026-12-30T19:52:47Z"
  },
  "MIGONE": {
   "avisos": 87,
@@ -129,8 +129,8 @@
   },
   "error": null,
   "portal": "Migone",
-  "ultima_corrida": "2026-12-30T07:09:42Z",
-  "ultimo_ok": "2026-12-30T07:09:42Z"
+  "ultima_corrida": "2026-12-30T19:52:31Z",
+  "ultimo_ok": "2026-12-30T19:52:31Z"
  },
  "ORCU": {
   "avisos": 52,
@@ -143,8 +143,8 @@
   },
   "error": null,
   "portal": "Orcu Inmobiliaria",
-  "ultima_corrida": "2026-12-30T07:09:15Z",
-  "ultimo_ok": "2026-12-30T07:09:15Z"
+  "ultima_corrida": "2026-12-30T19:52:04Z",
+  "ultimo_ok": "2026-12-30T19:52:04Z"
  },
  "PENALVA": {
   "avisos": 36,
@@ -157,12 +157,12 @@
   },
   "error": null,
   "portal": "Penalva",
-  "ultima_corrida": "2026-12-30T07:09:56Z",
-  "ultimo_ok": "2026-12-30T07:09:56Z"
+  "ultima_corrida": "2026-12-30T19:52:47Z",
+  "ultimo_ok": "2026-12-30T19:52:47Z"
  },
  "REMAX": {
   "avisos": 0,
-  "ceros_seguidos": 9,
+  "ceros_seguidos": 10,
   "cobertura": {
    "dormitorios": 1.0,
    "lat": 1.0,
@@ -171,11 +171,11 @@
   },
   "error": "Error 403 al conectar con Remax (https://www.remax.com.ar/listings/rent?page=0&pageSize=24&sort=-createdAt&in:operationId=2&eq:entrepreneurship=false&in:)",
   "portal": "Remax",
-  "ultima_corrida": "2026-12-30T07:09:22Z",
+  "ultima_corrida": "2026-12-30T19:52:11Z",
   "ultimo_ok": "2026-12-26T13:40:23Z"
  },
  "ROYO": {
-  "avisos": 19,
+  "avisos": 18,
   "ceros_seguidos": 0,
   "cobertura": {
    "dormitorios": 0.0,
@@ -185,11 +185,11 @@
   },
   "error": null,
   "portal": "Royo Inmobiliaria",
-  "ultima_corrida": "2026-12-30T07:09:07Z",
-  "ultimo_ok": "2026-12-30T07:09:07Z"
+  "ultima_corrida": "2026-12-30T19:51:47Z",
+  "ultimo_ok": "2026-12-30T19:51:47Z"
  },
  "SALAS": {
-  "avisos": 106,
+  "avisos": 107,
   "ceros_seguidos": 0,
   "cobertura": {
    "dormitorios": 1.0,
@@ -199,11 +199,11 @@
   },
   "error": null,
   "portal": "Salas Inmobiliaria",
-  "ultima_corrida": "2026-12-30T07:09:21Z",
-  "ultimo_ok": "2026-12-30T07:09:21Z"
+  "ultima_corrida": "2026-12-30T19:52:10Z",
+  "ultimo_ok": "2026-12-30T19:52:10Z"
  },
  "SAMAR": {
-  "avisos": 26,
+  "avisos": 25,
   "ceros_seguidos": 0,
   "cobertura": {
    "dormitorios": 1.0,
@@ -213,21 +213,21 @@
   },
   "error": null,
   "portal": "Samar",
-  "ultima_corrida": "2026-12-30T07:09:47Z",
-  "ultimo_ok": "2026-12-30T07:09:47Z"
+  "ultima_corrida": "2026-12-30T19:52:39Z",
+  "ultimo_ok": "2026-12-30T19:52:39Z"
  },
  "SARRICCHIO": {
-  "avisos": 18,
-  "ceros_seguidos": 0,
+  "avisos": 0,
+  "ceros_seguidos": 1,
   "cobertura": {
    "dormitorios": 0.94,
    "lat": 0.0,
    "precio_num": 0.0,
    "tipo": 1.0
   },
-  "error": null,
+  "error": "Error 403 al conectar con Sarricchio (https://sarricchio.com/index.php?operation_type=2&id_tipo_propiedad=1&numero_ambientes_propiedad=&id_localidad=18308&Ite) | Error 403 al conectar con Sarricchio (https://sarricchio.com/index.php?operation_type=2&id_tipo_propiedad=15&numero_ambientes_propiedad=&id_localidad=18308&It) | Error 403 al conectar con Sarricchio (https://sarricchio.com/index.php?operation_type=2&id_tipo_propiedad=2&numero_ambientes_propiedad=&id_localidad=18308&Ite)",
   "portal": "Sarricchio Inmobiliaria",
-  "ultima_corrida": "2026-12-30T07:10:12Z",
+  "ultima_corrida": "2026-12-30T19:52:57Z",
   "ultimo_ok": "2026-12-30T07:10:12Z"
  },
  "SAUCE": {
@@ -241,8 +241,8 @@
   },
   "error": null,
   "portal": "Sauce",
-  "ultima_corrida": "2026-12-30T07:09:54Z",
-  "ultimo_ok": "2026-12-30T07:09:54Z"
+  "ultima_corrida": "2026-12-30T19:52:46Z",
+  "ultimo_ok": "2026-12-30T19:52:46Z"
  },
  "SFPROP": {
   "avisos": 9,
@@ -255,8 +255,8 @@
   },
   "error": null,
   "portal": "Santa Fe Propiedades",
-  "ultima_corrida": "2026-12-30T07:10:20Z",
-  "ultimo_ok": "2026-12-30T07:10:20Z"
+  "ultima_corrida": "2026-12-30T19:53:04Z",
+  "ultimo_ok": "2026-12-30T19:53:04Z"
  },
  "TAVERNA": {
   "avisos": 1,
@@ -269,8 +269,8 @@
   },
   "error": null,
   "portal": "Taverna",
-  "ultima_corrida": "2026-12-30T07:09:03Z",
-  "ultimo_ok": "2026-12-30T07:09:03Z"
+  "ultima_corrida": "2026-12-30T19:51:43Z",
+  "ultimo_ok": "2026-12-30T19:51:43Z"
  },
  "URETACORTES": {
   "avisos": 41,
@@ -283,7 +283,7 @@
   },
   "error": null,
   "portal": "Ureta Cortes Inmobiliaria",
-  "ultima_corrida": "2026-12-30T07:10:17Z",
-  "ultimo_ok": "2026-12-30T07:10:17Z"
+  "ultima_corrida": "2026-12-30T19:53:01Z",
+  "ultimo_ok": "2026-12-30T19:53:01Z"
  }
 }
